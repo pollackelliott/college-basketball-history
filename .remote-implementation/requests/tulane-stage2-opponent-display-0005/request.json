@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulane-stage2-opponent-display-0005",
+  "school_key": "tulane",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "cbbbbc449ecc410ad65f571cf9ef8bf298c59589",
+  "previous_control_state_sha256": "7ae3e6633759220db9de82328b7632a398984ca3d9c8e486737149b72cb1d8dc",
+  "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "creation_provenance": {
+    "origin": "Independently verified Tulane Stage 2 census 1139, exact seven display-only blockers, existing exclusive ordinary Implementation authority.",
+    "authorization": "Permanent census-bound representation-only display normalization for all seven reported conflicts and automatic verified recensus. No historical changes, unrelated repair, owner gate or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0004/checkpoint-manifest.json",
+    "sha256": "e87e28739558504517ce880827c293c24984f956cb3cae975ec41dc964af001a"
+  },
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "72074985fa14cdbfa5cd3c28fdbe5bc4f1652f2b",
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "tulane-stage2-census-0004",
+    "display_request_id": "tulane-stage2-opponent-display-0005",
+    "recensus_request_id": "tulane-stage2-census-0006"
+  }
+}
