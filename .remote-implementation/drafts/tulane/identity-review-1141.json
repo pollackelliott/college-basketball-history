@@ -1,0 +1,390 @@
+{
+  "kind": "TULANE_GATE1_IDENTITY_RESEARCH_DRAFT",
+  "authority_statement": "Non-authoritative recovery work product only. Not a recommendation map, owner approval, or controller status. All actions remain proposed; permanent validation and consolidated Gate 1 required.",
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "control_checkpoint": "ce46245b344c652cc9d08e67240564bb7e46d515",
+  "control_sequence": 1141,
+  "target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "census_manifest_sha256": "75c26d9b04f3109dcf8ffaa5fb15ca65565220dfbb13bd138f1249c7c2e59a07",
+  "decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+  "source_evidence": "Exact integrated schools/tulane/source-games.csv at target; reciprocal institutional source-games.csv at protected main for each named opponent; canonical candidates and constraints from exact census plan.",
+  "counts": {
+    "identity_rows": 37,
+    "draft_recommendations": 33,
+    "open_identity_reviews": 4,
+    "coupled_groups_investigated": 4,
+    "remaining_discrepancies": 332
+  },
+  "identity_rows": [
+    {
+      "decision_id": "IDENTITY-TULANE-R0016",
+      "source_game_id": "tulane-r0016",
+      "source_value": "date=1907-01-16; score=21-39",
+      "matchup": "tulane vs georgia",
+      "season_label": "1906-1907",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0041579",
+      "basis": "UGARAW-00003: same season, reciprocal 39-21 and away/home agreement; date Jan 12 vs Jan 16 remains disputed.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0049",
+      "source_game_id": "tulane-r0049",
+      "source_value": "date=1911-01-26; score=7-45",
+      "matchup": "tulane vs lsu",
+      "season_label": "1910-1911",
+      "proposed_action": null,
+      "basis": "LSURAW-00012 Nov 26 47-7 vs Tulane Jan 26 45-7. Both list four series games and other three are occupied; only plausible existing candidate, but two-month date shift requires targeted source challenge before recommendation.",
+      "status": "OPEN_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0110",
+      "source_game_id": "tulane-r0110",
+      "source_value": "date=1917-02-16; score=28-17",
+      "matchup": "tulane vs alabama",
+      "season_label": "1916-1917",
+      "proposed_action": "FORCE_NEW",
+      "basis": "ALARAW-00052 and 00053 already correspond to Tulane R0104/R0105 Feb 1/2; Feb 16 New Orleans 28-17 distinct accepted literal game.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0111",
+      "source_game_id": "tulane-r0111",
+      "source_value": "date=1917-02-17; score=31-20",
+      "matchup": "tulane vs alabama",
+      "season_label": "1916-1917",
+      "proposed_action": "FORCE_NEW",
+      "basis": "Same occupied Feb 1/2 reciprocal pair; Feb 17 New Orleans 31-20 distinct accepted literal game.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0140",
+      "source_game_id": "tulane-r0140",
+      "source_value": "date=1920-02-15; score=14-31",
+      "matchup": "tulane vs mississippi-state",
+      "season_label": "1919-1920",
+      "proposed_action": null,
+      "basis": "MSURAW-00103 Jan 23 at Tulane 30-14 vs Tulane Feb 15 at Mississippi State 14-31. Date, host and score differ. Need distinguish same-game reporting conflict vs distinct game.",
+      "status": "OPEN_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0147",
+      "source_game_id": "tulane-r0147",
+      "source_value": "date=1921-01-28; score=18-27",
+      "matchup": "tulane vs texas-a-m",
+      "season_label": "1920-1921",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065551",
+      "basis": "TAMRAW-00124: undated Texas A&M win at Tulane, unique losing member of two-game reciprocal series; differing score unresolved.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0148",
+      "source_game_id": "tulane-r0148",
+      "source_value": "date=1921-01-29; score=29-26",
+      "matchup": "tulane vs texas-a-m",
+      "season_label": "1920-1921",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065552",
+      "basis": "TAMRAW-00125: undated Texas A&M loss at Tulane, unique winning member of two-game reciprocal series; 30-27 versus 29-26.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0158",
+      "source_game_id": "tulane-r0158",
+      "source_value": "date=1921-02-18; score=34-22",
+      "matchup": "tulane vs ole-miss",
+      "season_label": "1920-1921",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0031987",
+      "basis": "OMRAW-00122 exact reciprocal 22-34, site agreement; paired source order is reversed and dates disagree. Provisional score-based matching, preserve disputed dates.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0159",
+      "source_game_id": "tulane-r0159",
+      "source_value": "date=1921-02-19; score=35-23",
+      "matchup": "tulane vs ole-miss",
+      "season_label": "1920-1921",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0031986",
+      "basis": "OMRAW-00121 remaining reciprocal member, 25-35 versus Tulane 35-23, same home series; reversal and date uncertainty remain explicit.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0170",
+      "source_game_id": "tulane-r0170",
+      "source_value": "date=1922-01-30; score=15-18",
+      "matchup": "tulane vs lsu",
+      "season_label": "1921-1922",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040149",
+      "basis": "LSURAW-00172 exact reciprocal 18-15, LSU away, January home pair distinct from February games already matched.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0171",
+      "source_game_id": "tulane-r0171",
+      "source_value": "date=1922-01-31; score=18-26",
+      "matchup": "tulane vs lsu",
+      "season_label": "1921-1922",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040150",
+      "basis": "LSURAW-00173 exact reciprocal 26-18, LSU away; second January home game, February pair already matched.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0178",
+      "source_game_id": "tulane-r0178",
+      "source_value": "date=1922-02-10; score=26-27",
+      "matchup": "tulane vs alabama",
+      "season_label": "1921-1922",
+      "proposed_action": null,
+      "basis": "ALARAW-00124 Feb 11 26-20 and ALARAW-00125 undated 25-22 versus Tulane Feb 10 26-27 loss. Neither exact, both Alabama wins; needs targeted challenge.",
+      "status": "OPEN_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0253",
+      "source_game_id": "tulane-r0253",
+      "source_value": "date=1926-01-23; score=19-18",
+      "matchup": "tulane vs vanderbilt",
+      "season_label": "1925-1926",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0022953",
+      "basis": "VANRAW-00316 only undated same-season reciprocal at Tulane, same winner and one-point margin, 21-20 versus 19-18. Score uncertainty retained.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0272",
+      "source_game_id": "tulane-r0272",
+      "source_value": "date=1927-01-31; score=12-32",
+      "matchup": "tulane vs auburn",
+      "season_label": "1926-1927",
+      "proposed_action": null,
+      "basis": "AUBRAW-00228..00231 four-game series; apparent score evidence suggests R0273 matches CBBG-0030129, but fixed confident R0273 currently occupies CBBG-0030130. R0271/R0272 and R0273 series assignments need permanent planner/cardinality challenge; do not force a false new game or patch source evidence.",
+      "status": "OPEN_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0446",
+      "source_game_id": "tulane-r0446",
+      "source_value": "date=1936-02-15; score=31-45",
+      "matchup": "tulane vs mississippi-state",
+      "season_label": "1935-1936",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0034024",
+      "basis": "MSURAW-00402 exact reciprocal 45-31 and same away site; R0445 already matches MSURAW-00403 by exact score and date. Preserve date conflict.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0678",
+      "source_game_id": "tulane-r0678",
+      "source_value": "date=1948-12-03; score=65-54",
+      "matchup": "tulane vs rice",
+      "season_label": "1948-1949",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0225532",
+      "basis": "rice-1948-49-003 only reciprocal series game, one-day date difference and one point added to both scores; opposite asserted home sites remain disputed.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0745",
+      "source_game_id": "tulane-r0745",
+      "source_value": "date=1951-02-17; score=90-55",
+      "matchup": "tulane vs vanderbilt",
+      "season_label": "1950-1951",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0023341",
+      "basis": "VANRAW-00804 exact reciprocal 55-90 at Tulane, same season, Feb 15 vs 17 date dispute.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0751",
+      "source_game_id": "tulane-r0751",
+      "source_value": "date=1951-12-08; score=67-64",
+      "matchup": "tulane vs rice",
+      "season_label": "1951-1952",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0225556",
+      "basis": "rice-1951-52-004 exact reciprocal 64-67 at Tulane; Dec 4 vs 8 date dispute.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0782",
+      "source_game_id": "tulane-r0782",
+      "source_value": "date=1953-01-10; score=83-77",
+      "matchup": "tulane vs ole-miss",
+      "season_label": "1952-1953",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0032467",
+      "basis": "OMRAW-00736 exact 77-83 at Ole Miss; other candidate is occupied by R0790, exact Feb 21 home game.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0867",
+      "source_game_id": "tulane-r0867",
+      "source_value": "date=1956-12-19; score=56-53",
+      "matchup": "tulane vs stanford",
+      "season_label": "1956-1957",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0114774",
+      "basis": "STAN-R-0932 only same-season reciprocal at Tulane, same winner and opponent score 53; Tulane points 56 vs 64 disputed.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0915",
+      "source_game_id": "tulane-r0915",
+      "source_value": "date=1958-12-18; score=63-55",
+      "matchup": "tulane vs baylor",
+      "season_label": "1958-1959",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099606",
+      "basis": "Unique reciprocal Baylor 55-63, identical winner/score and same season, two-day date disagreement.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0933",
+      "source_game_id": "tulane-r0933",
+      "source_value": "date=1959-02-28; score=71-65",
+      "matchup": "tulane vs lsu",
+      "season_label": "1958-1959",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040606",
+      "basis": "LSURAW-00963: second series game at Tulane Feb 27 vs Feb 28, LSU 65 and Tulane win both; first Baton Rouge candidate occupied by R0924.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1167",
+      "source_game_id": "tulane-r1167",
+      "source_value": "date=1969-02-10; score=110-94",
+      "matchup": "tulane vs lsu",
+      "season_label": "1968-1969",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040726",
+      "basis": "LSURAW-01206 exact reciprocal 94-110 at Tulane; Dec 14 candidate occupied by R1152, Feb 10 vs 12 date dispute.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1624",
+      "source_game_id": "tulane-r1624",
+      "source_value": "date=1990-02-10; score=77-95",
+      "matchup": "tulane vs virginia-tech",
+      "season_label": "1989-1990",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0136698",
+      "basis": "VTST1-001774 exact reciprocal 95-77 at Cassell Coliseum; Jan 13 home game already matched.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1653",
+      "source_game_id": "tulane-r1653",
+      "source_value": "date=1991-02-09; score=99-66",
+      "matchup": "tulane vs virginia-tech",
+      "season_label": "1990-1991",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0136718",
+      "basis": "VTST1-001803 exact reciprocal 66-99 at Tulane; Jan 9 away candidate occupied by R1642.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1670",
+      "source_game_id": "tulane-r1670",
+      "source_value": "date=1992-01-09; score=95-68",
+      "matchup": "tulane vs central-connecticut",
+      "season_label": "1991-1992",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0166952",
+      "basis": "CCSU-S1-1991-92-015 exact reciprocal 68-95 at Tulane; Jan 7 vs Jan 9 date dispute.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1681",
+      "source_game_id": "tulane-r1681",
+      "source_value": "date=1992-02-15; score=73-89",
+      "matchup": "tulane vs virginia-tech",
+      "season_label": "1991-1992",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0136736",
+      "basis": "VTST1-001832 exact reciprocal 89-73 at Cassell Coliseum; Jan home candidate occupied by R1672.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1703",
+      "source_game_id": "tulane-r1703",
+      "source_value": "date=1993-01-09; score=84-72",
+      "matchup": "tulane vs virginia-tech",
+      "season_label": "1992-1993",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0136749",
+      "basis": "VTST1-001846 exact reciprocal 72-84 at Tulane; December 21 vs January 9 date conflict, distinct away/tournament games.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R1709",
+      "source_game_id": "tulane-r1709",
+      "source_value": "date=1993-02-04; score=72-59",
+      "matchup": "tulane vs virginia-tech",
+      "season_label": "1992-1993",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0136757",
+      "basis": "VTST1-001855 exact reciprocal 59-72 at Cassell Coliseum; Jan 30 vs Feb 4 date conflict, home and Metro tournament games distinct.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0417",
+      "source_game_id": "tulane-r0417",
+      "source_value": "date=1935-01-11; score=18-38",
+      "matchup": "tulane vs tennessee",
+      "season_label": "1934-1935",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0020527",
+      "basis": "TENRAW-00395 first of two Knoxville games, 38-17 versus 38-18; second candidate exact score belongs to R0418. Dates shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0418",
+      "source_game_id": "tulane-r0418",
+      "source_value": "date=1935-01-12; score=27-39",
+      "matchup": "tulane vs tennessee",
+      "season_label": "1934-1935",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0020528",
+      "basis": "TENRAW-00396 second of two Knoxville games, exact reciprocal 39-27; dates shifted one day, distinct from R0417.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0226",
+      "source_game_id": "tulane-r0226",
+      "source_value": "date=1925-01-06; score=32-15",
+      "matchup": "tulane vs auburn",
+      "season_label": "1924-1925",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0030098",
+      "basis": "AUBRAW-00197 first of two New Orleans games, 18-33 versus 15-32, second candidate exact score belongs to R0227. Dates shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0227",
+      "source_game_id": "tulane-r0227",
+      "source_value": "date=1925-01-07; score=45-31",
+      "matchup": "tulane vs auburn",
+      "season_label": "1924-1925",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0030099",
+      "basis": "AUBRAW-00198 second of two New Orleans games, exact reciprocal 31-45. Dates shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0365",
+      "source_game_id": "tulane-r0365",
+      "source_value": "date=1932-02-12; score=25-37",
+      "matchup": "tulane vs lsu",
+      "season_label": "1931-1932",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040283",
+      "basis": "LSURAW-00362 first Baton Rouge game, 32-25 versus 37-25; second candidate exact score belongs to R0366, February 19/20 home pair occupied.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0366",
+      "source_game_id": "tulane-r0366",
+      "source_value": "date=1932-02-13; score=22-34",
+      "matchup": "tulane vs lsu",
+      "season_label": "1931-1932",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040284",
+      "basis": "LSURAW-00363 second Baton Rouge game, exact reciprocal 34-22; date shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0094",
+      "source_game_id": "tulane-r0094",
+      "source_value": "date=1916-02-11; score=30-24",
+      "matchup": "tulane vs baylor",
+      "season_label": "1915-1916",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099057",
+      "basis": "BAYRAW-00111 first Waco game, 24-35 versus 24-30; second candidate exact score belongs to R0095. Dates shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    },
+    {
+      "decision_id": "IDENTITY-TULANE-R0095",
+      "source_game_id": "tulane-r0095",
+      "source_value": "date=1916-02-12; score=19-20",
+      "matchup": "tulane vs baylor",
+      "season_label": "1915-1916",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099058",
+      "basis": "BAYRAW-00112 second Waco game, exact reciprocal 20-19; date shifted one day.",
+      "status": "DRAFT_RECOMMENDATION"
+    }
+  ]
+}
