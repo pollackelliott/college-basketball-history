@@ -1,0 +1,72 @@
+{
+  "allowed_paths": [
+    "schools/tulane/opponents.csv",
+    "schools/tulane/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/tulane/opponents.csv": "11a5118ff9e824ead8ca224eef6780f684e72c721490a856f652574a66ab983c",
+    "schools/tulane/source-games.csv": "a7616d21262373a49cfc58aaf06e90cae0e7bc49ae7af690f1817bbdd2fe421f"
+  },
+  "changed_paths": [
+    "schools/tulane/opponents.csv",
+    "schools/tulane/source-games.csv"
+  ],
+  "commit_message": "Normalize tulane historical opponent display representation",
+  "expected_blocker_keys": [
+    "columbus-ymca",
+    "montgomery-ymca",
+    "pensacola-nas",
+    "saint-josephs-indiana",
+    "springfield-college",
+    "winona-state",
+    "xavier-louisiana"
+  ],
+  "expected_target_predecessor_sha": "72074985fa14cdbfa5cd3c28fdbe5bc4f1652f2b",
+  "field_level_proof_sha256": "acf812b7fe493b2851f5e4f55e0c4f9ead786c18047d58d3e5c78b4cbd7e8de6",
+  "global_lock_commit": "3c87f184af1d73aa10ebaa301cf4f962d962b43c",
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "9d3dd9bae1d1fef7d25d207400bdbcbabc9a85df5e7ca5923d56430ef42ef52a",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "prepared_parent_sha": "72074985fa14cdbfa5cd3c28fdbe5bc4f1652f2b",
+  "prepared_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "repository_validation": "PASS",
+  "request_id": "tulane-stage2-opponent-display-0005",
+  "request_sha256": "62938a4ecce975efaa9987097c95c2aa6867ba5c93855df71a08d5e354a443b2",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_drift_after": {
+    "baseline_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "integration_base_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+    "school_key": "tulane",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "integration_base_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+    "school_key": "tulane",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "e87e28739558504517ce880827c293c24984f956cb3cae975ec41dc964af001a",
+    "field-level-proof.json": "acf812b7fe493b2851f5e4f55e0c4f9ead786c18047d58d3e5c78b4cbd7e8de6",
+    "integration-freeze.json": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+    "normalization-report.json": "9d3dd9bae1d1fef7d25d207400bdbcbabc9a85df5e7ca5923d56430ef42ef52a",
+    "semantic-drift-proof.json": "3d7b93ae78a581d9526e45666ae05cbc39802d6e95ae2918df4e812608a7fc92"
+  },
+  "source_game_normalized_name_row_count": 16,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "e87e28739558504517ce880827c293c24984f956cb3cae975ec41dc964af001a",
+  "sync_current_d1": false,
+  "target_branch": "data/tulane-onboarding"
+}
