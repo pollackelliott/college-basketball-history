@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulane-release-gate2-0025",
+  "request_id": "tulane-release-production-0026",
   "school_key": "tulane",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "9db21e4fd6f4c9fd3582b7865b584d28bd8d3544",
-  "previous_control_state_sha256": "c64334d7a2bd6b26fc91d1fa054e16579410b4e1cf2c99f853c61857434ebfde",
-  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "fe782722ed417d3687f4a428fce3fc95bb5303d6",
+  "previous_control_state_sha256": "df1cb3da18f9e7ed0e6ef43454eeaf4d9475556094abdea047d50e5b05c9362d",
+  "expected_protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
   "creation_provenance": {
-    "origin": "Independently verified fresh INCEPTION+ checkpoint 1159; exact PR 862 and Preview deployment 8711023170.",
-    "authorization": "Owner explicitly replied 'Approved. Proceed' following fresh exact Preview presentation. Final release phase authorized only for the new sealed head; stale release authority remains invalid."
+    "origin": "Fresh independently verified Gate 2 checkpoint 1160 and connector exact-head merge of PR 862; merged PR and exact protected main reauthenticated.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -27,35 +27,19 @@
     "stage2_sealed_apply": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_gate2_approval": true
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
   "target_branch": "data/tulane-onboarding",
   "target_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
-  "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
-  "release_manifest_sha256": "d021df951c62142805d7239c01b37a009ab77f4f7fbdf31a70d867d00a470a02",
   "pr_number": 862,
-  "preview_deployment_id": 8711023170,
-  "preview_url": "https://college-basketball-history-o21vwu3c6-elliott-pollacks-projects.vercel.app",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-release-preview-0024/checkpoint-manifest.json",
-    "sha256": "b8c6708af89813ded8d85bd3d87230e8751b47962d4996e90ecd5ab47cb88930"
+  "merge_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-release-gate2-0025/checkpoint-manifest.json",
+    "sha256": "57557fcebc745aa1ca2c29fbf4e0a842e454b5dd62b7c07f2b1741e0e43450e5"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/tulane/tulane-release-preview-0024/release-preview-verification.json",
-    "sha256": "4f4c022914e9b68e3116bb5375e71612854bf8743e392014e8ad976f8f0ecc28"
-  },
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' after presentation of the fresh exact PR-head Preview, INCEPTION+ scope, title card and Metro membership grouping, and preservation of all 2,730 institutional games.",
-    "preview_checkpoint_sha256": "b8c6708af89813ded8d85bd3d87230e8751b47962d4996e90ecd5ab47cb88930",
-    "preview_verification_sha256": "4f4c022914e9b68e3116bb5375e71612854bf8743e392014e8ad976f8f0ecc28",
-    "pr_number": 862,
-    "pr_head_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
-    "preview_deployment_id": 8711023170,
-    "preview_url": "https://college-basketball-history-o21vwu3c6-elliott-pollacks-projects.vercel.app"
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "tulane-release-production-0026"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-release-gate2-0025/gate2-approval-verification.json",
+    "sha256": "04a05117cab5774fd9c368f043d6ee1faee998ad441a1f8674b84273f77e4b91"
   }
 }
