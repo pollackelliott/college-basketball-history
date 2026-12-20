@@ -45,6 +45,7 @@ jobs:
               "--spec-path", field("Scope-Spec-Path", r"\.remote-implementation/drafts/[a-z0-9-]+/[a-zA-Z0-9_.-]+\.json"),
               "--spec-sha256", field("Scope-Spec-SHA256", "[0-9a-f]{64}"),
               "--report", "scope-widening-input-proof.json",
+              "--phase0-rehearsal",
           ], check=True)
           subprocess.run([
               "python", "tools/audit_postseal_scope_publication.py",

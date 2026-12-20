@@ -50,7 +50,7 @@ def program(commit, school):
     return rows[0]
 
 
-def run(spec_commit, spec_path, expected_hash):
+def run(spec_commit, spec_path, expected_hash, *, phase0_rehearsal=False):
     fetch(spec_commit)
     data = show(spec_commit, spec_path)
     require(digest(data) == expected_hash, "SPEC_HASH")
@@ -74,7 +74,7 @@ def run(spec_commit, spec_path, expected_hash):
     with tempfile.TemporaryDirectory(prefix="widening-rehearsal-") as scratch:
         archive = Path(scratch) / "original.zip"
         materialize_research_checkpoint({"research_checkpoint":spec["research_checkpoint"]}, archive)
-        _, proof = derive_postseal_widening_candidate(
+        authority = dict(
             spec_bytes=data, expected_spec_sha256=expected_hash,
             original_zip=archive.read_bytes(), sealed_members=members,
             phase0_bytes=authority("superseded_phase0_successor"),
@@ -87,6 +87,10 @@ def run(spec_commit, spec_path, expected_hash):
             protected_main_sha=main, target_sha=target, target_tree_sha=tree,
             main_program=program(main, school), target_program=program(target, school),
         )
+        _, proof = derive_postseal_widening_candidate(**authority)
+        if phase0_rehearsal:
+            from rehearse_postseal_widening_phase0 import rehearse_phase0
+            proof["phase0_rehearsal"] = rehearse_phase0(authority, spec)
     require(all(remote_ref(k) == v for k, v in expected.items()), "POST_REHEARSAL_REF_DRIFT")
     proof["candidate_runtime_sha"] = git("rev-parse", "HEAD").decode().strip()
     proof["ref_mutation"] = "NONE"
@@ -101,8 +105,10 @@ def main():
     parser.add_argument("--spec-path", required=True)
     parser.add_argument("--spec-sha256", required=True)
     parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--phase0-rehearsal", action="store_true")
     args = parser.parse_args()
-    proof = run(args.spec_commit, args.spec_path, args.spec_sha256)
+    proof = run(args.spec_commit, args.spec_path, args.spec_sha256,
+                phase0_rehearsal=args.phase0_rehearsal)
     args.report.write_text(json.dumps(proof, sort_keys=True, indent=2) + "\n")
     print(json.dumps(proof, sort_keys=True))
 

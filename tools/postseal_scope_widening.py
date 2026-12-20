@@ -328,3 +328,31 @@ def derive_postseal_widening_candidate(
         "fresh_gate2_required": True,
         "mutation_authorized": False,
     }
+
+
+def build_widening_phase0_package(*, authority, current_main_venues):
+    """Re-derive the exact authenticated package; rebase only provisional IDs.
+
+    This stays a pure transform, and does not authorize use by a live runner.
+    Scope widening may not delete any source, opponent, venue or membership row.
+    """
+    from remote_implementation_scope_supersession import _rebase_venues, _semantic_snapshot
+    from integration_freeze_guard import semantic_snapshot_sha256
+    candidate, proof = derive_postseal_widening_candidate(**authority)
+    original_venues = read_rows(candidate["venues.csv"])
+    retained = list(source_index(candidate["source-games.csv"], proof["school_key"]).values())
+    rebased, venue_proof = _rebase_venues(
+        candidate["venues.csv"], current_main_venues, retained, drop_keys=[]
+    )
+    rebased_rows = read_rows(rebased)
+    require(len(original_venues) == len(rebased_rows) and
+            all({k:v for k,v in before.items() if k not in {"venue_id","notes"}} ==
+                {k:v for k,v in after.items() if k not in {"venue_id","notes"}}
+                for before, after in zip(original_venues, rebased_rows)),
+            "VENUE_RELATIONSHIP_DRIFT")
+    candidate["venues.csv"] = rebased
+    proof["venues"] = venue_proof
+    proof["candidate_member_sha256"] = {k:digest(v) for k,v in sorted(candidate.items())}
+    proof["candidate_semantic_sha256"] = semantic_snapshot_sha256(
+        _semantic_snapshot(candidate["source-games.csv"]))
+    return candidate, proof
