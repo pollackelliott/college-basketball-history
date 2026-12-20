@@ -76,7 +76,30 @@ def classify(spec, old, new, delta, worktree):
         a,b=before[key],after[key]
         for field in ("canonical_game_id","applies_if_identity_decision","relevant_evidence",
                       "matchup","source_identity_expected","allowed_actions"):
-            require(a.get(field)==b.get(field),"CARRY_FORWARD_EVIDENCE_DRIFT:"+key+":"+field)
+            if field=="relevant_evidence" and a["category"]==b["category"]=="publication":
+                # The sole nonhistorical aggregate exception is exactly derived
+                # from the authenticated old/new scope and retired population.
+                def expected_evidence(plan, definite):
+                    s=plan["summary"]
+                    return (f'{s["in_scope_source_rows"]:,} publication-eligible source rows; '
+                            f'{s["top_level_source_rows"]:,} top-level source rows; '
+                            f'{s["identity_review_required"]:,} identity reviews; '
+                            f'{definite:,} definite and {s["conditional_discrepancies"]:,} conditional discrepancies.')
+                old_definite=sum(r["category"]=="discrepancy" and not r.get("conditional_identity_satisfied")
+                                 for r in before.values())
+                new_definite=sum(r["category"]=="discrepancy" for r in after.values())
+                require(old["summary"]["top_level_source_rows"]==spec["old_top_level_source_count"]
+                        and new["summary"]["top_level_source_rows"]==spec["new_top_level_source_count"]
+                        and old["summary"]["in_scope_source_rows"]==new["summary"]["in_scope_source_rows"]
+                        ==spec["expected_source_game_count_after"]
+                        and old_definite-new_definite==len(delta["retired_rows"])
+                        and old["summary"]["conditional_discrepancies"]==new["summary"]["conditional_discrepancies"]
+                        and old["summary"]["identity_review_required"]==new["summary"]["identity_review_required"]
+                        and a[field]==expected_evidence(old,old_definite)
+                        and b[field]==expected_evidence(new,new_definite),
+                        "CARRY_FORWARD_PUBLICATION_AGGREGATES")
+            else:
+                require(a.get(field)==b.get(field),"CARRY_FORWARD_EVIDENCE_DRIFT:"+key+":"+field)
     retired=[]
     for item in delta["retired_rows"]:
         row=item["old"]
@@ -139,6 +162,16 @@ def rehearse_carry_forward(worktree, root, spec, prior, old, new, delta, plan_pa
                 "canonical_patch_by_decision","venue_relationship_patch_by_decision","notes_by_decision"):
         if key in mapping:
             mapping[key]={k:v for k,v in mapping[key].items() if k not in retired_ids}
+    publication_ids=[key for key,r in after.items() if r["category"]=="publication"]
+    require(len(publication_ids)==1,"CARRY_FORWARD_PUBLICATION_POPULATION")
+    publication_id=publication_ids[0]
+    publication_basis=(
+        "Technical rehearsal only: exact owner-authorized widened scope; "
+        f'{spec["expected_source_game_count_after"]:,} publication-eligible source rows; '
+        f'{spec["new_top_level_source_count"]:,} top-level source rows. '
+        "Preserve prior historical decisions and require fresh owner approvals, "
+        "all release gates and independent Production proof. No live publication authority.")
+    mapping["basis_by_decision"][publication_id]=publication_basis
     for r in added:
         mapping["decisions"][r["decision_id"]]="LEAVE_UNRESOLVED"
         mapping["basis_by_decision"][r["decision_id"]]=r["basis"]
@@ -168,7 +201,10 @@ def rehearse_carry_forward(worktree, root, spec, prior, old, new, delta, plan_pa
         require(a["decision"]==b["decision"],"CARRY_FORWARD_ACTION_DRIFT:"+key)
         for field in ("source_patch","canonical_patch","venue_relationship_patch"):
             require((a.get(field) or {})==(b.get(field) or {}),"CARRY_FORWARD_PATCH_DRIFT:"+key+":"+field)
-        if a["decision"]!="NOT_APPLICABLE":
+        if key==publication_id:
+            require(b["resolution_basis"]==publication_basis,
+                    "CARRY_FORWARD_PUBLICATION_BASIS")
+        elif a["decision"]!="NOT_APPLICABLE":
             require(a["resolution_basis"]==b["resolution_basis"],
                     "CARRY_FORWARD_BASIS_DRIFT:"+key)
     for r in added:
