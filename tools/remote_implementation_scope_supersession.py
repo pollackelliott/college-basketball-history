@@ -748,6 +748,24 @@ def augment_integration_freeze(
         "proof_sha256": proof_sha256(proof),
         "authority_statement": spec["authority_statement"],
     }
+    if request.get("postseal_scope_widening") is not None:
+        manifest["scope_supersession"]["postseal_widening"] = {
+            "kind":"POSTSEAL_SCOPE_WIDENING_V1",
+            "prior_approved_plan_hash":spec["prior_approved_plan_hash"],
+            "prior_approved_plan_sha256":spec["prior_approved_plan_sha256"],
+            "prior_release_manifest_sha256":spec["prior_release_manifest_sha256"],
+            "prior_gate2_readiness_checkpoint":spec["prior_gate2_readiness_checkpoint"],
+            "prior_gate2_readiness_verification":spec["prior_gate2_readiness_verification"],
+            "old_protected_main_sha":spec["protected_main_sha"],
+            "new_protected_main_sha":request["expected_protected_main_sha"],
+            "newly_eligible_source_game_count":proof["newly_eligible_count"],
+            "newly_eligible_source_game_ids_sha256":proof["newly_eligible_ids_sha256"],
+            "old_release_authority":"SUPERSEDED",
+            "fresh_stage2_required":True,
+            "fresh_gate1_required":True,
+            "fresh_seal_required":True,
+            "fresh_gate2_required":True,
+        }
     return (
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
     ).encode("utf-8")

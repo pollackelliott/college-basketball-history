@@ -355,4 +355,15 @@ def build_widening_phase0_package(*, authority, current_main_venues):
     proof["candidate_member_sha256"] = {k:digest(v) for k,v in sorted(candidate.items())}
     proof["candidate_semantic_sha256"] = semantic_snapshot_sha256(
         _semantic_snapshot(candidate["source-games.csv"]))
+    spec = load_object(authority["spec_bytes"])
+    proof.update({
+        "schema_version":1, "workflow_kind":"PRE_PUBLICATION_SCOPE_SUPERSESSION",
+        "old_scope":spec["old_scope"], "new_scope":spec["new_scope"],
+        "source_game_count_before":len(retained), "source_game_count_after":len(retained),
+        "excluded_source_game_count":0, "excluded_source_game_ids_sha256":id_digest([]),
+        "retained_source_game_ids_sha256":id_digest(row["source_game_id"] for row in retained),
+        "predecessor_retained_semantic_sha256":proof["candidate_semantic_sha256"],
+        "retained_semantic_equivalence":"PASS",
+        "package_member_sha256":proof["candidate_member_sha256"],
+    })
     return candidate, proof

@@ -87,6 +87,16 @@ def verify_scope_supersession_authority(
     if remote_head(ROOT, target_branch) != target_sha:
         raise Stop("SCOPE_SUPERSESSION_TARGET_HEAD_MISMATCH")
 
+    if request.get("postseal_scope_widening") is not None:
+        from postseal_scope_widening_authority import load_widening_transaction_authority
+        spec_bytes = git_show_bytes(request_commit, request["scope_supersession_spec"]["path"])
+        if predecessor_commit != request["previous_control_state_commit"]:
+            raise Stop("POSTSEAL_WIDENING_CONTROL_PREDECESSOR")
+        result = load_widening_transaction_authority(request, spec_bytes, live_main)
+        phase0 = json.loads(result["widening_authority"]["phase0_bytes"])
+        _verify_original_freeze_binding(predecessor_commit, phase0, request)
+        return result
+
     phase0, phase0_bytes = _read_json_ref(
         predecessor_commit,
         request["superseded_phase0_successor"],
@@ -299,12 +309,24 @@ def prepare_scope_supersession(
         "data/reference/venues.csv",
         cwd=ROOT,
     )
-    candidate_members, proof = build_scope_superseded_package(
-        predecessor_members,
-        current_main_venues,
-        authority["spec"],
-        school_key=school,
-    )
+    widening = authority.get("widening_authority")
+    if widening is not None:
+        from postseal_scope_widening import build_widening_phase0_package
+        if (widening["original_zip"] != original_zip.read_bytes()
+                or widening["sealed_members"] != predecessor_members):
+            raise Stop("POSTSEAL_WIDENING_PREPARE_AUTHORITY_DRIFT")
+        candidate_members, proof = build_widening_phase0_package(
+            authority=widening, current_main_venues=current_main_venues,
+        )
+    else:
+        if request.get("postseal_scope_widening") is not None:
+            raise Stop("POSTSEAL_WIDENING_AUTHORITY_MISSING")
+        candidate_members, proof = build_scope_superseded_package(
+            predecessor_members,
+            current_main_venues,
+            authority["spec"],
+            school_key=school,
+        )
     if proof["source_game_count_before"] != expected_before:
         raise Stop("SCOPE_SUPERSESSION_PROOF_BEFORE_COUNT_MISMATCH")
 
@@ -325,6 +347,8 @@ def prepare_scope_supersession(
         "expected_original_sha256": request["research_checkpoint"]["sha256"],
         "predecessor_commit_sha": target_sha,
     }
+    if widening is not None:
+        replay["widening_authority"] = widening
     chronology_lineage = verify_scope_successor_chronology_lineage(
         **replay, candidate_zip=candidate_zip_bytes, school_key=school,
         research_base_sha=request["research_checkpoint"]["research_base_sha"],
@@ -469,6 +493,17 @@ def prepare_scope_supersession(
             "SCOPE_SUPERSESSION_PREPARED_DIFF_OUTSIDE_CONTRACT:"
             + ",".join(unexpected)
         )
+
+    if widening is not None:
+        from postseal_scope_widening import source_index
+        staged_source = git_show_bytes(prepared, f"schools/{school}/source-games.csv", cwd=worktree)
+        staged_history = git_show_bytes(prepared, f"schools/{school}/conferences.csv", cwd=worktree)
+        if (source_index(staged_source, school) != source_index(predecessor_members["source-games.csv"], school)
+                or staged_history != predecessor_members["conferences.csv"]):
+            raise Stop("POSTSEAL_WIDENING_PREPARED_HISTORICAL_DRIFT")
+        old_tree = git("rev-parse", f"{target_sha}^{{tree}}", cwd=worktree).stdout.strip()
+        if prepared_tree == old_tree or prepared == target_sha:
+            raise Stop("POSTSEAL_WIDENING_STALE_TREE")
 
     package_hashes = integration.get("package_member_sha256") or {}
     for name in REQUIRED_PACKAGE_FILES:
@@ -999,57 +1034,64 @@ def verify_scope_supersession_equivalence(
     spec_bytes = (bundle / "scope-supersession.json").read_bytes()
     if sha256_bytes(spec_bytes) != request["scope_supersession_spec"]["sha256"]:
         raise Stop("SCOPE_SUPERSESSION_FRESH_SPEC_HASH_MISMATCH")
-    spec = validate_scope_supersession_spec(
-        json.loads(spec_bytes),
-        school_key=request["school_key"],
-    )
+    if request.get("postseal_scope_widening") is not None:
+        from postseal_scope_widening_authority import load_widening_transaction_authority
+        authority = load_widening_transaction_authority(request, spec_bytes, live_main)
+        phase0 = json.loads(authority["widening_authority"]["phase0_bytes"])
+        _verify_original_freeze_binding(control_head, phase0, request)
+    else:
+        spec = validate_scope_supersession_spec(
+            json.loads(spec_bytes),
+            school_key=request["school_key"],
+        )
 
-    # Re-authenticate the superseded durable authority chain independently.
-    phase0, _ = _read_json_ref(
-        control_head,
-        request["superseded_phase0_successor"],
-        code="SCOPE_SUPERSESSION_FRESH_PHASE0_SUCCESSOR",
-    )
-    current, _ = _read_json_ref(
-        control_head,
-        request["superseded_successor"],
-        code="SCOPE_SUPERSESSION_FRESH_CURRENT_SUCCESSOR",
-    )
-    prior_verification, _ = _read_json_ref(
-        control_head,
-        request["superseded_successor_verification"],
-        code="SCOPE_SUPERSESSION_FRESH_CURRENT_VERIFICATION",
-    )
-    if (
-        prior_verification.get("school_key") != request["school_key"]
-        or prior_verification.get("request_id") != current.get("request_id")
-        or prior_verification.get("target_branch") != request["target_branch"]
-        or prior_verification.get("target_sha") != request["target_sha"]
-        or (
-            prior_verification.get("remote_phase0_equivalence")
-            or prior_verification.get(
-                "remote_stage2_opponent_display_equivalence"
-            )
-        ) != "PASS"
-    ):
-        raise Stop("SCOPE_SUPERSESSION_FRESH_CURRENT_VERIFICATION_MISMATCH")
-    if (
-        phase0.get("integration_freeze_sha256")
-        != request["superseded_integration_freeze_sha256"]
-        or phase0.get("semantic_snapshot_sha256")
-        != request["superseded_semantic_snapshot_sha256"]
-        or current.get("actual_published_target_sha") != target_parent
-        or current.get("integration_freeze_sha256")
-        != request["superseded_integration_freeze_sha256"]
-        or current.get("semantic_snapshot_sha256")
-        != request["superseded_semantic_snapshot_sha256"]
-    ):
-        raise Stop("SCOPE_SUPERSESSION_FRESH_SUPERSEDED_AUTHORITY_MISMATCH")
+        # Re-authenticate the superseded durable authority chain independently.
+        phase0, _ = _read_json_ref(
+            control_head,
+            request["superseded_phase0_successor"],
+            code="SCOPE_SUPERSESSION_FRESH_PHASE0_SUCCESSOR",
+        )
+        current, _ = _read_json_ref(
+            control_head,
+            request["superseded_successor"],
+            code="SCOPE_SUPERSESSION_FRESH_CURRENT_SUCCESSOR",
+        )
+        prior_verification, _ = _read_json_ref(
+            control_head,
+            request["superseded_successor_verification"],
+            code="SCOPE_SUPERSESSION_FRESH_CURRENT_VERIFICATION",
+        )
+        if (
+            prior_verification.get("school_key") != request["school_key"]
+            or prior_verification.get("request_id") != current.get("request_id")
+            or prior_verification.get("target_branch") != request["target_branch"]
+            or prior_verification.get("target_sha") != request["target_sha"]
+            or (
+                prior_verification.get("remote_phase0_equivalence")
+                or prior_verification.get(
+                    "remote_stage2_opponent_display_equivalence"
+                )
+            ) != "PASS"
+        ):
+            raise Stop("SCOPE_SUPERSESSION_FRESH_CURRENT_VERIFICATION_MISMATCH")
+        if (
+            phase0.get("integration_freeze_sha256")
+            != request["superseded_integration_freeze_sha256"]
+            or phase0.get("semantic_snapshot_sha256")
+            != request["superseded_semantic_snapshot_sha256"]
+            or current.get("actual_published_target_sha") != target_parent
+            or current.get("integration_freeze_sha256")
+            != request["superseded_integration_freeze_sha256"]
+            or current.get("semantic_snapshot_sha256")
+            != request["superseded_semantic_snapshot_sha256"]
+        ):
+            raise Stop("SCOPE_SUPERSESSION_FRESH_SUPERSEDED_AUTHORITY_MISMATCH")
 
-    _verify_original_freeze_binding(control_head, phase0, request)
+        _verify_original_freeze_binding(control_head, phase0, request)
+        authority = {"spec": spec, "spec_bytes": spec_bytes}
     rebuilt = prepare_scope_supersession(
         request=request,
-        authority={"spec": spec, "spec_bytes": spec_bytes},
+        authority=authority,
         live_main=live_main,
         diag=diag / "scope-supersession",
     )
