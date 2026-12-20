@@ -1,0 +1,19 @@
+{
+  "approved_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "authority_statement": "Exact connector-owned merge packet after fresh Owner Gate 2 approval. The school Implementation lane may merge only this PR at this exact head with a two-parent merge commit while protected main remains at approved_main_sha, then submit only the bound Production-proof request. No other merge or release authority is granted.",
+  "base_branch": "main",
+  "gate2_request_id": "tulane-release-gate2-0025",
+  "kind": "REMOTE_IMPLEMENTATION_GATE2_MERGE_PACKET",
+  "merge_method": "merge",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
+  "pr_number": 862,
+  "preview_deployment_id": 8711023170,
+  "preview_url": "https://college-basketball-history-o21vwu3c6-elliott-pollacks-projects.vercel.app",
+  "production_proof": false,
+  "production_request_id": "tulane-release-production-0026",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "target_branch": "data/tulane-onboarding"
+}
