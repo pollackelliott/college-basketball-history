@@ -30,6 +30,9 @@ jobs:
           python -m unittest discover -s tests -p test_stage_research_portfolio.py -v
           python -m unittest discover -s tests -p test_postseal_scope_widening_authority.py -v
           python -m unittest discover -s tests -p test_postseal_full_site_audit.py -v
+          python -m unittest discover -s tests -p test_home_chronology_sealed_archive.py -v
+          python -m unittest discover -s tests -p test_home_chronology_expansion_transport.py -v
+          python -m unittest discover -s tests -p test_home_chronology_scope_successor.py -v
       - name: Authenticate exact candidate inputs without changing refs
         shell: python
         run: |
