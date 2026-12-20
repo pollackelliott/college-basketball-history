@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulane-release-preview-0024",
+  "school_key": "tulane",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "28b40cf0ce1cca961ca1057b9952be0afb576a5f",
+  "previous_control_state_sha256": "115833a1ec7a6e7d9cbd87658c7df870452fb60af983f910e1bb557bf8bed1f1",
+  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "creation_provenance": {
+    "origin": "Owner-authorized Tulane Implementation succession from independently verified checkpoint 1158; exact restored PR #862.",
+    "authorization": "Read-only release preparation through fresh Owner Gate 2 readiness only. Release HOLD persists; no Gate 2 approval, merge, Production or tracked mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-release-readiness-0023/checkpoint-manifest.json",
+    "sha256": "5fe41014adfb2fe1f8abee97bde8fc2f96d3958ee7bdbbb7a75bdaffd514ee9b"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-release-readiness-0023/release-readiness-verification.json",
+    "sha256": "c05faa14d9e83fee10295fbcd9e3e95b7be79e7a7f0c0f451e378a3f997b39a1"
+  },
+  "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
+  "release_manifest_sha256": "d021df951c62142805d7239c01b37a009ab77f4f7fbdf31a70d867d00a470a02",
+  "pr_number": 862
+}
