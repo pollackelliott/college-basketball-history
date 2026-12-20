@@ -1,49 +1,55 @@
 {
-  "authority": {
-    "owner_gate_1": false,
-    "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": true,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7891982721",
-    "origin": "Exact live widened census vs prior sealed decisions: 315 unchanged, 49 conditionals reactivated, seven already-applied corrections retired, 17 new reviews; recommendation bytes match independently validated candidate. Audit: .remote-implementation/payloads/tulane-stage2-proposal-0018/scope-widening-carry-forward-audit.json"
-  },
-  "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
-  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
-  "integration_freeze_sha256": "b6e71afef2d1247c9d1eacdaec7e8887b25b7a13cb4ecf85d3b1716dfbe28a2b",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "86776dbf0f40861424fa668fe777d433fab760e6",
-  "previous_control_state_sha256": "dbcd1c3d37b55312699ee7a40a27d8f8ef3bcd3929140c24fcf623140a084841",
-  "recommendation_map": {
-    "path": ".remote-implementation/payloads/tulane-stage2-proposal-0018/recommendation-map.json",
-    "sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad"
-  },
-  "request_id": "tulane-stage2-proposal-0018",
   "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulane-stage2-gate1-fill-0019",
   "school_key": "tulane",
-  "semantic_snapshot_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
-  "stage2_authority": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0017/checkpoint-manifest.json",
-    "sha256": "8b6d2d10bbfb41ccc16e145d97c177f7d528fe269db3f9b67743706856526711"
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "afd31b379a5f56d9687b1caf1ac878217d64250e",
+  "previous_control_state_sha256": "6f935b27d2a484242a4de85a50a02f47f33fcd22243f203fb905974a034fc2e5",
+  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "creation_provenance": {
+    "origin": "Explicit owner Gate 1 approval of independently verified checkpoint 1153 and exact fresh proposal 0018.",
+    "authorization": "Owner approval quoted in owner_gate_1_approval; permanent fill-to-apply continuation only. Release HOLD and Gate 2 boundary persist."
+  },
+  "authority": {
+    "owner_gate_1": true,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": true
   },
   "target_branch": "data/tulane-onboarding",
-  "target_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5"
+  "target_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5",
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-proposal-0018/checkpoint-manifest.json",
+    "sha256": "ab572b3ea88a3c243758ebcc5fc3fef63154897ec6369575213606d2ca67f00d"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-stage2-proposal-0018/stage2-proposal-rehearsal-verification.json",
+    "sha256": "68c2932e3646a4551344834a64312f46b9e10bdd5d80eceadc072eee6cd950b8"
+  },
+  "integration_freeze_sha256": "b6e71afef2d1247c9d1eacdaec7e8887b25b7a13cb4ecf85d3b1716dfbe28a2b",
+  "semantic_snapshot_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
+  "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
+  "recommendation_map_sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad",
+  "approved_plan_hash_preview": "540d122a193df2fbd757e509cdfc1e2dedd132e779af691593f9ae21b8ddfb6a",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated \"Approve. Proceed\" in response to independently verified OWNER GATE 1 READY checkpoint 1153 on 2026-12-20: exact 381-decision packet, 364 carried decisions, seven already-applied retirements, ten new conditional non-applicable reviews and seven reciprocal HOME New Orleans venue-unresolved dispositions. INCEPTION+ scope; no Gate 2 or release approval.",
+    "proposal_checkpoint_sha256": "ab572b3ea88a3c243758ebcc5fc3fef63154897ec6369575213606d2ca67f00d",
+    "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
+    "recommendation_map_sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad",
+    "approved_plan_hash_preview": "540d122a193df2fbd757e509cdfc1e2dedd132e779af691593f9ae21b8ddfb6a"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "tulane-stage2-preseal-0020",
+    "seal_request_id": "tulane-stage2-seal-0021",
+    "apply_request_id": "tulane-stage2-apply-0022"
+  }
 }
