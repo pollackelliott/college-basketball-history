@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from tulane-stage2-gate1-fill-0019",
+    "authorization": "phase-persistent owner/Control Center authority inherited from tulane-stage2-preseal-0020",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "a7eaad4a63dd2cd40524353549674d4a429b91e9c9530d977809a95612781ee6",
   "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
+  "equivalence_sha256": "0e7b12b7e166b6e9fd5d98e519ff0e4a30cc6b57fff0e905676c2704b61457a5",
   "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
   "filled_review_sha256": "ac465fe948e05c7bc536a023e3c00e5f0b16798a0620e2da03a0ece64df60b69",
   "integration_freeze_sha256": "b6e71afef2d1247c9d1eacdaec7e8887b25b7a13cb4ecf85d3b1716dfbe28a2b",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "9a69b19cde3a6e39734d1c74569d37465c31d3e6f59f5cb500546858954e3e5a",
   "phase_continuation": {
     "apply_request_id": "tulane-stage2-apply-0022",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "tulane-stage2-preseal-0020",
     "seal_request_id": "tulane-stage2-seal-0021"
   },
-  "previous_control_state_commit": "a79b8dbe031ae73509acdefb2ff53cee4c16cacb",
-  "previous_control_state_sha256": "f5ec7fb47a1cd9de54f191be51977e4165cc14d789b9c7462527e3c4567e44a0",
+  "previous_control_state_commit": "72c1cef1958afdad08e74d2d4b1738fbfb502381",
+  "previous_control_state_sha256": "8b9aa54c6d9cd4581d813f344f4e32857106abb5a0648b1d2576bcdaebc98d89",
   "recommendation_map_sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad",
-  "request_id": "tulane-stage2-preseal-0020",
+  "request_id": "tulane-stage2-seal-0021",
   "schema_version": 1,
   "school_key": "tulane",
   "semantic_snapshot_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-gate1-fill-0019/checkpoint-manifest.json",
-    "sha256": "ec191ba07237d542edfa5f30bf8bb66785617c6eb55a199d8573b940ee266bb5"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-preseal-0020/checkpoint-manifest.json",
+    "sha256": "5b7bf34e99a17eec74b8a1370afaebff257282c7213f8cc1e4121efad74d1149"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/tulane/tulane-stage2-gate1-fill-0019/stage2-gate1-fill-verification.json",
-    "sha256": "4bd2f63cdd66e85a96d0eea86b6e94863a80649207704b57e381a6149ed1aed2"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-stage2-preseal-0020/stage2-preseal-rehearsal-verification.json",
+    "sha256": "d0b869005f39c6d28ee7efb69a3eac2660bf36de0dc4a50d347a6198a66ead8d"
   },
   "target_branch": "data/tulane-onboarding",
   "target_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5"
