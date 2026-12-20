@@ -94,3 +94,8 @@ def audit_census(worktree, root, spec, prepared, prior):
         json.dumps(report,sort_keys=True,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in report.items() if k!="differences"},sort_keys=True))
     require(not local("remote"),"CENSUS_NETWORK_REMOTE_AFTER")
+    require(status == "CAPABILITY_CENSUS_READY" and output.is_file(),
+            "CANDIDATE_CENSUS_NOT_READY")
+    from audit_postseal_stage2_carry_forward import rehearse_carry_forward
+    rehearse_carry_forward(worktree, root, spec, prior, old, new, delta, output)
+    require(not local("remote"),"CARRY_FORWARD_NETWORK_REMOTE")

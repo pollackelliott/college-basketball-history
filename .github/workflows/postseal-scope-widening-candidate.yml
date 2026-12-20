@@ -58,7 +58,7 @@ jobs:
               "--report", "scope-widening-publication-proof.json",
           ], check=True)
       - uses: actions/upload-artifact@v4
-        if: success()
+        if: always()
         with:
           name: scope-widening-input-proof-${{ github.sha }}
           path: |
@@ -66,4 +66,6 @@ jobs:
             scope-widening-publication-proof.json
             scope-widening-stage2-census-diagnostic.json
             scope-widening-fresh-census-plan.json
+            scope-widening-stage2-carry-forward.json
+            scope-widening-proposal-map.json
           if-no-files-found: error
