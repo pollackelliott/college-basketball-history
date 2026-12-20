@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "540d122a193df2fbd757e509cdfc1e2dedd132e779af691593f9ae21b8ddfb6a",
+  "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
+  "approved_plan_sha256": "b1bbdde067877591aa628119fb8ec23076b46085179bd36a7c1b08484fe3821c",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from tulane-stage2-preseal-0020",
+    "authorization": "phase-persistent owner/Control Center authority inherited from tulane-stage2-seal-0021",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "a7eaad4a63dd2cd40524353549674d4a429b91e9c9530d977809a95612781ee6",
   "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
-  "equivalence_sha256": "0e7b12b7e166b6e9fd5d98e519ff0e4a30cc6b57fff0e905676c2704b61457a5",
   "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
   "filled_review_sha256": "ac465fe948e05c7bc536a023e3c00e5f0b16798a0620e2da03a0ece64df60b69",
   "integration_freeze_sha256": "b6e71afef2d1247c9d1eacdaec7e8887b25b7a13cb4ecf85d3b1716dfbe28a2b",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "9a69b19cde3a6e39734d1c74569d37465c31d3e6f59f5cb500546858954e3e5a",
-  "phase_continuation": {
-    "apply_request_id": "tulane-stage2-apply-0022",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "tulane-stage2-preseal-0020",
-    "seal_request_id": "tulane-stage2-seal-0021"
-  },
-  "previous_control_state_commit": "72c1cef1958afdad08e74d2d4b1738fbfb502381",
-  "previous_control_state_sha256": "8b9aa54c6d9cd4581d813f344f4e32857106abb5a0648b1d2576bcdaebc98d89",
+  "previous_control_state_commit": "9417ab287f7d9cfde464575784bec6dfbf53c600",
+  "previous_control_state_sha256": "3b4ba3d79570af43e57dd8355da5f03642aa3f6c29fac1c787995287e792b7bd",
   "recommendation_map_sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad",
-  "request_id": "tulane-stage2-seal-0021",
+  "request_id": "tulane-stage2-apply-0022",
   "schema_version": 1,
   "school_key": "tulane",
   "semantic_snapshot_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-preseal-0020/checkpoint-manifest.json",
-    "sha256": "5b7bf34e99a17eec74b8a1370afaebff257282c7213f8cc1e4121efad74d1149"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-seal-0021/checkpoint-manifest.json",
+    "sha256": "213afe54c99a4e9a0806cdc3be9fafffd509d3d478e8a273cb673346e288ee12"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/tulane/tulane-stage2-preseal-0020/stage2-preseal-rehearsal-verification.json",
-    "sha256": "d0b869005f39c6d28ee7efb69a3eac2660bf36de0dc4a50d347a6198a66ead8d"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-stage2-seal-0021/stage2-gate1-seal-verification.json",
+    "sha256": "d14d71cbc4c60fff258f044be4e7548b14906229b68cc8d1c9a6acba141f334c"
   },
   "target_branch": "data/tulane-onboarding",
   "target_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5"
