@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "uab-stage1-0001",
+  "request_id": "uab-phase0-0002",
   "school_key": "uab",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "43285b4fb248370d65eedeb25973cf717e96235c",
-  "previous_control_state_sha256": "a1c2b8fe3a4fb97aa5711232ee71e58e6a4ef9e564c0ef5d8fd1481c71d11d56",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "781582200c2c8751b37e227947445c3ab239c942",
+  "previous_control_state_sha256": "c1ce696362ed26623f4dff8cd70835b3e765eb83ff6edaf6a3f535afdeaa32a2",
   "expected_protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
   "creation_provenance": {
-    "origin": "Control Center exclusive UAB Implementation authorization; registered Research Freeze 0037 at 7512f7953a6dfa0d83d025778b50e0dd7af0a764; exact uploaded transport authenticated at a8b3ace9c4d5c22e81ad64b3125cce5966e29fa4",
-    "authorization": "Read-only Stage 1 inventory. Preserve 1553 games, 980-573, INCEPTION+ 1978-79 through 2025-26, and all accepted historical authority. No Phase 0, shared maintenance, owner gates or release."
+    "origin": "Stage 1 PASS checkpoint 1162 at 781582200c2c8751b37e227947445c3ab239c942; registered Freeze 0037; explicit exclusive Implementation authorization and owner Continue.",
+    "authorization": "Guarded ordinary Phase 0 and automatic first Stage 2 census. Preserve all 1553 games, 980-573, INCEPTION+ 1978-79 through 2025-26 and accepted historical authority. No owner gates, release or shared maintenance."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -33,5 +33,20 @@
     }
   },
   "venue_reconciliation": null,
-  "conference_reconciliation": null
+  "conference_reconciliation": null,
+  "target_branch": "data/uab-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-stage1-0001/checkpoint-manifest.json",
+    "sha256": "343492ef11cbef0463a99d9e7bcbf9fd7abef4dabe6582419253aeaa29c4b9d9"
+  },
+  "history_scope": {
+    "start_season": "1978-1979",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; UAB Research Freeze 0037, institutional inception 1978-79 through 2025-26. Preserve all 1553 games and 980-573 record."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "uab-stage2-census-0003"
+  }
 }
