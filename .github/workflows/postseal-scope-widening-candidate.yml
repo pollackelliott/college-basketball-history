@@ -26,6 +26,7 @@ jobs:
           python -m unittest discover -s tests -p test_card_presentation_config.py -v
           python -m unittest discover -s tests -p test_site_conference_display_and_section_order.py -v
           python -m unittest discover -s tests -p test_current_conference_history_projection.py -v
+          python -m unittest discover -s tests -p test_grouped_conference_card.py -v
       - name: Authenticate exact candidate inputs without changing refs
         shell: python
         run: |
