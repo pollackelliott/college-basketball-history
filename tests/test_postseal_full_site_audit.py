@@ -1,6 +1,10 @@
 """Generated-history audit uses the permanent CSV resolver without mutating JSON."""
 import copy
+import sys
 import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from audit_postseal_full_site import resolved_history_key, conference_records, same_conference_matchups
 
 class GeneratedHistoryAuditTests(unittest.TestCase):
