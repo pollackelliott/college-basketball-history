@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Independent Phase 0 supersession verification at sequence 1151; new ordinary read-only census, no old Stage 2 universe reused.",
+    "authorization": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7891982721"
+  },
+  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "integration_freeze_sha256": "b6e71afef2d1247c9d1eacdaec7e8887b25b7a13cb4ecf85d3b1716dfbe28a2b",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/tulane/tulane-postseal-scope-supersession-0016/successor-manifest.json",
+    "sha256": "ea6e5efa2c319b3153851b46c5e867d7c3922f6a1d0201ad7d0328556972cc1e"
+  },
+  "previous_control_state_commit": "c2ff465692d9cbc7e7c3c06337c82ca98b1366b0",
+  "previous_control_state_sha256": "13aa795f47c14eebdc75abb691bfd515f944cf6dc1256f5cf9fdb162d8f9ef59",
+  "request_id": "tulane-stage2-census-0017",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_snapshot_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5"
+}
