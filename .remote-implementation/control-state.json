@@ -1202,15 +1202,15 @@
   "active_lock_commit": "69a3414e11a872a6547e67cf7c24704076d56075",
   "active_lock_owner": "github-actions:50663484385:1",
   "active_operation": "PHASE0_SCOPE_SUPERSESSION",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5",
+  "active_prepared_tree_sha": "8ad1bfee5d8e8d145d963d15f75b7ed7abf79834",
   "active_request_id": "tulane-postseal-scope-supersession-0016",
   "active_request_sha256": "244fadc08a08d7958511ffa1d066ab9ba4a3fbe54d0aff0231dd0383aa84e450",
   "active_school_key": "tulane",
   "active_target_branch": "data/tulane-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/tulane/tulane-postseal-scope-supersession-0016/writeahead-manifest.json",
+  "active_writeahead_sha256": "49a95c9001de4b53e6693877aa60d29ce55b3c949eb744b90eab98ab372c72a6",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2390,5 +2390,5 @@
   "lock_acquisition_request_commit": "13c4ce2a42c5f1f91a57b88479a1c185bf1f23a8",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
