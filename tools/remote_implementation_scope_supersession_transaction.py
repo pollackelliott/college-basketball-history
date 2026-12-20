@@ -356,6 +356,14 @@ def prepare_scope_supersession(
         research_base_sha=request["research_checkpoint"]["research_base_sha"],
     )
     proof["principal_chronology_lineage"] = chronology_lineage
+    if widening is not None:
+        prior = authority.get("prior_seal_evidence") or {}
+        if (prior.get("kind") != "PRIOR_SEALED_DECISIONS_CARRY_FORWARD_EVIDENCE"
+                or prior.get("reuse_as_release_authority") is not False
+                or prior.get("fresh_stage2_decision_equivalence_required") is not True
+                or prior.get("approved_plan_sha256") != authority["spec"]["prior_approved_plan_sha256"]):
+            raise Stop("POSTSEAL_WIDENING_PRIOR_DECISION_EVIDENCE_MISSING")
+        proof["prior_sealed_decisions"] = prior
     worktree = add_isolated_worktree(live_main, school)
     report, report_path = run_stage1_tool(
         worktree,

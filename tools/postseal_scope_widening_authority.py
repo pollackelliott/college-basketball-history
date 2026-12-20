@@ -129,4 +129,60 @@ def load_widening_transaction_authority(request, spec_bytes, live_main, *, sourc
     for path,expected in spec["sealed_predecessor_file_sha256"].items():
         require(digest(read(target,path)) == expected, "SEALED_FILE_HASH:" + path)
     derive_postseal_widening_candidate(**authority)
-    return {"spec":spec, "spec_bytes":spec_bytes, "widening_authority":authority}
+    prior = authenticate_prior_seal_evidence(read, control, target, spec, authority)
+    return {"spec":spec, "spec_bytes":spec_bytes, "widening_authority":authority,
+            "prior_seal_evidence":prior}
+
+
+def authenticate_prior_seal_evidence(read, control, target, spec, authority):
+    """Preserve exact prior decisions as evidence, never as a live reusable seal."""
+    from collections import Counter
+    sealed = load_object(authority["sealed_bytes"])
+    def bound(path, expected):
+        raw = read(control,path)
+        require(digest(raw) == expected, "PRIOR_SEAL_ARTIFACT_HASH:" + path)
+        return load_object(raw)
+    checkpoint = bound(sealed["stage2_gate1_seal_checkpoint_path"],
+                       sealed["stage2_gate1_seal_checkpoint_sha256"])
+    verification = bound(sealed["stage2_gate1_seal_verification_path"],
+                         sealed["stage2_gate1_seal_verification_sha256"])
+    require(checkpoint["kind"] == "REMOTE_IMPLEMENTATION_STAGE2_GATE1_SEAL_CHECKPOINT"
+            and checkpoint["seal_status"] == "SEALED"
+            and verification["kind"] == "REMOTE_IMPLEMENTATION_STAGE2_GATE1_SEAL_VERIFICATION"
+            and verification["remote_stage2_gate1_seal_equivalence"] == "PASS"
+            and checkpoint["school_key"] == verification["school_key"] == spec["school_key"]
+            and checkpoint["request_id"] == verification["request_id"]
+            and checkpoint["target_sha"] == verification["target_sha"] == sealed["expected_target_predecessor_sha"],
+            "PRIOR_GATE1_BINDING")
+    for item in (checkpoint,verification):
+        require(item["approved_plan_hash"] == spec["prior_approved_plan_hash"]
+                and item["approved_plan_sha256"] == spec["prior_approved_plan_sha256"],
+                "PRIOR_GATE1_PLAN_BINDING")
+    path = checkpoint["approved_plan_checkpoint_path"]
+    raw = read(control,path)
+    require(digest(raw) == spec["prior_approved_plan_sha256"],"PRIOR_PLAN_BYTES")
+    archived = [p for p,h in sealed["changed_file_sha256"].items()
+                if p.startswith("data/reconciliation/onboarding-decisions/")
+                and h == digest(raw)]
+    require(len(archived) == 1 and read(target,archived[0]) == raw,
+            "PRIOR_PLAN_ARCHIVED_BYTES")
+    plan = load_object(raw)
+    decisions = plan["decisions"]
+    ids = [row["decision_id"] for row in decisions]
+    require(plan["school_key"] == spec["school_key"]
+            and plan["approved_plan_hash"] == spec["prior_approved_plan_hash"]
+            and len(ids) == len(set(ids)) == checkpoint["decision_count"]
+            and all(ids) and all(row.get("decision") for row in decisions),
+            "PRIOR_PLAN_DECISION_POPULATION")
+    return {"kind":"PRIOR_SEALED_DECISIONS_CARRY_FORWARD_EVIDENCE",
+            "control_commit":control,"sealed_target_sha":target,
+            "approved_plan_checkpoint_path":path,"archived_plan_path":archived[0],
+            "approved_plan_sha256":digest(raw),"approved_plan_hash":plan["approved_plan_hash"],
+            "decision_count":len(ids),
+            "decision_id_set_sha256":checkpoint["decision_id_set_sha256"],
+            "decision_universe_sha256":checkpoint["decision_universe_sha256"],
+            "decision_action_counts":dict(sorted(Counter(row["decision"] for row in decisions).items())),
+            "gate1_checkpoint_sha256":sealed["stage2_gate1_seal_checkpoint_sha256"],
+            "gate1_verification_sha256":sealed["stage2_gate1_seal_verification_sha256"],
+            "reuse_as_release_authority":False,
+            "fresh_stage2_decision_equivalence_required":True}

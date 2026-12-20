@@ -119,11 +119,15 @@ def rehearse_transaction_prepare(original_authority, spec):
                     and prepared["proof"]["source_game_count_after"] == spec["expected_source_game_count_after"]
                     and prepared["proof"]["excluded_source_game_count"] == 0,
                     "PREPARED_SOURCE_COUNT")
-            return {k:prepared[k] for k in ("prepared_tree_sha","prepared_parent_sha",
+            require(widening["prior_sealed_decisions"] == auth["prior_seal_evidence"]
+                    == prepared["proof"]["prior_sealed_decisions"], "PRIOR_DECISION_EVIDENCE")
+            recovery = rehearse_local_recovery(worktree, root, spec, prepared)
+            return {"local_cas_recovery":recovery,
+                    "prior_sealed_decisions":auth["prior_seal_evidence"], **{k:prepared[k] for k in ("prepared_tree_sha","prepared_parent_sha",
                 "prepared_main_parent_sha","changed_paths","changed_file_sha256",
                 "candidate_zip_sha256","candidate_package_member_sha256",
                 "integration_freeze_sha256","semantic_snapshot_sha256",
-                "proof_sha256","history_scope","repository_validation")}
+                "proof_sha256","history_scope","repository_validation")}}
 
     first = independently_prepare()
     second = independently_prepare()
@@ -133,3 +137,66 @@ def rehearse_transaction_prepare(original_authority, spec):
             "runtime_sha":runtime,"authenticated_protected_main_sha":spec["protected_main_sha"],
             "source_count":spec["expected_source_game_count_after"],
             "ref_mutation":"NONE_REMOTE","live_transaction":"NOT_EXECUTED",**first}
+
+
+def rehearse_local_recovery(worktree, root, spec, prepared):
+    """Real Git CAS, exact published/prepared/diverged classifications; local only."""
+    from remote_implementation_control import (
+        publish_ref_cas, classify_mutation, recovery_expected_predecessor,
+        RemoteImplementationError, MUTATION_NOT_ATTEMPTED, MUTATION_PREPARED,
+        MUTATION_PUBLISHED, MUTATION_COMPLETE, MUTATION_DIVERGED,
+        verify_sidecar_hashes,
+    )
+    from postseal_scope_widening import digest
+    remote = root/"local-recovery.git"
+    subprocess.run(["git","init","--bare","--quiet",str(remote)],check=True)
+    branch = spec["target_branch"]
+    predecessor = spec["target_sha"]
+    successor = prepared["prepared_commit_sha"]
+    manifest = {"expected_target_predecessor_sha":predecessor,
+                "prepared_commit_sha":successor,
+                "prepared_tree_sha":prepared["prepared_tree_sha"],
+                "sidecars":{"integration-freeze.json":prepared["integration_freeze_sha256"]}}
+    bundle = root/"recovery-sidecars"
+    bundle.mkdir()
+    (bundle/"integration-freeze.json").write_bytes(prepared["freeze_bytes"])
+    verify_sidecar_hashes(manifest,bundle)
+    require(recovery_expected_predecessor(None,{"target_branch":branch,"target_sha":predecessor},
+                                          branch) == predecessor, "PREWRITEAHEAD_PREDECESSOR")
+    require(classify_mutation(predecessor,predecessor) == MUTATION_NOT_ATTEMPTED,
+            "RECOVERY_NOT_ATTEMPTED")
+    require(classify_mutation(predecessor,predecessor,manifest=manifest) == MUTATION_PREPARED,
+            "RECOVERY_PREPARED")
+    require(classify_mutation(predecessor,prepared["prepared_main_parent_sha"],manifest=manifest) == MUTATION_DIVERGED,
+            "RECOVERY_DIVERGED")
+    # This URL is a temporary filesystem path, never a GitHub remote.
+    local(worktree,"push","--quiet",str(remote),f"{predecessor}:refs/heads/{branch}")
+    publish_ref_cas(worktree, branch=branch, prepared_commit=successor,
+                    expected_predecessor=predecessor,remote=str(remote))
+    live = local(remote,"rev-parse",f"refs/heads/{branch}")
+    require(live == successor, "LOCAL_CAS_TARGET")
+    require(classify_mutation(predecessor,live,manifest=manifest) == MUTATION_PUBLISHED,
+            "RECOVERY_EXACT_PUBLICATION")
+    finalized = {"prepared_commit_sha":successor,"actual_published_target_sha":successor,
+                 "final_transaction_state":"COMPLETE"}
+    require(classify_mutation(predecessor,live,manifest=manifest,successor=finalized) == MUTATION_COMPLETE,
+            "RECOVERY_COMPLETE")
+    try:
+        publish_ref_cas(worktree, branch=branch, prepared_commit=successor,
+                        expected_predecessor=predecessor,remote=str(remote))
+    except RemoteImplementationError:
+        pass
+    else:
+        raise AssertionError("stale CAS unexpectedly accepted")
+    require(local(remote,"rev-parse",f"refs/heads/{branch}") == successor,"STALE_CAS_DRIFT")
+    (bundle/"integration-freeze.json").write_bytes(prepared["freeze_bytes"] + b" ")
+    try:
+        verify_sidecar_hashes(manifest,bundle)
+    except RemoteImplementationError:
+        pass
+    else:
+        raise AssertionError("tampered recovery sidecar accepted")
+    require(not local(worktree,"remote"),"NETWORK_REMOTE_ADDED")
+    return {"local_git_cas":"PASS","prewriteahead":"PASS","prepared":"PASS",
+            "published_exact":"PASS","complete":"PASS","diverged_stop":"PASS",
+            "stale_cas_rejected":True,"tampered_sidecar_rejected":True}

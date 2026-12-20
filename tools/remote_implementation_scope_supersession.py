@@ -761,6 +761,7 @@ def augment_integration_freeze(
             "newly_eligible_source_game_count":proof["newly_eligible_count"],
             "newly_eligible_source_game_ids_sha256":proof["newly_eligible_ids_sha256"],
             "old_release_authority":"SUPERSEDED",
+            "prior_sealed_decisions":proof["prior_sealed_decisions"],
             "fresh_stage2_required":True,
             "fresh_gate1_required":True,
             "fresh_seal_required":True,

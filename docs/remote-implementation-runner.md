@@ -516,6 +516,41 @@ All earlier checkpoints remain immutable audit evidence. Every prior Stage 2 dec
 universe is stale after scope supersession; Stage 2 must restart with a fresh census
 bound to the new successor. Owner Gate 1 is not created by this operation.
 
+### 7A.1. Exceptional zero-deletion post-seal widening (candidate policy extension)
+
+Before first publication only, a strictly wider top-level scope may be authorized
+from an exact independently verified sealed-apply predecessor. This exception is
+limited to complete-institutional history and requires a separately recorded
+Control Center **live execution** authorization, bound to the exact owner scope,
+immutable draft-spec bytes, approved protected-main runtime, held release and
+fresh-verified sealed predecessor. A tooling-development authorization, release
+hold, rehearsal fixture or original draft specification is not live authority.
+
+Unlike the existing narrowing route, this mode requires zero source deletions,
+zero dropped venue relationships and an exact strictly positive newly eligible
+source-game ID set. All source rows and conference relationships must survive,
+including previously approved source corrections. Only scope metadata and
+mechanical derived representation changes may be made during Phase 0. The
+original Freeze and prior sealed tree remain immutable. The old sealed decision
+archive and its independent Gate 1 verification must be authenticated and bound
+into the new Integration Freeze as carry-forward historical evidence, not a
+reusable gate approval. The target's current main must still be unpublished.
+The historical main and separately approved new runtime must be explicitly bound.
+
+The existing global lock, write-ahead, expected-predecessor CAS, exact recovery
+classification and fresh independent tree replay remain mandatory. The prior
+Preview, Gate 1 seal and any release authority are stale. A fresh Stage 2 census
+and exact decision-equivalence challenge must carry every unchanged historical
+judgment forward, distinguish actual scope-dependent deltas from unchanged
+evidence, and stop on unexplained drift. A fresh owner approval/seal, exact
+Preview, Gate 2 and independent Production proof remain mandatory. No historical
+decision may be inferred from an eligibility change. The scope-only publication
+rebuild is not a substitute for that fresh Stage 2 decision-equivalence proof.
+
+This extension may not be merged or used for live execution until the Control
+Center accepts exact candidate validation and explicitly authorizes the guarded
+tooling merge; live school execution is a separate authorization.
+
 ## 7B. Control Center-authorized venue identity maintenance\n
 `VENUE_IDENTITY_MAINTENANCE` is a serialized tracked-mutation operation for one already
 authorized duplicate physical-venue reconciliation or exact in-place geography correction
