@@ -89,13 +89,15 @@ def run(spec_commit, spec_path, expected_hash, *, phase0_rehearsal=False):
         )
         _, proof = derive_postseal_widening_candidate(**authority)
         if phase0_rehearsal:
-            from rehearse_postseal_widening_phase0 import rehearse_phase0
-            proof["phase0_rehearsal"] = rehearse_phase0(authority, spec)
+            from rehearse_postseal_widening_transaction import rehearse_transaction_prepare
+            proof["phase0_rehearsal"] = rehearse_transaction_prepare(authority, spec)
     require(all(remote_ref(k) == v for k, v in expected.items()), "POST_REHEARSAL_REF_DRIFT")
     proof["candidate_runtime_sha"] = git("rev-parse", "HEAD").decode().strip()
     proof["ref_mutation"] = "NONE"
-    # Deliberately not a full Phase 0 or Stage 2 rehearsal, nor a release proof.
-    proof["transaction_rehearsal"] = "NOT_EXECUTED"
+    # Actual preparation and fresh local replay, never remote publication.
+    proof["transaction_rehearsal"] = (
+        "LOCAL_PREPARE_AND_EXACT_REPLAY" if phase0_rehearsal else "NOT_EXECUTED"
+    )
     return proof
 
 

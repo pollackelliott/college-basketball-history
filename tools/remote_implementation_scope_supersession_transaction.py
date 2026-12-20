@@ -89,6 +89,8 @@ def verify_scope_supersession_authority(
 
     if request.get("postseal_scope_widening") is not None:
         from postseal_scope_widening_authority import load_widening_transaction_authority
+        if "LOCAL_REHEARSAL_FIXTURE" in request["postseal_scope_widening"]["authorization_reference"]:
+            raise Stop("POSTSEAL_WIDENING_REHEARSAL_AUTHORITY_FORBIDDEN")
         spec_bytes = git_show_bytes(request_commit, request["scope_supersession_spec"]["path"])
         if predecessor_commit != request["previous_control_state_commit"]:
             raise Stop("POSTSEAL_WIDENING_CONTROL_PREDECESSOR")
