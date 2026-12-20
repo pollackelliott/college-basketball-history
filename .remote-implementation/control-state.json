@@ -1202,18 +1202,19 @@
     "tulane-stage2-gate1-fill-0019",
     "tulane-stage2-preseal-0020",
     "tulane-stage2-seal-0021",
-    "tulane-stage2-apply-0022"
+    "tulane-stage2-apply-0022",
+    "tulane-release-readiness-0023"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "tulane-release-readiness-0023",
+  "active_request_sha256": "312a48b44dbea2385febbda9a44deb09b124e8b3b626b66e7f929496dd881ffa",
+  "active_school_key": "tulane",
+  "active_target_branch": "data/tulane-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2400,8 +2401,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/tulane/tulane-stage2-apply-0022/writeahead-manifest.json",
     "writeahead_manifest_sha256": "764c9af03c4c0690096a964995defa903f9d8fad276b885448cb08ee5c51da14"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50679358684",
+  "lock_acquisition_request_commit": "8fe15df1d9a8e14db51fa1a7b63bd5c6bcf53bbc",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
