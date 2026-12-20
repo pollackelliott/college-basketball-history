@@ -1,0 +1,45 @@
+{
+  "branch": "remote-stage2-census/tulane-3f22e053bb6a",
+  "capability_census": {
+    "path": ".onboarding/tulane/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 3
+  },
+  "head_sha": "3f22e053bb6a37b9274cdb1d67c25be23e5c34b5",
+  "integration_base_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "integration_semantic_sha256": "04b312aeef37d7b5800b385f7397fb38bf24972bfb88dbd7cacd627db10bf185",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 167,
+    "confident_collision_groups": 4,
+    "confident_collision_source_rows": 8,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 17,
+      "conditional_discrepancy": 167,
+      "discrepancy": 158,
+      "identity": 37,
+      "publication": 1
+    },
+    "decision_count": 381,
+    "decision_universe_sha256": "38b1fa8427665b6f63047a2a97878e2878ebd5b0148946781853055c7bbc42a6",
+    "discrepancies_to_add": 158,
+    "existing_game_matches": 1608,
+    "identity_cardinality_constraints": 24,
+    "new_canonical_games": 1085,
+    "plan_path": ".onboarding/tulane/plan.json",
+    "review_path": ".onboarding/tulane/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
