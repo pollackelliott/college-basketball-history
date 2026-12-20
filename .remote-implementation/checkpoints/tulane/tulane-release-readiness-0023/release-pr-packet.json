@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/tulane/tulane-release-readiness-0023/pr-body.md",
+  "body_sha256": "1309def4d7935fc38a2b62abbc4e9e4d23feb374c9e09174352d805038e55238",
+  "head_branch": "data/tulane-onboarding",
+  "head_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish Tulane history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "tulane-release-preview-0024",
+  "readiness_request_id": "tulane-release-readiness-0023",
+  "release_manifest_sha256": "d021df951c62142805d7239c01b37a009ab77f4f7fbdf31a70d867d00a470a02",
+  "schema_version": 1,
+  "school_key": "tulane"
+}

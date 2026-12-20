@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulane-release-readiness-0023",
+  "school_key": "tulane",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "56fbeba02d8e3f64ffb50a4af13f23cd66150216",
+  "previous_control_state_sha256": "b1716a5dcf951e47b33f59838fe1d077052871e7760e8107367f31fa8d5959b1",
+  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "creation_provenance": {
+    "origin": "Owner Continue after exact independently verified fresh sealed apply; checkpoint 1157.",
+    "authorization": "Ordinary read-only release preparation through exact fresh Preview only. Release HOLD persists; no Gate 2 or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/tulane/tulane-stage2-apply-0022/successor-manifest.json",
+    "sha256": "a3cd9354c20c2485eb67c27c8a0ed5019a804b223485cdfb9735f9fe29b2264d"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-stage2-apply-0022/stage2-sealed-apply-verification.json",
+    "sha256": "f143b6a907e19ffcf7462b4a7b36035d5cf692172bf4d6c2591c567707daf538"
+  },
+  "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
+  "release_manifest_sha256": "d021df951c62142805d7239c01b37a009ab77f4f7fbdf31a70d867d00a470a02",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "tulane-release-preview-0024"
+  }
+}
