@@ -1,0 +1,308 @@
+{
+  "candidate_map_sha256": "df64c10ba2e888114f65549a61716cab5c47a02a4daef22d15809b9d8288b5ad",
+  "carried_decisions": 364,
+  "census_checkpoint": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0017/checkpoint-manifest.json",
+  "census_checkpoint_sha256": "8b6d2d10bbfb41ccc16e145d97c177f7d528fe269db3f9b67743706856526711",
+  "census_plan_sha256": "b74a3a8e6041b904cfce781ac9a74093a60637642812c4148781343b770653d8",
+  "exact_candidate_map_equivalence": "PASS",
+  "fresh_decision_count": 381,
+  "introduced_site_reviews": [
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0253; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0022953",
+      "date": "1926-01-23",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0022953",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0253"
+      ],
+      "opponent": "vanderbilt",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1925-1926"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0027840 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0027840",
+      "date": null,
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0027840",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "alabama",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1924-1925"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0027841 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0027841",
+      "date": null,
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0027841",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "alabama",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1924-1925"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0226; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0030098",
+      "date": "1925-01-05",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0030098",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0226"
+      ],
+      "opponent": "auburn",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1924-1925"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0227; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0030099",
+      "date": "1925-01-06",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0030099",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0227"
+      ],
+      "opponent": "auburn",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1924-1925"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0030145 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0030145",
+      "date": "1928-01-27",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0030145",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "auburn",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1927-1928"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0030146 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0030146",
+      "date": "1928-01-28",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0030146",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "auburn",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1927-1928"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0159; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0031986",
+      "date": "1921-02-21",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0031986",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0159"
+      ],
+      "opponent": "ole-miss",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1920-1921"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0158; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0031987",
+      "date": "1921-02-22",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0031987",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0158"
+      ],
+      "opponent": "ole-miss",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1920-1921"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0032058 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0032058",
+      "date": "1926-01-19",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0032058",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "ole-miss",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1925-1926"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0140; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0033833",
+      "date": "1920-01-23",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0033833",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0140"
+      ],
+      "opponent": "mississippi-state",
+      "prior_city": null,
+      "prior_site": "AWAY",
+      "prior_state": null,
+      "season": "1919-1920"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0170; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0040149",
+      "date": "1922-01-27",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0040149",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0170"
+      ],
+      "opponent": "lsu",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1921-1922"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0171; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0040150",
+      "date": "1922-01-28",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0040150",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0171"
+      ],
+      "opponent": "lsu",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1921-1922"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0147; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0065551",
+      "date": "1921-01-28",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0065551",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0147"
+      ],
+      "opponent": "texas-a-m",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1920-1921"
+    },
+    {
+      "basis": "Exact prior sealed identity matches this game to tulane-r0148; permanent conditional processing must retire this reciprocal-only review. No site patch.",
+      "canonical_game_id": "CBBG-0065552",
+      "date": "1921-01-29",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0065552",
+      "disposition": "CONDITIONAL_NOT_APPLICABLE",
+      "matched_source_ids": [
+        "tulane-r0148"
+      ],
+      "opponent": "texas-a-m",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1920-1921"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0129003 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0129003",
+      "date": "1926-01-08",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0129003",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "clemson",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1925-1926"
+    },
+    {
+      "basis": "Exact previously sealed canonical game CBBG-0129004 retains HOME in New Orleans, LA with no established building. The fresh census establishes no uniquely covering HOME venue relationship. Preserve the reciprocal assertion and genuine unresolved building; do not infer a venue or fabricate a target assertion. Fresh owner review required.",
+      "canonical_game_id": "CBBG-0129004",
+      "date": "1926-01-09",
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0129004",
+      "disposition": "PROPOSE_LEAVE_UNRESOLVED",
+      "matched_source_ids": [],
+      "opponent": "clemson",
+      "prior_city": "New Orleans",
+      "prior_site": "HOME",
+      "prior_state": "LA",
+      "season": "1925-1926"
+    }
+  ],
+  "mutation_authorized": false,
+  "new_review_dispositions": {
+    "CONDITIONAL_NOT_APPLICABLE": 10,
+    "PROPOSE_LEAVE_UNRESOLVED": 7
+  },
+  "owner_gate1_authorized": false,
+  "prior_decision_count": 371,
+  "prior_map_sha256": "d7ebd129977f047b6f1a02a87c8638c9504bbbb5781b4da252cd873320e67a8d",
+  "prior_plan_sha256": "6435ff42e71dae75534620f9bddaeec388f7f4ad142a08e7083485b74b0e1ad6",
+  "reactivated_conditionals": 49,
+  "retired_corrections": [
+    {
+      "canonical_game_id": "CBBG-0012355",
+      "decision_id": "DISCREPANCY-TULANE-R0777-SITE_TYPE",
+      "field_name": "site_type",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0040619",
+      "decision_id": "DISCREPANCY-TULANE-R0957-SITE_TYPE",
+      "field_name": "site_type",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0136533",
+      "decision_id": "DISCREPANCY-TULANE-R1499-SCORE",
+      "field_name": "score",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0081635",
+      "decision_id": "DISCREPANCY-TULANE-R1585-GAME_DATE",
+      "field_name": "game_date",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0138494",
+      "decision_id": "DISCREPANCY-TULANE-R1586-GAME_DATE",
+      "field_name": "game_date",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0146377",
+      "decision_id": "DISCREPANCY-TULANE-R2245-SCORE",
+      "field_name": "score",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    },
+    {
+      "canonical_game_id": "CBBG-0238207",
+      "decision_id": "DISCREPANCY-TULANE-R2259-SCORE",
+      "field_name": "score",
+      "status": "ALREADY_APPLIED_IN_SEALED_SOURCE"
+    }
+  ],
+  "status": "LIVE_CENSUS_CARRY_FORWARD_CLASSIFIED_NOT_APPROVED",
+  "unchanged_fact_count": 315
+}
