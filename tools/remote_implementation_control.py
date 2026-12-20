@@ -595,6 +595,37 @@ def validate_request(request: dict[str, Any]) -> None:
 
     authority = request.get("authority")
     _require(isinstance(authority, dict), "REQUEST_AUTHORITY_MISSING")
+    widening = request.get("postseal_scope_widening")
+    if widening is not None:
+        _require(operation == OP_PHASE0_SCOPE_SUPERSESSION,
+                 "POSTSEAL_WIDENING_WRONG_OPERATION")
+        _require(isinstance(widening, dict)
+                 and set(widening) == {
+                     "kind", "live_execution_approved", "spec_sha256",
+                     "approved_runtime_main_sha", "authorization_reference",
+                     "owner_scope_ruling", "release_hold_url", "fresh_stage2_required",
+                 }, "POSTSEAL_WIDENING_AUTHORIZATION_SHAPE")
+        _require(widening["kind"] == "POSTSEAL_SCOPE_WIDENING_V1"
+                 and widening["live_execution_approved"] is True
+                 and widening["fresh_stage2_required"] is True,
+                 "POSTSEAL_WIDENING_LIVE_AUTHORIZATION_REQUIRED")
+        _require_sha(widening["spec_sha256"], 64, "POSTSEAL_WIDENING_SPEC_SHA")
+        _require(widening["approved_runtime_main_sha"] == request["expected_protected_main_sha"],
+                 "POSTSEAL_WIDENING_RUNTIME_BINDING")
+        for key in ("authorization_reference", "owner_scope_ruling", "release_hold_url"):
+            _require(isinstance(widening[key], str) and bool(widening[key].strip()),
+                     "POSTSEAL_WIDENING_AUTHORIZATION_FIELD:" + key)
+        _require(widening["authorization_reference"] != widening["release_hold_url"],
+                 "POSTSEAL_WIDENING_HOLD_IS_NOT_EXECUTION_APPROVAL")
+        _require(authority.get("phase0_scope_supersession") is True
+                 and all(value is False for key, value in authority.items()
+                         if key != "phase0_scope_supersession"),
+                 "POSTSEAL_WIDENING_OTHER_AUTHORITY_FORBIDDEN")
+        _require(all(request.get(key) is None for key in (
+                    "phase_continuation", "release_phase_continuation",
+                    "final_release_continuation")),
+                 "POSTSEAL_WIDENING_CONTINUATION_FORBIDDEN")
+
     if operation == OP_STAGE2_CURRENT_PROGRAM_KEY_REBASE:
         _require(
             authority.get("stage2_current_program_key_rebase") is True,
@@ -1294,6 +1325,9 @@ def validate_request(request: dict[str, Any]) -> None:
             "scope_supersession_spec",
             required=True,
         )
+        if widening is not None:
+            _require(widening["spec_sha256"] == request["scope_supersession_spec"]["sha256"],
+                     "POSTSEAL_WIDENING_AUTHORIZATION_SPEC_MISMATCH")
         _validate_payload_ref(
             request.get("superseded_phase0_successor"),
             "superseded_phase0_successor",
