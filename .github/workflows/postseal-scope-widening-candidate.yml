@@ -23,6 +23,9 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_postseal_scope_widening.py -v
           python -m unittest discover -s tests -p test_remote_implementation_scope_supersession.py -v
+          python -m unittest discover -s tests -p test_card_presentation_config.py -v
+          python -m unittest discover -s tests -p test_site_conference_display_and_section_order.py -v
+          python -m unittest discover -s tests -p test_current_conference_history_projection.py -v
       - name: Authenticate exact candidate inputs without changing refs
         shell: python
         run: |
@@ -42,9 +45,18 @@ jobs:
               "--spec-sha256", field("Scope-Spec-SHA256", "[0-9a-f]{64}"),
               "--report", "scope-widening-input-proof.json",
           ], check=True)
+          subprocess.run([
+              "python", "tools/audit_postseal_scope_publication.py",
+              "--spec-commit", field("Scope-Spec-Commit", "[0-9a-f]{40}"),
+              "--spec-path", field("Scope-Spec-Path", r"\.remote-implementation/drafts/[a-z0-9-]+/[a-zA-Z0-9_.-]+\.json"),
+              "--spec-sha256", field("Scope-Spec-SHA256", "[0-9a-f]{64}"),
+              "--report", "scope-widening-publication-proof.json",
+          ], check=True)
       - uses: actions/upload-artifact@v4
         if: success()
         with:
           name: scope-widening-input-proof-${{ github.sha }}
-          path: scope-widening-input-proof.json
+          path: |
+            scope-widening-input-proof.json
+            scope-widening-publication-proof.json
           if-no-files-found: error
