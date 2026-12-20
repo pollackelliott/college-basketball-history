@@ -1,44 +1,87 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulane-release-preview-0015",
+  "operation": "PHASE0_SCOPE_SUPERSESSION",
+  "request_id": "tulane-postseal-scope-supersession-0016",
   "school_key": "tulane",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "be63199377eb96338871c030cc489e0fe0f641b8",
-  "previous_control_state_sha256": "cdc51c0570baa2b4c4743fad785e7a886692fef7df8cca8c211e0f5db747e322",
-  "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "82f223a6a2bf65d3aabb3f37bf77261f125ec0f7",
+  "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+  "previous_control_state_commit": "2ba95012f6973c2091cd113d31c28275b534c7ba",
+  "previous_control_state_sha256": "a4c2b77061b2a2d0a0b5e1fd24c57433a130facc4cd924de226a5bd614c43d57",
+  "research_checkpoint": {
+    "freeze_number": "0087",
+    "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+    "size_bytes": 137133,
+    "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "9ea22c24474678b9ab0cec27c8b51a50d7e31ed2",
+      "path_prefix": "research/tulane/tulane-freeze-0087.part-000.b64",
+      "part_count": 1,
+      "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7"
+    },
+    "member_sha256": {
+      "source-games.csv": "4a17363343ea9287c43b0812f331dc6d614ff6a1fd1d52764e9bd201b314dadc",
+      "venues.csv": "470c1b88b871272aa77ce9b6eb488507d27e2ff4b71b0d34ba7b766d11631724",
+      "opponents.csv": "a0292ad86c16cd4f144b5de2035128d48bc43c62a6db7cd52fc0373e4d07e05f",
+      "conferences.csv": "5b8d34558922e6ba12756408a23f92dae887c0328543c80d6b0fb0227921b6bb",
+      "notes.md": "f6cd19d5ba511ed96d77aab5449795384304b195ebd2d07e2f8389103f9076c8",
+      "source-notes.md": "8000844dc6e7ea45fdc26c0abeea1f87ad06d0668517c66590df6f44587a6f6f"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "history_scope": {
+    "start_season": "1905-1906",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner scope ruling bound to exact spec 681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c"
+  },
+  "scope_supersession_spec": {
+    "path": ".remote-implementation/phase0-inputs/tulane/tulane-postseal-scope-supersession-0016/scope-supersession.json",
+    "sha256": "681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c"
+  },
+  "scope_supersession_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7891982721",
+    "spec_sha256": "681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c"
+  },
   "creation_provenance": {
-    "origin": "Fresh release readiness checkpoint 1149 and exact connector-created PR 862.",
-    "authorization": "Existing owner-authorized release preparation through Preview verification; no Gate 2 approval, merge or Production authority."
+    "origin": "Tulane Implementation lane — connector exact predecessor request",
+    "authorization": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7891982721"
   },
   "authority": {
+    "phase0_scope_supersession": true,
+    "phase0": false,
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
-    "recovery": false,
-    "stage2_census": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
-    "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": true
+    "recovery": false
   },
-  "target_branch": "data/tulane-onboarding",
-  "target_sha": "82f223a6a2bf65d3aabb3f37bf77261f125ec0f7",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-release-readiness-0014/checkpoint-manifest.json",
-    "sha256": "28b9ec1ffaff0c6469e396c46dfc019e77cd099b760d148b69159becdf32b1c3"
+  "postseal_scope_widening": {
+    "kind": "POSTSEAL_SCOPE_WIDENING_V1",
+    "live_execution_approved": true,
+    "spec_sha256": "681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c",
+    "approved_runtime_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
+    "authorization_reference": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7891982721",
+    "owner_scope_ruling": "INCEPTION+",
+    "release_hold_url": "https://github.com/pollackelliott/college-basketball-history/pull/862#issuecomment-7878342285",
+    "fresh_stage2_required": true
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/tulane/tulane-release-readiness-0014/release-readiness-verification.json",
-    "sha256": "00d32177efd373a1c2e1ef3cf74f96e5a3d271011d031f36f0d8c23da744726e"
+  "superseded_phase0_successor": {
+    "path": ".remote-implementation/successors/tulane/tulane-phase0-0003/successor-manifest.json",
+    "sha256": "3d02f97a0193f11e19a8b28dd2a4a4b0678dcada3ce090e80aeb3b641701cec9"
   },
-  "approved_plan_hash": "1b85c78c8704ef4a94b86e1a66b23e4c6f91c9e2ff301652619781511524a05c",
-  "release_manifest_sha256": "eca1956688ba4257a1e140d788173e186245bee54420ad49a7791818af49a6b7",
-  "pr_number": 862
+  "superseded_successor": {
+    "path": ".remote-implementation/successors/tulane/tulane-stage2-apply-0013/successor-manifest.json",
+    "sha256": "cff68e074c1b6ce3669c11b91da63bf060503297291b9050cef64891d0c751e6"
+  },
+  "superseded_successor_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-stage2-apply-0013/stage2-sealed-apply-verification.json",
+    "sha256": "0c86127b9754f3cb610d4692bf8cd395d4c4201878eebcc49f1f70b81a7bfc59"
+  },
+  "superseded_integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "superseded_semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87"
 }
