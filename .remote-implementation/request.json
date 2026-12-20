@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulane-release-preview-0024",
+  "request_id": "tulane-release-gate2-0025",
   "school_key": "tulane",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "28b40cf0ce1cca961ca1057b9952be0afb576a5f",
-  "previous_control_state_sha256": "115833a1ec7a6e7d9cbd87658c7df870452fb60af983f910e1bb557bf8bed1f1",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "9db21e4fd6f4c9fd3582b7865b584d28bd8d3544",
+  "previous_control_state_sha256": "c64334d7a2bd6b26fc91d1fa054e16579410b4e1cf2c99f853c61857434ebfde",
   "expected_protected_main_sha": "abb0940685b0708121710c83fb99767b7b0879c1",
   "creation_provenance": {
-    "origin": "Owner-authorized Tulane Implementation succession from independently verified checkpoint 1158; exact restored PR #862.",
-    "authorization": "Read-only release preparation through fresh Owner Gate 2 readiness only. Release HOLD persists; no Gate 2 approval, merge, Production or tracked mutation."
+    "origin": "Independently verified fresh INCEPTION+ checkpoint 1159; exact PR 862 and Preview deployment 8711023170.",
+    "authorization": "Owner explicitly replied 'Approved. Proceed' following fresh exact Preview presentation. Final release phase authorized only for the new sealed head; stale release authority remains invalid."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,19 +26,36 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true
+    "release_preview_verify": false,
+    "release_gate2_approval": true
   },
   "target_branch": "data/tulane-onboarding",
   "target_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulane/tulane-release-readiness-0023/checkpoint-manifest.json",
-    "sha256": "5fe41014adfb2fe1f8abee97bde8fc2f96d3958ee7bdbbb7a75bdaffd514ee9b"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/tulane/tulane-release-readiness-0023/release-readiness-verification.json",
-    "sha256": "c05faa14d9e83fee10295fbcd9e3e95b7be79e7a7f0c0f451e378a3f997b39a1"
-  },
   "approved_plan_hash": "78d6cc0f9aa241a642fcc3935d7e062902cc9a328718347bfa662aaab67d403a",
   "release_manifest_sha256": "d021df951c62142805d7239c01b37a009ab77f4f7fbdf31a70d867d00a470a02",
-  "pr_number": 862
+  "pr_number": 862,
+  "preview_deployment_id": 8711023170,
+  "preview_url": "https://college-basketball-history-o21vwu3c6-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-release-preview-0024/checkpoint-manifest.json",
+    "sha256": "b8c6708af89813ded8d85bd3d87230e8751b47962d4996e90ecd5ab47cb88930"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/tulane/tulane-release-preview-0024/release-preview-verification.json",
+    "sha256": "4f4c022914e9b68e3116bb5375e71612854bf8743e392014e8ad976f8f0ecc28"
+  },
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' after presentation of the fresh exact PR-head Preview, INCEPTION+ scope, title card and Metro membership grouping, and preservation of all 2,730 institutional games.",
+    "preview_checkpoint_sha256": "b8c6708af89813ded8d85bd3d87230e8751b47962d4996e90ecd5ab47cb88930",
+    "preview_verification_sha256": "4f4c022914e9b68e3116bb5375e71612854bf8743e392014e8ad976f8f0ecc28",
+    "pr_number": 862,
+    "pr_head_sha": "a583d77fa700768cc0d803896aa13c004fa565b0",
+    "preview_deployment_id": 8711023170,
+    "preview_url": "https://college-basketball-history-o21vwu3c6-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "tulane-release-production-0026"
+  }
 }
