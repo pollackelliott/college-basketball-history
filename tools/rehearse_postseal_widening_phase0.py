@@ -56,7 +56,12 @@ def rehearse_phase0(authority, spec):
         **replay, candidate_zip=archive_bytes, school_key=school,
         research_base_sha=spec["research_checkpoint"]["research_base_sha"])
     metadata = spec["target_metadata_expected"]
+    # The permanent intake checks the exact HEAD and origin/main of this
+    # network-isolated clone. Its simulated main is the candidate runtime;
+    # the separately authenticated real protected-main SHA remains in the
+    # authority bundle and final proof, never replaced by the runtime SHA.
     request = {"school_key":school,
+               "expected_protected_main_sha":runtime,
                "research_checkpoint":{"sha256":digest(archive_bytes),
                 "research_base_sha":spec["research_checkpoint"]["research_base_sha"]},
                "history_scope":{"start_season":metadata["history_start_season"],
