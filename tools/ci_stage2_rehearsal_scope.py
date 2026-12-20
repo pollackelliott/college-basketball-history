@@ -5,7 +5,11 @@ and candidate proof. Unknown, mixed or empty scope retains existing rehearsal.
 Explicit dispatch retains exact-checkpoint replay. No branch-name exemption.
 """
 import argparse
+import hashlib
+import json
 import os
+import shutil
+import tempfile
 import re
 import subprocess
 from pathlib import Path
@@ -853,7 +857,226 @@ def exact_tulane_chronology_scope(repo, base, head, paths):
     return True
 
 
-def exact_scope(repo, base, head, ref, event):
+
+# One exact post-seal scope-widening successor, not a live Stage 2 repair.
+# The reviewed widening payload and workflow are immutable; only the CI
+# applicability correction and its regression may differ from that witness.
+# The final disjoint check MUST run the actual-data proof on the successor.
+TULANE_WIDENING_BASE = "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e"
+TULANE_WIDENING_WITNESS = "7895ccc9bdfe68ba376c1dd402449db8a02e1a17"
+TULANE_WIDENING_TREE = "53ce08fbb5577754ba6aad0a2b9506a931fd548e"
+TULANE_WIDENING_CONTROL = "2ba95012f6973c2091cd113d31c28275b534c7ba"
+TULANE_WIDENING_TARGET = "82f223a6a2bf65d3aabb3f37bf77261f125ec0f7"
+TULANE_WIDENING_SPEC_COMMIT = "9796fd316c3d6adfb811745fb2d0ac77241a5f56"
+TULANE_WIDENING_SPEC_PATH = ".remote-implementation/drafts/tulane/scope-supersession-spec-1150.json"
+TULANE_WIDENING_SPEC_SHA = "681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c"
+TULANE_WIDENING_CONTROL_SHA = "a4c2b77061b2a2d0a0b5e1fd24c57433a130facc4cd924de226a5bd614c43d57"
+TULANE_WIDENING_BLOBS = {
+    ".github/workflows/postseal-scope-widening-candidate.yml": "563f0695eea3a6f9c11f5cc6754e693893f2c713",
+    "docs/remote-implementation-runner.md": "ae250aa3e73bb8821460662d8cc295e2d52b6ea2",
+    "site/index.html": "765d03db3e40061e2e83ba7b11dc4c24c5d913d9",
+    "tests/test_grouped_conference_card.py": "ed1366ab40dae870a27622205534e5021a0b3c67",
+    "tests/test_home_chronology_sealed_archive.py": "143915c7df2fbdca6753bbfb4a347bd82bac9318",
+    "tests/test_postseal_full_site_audit.py": "dc315b60f1a54d7a55576ce014a4759dce119830",
+    "tests/test_postseal_scope_widening.py": "6ba793e70b91090a4f17eb4ce7789aed803456e4",
+    "tests/test_postseal_scope_widening_authority.py": "62958bbf60c219935b74eb1e6af5cb2847d4f8c5",
+    "tests/test_site_conference_display_and_section_order.py": "b4d5a79d695796cfcb8650777511c80da36049ac",
+    "tests/test_site_synthetic_non_d1_timeline.py": "bcf429eaf120e78e8862bc5890cd84be5d3edb54",
+    "tests/test_stage_research_portfolio.py": "428b7d5fd47bd79498e1381071d95e5ddea6340e",
+    "tools/audit_postseal_full_site.py": "fa7c6c1cb8355bc210dcaff4ceef7aea5e48ced0",
+    "tools/audit_postseal_scope_publication.py": "e61182c79f383b11c0b9307a625e3c314ed63443",
+    "tools/audit_postseal_stage2_carry_forward.py": "f6bae3554bc50ab4b9b94adc460ba2d245da5c39",
+    "tools/audit_postseal_stage2_census.py": "5e9ae458cfe41f30929ee5b3d3d876e00d9813ec",
+    "tools/home_chronology_publication_authority.py": "30c531fa6da1f22c162f72c8ca679363c1cfc21f",
+    "tools/onboard_school.py": "7e442231588cc08b1399d4146e8a8c2233d4ebd3",
+    "tools/postseal_scope_widening.py": "916ae12c9df91684615f4ac2a98e3d5acb9eb802",
+    "tools/postseal_scope_widening_authority.py": "28e007d3f4dec8ea689f48a719a122f81d9e34e7",
+    "tools/rehearse_postseal_scope_widening.py": "5219936a3d1f4c3b21638c9c95f7038affff45d0",
+    "tools/rehearse_postseal_widening_phase0.py": "362dce2f49e2e1d86e75efab9f6b1da31b1b901e",
+    "tools/rehearse_postseal_widening_transaction.py": "b4ff365b2b0672774313392b635a68597e9ea0da",
+    "tools/remote_implementation_control.py": "82ce5c9c412de70a596724aa853f937661fd189f",
+    "tools/remote_implementation_scope_supersession.py": "802e8d8e4f87e724d70cafaa9efd9da164c47a01",
+    "tools/remote_implementation_scope_supersession_transaction.py": "20ecb1c8e1515e67b176c72cb25e5a4c228a4eb2",
+    "tools/stage_research_portfolio.py": "ea2a33162a15e43bcb93bbeaf655c6dcb60b44d6",
+}
+TULANE_WIDENING_ROUTING = frozenset({
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def widening_digest(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def exact_tulane_widening_scope(repo, base, head, paths, ref):
+    if (base != TULANE_WIDENING_BASE
+            or set(paths) != TULANE_WIDENING_BLOBS.keys() | TULANE_WIDENING_ROUTING):
+        return False
+    try:
+        if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+                head, TULANE_WIDENING_WITNESS]:
+            return False
+        if git(repo, "rev-parse", TULANE_WIDENING_WITNESS + "^{tree}").decode().strip() != TULANE_WIDENING_TREE:
+            return False
+        for older, newer, expected in (
+            (base, TULANE_WIDENING_WITNESS, TULANE_WIDENING_BLOBS.keys()),
+            (TULANE_WIDENING_WITNESS, head, TULANE_WIDENING_ROUTING),
+        ):
+            raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+            if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+                return False
+        if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+                   for path, blob in TULANE_WIDENING_BLOBS.items()):
+            return False
+        for remote_ref, expected in (
+            ("refs/heads/main", base),
+            ("refs/heads/" + ref, head),
+            ("refs/heads/control/remote-implementation", TULANE_WIDENING_CONTROL),
+            ("refs/heads/data/tulane-onboarding", TULANE_WIDENING_TARGET),
+        ):
+            if git(repo, "ls-remote", "origin", remote_ref).decode().split() != [expected, remote_ref]:
+                return False
+        for commit in (TULANE_WIDENING_SPEC_COMMIT, TULANE_WIDENING_CONTROL):
+            git(repo, "fetch", "--no-tags", "origin", commit)
+        raw = git(repo, "show", TULANE_WIDENING_SPEC_COMMIT + ":" + TULANE_WIDENING_SPEC_PATH)
+        control_raw = git(repo, "show", TULANE_WIDENING_CONTROL + ":.remote-implementation/control-state.json")
+        if (widening_digest(raw) != TULANE_WIDENING_SPEC_SHA
+                or widening_digest(control_raw) != TULANE_WIDENING_CONTROL_SHA):
+            return False
+        spec, control = json.loads(raw), json.loads(control_raw)
+        last = control["last_operation"]
+        return (spec["school_key"] == "tulane"
+                and spec["protected_main_sha"] == base
+                and spec["target_sha"] == TULANE_WIDENING_TARGET
+                and spec["target_branch"] == "data/tulane-onboarding"
+                and spec["control_checkpoint"] == {
+                    "sequence": 1150, "commit_sha": TULANE_WIDENING_CONTROL,
+                    "control_state_sha256": TULANE_WIDENING_CONTROL_SHA}
+                and spec["execution_authorized"] is False
+                and spec["new_scope"] == "INCEPTION+"
+                and spec["expected_source_game_count_after"] == 2730
+                and spec["newly_eligible_source_game_count"] == 649
+                and spec["excluded_source_game_ids"] == []
+                and control["current_sequence"] == 1150
+                and control["lifecycle_state"] == "IDLE"
+                and control["transaction_state"] == "COMPLETE"
+                and control["recovery_required"] is False
+                and last["operation"] == "RELEASE_PREVIEW_VERIFY"
+                and last["school_key"] == "tulane"
+                and last["target_sha"] == TULANE_WIDENING_TARGET
+                and last["pr_number"] == 862
+                and last["owner_gate_2_approved"] is False
+                and last["fresh_runner_verification"] == "PASS")
+    except (subprocess.CalledProcessError, ValueError, KeyError, TypeError):
+        return False
+
+
+WIDENING_PROOF_NAMES = (
+    "scope-widening-input-proof.json",
+    "scope-widening-publication-proof.json",
+    "scope-widening-stage2-census-diagnostic.json",
+    "scope-widening-stage2-carry-forward.json",
+    "scope-widening-fresh-census-plan.json",
+    "scope-widening-proposal-map.json",
+)
+
+
+def verify_tulane_widening_reports(directory, head):
+    # Only fresh outputs of the actual replay in an isolated checkout are
+    # accepted. A prior witness report, absent file, or altered binding fails.
+    raw = {name: (directory / name).read_bytes() for name in WIDENING_PROOF_NAMES}
+    proof, publication, census, carry = (json.loads(raw[name]) for name in WIDENING_PROOF_NAMES[:4])
+    phase = proof["phase0_rehearsal"]
+    require(proof["status"] == "READ_ONLY_DERIVATION_PASS"
+            and proof["candidate_runtime_sha"] == head
+            and proof["spec_sha256"] == TULANE_WIDENING_SPEC_SHA
+            and proof["predecessor_sha"] == TULANE_WIDENING_TARGET
+            and proof["source_game_count"] == 2730
+            and proof["source_game_bytes_unchanged"] is True
+            and proof["newly_eligible_count"] == 649
+            and proof["mutation_authorized"] is False
+            and proof["ref_mutation"] == "NONE"
+            and phase["runtime_sha"] == head
+            and phase["authenticated_protected_main_sha"] == TULANE_WIDENING_BASE
+            and phase["prepared_parent_sha"] == TULANE_WIDENING_TARGET
+            and phase["prepared_main_parent_sha"] == head
+            and phase["fresh_local_exact_replay"] == "PASS"
+            and phase["repository_validation"] == "PASS"
+            and phase["source_count"] == 2730
+            and phase["live_transaction"] == "NOT_EXECUTED",
+            "widening exact transaction proof mismatch")
+    require(census["runtime_sha"] == head
+            and census["prepared_tree_sha"] == phase["prepared_tree_sha"]
+            and census["census_status"] == "CAPABILITY_CENSUS_READY"
+            and census["fresh_decision_count"] == 381
+            and census["tracked_mutation_proof"]["tracked_stage2_mutation"] == "NONE"
+            and census["fresh_plan_sha256"] == widening_digest(raw[WIDENING_PROOF_NAMES[4]])
+            and carry["status"] == "TECHNICAL_CARRY_FORWARD_PROPOSAL_REHEARSAL_PASS"
+            and carry["candidate_map_sha256"] == widening_digest(raw[WIDENING_PROOF_NAMES[5]])
+            and carry["carried_decisions"] == 364
+            and carry["new_review_dispositions"] == {
+                "CONDITIONAL_NOT_APPLICABLE": 10, "PROPOSE_LEAVE_UNRESOLVED": 7}
+            and all(item["owner_gate1_authorized"] is False
+                    and item["mutation_authorized"] is False for item in (census, carry)),
+            "widening fresh census or carry-forward proof mismatch")
+    require(publication["runtime_sha"] == head
+            and publication["spec_sha256"] == TULANE_WIDENING_SPEC_SHA
+            and publication["target_sha"] == TULANE_WIDENING_TARGET
+            and publication["status"] == "READ_ONLY_PUBLICATION_PROJECTION_PASS"
+            and publication["full_generated_site_rebuild"] == "SEALED_DATA_SCOPE_PROJECTION_PASS"
+            and publication["desktop_mobile_grouping"] == "PASS"
+            and publication["title"] == "SINCE 1905-06"
+            and publication["full_site_projection"]["prior_tournament_flags"] == 19
+            and publication["full_site_projection"]["new_tournament_flags"] == []
+            and publication["mutation_authorized"] is False,
+            "widening publication proof mismatch")
+    return {name: widening_digest(value) for name, value in sorted(raw.items())}
+
+
+def prove_tulane_widening_successor(repo, head, output):
+    # Execute independently of the unchanged push candidate proof. A fresh
+    # checkout prevents stale proof reuse and keeps the original clean.
+    output = output.resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    require(not any((output / name).exists() for name in WIDENING_PROOF_NAMES),
+            "stale widening proof output")
+    with tempfile.TemporaryDirectory(prefix="exact-widening-ci-") as scratch:
+        checkout = Path(scratch) / "candidate"
+        remote = git(repo, "remote", "get-url", "origin").decode().strip()
+        subprocess.run(["git", "clone", "--quiet", "--shared", "--no-checkout",
+                        str(repo.resolve()), str(checkout)], check=True)
+        git(checkout, "remote", "set-url", "origin", remote)
+        git(checkout, "checkout", "--quiet", "--detach", head)
+        require(not git(checkout, "status", "--porcelain"), "dirty widening proof checkout")
+        args = ["--spec-commit", TULANE_WIDENING_SPEC_COMMIT,
+                "--spec-path", TULANE_WIDENING_SPEC_PATH,
+                "--spec-sha256", TULANE_WIDENING_SPEC_SHA]
+        try:
+            subprocess.run(["python", "tools/rehearse_postseal_scope_widening.py", *args,
+                            "--report", WIDENING_PROOF_NAMES[0], "--phase0-rehearsal"],
+                           cwd=checkout, check=True)
+            subprocess.run(["python", "tools/audit_postseal_scope_publication.py", *args,
+                            "--report", WIDENING_PROOF_NAMES[1]],
+                           cwd=checkout, check=True)
+            hashes = verify_tulane_widening_reports(checkout, head)
+        finally:
+            for name in WIDENING_PROOF_NAMES:
+                if (checkout / name).is_file():
+                    shutil.copyfile(checkout / name, output / name)
+        require(verify_tulane_widening_reports(output, head) == hashes,
+                "widening proof transport mismatch")
+        (output / "exact-widening-ci-proof.json").write_text(json.dumps({
+            "status": "EXACT_POSTSEAL_WIDENING_REPLAY_PASS", "runtime_sha": head,
+            "base_sha": TULANE_WIDENING_BASE, "control_sha": TULANE_WIDENING_CONTROL,
+            "target_sha": TULANE_WIDENING_TARGET, "spec_sha256": TULANE_WIDENING_SPEC_SHA,
+            "proof_sha256": hashes, "mutation_authorized": False,
+        }, sort_keys=True, indent=2) + "\n")
+    print("EXACT_POSTSEAL_WIDENING_REPLAY_PASS")
+
+
+def exact_scope(repo, base, head, ref, event, *, widening_proof_dir=None):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
             "invalid exact PR identity")
@@ -899,6 +1122,15 @@ def exact_scope(repo, base, head, ref, event):
         route = "DISJOINT"
     if exact_tulane_chronology_scope(repo, base, head, paths):
         route = "DISJOINT"
+    widening = exact_tulane_widening_scope(repo, base, head, paths, ref)
+    if widening:
+        # Provisional classification only; the final required PR step
+        # independently runs and validates the full actual-data rehearsal.
+        route = "DISJOINT"
+        if widening_proof_dir is not None:
+            prove_tulane_widening_successor(repo, head, widening_proof_dir)
+            require(exact_tulane_widening_scope(repo, base, head, paths, ref),
+                    "widening authority moved during independent proof")
     if (exact_research_delivery_scope(repo, base, head, paths) or
             exact_research_installation_scope(repo, base, head, paths)):
         route = "DISJOINT"
@@ -924,8 +1156,16 @@ def main():
     parser.add_argument("--head", required=True)
     parser.add_argument("--ref", required=True)
     parser.add_argument("--require-disjoint", action="store_true")
+    parser.add_argument("--widening-proof-dir", type=Path)
     args = parser.parse_args()
-    route = exact_scope(args.repo, args.base, args.head, args.ref, "pull_request")
+    require(args.widening_proof_dir is None or args.require_disjoint,
+            "widening proof must run at final disjoint check")
+    # A caller of the final gate cannot omit the proof directory and turn
+    # this exact post-seal route into an unconditional successful check.
+    proof_dir = (args.widening_proof_dir or Path(os.environ.get("RUNNER_TEMP", "/tmp")) /
+                 "stage2-candidate-runtime-rehearsal") if args.require_disjoint else None
+    route = exact_scope(args.repo, args.base, args.head, args.ref, "pull_request",
+                        widening_proof_dir=proof_dir)
     if args.require_disjoint:
         require(route == "DISJOINT", "scope no longer disjoint")
     else:
