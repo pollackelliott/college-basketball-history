@@ -14,7 +14,7 @@
 ## Complete institutional Research scope
 
 - Program inception season: 1905-06
-- Accepted top-level/D-I scope: 1947-48..1984-85|1989-90+
+- Accepted top-level/D-I scope: INCEPTION+
 - Publication universe: INCEPTION_THROUGH_PRESENT
 - Transition mode: NEW_LANE
 - Top-level scope is classification authority and does not clip this ordinary institutional game universe.
@@ -43,3 +43,17 @@ Owner approved two LSU site corrections (1914-02-13 and 1914-02-14), preserving 
 Current-main shared-reference rebase completed against `integration_base_sha=1ee48f7ddbec3867633cc6a168ffe3172edf0d8e` from `research_base_sha=c9fa336f08482c0d00c2b9457627c2135a3b7e6f`. The authoritative final venue-ID mapping is recorded in the ignored `.onboarding/<school>/integration-freeze.json` manifest. Status: **INTEGRATION_FROZEN**.
 
 Explicit Stage 1 venue-identity reconciliation applied; the hash-bound spec and historical basis are recorded in the Integration Freeze manifest.
+
+
+## Pre-publication scope supersession (candidate)
+
+- Superseded scope: 1947-48..1984-85|1989-90+
+- Owner-authorized scope: INCEPTION+
+- Exact supersession specification SHA-256: 681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c
+- Prior independently sealed plan: 1b85c78c8704ef4a94b86e1a66b23e4c6f91c9e2ff301652619781511524a05c
+- Original Research Freeze and prior seals remain immutable audit authority.
+- This candidate confers no release authority; fresh Stage 2 and seal are required.
+
+## Integration staging
+
+Current-main shared-reference rebase completed against `integration_base_sha=abb0940685b0708121710c83fb99767b7b0879c1` from `research_base_sha=c9fa336f08482c0d00c2b9457627c2135a3b7e6f`. The authoritative final venue-ID mapping is recorded in the ignored `.onboarding/<school>/integration-freeze.json` manifest. Status: **INTEGRATION_FROZEN**.

@@ -11,6 +11,7 @@ from onboarding_plan import WorkflowError  # noqa: E402
 from onboarding_hardening import venue_summary_consistency_report  # noqa: E402
 from stage_research_portfolio import (  # noqa: E402
     accepted_top_level_scope_expression,
+    refresh_local_venue_assignment_summaries,
     rebase_venues,
     reconcile_top_level_scope_reference,
     update_program_scope,
@@ -61,6 +62,58 @@ def local_venue(notes: str, *, city: str = "", state: str = ""):
         "notes": notes,
     }
 
+
+
+class DocumentedRepeatedVenueSummaryTests(unittest.TestCase):
+    def rows(self):
+        values = []
+        for start, end, precision in (
+            ("1933-12-15", "1984-1985", "SEASON"),
+            ("1989-1990", "2004-2005", "SEASON"),
+            ("2005-12-27", "Present", "EXACT"),
+        ):
+            row = local_venue("accepted chronology", city="City", state="LA")
+            row.update(relationship_type="PRIMARY_HOME",
+                       relationship_start=start, relationship_end=end,
+                       relationship_date_precision=precision,
+                       site_rule="SOURCE_PROGRAM_HOME", games_currently_assigned="0")
+            values.append(row)
+        return values
+
+    def game(self, date, season, site="SOURCE_PROGRAM_HOME"):
+        return {"source_game_id":date, "game_date":date, "season_label":season,
+                "curated_venue_name":"Addition Financial Arena", "city":"City",
+                "state":"LA", "curated_site_type":site}
+
+    def test_mixed_bounds_and_present_refresh_only_derived_fields(self):
+        rows = self.rows()
+        before = [dict(row) for row in rows]
+        games = [self.game("1952-12-11","1952-1953"),
+                 self.game("1960-03-02","1959-1960"),
+                 self.game("1990-01-01","1989-1990"),
+                 self.game("2026-03-08","2025-2026")]
+        report = refresh_local_venue_assignment_summaries(rows, games)
+        self.assertEqual(report["status"], "PASS")
+        self.assertEqual([r["games_currently_assigned"] for r in rows], ["2","1","1"])
+        self.assertEqual(rows[0]["first_assigned_game"], "1952-12-11")
+        self.assertEqual(rows[0]["last_assigned_game"], "1960-03-02")
+        derived = {"games_currently_assigned","first_assigned_game","last_assigned_game"}
+        for old, new in zip(before, rows):
+            self.assertEqual({k:v for k,v in old.items() if k not in derived},
+                             {k:v for k,v in new.items() if k not in derived})
+        self.assertEqual(venue_summary_consistency_report(games, rows)["status"], "PASS")
+
+    def test_nonplaying_gap_and_wrong_site_still_fail_closed(self):
+        for game in (self.game("1987-01-01","1986-1987"),
+                     self.game("1952-12-11","1952-1953","NEUTRAL")):
+            with self.subTest(game=game), self.assertRaises(WorkflowError):
+                refresh_local_venue_assignment_summaries(self.rows(), [game])
+
+    def test_conflicting_physical_identity_still_fails_closed(self):
+        rows = self.rows()
+        rows[1]["known_opened"] = "1940"
+        with self.assertRaises(WorkflowError):
+            refresh_local_venue_assignment_summaries(rows, [self.game("1990-01-01","1989-1990")])
 
 class StageResearchPortfolioVenueChronologyTests(unittest.TestCase):
     """Two identically named physical buildings must not be conflated by rebase."""

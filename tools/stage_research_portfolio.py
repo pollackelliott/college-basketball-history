@@ -774,6 +774,34 @@ def refresh_local_venue_assignment_summaries(
                             "to exactly one retained relationship row"
                         )
                     assignments[indexes[0]].append(game)
+            elif (
+                len(row_by_key) == 1
+                and all(row.get("venue_key", "").strip() for row in rows)
+                and all(row.get("source_basis", "").strip() for row in rows)
+            ):
+                # The legacy window parser cannot represent a documented
+                # mixed exact-date/season bound or a Present endpoint.
+                # Reuse the stricter permanent relationship selector, which
+                # proves identical physical identity, distinct relationships,
+                # documented site rules and unique full-window coverage.
+                from home_chronology_contract import select_physical_venue_relationship
+                for game in games:
+                    try:
+                        chosen = select_physical_venue_relationship(
+                            rows,
+                            game_date=game.get("game_date", "").strip(),
+                            site_type=game.get("curated_site_type", "").strip(),
+                            season_label=game.get("season_label", "").strip(),
+                        )
+                    except ValueError as exc:
+                        raise WorkflowError(
+                            "venue relationship summary refresh cannot assign "
+                            + game.get("source_game_id", "[unknown]") + ": " + str(exc)
+                        ) from exc
+                    indexes = [index for index, row in enumerate(rows) if row is chosen]
+                    if len(indexes) != 1:
+                        raise WorkflowError("venue relationship selection is not unique")
+                    assignments[indexes[0]].append(game)
             else:
                 raise WorkflowError(
                     "stale venue summary cannot be refreshed safely for "

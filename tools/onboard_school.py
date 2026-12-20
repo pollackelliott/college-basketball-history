@@ -2784,11 +2784,15 @@ def _validated_ordinary_integration_freeze_bytes(
     if not isinstance(manifest, dict):
         raise WorkflowError("Integration Freeze manifest must be an object")
 
-    # Specialized workflows own manifests that declare an explicit kind.  An
-    # ordinary Phase-0 manifest declares neither field and instead carries the
-    # Stage-1/Phase-0 topology below.  Do not let an arbitrary unknown kind gain
-    # ordinary authority by falling through this validator.
-    if "kind" in manifest or "workflow_kind" in manifest:
+    # Only the exact authenticated scope-successor envelope can extend the
+    # ordinary topology. Other specialized/unknown kinds keep their existing
+    # routing. The same lineage checker runs at approval and seal verification.
+    from home_chronology_publication_authority import validate_scope_successor_freeze
+    try:
+        scope_successor = validate_scope_successor_freeze(manifest, school_key)
+    except (ValueError, TypeError, KeyError) as exc:
+        raise WorkflowError(str(exc)) from exc
+    if "kind" in manifest or ("workflow_kind" in manifest and not scope_successor):
         return None
     ordinary_identity_markers = {
         "origin_main_sha",

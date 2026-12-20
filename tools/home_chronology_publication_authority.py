@@ -254,6 +254,115 @@ def expansion_seal_authority(repo, school_key, freeze_bytes, preview_bytes):
             "phase0_preview_sha256": _sha(preview_bytes), "identity_proof": copy.deepcopy(proof)}
 
 
+SCOPE_SUCCESSOR_WORKFLOW = "PRE_PUBLICATION_SCOPE_SUPERSESSION"
+
+
+def validate_scope_successor_freeze(manifest, school_key):
+    """Recognize the exact ordinary Phase 0 scope-successor envelope.
+
+    This checks internal bindings in already authenticated Freeze bytes; it
+    cannot authenticate an archive or grant a supersession. The remote
+    transaction owns spec/Freeze/predecessor authentication and fresh replay.
+    Both the chronology seal and disposable copy must consume the same
+    augmented manifest, never strip its workflow marker or invent authority.
+    """
+    app = manifest.get("principal_chronology_applicability")
+    marked = manifest.get("workflow_kind") == SCOPE_SUCCESSOR_WORKFLOW
+    if not marked:
+        if "scope_supersession" in manifest or (
+                isinstance(app, dict) and "scope_successor_lineage" in app):
+            raise ValueError("scope successor workflow marker mismatch")
+        return False
+
+    scope = manifest.get("scope_supersession")
+    lineage = app.get("scope_successor_lineage") if isinstance(app, dict) else None
+
+    def check(condition, field):
+        if not condition:
+            raise ValueError("scope successor Freeze binding mismatch: " + field)
+
+    def hex_digest(value, length=64):
+        return isinstance(value, str) and re.fullmatch(
+            r"[0-9a-f]{" + str(length) + r"}", value) is not None
+
+    check("kind" not in manifest and manifest.get("schema_version") == 2
+          and manifest.get("status") == "INTEGRATION_FROZEN"
+          and manifest.get("school_key") == school_key,
+          "ordinary topology")
+    check(isinstance(scope, dict) and scope.get("schema_version") == 1
+          and scope.get("authority_kind") == "OWNER_AND_CONTROL_CENTER_SUPERSESSION"
+          and scope.get("retained_semantic_equivalence") == "PASS",
+          "supersession authority")
+    check(isinstance(lineage, dict)
+          and lineage.get("kind") == "SCOPE_SUCCESSOR_CHRONOLOGY_LINEAGE_V1"
+          and lineage.get("school_key") == school_key, "chronology lineage")
+    for field in ("original_research_zip_sha256", "candidate_zip_sha256",
+                  "scope_supersession_spec_sha256", "superseded_phase0_successor_sha256",
+                  "superseded_successor_sha256", "superseded_successor_verification_sha256",
+                  "superseded_integration_freeze_sha256", "superseded_semantic_snapshot_sha256",
+                  "retained_source_game_ids_sha256", "excluded_source_game_ids_sha256",
+                  "predecessor_retained_semantic_sha256", "candidate_semantic_sha256",
+                  "proof_sha256"):
+        check(hex_digest(scope.get(field)), field)
+    for field in ("current_main_venues_sha256", "scope_spec_sha256",
+                  "scope_replay_proof_sha256"):
+        check(hex_digest(lineage.get(field)), field)
+    # The raw owner-spec hash and canonical replay-spec hash are distinct
+    # identities. They are independently authenticated by the outer runner.
+    members = lineage.get("predecessor_member_sha256")
+    check(isinstance(members, dict)
+          and set(members) == {"conferences.csv", "notes.md", "opponents.csv",
+                               "source-games.csv", "source-notes.md", "venues.csv"}
+          and all(hex_digest(value) for value in members.values()),
+          "predecessor member hashes")
+    check(hex_digest(manifest.get("research_base_sha"), 40)
+          and scope.get("research_base_sha") == lineage.get("research_base_sha")
+          == manifest.get("research_base_sha"), "Research base")
+    check(hex_digest(scope.get("target_predecessor_sha"), 40)
+          and scope["target_predecessor_sha"] == lineage.get("predecessor_commit_sha"),
+          "predecessor")
+    check(scope["original_research_zip_sha256"] == lineage.get("original_zip_sha256")
+          and scope["candidate_zip_sha256"] == lineage.get("candidate_zip_sha256")
+          == manifest.get("research_zip_sha256"), "archive identities")
+    guard = manifest.get("source_game_semantic_guard")
+    check(isinstance(guard, dict)
+          and scope["candidate_semantic_sha256"] == guard.get("snapshot_sha256"),
+          "semantic snapshot")
+    from home_chronology_applicability import ORDINARY, chronology_applicability
+    original = chronology_applicability(
+        school_key=school_key, workflow_kind=ORDINARY,
+        actual_zip_sha256=scope["original_research_zip_sha256"],
+        research_base_sha=manifest["research_base_sha"])
+    check(lineage.get("original_applicability") == original
+          and app == dict(original, status="AUTHENTICATED_SCOPE_SUCCESSOR",
+                          scope_successor_lineage=lineage),
+          "original chronology applicability")
+    accounted = isinstance(manifest.get(PROOF_FIELD), dict)
+    check((accounted and lineage.get("accounting_status") == "MECHANICALLY_READY")
+          or (not accounted and not original["accounting_required"]
+              and lineage.get("accounting_status") == "NOT_EVALUATED"),
+          "chronology proof applicability")
+    if "postseal_widening" in scope:
+        widening = scope["postseal_widening"]
+        check(isinstance(widening, dict)
+              and widening.get("kind") == "POSTSEAL_SCOPE_WIDENING_V1"
+              and scope.get("excluded_source_game_count") == 0
+              and widening.get("old_release_authority") == "SUPERSEDED"
+              and all(widening.get(key) is True for key in
+                      ("fresh_stage2_required", "fresh_gate1_required",
+                       "fresh_seal_required", "fresh_gate2_required")),
+              "post-seal stale authority")
+        prior = widening.get("prior_sealed_decisions")
+        check(isinstance(prior, dict)
+              and prior.get("kind") == "PRIOR_SEALED_DECISIONS_CARRY_FORWARD_EVIDENCE"
+              and prior.get("reuse_as_release_authority") is False
+              and prior.get("fresh_stage2_decision_equivalence_required") is True
+              and hex_digest(widening.get("prior_approved_plan_sha256"))
+              and prior.get("approved_plan_sha256") == widening["prior_approved_plan_sha256"],
+              "prior decisions are evidence only")
+    return True
+
+
 def ordinary_seal_authority(repo, school_key):
     """Consume the original ordinary Integration Freeze, not a caller's projection.
 
@@ -272,6 +381,7 @@ def ordinary_seal_authority(repo, school_key):
     manifest = json.loads(raw) if raw is not None else {}
     if not isinstance(manifest, dict):
         raise ValueError("invalid chronology Integration Freeze object")
+    scope_successor = validate_scope_successor_freeze(manifest, school_key)
     if declaration is None:
         if PROOF_FIELD in manifest or "venue_relationship_contract" in manifest:
             raise ValueError("chronology proof has no original declaration")
@@ -281,7 +391,7 @@ def ordinary_seal_authority(repo, school_key):
         if not preview.is_file():
             raise ValueError("revised expansion chronology requires authenticated Phase 0 preview transport")
         return expansion_seal_authority(repo, school_key, raw, preview.read_bytes())
-    if ("kind" in manifest or "workflow_kind" in manifest
+    if ("kind" in manifest or ("workflow_kind" in manifest and not scope_successor)
             or manifest.get("schema_version") != 2
             or manifest.get("school_key") != school_key
             or manifest.get("status") != "INTEGRATION_FROZEN"

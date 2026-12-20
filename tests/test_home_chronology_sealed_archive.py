@@ -52,6 +52,112 @@ class OrdinarySealedArchiveTests(unittest.TestCase):
         self.plan.write_text(json.dumps(plan))
         return approve_plan(self.repo, self.plan, self.review, 'fixture-owner', approved_at='2026-12-02T00:00:00Z')
 
+
+    def scope_successor_manifest(self, *, widening):
+        from home_chronology_applicability import ORDINARY, chronology_applicability
+        from integration_freeze_guard import (build_source_game_semantic_snapshot,
+                                              semantic_snapshot_sha256)
+        school = self.repo / "schools" / self.school
+        for name in ("conferences.csv", "notes.md", "opponents.csv"):
+            (school / name).write_text("fixture\n")
+        (school / "source-games.csv").write_text("source_game_id,game_date\ngame-1,2020-01-01\n")
+        snapshot = build_source_game_semantic_snapshot(school / "source-games.csv")
+        semantic = semantic_snapshot_sha256(snapshot)
+        members = {name: hashlib.sha256((school / name).read_bytes()).hexdigest()
+                   for name in ("conferences.csv", "notes.md", "opponents.csv",
+                                "source-games.csv", "source-notes.md", "venues.csv")}
+        self.manifest["package_member_sha256"] = members
+        self.manifest["history_scope"].update(
+            history_start_season="1905-1906", history_scope_basis="fixture",
+            history_scope_intervals="", history_scope_notes="fixture",
+            top_level_scope_reference={})
+        self.manifest["program_alias_mapping"] = []
+        self.manifest["conference_mapping"] = []
+        self.manifest["source_game_semantic_guard"] = {
+            "schema_version": 1, "snapshot": snapshot, "snapshot_sha256": semantic}
+        original = chronology_applicability(
+            school_key=self.school, workflow_kind=ORDINARY, actual_zip_sha256="d"*64,
+            research_base_sha=self.fixture.base)
+        lineage = {
+            "kind": "SCOPE_SUCCESSOR_CHRONOLOGY_LINEAGE_V1",
+            "school_key": self.school, "research_base_sha": self.fixture.base,
+            "original_zip_sha256": "d"*64, "candidate_zip_sha256": "c"*64,
+            "predecessor_commit_sha": "e"*40, "predecessor_member_sha256": members,
+            "current_main_venues_sha256": "1"*64, "scope_spec_sha256": "2"*64,
+            "scope_replay_proof_sha256": "3"*64, "original_applicability": original,
+            "accounting_status": "MECHANICALLY_READY"}
+        scope = {field: "a"*64 for field in (
+            "scope_supersession_spec_sha256", "superseded_phase0_successor_sha256",
+            "superseded_successor_sha256", "superseded_successor_verification_sha256",
+            "superseded_integration_freeze_sha256", "superseded_semantic_snapshot_sha256",
+            "retained_source_game_ids_sha256", "excluded_source_game_ids_sha256",
+            "predecessor_retained_semantic_sha256", "proof_sha256")}
+        scope.update(schema_version=1, authority_kind="OWNER_AND_CONTROL_CENTER_SUPERSESSION",
+                     retained_semantic_equivalence="PASS", research_base_sha=self.fixture.base,
+                     target_predecessor_sha="e"*40, original_research_zip_sha256="d"*64,
+                     candidate_zip_sha256="c"*64, candidate_semantic_sha256=semantic,
+                     excluded_source_game_count=0 if widening else 1)
+        if widening:
+            scope["postseal_widening"] = {
+                "kind": "POSTSEAL_SCOPE_WIDENING_V1", "old_release_authority": "SUPERSEDED",
+                "prior_approved_plan_sha256": "f"*64,
+                "fresh_stage2_required": True, "fresh_gate1_required": True,
+                "fresh_seal_required": True, "fresh_gate2_required": True,
+                "prior_sealed_decisions": {
+                    "kind": "PRIOR_SEALED_DECISIONS_CARRY_FORWARD_EVIDENCE",
+                    "reuse_as_release_authority": False,
+                    "fresh_stage2_decision_equivalence_required": True,
+                    "approved_plan_sha256": "f"*64}}
+        self.manifest.update(workflow_kind="PRE_PUBLICATION_SCOPE_SUPERSESSION",
+                             scope_supersession=scope,
+                             principal_chronology_applicability=dict(
+                                 original, status="AUTHENTICATED_SCOPE_SUCCESSOR",
+                                 scope_successor_lineage=lineage))
+
+    def test_scope_successor_seal_and_nested_copy_share_exact_authority(self):
+        from onboard_school import copy_repository
+        from home_chronology_publication_authority import ordinary_seal_authority
+        for widening in (False, True):
+            with self.subTest(widening=widening):
+                self.scope_successor_manifest(widening=widening)
+                approved, digest = self.approve()
+                verify_approved_plan(self.repo, approved, digest)
+                with tempfile.TemporaryDirectory() as tmp:
+                    destination = Path(tmp) / "copy"
+                    copy_repository(self.repo, destination, school_key=self.school)
+                    copied = destination / self.freeze.relative_to(self.repo)
+                    self.assertEqual(copied.read_bytes(), self.freeze.read_bytes())
+                    self.assertEqual(ordinary_seal_authority(destination, self.school),
+                                     approved[SEALED_FIELD])
+
+    def test_scope_successor_rejects_tampered_authority_at_both_consumers(self):
+        from onboard_school import copy_repository
+        self.scope_successor_manifest(widening=True)
+        original = copy.deepcopy(self.manifest)
+        cases = (
+            ("unknown kind", lambda m: m.update(workflow_kind="UNKNOWN")),
+            ("missing marker", lambda m: m.pop("workflow_kind")),
+            ("missing lineage", lambda m: m["principal_chronology_applicability"].pop("scope_successor_lineage")),
+            ("wrong original", lambda m: m["scope_supersession"].update(original_research_zip_sha256="9"*64)),
+            ("wrong candidate", lambda m: m.update(research_zip_sha256="9"*64)),
+            ("wrong predecessor", lambda m: m["scope_supersession"].update(target_predecessor_sha="9"*40)),
+            ("changed semantic hash", lambda m: m["scope_supersession"].update(candidate_semantic_sha256="9"*64)),
+            ("missing proof", lambda m: m.pop(PROOF_FIELD)),
+            ("stale Gate 1", lambda m: m["scope_supersession"]["postseal_widening"].update(fresh_gate1_required=False)),
+            ("prior release reused", lambda m: m["scope_supersession"]["postseal_widening"]["prior_sealed_decisions"].update(reuse_as_release_authority=True)),
+        )
+        for name, mutate in cases:
+            with self.subTest(name=name):
+                self.manifest = copy.deepcopy(original)
+                mutate(self.manifest)
+                with self.assertRaisesRegex(WorkflowError, "scope successor"):
+                    self.approve()
+                with tempfile.TemporaryDirectory() as tmp:
+                    destination = Path(tmp) / "copy"
+                    with self.assertRaisesRegex(WorkflowError, "scope successor"):
+                        copy_repository(self.repo, destination, school_key=self.school)
+                    self.assertFalse(destination.exists())
+
     def test_real_approval_and_archive_bind_exact_proof(self):
         approved, digest = self.approve()
         self.assertEqual(approved[SEALED_FIELD]['identity_proof'], self.manifest[PROOF_FIELD])

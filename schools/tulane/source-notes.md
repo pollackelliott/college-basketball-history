@@ -21,7 +21,7 @@ The following structured scope authority was carried from the Research checkpoin
   "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
   "schema_version": 1,
   "school_key": "tulane",
-  "top_level_scope": "1947-48..1984-85|1989-90+",
+  "top_level_scope": "INCEPTION+",
   "transition_mode": "NEW_LANE"
 }
 ```
@@ -210,3 +210,13 @@ Explicit unidentified institutional results remain outside the identified compet
 - Tulsa date variant: 2007-01-30 (Tulane) vs 2007-01-31 (Tulsa and canonical), score 78-79; retain both assertions.
 - Nashville Municipal Auditorium VEN-000988 definite reuse, same locality; source-local key retained for Implementation.
 - Prior chronology accounting and original historical counts remain preserved as predecessor authority; current HOME building debt is 196, no changed principal relationship.
+
+
+## Pre-publication scope supersession (candidate)
+
+- Superseded scope: 1947-48..1984-85|1989-90+
+- Owner-authorized scope: INCEPTION+
+- Exact supersession specification SHA-256: 681aaf558651590019b60448cbb0b1afd5c1b77b0707e1e39fe068d73e0cee0c
+- Prior independently sealed plan: 1b85c78c8704ef4a94b86e1a66b23e4c6f91c9e2ff301652619781511524a05c
+- Original Research Freeze and prior seals remain immutable audit authority.
+- This candidate confers no release authority; fresh Stage 2 and seal are required.
