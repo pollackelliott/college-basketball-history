@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "checkpoint": "0017",
+  "stage": "3A-3",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "current_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "parent_registration_commit": "b7eb5c1e5e6816fac99ef3ec42e0a12acfc2bcf8",
+  "parent_artifact_sha256": "7c27c3c3d4b25356fe05ecc136ea11d7510d5bfcabf1ea91d912471fe1784ca0",
+  "artifact_filename": "usf-stage3a3-modern-oneoffs-0017.zip",
+  "artifact_bytes": 1036066,
+  "artifact_sha256": "a60166ce896c663ee942fcb0b50df3ef8187c83cc1bf567b0d6b88e3e67b732c",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 88,
+  "games": 1628,
+  "neutral_rows": 96,
+  "prior_complete": 62,
+  "new_complete": 7,
+  "complete_total": 69,
+  "terminal_researched_modern": 1,
+  "modern_owner_pending": 4,
+  "remaining_historical": 22,
+  "stage3a3_ledger_sha256": "bda1e3d361fd73548db52cf7017e7e588ba55bdddf4f38b204cfa034fccb5713",
+  "remaining_queue_sha256": "d68b06fe3547420bf433d8f7c214c928d8d89db393cd3b85bbdc9a2594f69e74",
+  "owner_review_sha256": "99791c754480ea7058f6d9fa38f72961fb78ef12ca45b8180925d9d5cf4ecd8f",
+  "dispositions_sha256": "f4e764134a94fa02c80e4819de63380191fdb66e0d41076ce0563790d015548f",
+  "owner_pending": [
+    {
+      "game_id": "USF-0936",
+      "recommendation": "HOME Sun Dome"
+    },
+    {
+      "game_id": "USF-1597",
+      "recommendation": "HOME Yuengling Center"
+    },
+    {
+      "game_id": "USF-1603",
+      "recommendation": "HOME Yuengling Center"
+    },
+    {
+      "game_id": "USF-0793",
+      "recommendation": "Retain NEUTRAL, researched unresolved locality/building due to conflicting institutional evidence"
+    }
+  ],
+  "site_changes_applied": 0,
+  "authoring_capsule_preserved": true,
+  "tier1_repeated": false,
+  "next_action": "Apply owner decisions then historical neutral location-enrichment pass; no additional modern building research unless exact new authority."
+}
