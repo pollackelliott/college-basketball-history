@@ -16,6 +16,126 @@ from ci_stage2_rehearsal_scope import (RESEARCH_PATHS, BOOTSTRAP_PATHS, PRESENTA
 
 class ScopeTests(unittest.TestCase):
 
+    def test_tulane_widening_exact_scope_rejects_mixed_paths_moved_refs_and_tampering(self):
+        import hashlib
+        import json
+        import ci_stage2_rehearsal_scope as guard
+        head = "a" * 40
+        ref = "tooling/test"
+        base, witness = guard.TULANE_WIDENING_BASE, guard.TULANE_WIDENING_WITNESS
+        paths = guard.TULANE_WIDENING_BLOBS.keys() | guard.TULANE_WIDENING_ROUTING
+        refs = {"refs/heads/main": base, "refs/heads/" + ref: head,
+                "refs/heads/control/remote-implementation": guard.TULANE_WIDENING_CONTROL,
+                "refs/heads/data/tulane-onboarding": guard.TULANE_WIDENING_TARGET}
+        blobs = dict(guard.TULANE_WIDENING_BLOBS)
+        control = {"current_sequence": 1150, "lifecycle_state": "IDLE",
+                   "transaction_state": "COMPLETE", "recovery_required": False,
+                   "last_operation": {"operation": "RELEASE_PREVIEW_VERIFY",
+                                      "school_key": "tulane", "target_sha": guard.TULANE_WIDENING_TARGET,
+                                      "pr_number": 862, "owner_gate_2_approved": False,
+                                      "fresh_runner_verification": "PASS"}}
+        control_raw = json.dumps(control).encode()
+        control_hash = hashlib.sha256(control_raw).hexdigest()
+        spec = {"school_key": "tulane", "protected_main_sha": base,
+                "target_sha": guard.TULANE_WIDENING_TARGET, "target_branch": "data/tulane-onboarding",
+                "control_checkpoint": {"sequence": 1150, "commit_sha": guard.TULANE_WIDENING_CONTROL,
+                                       "control_state_sha256": control_hash},
+                "execution_authorized": False, "new_scope": "INCEPTION+",
+                "expected_source_game_count_after": 2730, "newly_eligible_source_game_count": 649,
+                "excluded_source_game_ids": []}
+        raw = json.dumps(spec).encode()
+        replies = {"spec": raw, "control": control_raw}
+        parent = [witness]
+        def fake_git(repo, command, *args):
+            if command == "rev-list":
+                return " ".join([head, *parent]).encode()
+            if command == "rev-parse":
+                if args[0] == witness + "^{tree}":
+                    return guard.TULANE_WIDENING_TREE.encode()
+                return blobs[args[0].split(":", 1)[1]].encode()
+            if command == "diff":
+                selected = blobs if args[-1] == base + ".." + witness else guard.TULANE_WIDENING_ROUTING
+                return b"\0".join(p.encode() for p in selected) + b"\0"
+            if command == "ls-remote":
+                return (refs[args[-1]] + " " + args[-1]).encode()
+            if command == "fetch":
+                return b""
+            if command == "show":
+                return replies["control" if args[0].endswith("control-state.json") else "spec"]
+            raise AssertionError(command)
+        with patch.object(guard, "git", side_effect=fake_git), \
+                patch.object(guard, "TULANE_WIDENING_SPEC_SHA", hashlib.sha256(raw).hexdigest()), \
+                patch.object(guard, "TULANE_WIDENING_CONTROL_SHA", control_hash):
+            check = lambda: guard.exact_tulane_widening_scope(ROOT, base, head, paths, ref)
+            self.assertTrue(check())
+            self.assertFalse(guard.exact_tulane_widening_scope(ROOT, base, head, paths | {"tools/other.py"}, ref))
+            self.assertFalse(guard.exact_tulane_widening_scope(ROOT, base, head, paths - {next(iter(paths))}, ref))
+            self.assertFalse(guard.exact_tulane_widening_scope(ROOT, "b"*40, head, paths, ref))
+            for key, value in list(refs.items()):
+                refs[key] = "f"*40
+                self.assertFalse(check(), key)
+                refs[key] = value
+            for key, value in list(blobs.items()):
+                blobs[key] = "f"*40
+                self.assertFalse(check(), key)
+                blobs[key] = value
+            for key, value in list(replies.items()):
+                replies[key] = value + b" "
+                self.assertFalse(check(), key)
+                replies[key] = value
+            parent[:] = ["f"*40]
+            self.assertFalse(check())
+        self.assertEqual(guard.route_for_paths(paths, "workflow_dispatch"), "REPLAY")
+
+    def test_tulane_widening_proof_requires_fresh_exact_reports(self):
+        import hashlib
+        import json
+        import ci_stage2_rehearsal_scope as guard
+        head = "a"*40
+        phase = {"runtime_sha": head, "authenticated_protected_main_sha": guard.TULANE_WIDENING_BASE,
+                 "prepared_parent_sha": guard.TULANE_WIDENING_TARGET, "prepared_main_parent_sha": head,
+                 "fresh_local_exact_replay": "PASS", "repository_validation": "PASS",
+                 "source_count": 2730, "live_transaction": "NOT_EXECUTED", "prepared_tree_sha": "b"*40}
+        plan = b"{}\n"
+        mapping = b"{}\n"
+        data = [
+            {"status": "READ_ONLY_DERIVATION_PASS", "candidate_runtime_sha": head,
+             "spec_sha256": guard.TULANE_WIDENING_SPEC_SHA, "predecessor_sha": guard.TULANE_WIDENING_TARGET,
+             "source_game_count": 2730, "source_game_bytes_unchanged": True,
+             "newly_eligible_count": 649, "mutation_authorized": False, "ref_mutation": "NONE",
+             "phase0_rehearsal": phase},
+            {"runtime_sha": head, "spec_sha256": guard.TULANE_WIDENING_SPEC_SHA,
+             "target_sha": guard.TULANE_WIDENING_TARGET, "status": "READ_ONLY_PUBLICATION_PROJECTION_PASS",
+             "full_generated_site_rebuild": "SEALED_DATA_SCOPE_PROJECTION_PASS",
+             "desktop_mobile_grouping": "PASS", "title": "SINCE 1905-06",
+             "full_site_projection": {"prior_tournament_flags": 19, "new_tournament_flags": []},
+             "mutation_authorized": False},
+            {"runtime_sha": head, "prepared_tree_sha": "b"*40, "census_status": "CAPABILITY_CENSUS_READY",
+             "fresh_decision_count": 381, "tracked_mutation_proof": {"tracked_stage2_mutation": "NONE"},
+             "fresh_plan_sha256": hashlib.sha256(plan).hexdigest(), "owner_gate1_authorized": False,
+             "mutation_authorized": False},
+            {"status": "TECHNICAL_CARRY_FORWARD_PROPOSAL_REHEARSAL_PASS",
+             "candidate_map_sha256": hashlib.sha256(mapping).hexdigest(), "carried_decisions": 364,
+             "new_review_dispositions": {"CONDITIONAL_NOT_APPLICABLE": 10, "PROPOSE_LEAVE_UNRESOLVED": 7},
+             "owner_gate1_authorized": False, "mutation_authorized": False},
+        ]
+        payloads = [json.dumps(item).encode() for item in data] + [plan, mapping]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with self.assertRaises(OSError):
+                guard.verify_tulane_widening_reports(root, head)
+            for name, raw in zip(guard.WIDENING_PROOF_NAMES, payloads):
+                (root / name).write_bytes(raw)
+            self.assertEqual(len(guard.verify_tulane_widening_reports(root, head)), 6)
+            with self.assertRaises(SystemExit):
+                guard.verify_tulane_widening_reports(root, "f"*40)
+            for name, raw in zip(guard.WIDENING_PROOF_NAMES, payloads):
+                (root / name).write_bytes(b"{}")
+                with self.assertRaises(KeyError if name in guard.WIDENING_PROOF_NAMES[:4] else SystemExit, msg=name):
+                    guard.verify_tulane_widening_reports(root, head)
+                (root / name).write_bytes(raw)
+
+
     def test_exact_preintegration_venue_coverage_route(self):
         import hashlib
         import json

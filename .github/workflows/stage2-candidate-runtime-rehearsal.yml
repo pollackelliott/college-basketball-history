@@ -2259,7 +2259,8 @@ jobs:
           EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
         run: |
           python candidate/tools/ci_stage2_rehearsal_scope.py --repo candidate \
-            --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF" --require-disjoint
+            --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF" --require-disjoint \
+            --widening-proof-dir /tmp/stage2-candidate-runtime-rehearsal
           echo 'EXACT_DISJOINT_SCOPE_NO_LIVE_STAGE2_REPLAY_REQUIRED=PASS'
 
       - name: Upload candidate rehearsal diagnostics

@@ -1421,16 +1421,56 @@ function conferenceHistoryMarkup(key) {
   const displayNames = conferenceTimelineDisplayNames(key, displayHistory);
   const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);
 
-  const desktop = displayHistory.map((membership, index) => {
-    const current = !membership.end_season;
-    const name = cardRows[index].name;
-    return `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(name)}</div><div class="conference-era-seasons">${esc(cardRows[index].years)}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`;
+  // Display-only grouping of consecutive stints of exactly the same primary
+  // membership, separated solely by seasons with no published team activity.
+  // Never bridge a gap in the data or merge different conference identities.
+  // Explicit per-row display patches retain their existing contract.
+  const groups = [];
+  const seasons = DB.seasons?.[key];
+  const patched = cardPresentationConfig().programs[key]?.conference;
+  const seasonStart = value => {
+    const match = String(value || "").match(/^(\d{4})-(\d{4})$/);
+    return match && Number(match[2]) === Number(match[1]) + 1 ? Number(match[1]) : null;
+  };
+  const active = Array.isArray(seasons) && seasons.length
+    ? seasons.map(row => seasonStart(row.season_label)) : [];
+  const compact = value => String(value).replace(/^(\d{4})-\d{2}(\d{2})$/, "$1-$2");
+  const range = membership => `${compact(membership.start_season)}–${membership.end_season ? compact(membership.end_season) : "Present"}`;
+  for (let i = 0; i < displayHistory.length; i += 1) {
+    const membership = displayHistory[i];
+    const row = cardRows[i];
+    const group = groups[groups.length - 1];
+    const prior = group?.last;
+    const priorEnd = seasonStart(prior?.end_season);
+    const start = seasonStart(membership.start_season);
+    const canGroup = !patched?.length && prior && active.length && active.every(year => year !== null)
+      && membership.conference_key && membership.conference_key === prior.conference_key
+      && membership.membership_type === "primary" && prior.membership_type === "primary"
+      && !membership.classification && !prior.classification
+      && membership.conference_name === prior.conference_name && row.name === group.name
+      && priorEnd !== null && start !== null && start > priorEnd + 1
+      && active.includes(priorEnd) && active.includes(start)
+      && !active.some(year => year > priorEnd && year < start);
+    if (canGroup) {
+      group.ranges.push(range(membership));
+      group.years = group.ranges.join(", ");
+      group.last = membership;
+      group.current = !membership.end_season;
+    } else {
+      groups.push({name: row.name, years: row.years, ranges: [range(membership)],
+        last: membership, current: !membership.end_season});
+    }
+  }
+  const desktop = groups.map(row => {
+    const current = row.current;
+    const name = row.name;
+    return `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(name)}</div><div class="conference-era-seasons">${esc(row.years)}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
 
-  const mobile = displayHistory.map((membership, index) => {
-    const current = !membership.end_season;
-    const name = cardRows[index].name;
-    return `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(name)}</div><div class="conference-era-mobile-seasons">${esc(cardRows[index].years)}</div></div>`;
+  const mobile = groups.map(row => {
+    const current = row.current;
+    const name = row.name;
+    return `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(name)}</div><div class="conference-era-mobile-seasons">${esc(row.years)}</div></div>`;
   }).join("");
 
   return `<div class="panel conference-history-panel"><div class="panel-title">Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div></div>`;

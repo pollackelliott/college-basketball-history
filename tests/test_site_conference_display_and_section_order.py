@@ -102,11 +102,11 @@ class SitePresentationTests(unittest.TestCase):
             timeline,
         )
         self.assertIn(
-            "const desktop = displayHistory.map(",
+            "const desktop = groups.map(",
             timeline,
         )
         self.assertIn(
-            "const mobile = displayHistory.map(",
+            "const mobile = groups.map(",
             timeline,
         )
         # The guarded display overlay consumes the existing distinct-era
@@ -114,8 +114,11 @@ class SitePresentationTests(unittest.TestCase):
         self.assertEqual(timeline.count(
             "const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);"
         ), 1)
-        self.assertEqual(timeline.count("const name = cardRows[index].name;"), 2)
-        self.assertEqual(timeline.count("esc(cardRows[index].years)"), 2)
+        self.assertEqual(timeline.count("const name = row.name;"), 2)
+        self.assertEqual(timeline.count("esc(row.years)"), 2)
+        self.assertIn("membership.conference_key === prior.conference_key", timeline)
+        self.assertIn("membership.conference_name === prior.conference_name", timeline)
+        self.assertIn("!active.some(year => year > priorEnd && year < start)", timeline)
         overlay = SITE.split(
             "function guardedConferenceCardPresentation(key, history, names) {", 1
         )[1].split("\nfunction ", 1)[0]

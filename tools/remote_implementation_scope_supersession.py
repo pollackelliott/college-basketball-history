@@ -594,6 +594,7 @@ def verify_scope_successor_chronology_lineage(
     research_base_sha: str,
     expected_original_sha256: str,
     predecessor_commit_sha: str,
+    widening_authority: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Prove chronology lineage from inputs already authenticated by the runner.
 
@@ -624,9 +625,27 @@ def verify_scope_successor_chronology_lineage(
         predecessor_ids = set(_semantic_snapshot(predecessor_members["source-games.csv"])["rows"])
         if original_ids != predecessor_ids:
             raise Stop("CHRONOLOGY_SUCCESSOR_PREDECESSOR_SOURCE_ID_DRIFT")
-        rebuilt, proof = build_scope_superseded_package(
-            predecessor_members, current_main_venues, spec, school_key=school_key,
-        )
+        if widening_authority is None:
+            rebuilt, proof = build_scope_superseded_package(
+                predecessor_members, current_main_venues, spec, school_key=school_key,
+            )
+        else:
+            # No CLI exception: reauthenticate the original archive, exact
+            # independently verified predecessor and raw owner specification.
+            # Existing narrowing path and its deletion safeguards stay intact.
+            from postseal_scope_widening import build_widening_phase0_package, load_object
+            if (
+                widening_authority.get("original_zip") != original_zip
+                or widening_authority.get("sealed_members") != predecessor_members
+                or widening_authority.get("target_sha") != predecessor_commit_sha
+                or load_object(widening_authority["spec_bytes"]) != spec
+                or spec.get("school_key") != school_key
+                or spec["research_checkpoint"]["research_base_sha"] != research_base_sha
+            ):
+                raise Stop("CHRONOLOGY_SUCCESSOR_WIDENING_AUTHORITY_MISMATCH")
+            rebuilt, proof = build_widening_phase0_package(
+                authority=widening_authority, current_main_venues=current_main_venues,
+            )
         if deterministic_package_zip_bytes(rebuilt) != candidate_zip:
             raise Stop("CHRONOLOGY_SUCCESSOR_CANDIDATE_REPLAY_MISMATCH")
         declarations = [read_accounting_block(members["source-notes.md"].decode("utf-8-sig"))
@@ -729,6 +748,25 @@ def augment_integration_freeze(
         "proof_sha256": proof_sha256(proof),
         "authority_statement": spec["authority_statement"],
     }
+    if request.get("postseal_scope_widening") is not None:
+        manifest["scope_supersession"]["postseal_widening"] = {
+            "kind":"POSTSEAL_SCOPE_WIDENING_V1",
+            "prior_approved_plan_hash":spec["prior_approved_plan_hash"],
+            "prior_approved_plan_sha256":spec["prior_approved_plan_sha256"],
+            "prior_release_manifest_sha256":spec["prior_release_manifest_sha256"],
+            "prior_gate2_readiness_checkpoint":spec["prior_gate2_readiness_checkpoint"],
+            "prior_gate2_readiness_verification":spec["prior_gate2_readiness_verification"],
+            "old_protected_main_sha":spec["protected_main_sha"],
+            "new_protected_main_sha":request["expected_protected_main_sha"],
+            "newly_eligible_source_game_count":proof["newly_eligible_count"],
+            "newly_eligible_source_game_ids_sha256":proof["newly_eligible_ids_sha256"],
+            "old_release_authority":"SUPERSEDED",
+            "prior_sealed_decisions":proof["prior_sealed_decisions"],
+            "fresh_stage2_required":True,
+            "fresh_gate1_required":True,
+            "fresh_seal_required":True,
+            "fresh_gate2_required":True,
+        }
     return (
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
     ).encode("utf-8")
