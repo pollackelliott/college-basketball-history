@@ -16,7 +16,7 @@ import tempfile
 from pathlib import Path
 
 from postseal_scope_widening import require, digest
-from conference_reference import resolved_history_key
+from conference_reference import resolved_history_key as resolved_csv_history_key
 from program_history import season_is_in_scope
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,6 +52,15 @@ def update_exact_row(path, key, value, changes):
         writer.writeheader()
         writer.writerows(rows)
     return old, matches[0]
+
+
+def resolved_history_key(history, season_label):
+    # The generated JSON represents a current tenure with null; the CSV
+    # relationship helper represents that exact same open endpoint with "".
+    # Copy only the representation; never alter the actual published history.
+    normalized = [{**row, "end_season": "" if row.get("end_season") is None
+                   else row["end_season"]} for row in history]
+    return resolved_csv_history_key(normalized, season_label)
 
 
 def conference_records(team):
