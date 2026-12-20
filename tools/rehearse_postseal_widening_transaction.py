@@ -78,7 +78,7 @@ def rehearse_transaction_prepare(original_authority, spec):
     fetch(spec["research_checkpoint"]["research_base_sha"])
     req = rehearsal_request(spec, original_authority["expected_spec_sha256"], runtime)
 
-    def independently_prepare():
+    def independently_prepare(*, census=False):
         auth = load_widening_transaction_authority(req, original_authority["spec_bytes"], runtime)
         require(auth["widening_authority"] == original_authority, "INDEPENDENT_AUTHORITY_DRIFT")
         tx._verify_original_freeze_binding(spec["control_checkpoint"]["commit_sha"],
@@ -122,6 +122,9 @@ def rehearse_transaction_prepare(original_authority, spec):
             require(widening["prior_sealed_decisions"] == auth["prior_seal_evidence"]
                     == prepared["proof"]["prior_sealed_decisions"], "PRIOR_DECISION_EVIDENCE")
             recovery = rehearse_local_recovery(worktree, root, spec, prepared)
+            if census:
+                from audit_postseal_stage2_census import audit_census
+                audit_census(worktree, root, spec, prepared, auth["prior_seal_evidence"])
             return {"local_cas_recovery":recovery,
                     "prior_sealed_decisions":auth["prior_seal_evidence"], **{k:prepared[k] for k in ("prepared_tree_sha","prepared_parent_sha",
                 "prepared_main_parent_sha","changed_paths","changed_file_sha256",
@@ -129,7 +132,7 @@ def rehearse_transaction_prepare(original_authority, spec):
                 "integration_freeze_sha256","semantic_snapshot_sha256",
                 "proof_sha256","history_scope","repository_validation")}}
 
-    first = independently_prepare()
+    first = independently_prepare(census=True)
     second = independently_prepare()
     require(first == second, "FRESH_TRANSACTION_PREPARATION_REPLAY_DRIFT")
     return {"status":"LOCAL_PERMANENT_STAGE1_PHASE0_PASS",
