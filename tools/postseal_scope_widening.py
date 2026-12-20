@@ -252,7 +252,7 @@ def derive_postseal_widening_candidate(
         require(record.get("integration_freeze_sha256") == spec["superseded_integration_freeze_sha256"]
                 and record.get("semantic_snapshot_sha256") == spec["superseded_semantic_snapshot_sha256"],
                 "OLD_FREEZE_BINDING")
-    for record in (seal, sealv, preview, previewv):
+    for record in (seal, sealv, preview):
         require(record.get("approved_plan_hash") == spec["prior_approved_plan_hash"]
                 and record.get("release_manifest_sha256") == spec["prior_release_manifest_sha256"],
                 "OLD_RELEASE_BINDING")
@@ -266,7 +266,10 @@ def derive_postseal_widening_candidate(
             and preview.get("pr_head_sha") == target_sha
             and preview.get("preview_deployment_sha") == target_sha
             and previewv.get("remote_release_preview_equivalence") == "PASS"
-            and previewv.get("target_sha") == target_sha, "PREVIEW_CHAIN")
+            and previewv.get("target_sha") == target_sha
+            and previewv.get("checkpoint_manifest_sha256") == digest(preview_bytes)
+            and previewv.get("owner_gate_2_approved") is False
+            and previewv.get("merged") is False, "PREVIEW_CHAIN")
     freeze = spec["research_checkpoint"]
     require(digest(original_zip) == freeze["sha256"]
             and len(original_zip) == freeze["size_bytes"], "ORIGINAL_FREEZE")

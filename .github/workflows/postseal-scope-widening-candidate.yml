@@ -1,0 +1,50 @@
+name: Post-seal widening candidate input proof
+
+on:
+  push:
+    branches:
+      - 'tooling/prepublication-postseal-scope-*'
+
+permissions:
+  contents: read
+
+jobs:
+  input-proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact-head core and existing narrowing tests
+        run: |
+          python -m unittest discover -s tests -p test_postseal_scope_widening.py -v
+          python -m unittest discover -s tests -p test_remote_implementation_scope_supersession.py -v
+      - name: Authenticate exact candidate inputs without changing refs
+        shell: python
+        run: |
+          import json, os, re, subprocess
+          from pathlib import Path
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          message = event["head_commit"]["message"]
+          def field(name, pattern):
+              values = re.findall(r"(?m)^" + name + r": (" + pattern + r")$", message)
+              if len(values) != 1:
+                  raise ValueError("missing or ambiguous " + name)
+              return values[0]
+          subprocess.run([
+              "python", "tools/rehearse_postseal_scope_widening.py",
+              "--spec-commit", field("Scope-Spec-Commit", "[0-9a-f]{40}"),
+              "--spec-path", field("Scope-Spec-Path", r"\.remote-implementation/drafts/[a-z0-9-]+/[a-zA-Z0-9_.-]+\.json"),
+              "--spec-sha256", field("Scope-Spec-SHA256", "[0-9a-f]{64}"),
+              "--report", "scope-widening-input-proof.json",
+          ], check=True)
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: scope-widening-input-proof-${{ github.sha }}
+          path: scope-widening-input-proof.json
+          if-no-files-found: error
