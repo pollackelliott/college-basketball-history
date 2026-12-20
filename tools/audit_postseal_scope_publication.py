@@ -158,7 +158,10 @@ def audit(spec_commit, spec_path, spec_hash):
     accomp = spec["accomplishments_prior_approved"]
     require(all(team["program"].get(k) == v for k,v in accomp.items() if k in team["program"]), "BASELINE_ACCOMPLISHMENTS")
     require(all(remote_ref(k) == v for k,v in refs.items()), "POST_AUDIT_REF_DRIFT")
-    return {"status":"READ_ONLY_PUBLICATION_PROJECTION_PASS","runtime_sha":git("rev-parse","HEAD").decode().strip(),
+    from audit_postseal_full_site import audit_full_site
+    full_site = audit_full_site(spec)
+    require(all(remote_ref(k) == v for k,v in refs.items()), "POST_FULL_BUILD_REF_DRIFT")
+    return {"full_site_projection":full_site,"status":"READ_ONLY_PUBLICATION_PROJECTION_PASS","runtime_sha":git("rev-parse","HEAD").decode().strip(),
             "spec_sha256":spec_hash,"target_sha":target,"membership_rows":simple,
             "title":rendered["title"],"grouped_metro_ranges":group["separate_display_ranges"],
             "desktop_mobile_grouping":"PASS","active_gap_guard":"PASS","underlying_gap":gap,
@@ -166,8 +169,8 @@ def audit(spec_commit, spec_path, spec_hash):
             "reciprocal_population":len(early_published),"reciprocal_exception_count":len(reciprocal_exceptions),
             "reciprocal_exceptions":reciprocal_exceptions,"metro_flags":flag_audit,
             "accomplishment_fields_preserved":True,
-            "scope_dependent_conference_records":"REQUIRES_FULL_PERMANENT_CANDIDATE_REHEARSAL",
-            "full_generated_site_rebuild":"NOT_EXECUTED","mutation_authorized":False}
+            "scope_dependent_conference_records":"SEALED_DATA_SCOPE_PROJECTION",
+            "full_generated_site_rebuild":"SEALED_DATA_SCOPE_PROJECTION_PASS","mutation_authorized":False}
 
 
 if __name__ == "__main__":
