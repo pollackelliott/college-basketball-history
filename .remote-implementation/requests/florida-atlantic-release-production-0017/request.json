@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "florida-atlantic-release-production-0017",
+  "school_key": "florida-atlantic",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "dbf89fdc90b294b43fdc50dd004bcb01f8aedb12",
+  "previous_control_state_sha256": "4f83b67702e3a7e3b607c981a9adb77b9b39287be3fbbb0a9ecd22b0cb02b52b",
+  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "creation_provenance": {
+    "origin": "Fresh independently verified Gate 2 checkpoint 1190 and exact-head two-parent merge of PR 867; merged PR and protected main reauthenticated.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "3e346411dd3c69f9489d27e05dcda099587a3169",
+  "pr_number": 867,
+  "merge_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-release-gate2-0016/checkpoint-manifest.json",
+    "sha256": "a865b7532c2f5fadedc27dbfea2831637eeb90b537d3b53190fbacc09ebbf289"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-release-gate2-0016/gate2-approval-verification.json",
+    "sha256": "09af586480dcbd7769918b1a0bfe42b1ee07715aea43a7524a984f95ee808aeb"
+  }
+}
