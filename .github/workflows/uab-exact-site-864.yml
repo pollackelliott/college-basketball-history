@@ -1,0 +1,50 @@
+name: Exact UAB shared canonical maintenance issue 864
+on:
+  push:
+    branches: [tooling/uab-cbbg-0021529-execution]
+    paths: ['.github/workflows/uab-exact-site-864.yml']
+permissions:
+  contents: write
+concurrency:
+  group: uab-exact-site-864
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: execution
+      - uses: actions/checkout@v4
+        with:
+          ref: b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4
+          fetch-depth: 0
+          path: runtime
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare and validate exact one-game candidate
+        working-directory: runtime
+        run: python ../execution/.github/maintenance/uab-exact-site-864.py prepare
+  independent-verification:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: execution
+      - uses: actions/checkout@v4
+        with:
+          ref: b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4
+          fetch-depth: 0
+          path: runtime
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Independently reconstruct exact candidate and compare tree
+        working-directory: runtime
+        run: python ../execution/.github/maintenance/uab-exact-site-864.py verify
