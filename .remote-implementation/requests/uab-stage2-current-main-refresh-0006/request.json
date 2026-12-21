@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-stage2-current-main-refresh-0006",
+  "school_key": "uab",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "4f88f1004fa1ca5b6417acf1040babdb74ba7b3e",
+  "previous_control_state_sha256": "03c55f0ac1497cc69e9897f675bc7b5a49a697855100161f068c418b85c5c049",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "creation_provenance": {
+    "origin": "Issue #864 exact maintenance PR #865 merged and Production byte verification PASS; checkpoint 1165 independent display successor PASS.",
+    "authorization": "Control Center explicit authorization #864 to refresh current main and resume Stage 2; exact changed paths disjoint. No historical or Gate 1 authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/uab/uab-phase0-0002/successor-manifest.json",
+    "sha256": "24fc98b59272f09d2de0f17e9de6e74fa63f8ead523526414f3049b6471635df"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/uab/uab-stage2-opponent-display-0004/successor-manifest.json",
+    "sha256": "3b89ac9bbf88c03e43165f8a14e63cf5ccf1b4123e40d396cbb3b3b4c298c41b"
+  },
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "https://github.com/pollackelliott/college-basketball-history/issues/864 and verified PR #865 exact merge. Ten target-only paths and two main-only paths; zero overlap."
+  }
+}
