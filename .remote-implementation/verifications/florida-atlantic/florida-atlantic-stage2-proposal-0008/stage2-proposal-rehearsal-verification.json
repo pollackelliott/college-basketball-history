@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "edaab45c5a063e569ab904f1db91dc6bac58dbe2dc2affb3225509eeef396a58",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "6229586720597e4e3b0b8eb438204c463b2d9b751bd4c73675ac6b613cfe6c4f",
+    "implementation-stage2-status.json": "1330ee264cf97b7be312e49ed2d6f76153f1f6bc33402b343c6840bfba0a3378",
+    "last-rehearsal-site-gate.json": "bcc657d5b0644322f7daf8b846984da2f3cd86bc672f3193686ad7c5ecf27c83",
+    "plan.json": "45c06456f8946e60c03012636f12a895f3bd5924f340497d00b3ba891c970897",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "a03ab6ea63b8fc9f49f025c2757a4ab0e9c8b304d9043f1863cb28080cd1b9ee"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "6229586720597e4e3b0b8eb438204c463b2d9b751bd4c73675ac6b613cfe6c4f",
+    "implementation-stage2-status.json": "39da86ad156d9eaa6c3aafec499327b8bceacf81c32508900dca79d511277924",
+    "last-rehearsal-site-gate.json": "bcc657d5b0644322f7daf8b846984da2f3cd86bc672f3193686ad7c5ecf27c83",
+    "plan.json": "ad0ef2872ec72a6a1b151a1422c19bdcea98b96d5bb3e8bdb0795be210f53164",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "17bfd74380e59d9fbc25cd8d88b913104e1196e9f00e9ba4333a3c79dabc053b"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "runtime_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "recommendation_map_sha256": "e8fadc029fe4992be25dd64fc600fc6c6477a62e9347ab0706d32d6a2551d36f",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "florida-atlantic-stage2-proposal-0008",
+  "runtime_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+  "target_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+  "tracked_stage2_mutation": "NONE"
+}
