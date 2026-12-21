@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0024",
+  "stage": "3A-2",
+  "status": "OWNER_CARD_REVIEW_READY",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "current_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "parent_registration_commit": "72fe4213910383fba0825e4945b8402ba170c106",
+  "parent_artifact_sha256": "49ef085e523910dd282edc174ee38d2e94abc96176b233957464cec3905e3c00",
+  "artifact_filename": "charlotte-stage3a2-card-review-0024.zip",
+  "artifact_bytes": 34880691,
+  "artifact_sha256": "0e32af97eb0a5e4cac9419f39a8c08cc1e3f5f5d5ba9be22e301a4eb4d816979",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 126,
+  "ledger_sha256": "e70079690c8748945eb2f4b054736974c6407cadd9b2d19cd24e5bcd5dc500f1",
+  "authoring_venues_sha256": "fc059f6a394a7c5ae921c9595b1b2c9bb5e858794c2642e9d6b60c60d31c6abd",
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "regular_season_site_census": {
+    "HOME": 828,
+    "OPPONENT_HOME": 718,
+    "NEUTRAL": 124,
+    "UNKNOWN": 0
+  },
+  "home_venue_and_geography_assigned": 828,
+  "home_venue_unassigned": 0,
+  "neutral_venue_already_assigned": 3,
+  "contradiction_groups_dispositioned": 5,
+  "source_table_count_differences_accounted": 12,
+  "site_corrections": [
+    "CHA-1995-014",
+    "CHA-1996-004",
+    "CHA-1996-005"
+  ],
+  "relationship_rows": 16,
+  "principal_facilities": 6,
+  "card_model_sha256": "9290ee60bad539903db4fce11d539906c0c1690dc21048e4ff7b3c4575da086c",
+  "card_preview_sha256": "eecf0770d08fa5fd7877191f1fc9d5d97de0ee478974105041f85b33ca74b99a",
+  "permanent_preview_tool_git_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+  "verification": "PASS: separate local exact parent/manifest/ledger/site/relationship/count and permanent preview replay; permanent authoring-capsule audit PASS. No deployment or external independent CI claim.",
+  "limitations": [
+    "Twelve source aggregate differences retained with exact explanation, some await Stage 3B postseason accounting; no arithmetic-based reclassification.",
+    "1975 Omaha away preserved despite older contradictory home notation.",
+    "Three neutral corrections supported by older target and reciprocal/event evidence; original source preserved.",
+    "Card principal tenures exclude occasional home appearances; later Belk games retained individually. Owner approval pending."
+  ],
+  "stage3a2_complete": false,
+  "stage3a_complete": false,
+  "next_action": "Obtain exact owner Home Arena History card approval and record it durably; then close Stage 3A-2 and proceed through Stage 3A-3 under authorized boundary."
+}
