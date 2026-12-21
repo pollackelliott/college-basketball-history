@@ -1,0 +1,195 @@
+{
+  "action_counts": {
+    "ENABLE_PUBLIC_PAGE": 1,
+    "LEAVE_UNRESOLVED": 4,
+    "MATCH_CANONICAL:CBBG-0089030": 1,
+    "MATCH_CANONICAL:CBBG-0136752": 1,
+    "MATCH_CANONICAL:CBBG-0196127": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+    "USE_SOURCE": 5,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "e5cf140520f64076716ff0fcb20489426bbf718fd6158c32d74fe332e683d0ef",
+    "implementation-stage2-status.json": "7151f342312d68a4e878b2ab29650e1bd9fd0844e52da51e95c0c65f8408ee6a",
+    "last-rehearsal-site-gate.json": "de97fbe2d3f5dbc944d576b0881ebe5ebe7ea637ab66dd4ff2b19812defabe95",
+    "plan.json": "45c06456f8946e60c03012636f12a895f3bd5924f340497d00b3ba891c970897",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "a03ab6ea63b8fc9f49f025c2757a4ab0e9c8b304d9043f1863cb28080cd1b9ee"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "e5cf140520f64076716ff0fcb20489426bbf718fd6158c32d74fe332e683d0ef",
+    "implementation-stage2-status.json": "8f501d8873547eb90960edd49b15e45eccf7b562dffee6bac813561c9bcda0da",
+    "last-rehearsal-site-gate.json": "de97fbe2d3f5dbc944d576b0881ebe5ebe7ea637ab66dd4ff2b19812defabe95",
+    "plan.json": "8cafe747b9c9dc2e23b16fe5ad0c20a1ce643876f94084ee6d1921b7f26c4c25",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "d84f15ea53f741f0a7ac6c92eed1d8ebdf0ee7c4f3cdde17ece11dfe49b1521d"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 3,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "changed_path_count": 84,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "runtime_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "florida-atlantic",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 3,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 3,
+      "discrepancy": 12,
+      "identity": 3,
+      "publication": 1
+    },
+    "decision_count": 20,
+    "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+    "discrepancies_to_add": 12,
+    "existing_game_matches": 299,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 838,
+    "plan_path": ".onboarding/florida-atlantic/plan.json",
+    "review_path": ".onboarding/florida-atlantic/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 4,
+      "MATCH_CANONICAL:CBBG-0089030": 1,
+      "MATCH_CANONICAL:CBBG-0136752": 1,
+      "MATCH_CANONICAL:CBBG-0196127": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+      "USE_SOURCE": 5,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522",
+    "changed_path_count": 84
+  },
+  "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 4,
+      "MATCH_CANONICAL:CBBG-0089030": 1,
+      "MATCH_CANONICAL:CBBG-0136752": 1,
+      "MATCH_CANONICAL:CBBG-0196127": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+      "USE_SOURCE": 5,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522",
+    "decision_count": 20,
+    "path": "/tmp/remote-stage2-proposal-map-4iyf77qf/recommendation-map.json",
+    "sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage2-proposal-0009/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/florida-atlantic-stage2-proposal-0009/recommendation-map.json",
+  "recommendation_map_sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4",
+  "request_id": "florida-atlantic-stage2-proposal-0009",
+  "request_sha256": "62226625b876292847e01a0bd1349f7cfe754d54f25f296dc42ee7f6b433b8f6",
+  "runtime_commit_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "runtime_decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "072802890c1d5f4430c40ec1e04868d6c887c84980a6a5708ee92f468a89edab",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "site_diagnostic": {
+    "counts": {
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_venue": 13,
+      "public_gap_rows": 13,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1140,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [],
+    "examples": {
+      "neutral_missing_venue": [
+        "CBBG-0129776",
+        "CBBG-0240400",
+        "CBBG-0240401",
+        "CBBG-0240402",
+        "CBBG-0240403",
+        "CBBG-0240430",
+        "CBBG-0240431",
+        "CBBG-0240479",
+        "CBBG-0240480",
+        "CBBG-0240509",
+        "CBBG-0240513",
+        "CBBG-0240655"
+      ]
+    },
+    "history_start_season": "1993-1994",
+    "school_key": "florida-atlantic",
+    "source_site_counts": {
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 13,
+      "neutral_missing_venue": 13,
+      "researched_gap_rows": 13,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 1140
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "stage2_authority_path": ".remote-implementation/successors/florida-atlantic/florida-atlantic-stage2-opponent-display-0006/successor-manifest.json",
+  "stage2_authority_sha256": "6e7b4d0e98b9d61c5093c229bc3843c14e64247a75e880264cf770f7c3de0849",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+  "target_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+  "tracked_mutation_proof": {
+    "after_head_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+    "after_status": "",
+    "after_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+    "before_head_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+    "before_status": "",
+    "before_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
