@@ -1,0 +1,37 @@
+{
+  "checkpoint": "0032",
+  "status": "STAGE6_IN_PROGRESS_RECIPROCAL_REFRESH_PASS",
+  "parent": "461a3858793557295ed235ddd0d33553295b8ff2",
+  "main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "parent_package_sha256": "e7206b2c87bb97daa97e919995b9c68ad4575a8a781c953fc82842de141de32d",
+  "package_sha256": "bb14760c1d033b6f2e6d07ea8af4e1c5d35e7b48f09c5a1544b3e67e8dea52e0",
+  "package_filename": "usf-stage6-package-0032.zip",
+  "transport": "Owner-downloadable local ZIP; receipt only on GitHub",
+  "candidate_sha256": "947fc280a61a66b03702e0494a541ef7eacd9165953cbabc5e195c1c4bc7d4ea",
+  "applied": 29,
+  "legacy_arena": 10,
+  "bartow_arena": 19,
+  "games": 1628,
+  "wins": 753,
+  "losses": 875,
+  "venue_rows": 74,
+  "permanent_acceptance": "PASS",
+  "independent_local_runtime_replay": "PASS",
+  "changed_game_fields": [
+    "curated_venue_name",
+    "city",
+    "state",
+    "country",
+    "notes"
+  ],
+  "other_game_fields_unchanged": true,
+  "held_score_conflict": "2004-01-20 USF 74-86 vs UAB reciprocal 47-86; unchanged",
+  "remaining": [
+    "bounded score adjudication",
+    "HOME and modern neutral residual challenge",
+    "registry physical identity and opponent review",
+    "NCAA bracket and inherited discrepancy review",
+    "terminal self-challenge verification"
+  ],
+  "stage6_complete": false
+}
