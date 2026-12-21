@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "home_missing_both": 1,
+    "home_missing_location": 1,
+    "home_missing_venue": 1,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_venue": 13,
+    "public_gap_rows": 14,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 0,
+    "strict_home_gap": 1,
+    "strict_home_gap_rows": 1,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 1140,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0
+  },
+  "errors": [
+    "1 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+  ],
+  "examples": {
+    "home_missing_both": [
+      "CBBG-0123884"
+    ],
+    "home_missing_location": [
+      "CBBG-0123884"
+    ],
+    "home_missing_venue": [
+      "CBBG-0123884"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0129776",
+      "CBBG-0240400",
+      "CBBG-0240401",
+      "CBBG-0240402",
+      "CBBG-0240403",
+      "CBBG-0240430",
+      "CBBG-0240431",
+      "CBBG-0240479",
+      "CBBG-0240480",
+      "CBBG-0240509",
+      "CBBG-0240513",
+      "CBBG-0240655"
+    ],
+    "strict_home_gap": [
+      "CBBG-0123884"
+    ]
+  },
+  "history_start_season": "1993-1994",
+  "school_key": "florida-atlantic",
+  "source_site_counts": {
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 13,
+    "neutral_missing_venue": 13,
+    "researched_gap_rows": 13,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 0,
+    "unaccounted_gap_rows": 0
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 1140
+  },
+  "status": "FAIL",
+  "warnings": []
+}
