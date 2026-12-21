@@ -1,0 +1,50 @@
+name: South Florida Stage 1 venue maintenance plan-only
+on:
+  push:
+    branches:
+      - planning/south-florida-stage1-venue-plan
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact protected main
+        uses: actions/checkout@v4
+        with:
+          ref: 44815faebdda942b1d8b773affb849df732fc398
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Materialize exact authorized spec
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "44815faebdda942b1d8b773affb849df732fc398"
+          mkdir -p data/reconciliation/venue-identity-maintenance
+          cat > data/reconciliation/venue-identity-maintenance/south-florida-stage1.json <<'SPEC'
+          {
+            "schema_version": 1,
+            "geography_corrections": [
+              {
+                "venue_id": "VEN-001096",
+                "venue_key": "john-gray-gymnasium",
+                "from_city": "George Town",
+                "from_state": "Grand Cayman",
+                "to_city": "George Town",
+                "to_state": "Cayman Islands",
+                "resolution_basis": "Control Center issue #868: same George Town locality, island versus territory label. Normalize to the existing survivor geography; preserve literal source assertions and documentary evidence."
+              }
+            ],
+            "merges": [
+              {
+                "survivor_venue_id": "VEN-000470",
+                "absorbed_venue_id": "VEN-001096",
+                "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows."
+              }
+            ]
+          }
+          SPEC
+          sha256sum data/reconciliation/venue-identity-maintenance/south-florida-stage1.json
+      - name: Run unchanged permanent venue planner
+        shell: bash
+        run: |
+          python tools/venue_identity_transaction.py plan data/reconciliation/venue-identity-maintenance/south-florida-stage1.json --json
