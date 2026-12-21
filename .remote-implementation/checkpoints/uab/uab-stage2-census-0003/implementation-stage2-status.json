@@ -1,0 +1,43 @@
+{
+  "blockers": [
+    "historical opponent display conflict: american-puerto-rico: ['American (Puerto Rico)', 'American University of Puerto Rico', 'American-Puerto Rico']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: benedictine-kansas: ['Benedictine', 'Benedictine (KS)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: saint-marys-minnesota: [\"Saint Mary's University of Minnesota\", 'Saint Mary’s (MN)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/uab-33d4a07b004a",
+  "capability_census": {
+    "path": ".onboarding/uab/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "integration_semantic_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "preflight": {
+    "blocker_count": 3,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/uab/plan.json",
+    "review_path": ".onboarding/uab/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
