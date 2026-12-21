@@ -1,52 +1,44 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-phase0-0004",
-  "school_key": "florida-atlantic",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "0fe149338eb96e0d6de3f88979e525314d3f7e89",
-  "previous_control_state_sha256": "1b4c380b68a549d0a8c3ac5a0bcafb20eac1a13e04e73b508152765595188911",
-  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
-  "creation_provenance": {
-    "origin": "Control Center exclusive Florida Atlantic ordinary Implementation authorization; Research Freeze 0025 registered at 4f88c79cf2a94e0cfaa8bd04be9a394cca1787c2; owner-uploaded exact transport verified at e3d5d6aedd5c01b102e9f1db820b2fa58d41a0d4; transport newline corrected without changing ZIP; recovery checkpoint 1177 verified; owner Continue",
-    "authorization": "Owner Continue after verified zero-blocker Stage 1; bounded ordinary Phase 0 with independently verified read-only first Stage 2 census continuation. No repair, recommendations, owner gates or release."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
-    "stage2_census": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "research_checkpoint": {
-    "sha256": "ba2b413db8d30ea1788d799ae90c027f0891bef8aa69c6285aa10054b8ff4a1b",
-    "research_base_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "9f811159fdd99221939019e13dd0498023971bd2",
-      "path_prefix": "fau-freeze-0025.part-0000.b64",
-      "part_count": 1,
-      "sha256": "ba2b413db8d30ea1788d799ae90c027f0891bef8aa69c6285aa10054b8ff4a1b"
-    }
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from florida-atlantic-phase0-0004",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "venue_reconciliation": null,
-  "conference_reconciliation": null,
+  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/florida-atlantic/florida-atlantic-phase0-0004/successor-manifest.json",
+    "sha256": "a6ab1edf57cc8df33d05404c9471cddc96aef8825a26dad3181d5c9a7364276e"
+  },
+  "previous_control_state_commit": "79bc7fe65a0d8d8d0d23fb95d7fe9f7cb2381e14",
+  "previous_control_state_sha256": "66123add76a90269af54d6027913a95340e92b50d51caf4eb549cf0361004229",
+  "request_id": "florida-atlantic-stage2-census-0005",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
   "target_branch": "data/florida-atlantic-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage1-0003/checkpoint-manifest.json",
-    "sha256": "0c91c57d55d5ba0621b92e661c533069299213986a4ee0bd9e003f19275403ef"
-  },
-  "history_scope": {
-    "start_season": "1993-1994",
-    "basis": "TOP_LEVEL_INTERVALS",
-    "intervals": "1993-94+",
-    "notes": "Owner-approved top-level scope 1993-94+ matches current main reference. Complete institutional inception 1988-89 through 2025-26; preserve all 1140 games, 490-650 record and 56 approved NON_D1 identities. Scope classifies, never clips institutional history."
-  },
-  "phase_continuation": {
-    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
-    "census_request_id": "florida-atlantic-stage2-census-0005"
-  }
+  "target_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309"
 }
