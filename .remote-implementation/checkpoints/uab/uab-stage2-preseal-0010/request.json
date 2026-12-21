@@ -1,0 +1,59 @@
+{
+  "approved_plan_hash_preview": "c538ee5e7fe4dc221024c26fc05117c5058de5504e8b69751e858e42ada41140",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from uab-stage2-gate1-fill-0009",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "11473be5de8d317ff7463c48966a7e8d9e86b36582f15cbecb70a06d0cf8d6fd",
+  "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "filled_review_sha256": "1d9ec294904ace051e5450eeda807f1be70cbf989f5587ba3af91e06bdd2fc6d",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "phase_continuation": {
+    "apply_request_id": "uab-stage2-apply-0012",
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "uab-stage2-preseal-0010",
+    "seal_request_id": "uab-stage2-seal-0011"
+  },
+  "previous_control_state_commit": "4f89b2e16ffed3fdb2b36208ea931bd89f143636",
+  "previous_control_state_sha256": "7f6901380056dfb4e4156111535637542bc9ad61cd2fe8be89fdf35dbf44ae4a",
+  "recommendation_map_sha256": "aa065d7bc75595fb77e5a29bf2aa32ca091eddfd5ff2c0554ae2abcda61bd2bf",
+  "request_id": "uab-stage2-preseal-0010",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-stage2-gate1-fill-0009/checkpoint-manifest.json",
+    "sha256": "0217ea868fdc28cc486afa2a903b119dbfe148bea3f0536b5dc7653a201693a4"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/uab/uab-stage2-gate1-fill-0009/stage2-gate1-fill-verification.json",
+    "sha256": "ff8c32a44cfed27b4eba5070f68c35165da2ad63b4056d50f014369ab94077d3"
+  },
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda"
+}
