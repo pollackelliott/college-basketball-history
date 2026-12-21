@@ -1217,18 +1217,19 @@
     "uab-stage2-gate1-fill-0009",
     "uab-stage2-preseal-0010",
     "uab-stage2-seal-0011",
-    "uab-stage2-apply-0012"
+    "uab-stage2-apply-0012",
+    "uab-release-readiness-0013"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-release-readiness-0013",
+  "active_request_sha256": "30023ee4f795a61d35bfe04b634817505c03cfd111929cc8c645eb168ffc10c1",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2430,8 +2431,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/uab/uab-stage2-apply-0012/writeahead-manifest.json",
     "writeahead_manifest_sha256": "531e0faa2b238e6da3a1274b123250c42b190bd796d533354584708153c64b6a"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50802892983",
+  "lock_acquisition_request_commit": "78680224e13aa627f730b3c1edcc3f37d48685ce",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
