@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "0d4570550689d7b7b513bc9227f7e5d3cac3ea69fda6f62c70bf884c444283e5",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-release-readiness-0014/pr-body.md",
+  "body_sha256": "f459f4dcb6bc5c1a49308c4c108d2b7512323b6b92e1c6946e8a563a93f9a95e",
+  "head_branch": "data/florida-atlantic-onboarding",
+  "head_sha": "3e346411dd3c69f9489d27e05dcda099587a3169",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish Florida Atlantic history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "florida-atlantic-release-preview-0015",
+  "readiness_request_id": "florida-atlantic-release-readiness-0014",
+  "release_manifest_sha256": "27349272196c7736642185bf1b4cd5286b3b583e7bea30e8acb7e973e9b6b927",
+  "schema_version": 1,
+  "school_key": "florida-atlantic"
+}
