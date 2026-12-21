@@ -1,0 +1,51 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "b201e8a6d230e4f5b4d89c6942b2a24a934bd217faeba42a06bf1f38a254c4ee",
+    "implementation-stage2-status.json": "922f940fa8fafd94281b7aad924e9c0387f87244430eaba5ff4d25081e3ad66c",
+    "plan.json": "45c06456f8946e60c03012636f12a895f3bd5924f340497d00b3ba891c970897",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "a03ab6ea63b8fc9f49f025c2757a4ab0e9c8b304d9043f1863cb28080cd1b9ee"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "b201e8a6d230e4f5b4d89c6942b2a24a934bd217faeba42a06bf1f38a254c4ee",
+    "implementation-stage2-status.json": "450bf4a74c6e680608332eb383fbbbaef04c84d68c759015a67656fcefd251af",
+    "plan.json": "4c6159aabe66dcf2572b218b59c34a3a4e552db7bd11e8cf079ee7c80e31f05b",
+    "review.csv": "da604f940b3ebc380f1016a0577f61980a52b858dc71b7584adda3c94aa03d3e",
+    "review.md": "64c93f2f28160eddce09d55580ad5e9a09e8b985016a5af9fe73bbef248f7562"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/florida-atlantic/opponents.csv",
+    "schools/florida-atlantic/source-games.csv"
+  ],
+  "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "expected_blocker_keys": [
+    "central-state-ohio",
+    "concordia-new-york",
+    "mercy",
+    "methodist",
+    "shepherd",
+    "southeastern-florida"
+  ],
+  "field_level_proof_sha256": "3b2a0c9ef7b3394e31c7dce0b4a864ac76ffb5de63ac588017bab7eec3c3d91e",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "a255cd34ca078c534a24fa0a37a1d55a4f151fbd57aec5e225ccc6f3e2fcb8c9",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "florida-atlantic-stage2-opponent-display-0006",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_predecessor_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+  "target_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+  "tracked_stage2_mutation": "NONE"
+}
