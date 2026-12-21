@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-stage2-proposal-0008",
+  "request_id": "florida-atlantic-stage2-proposal-0009",
   "school_key": "florida-atlantic",
   "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "9859abf7b225de639f3684cd5f86eb5e6bd0667c",
-  "previous_control_state_sha256": "ff44188c5019667aba1d6d175fdd5dbc09dc7a24b4303705c73ca7f5a159f695",
+  "previous_control_state_commit": "58123af2b5f951bb8d50e5980bfc350bd3f9d831",
+  "previous_control_state_sha256": "fc194bb11654df23990f7e9ff9d1990d1c9e4e8b2a5e35db0e07cfe99b311b37",
   "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "creation_provenance": {
-    "origin": "Verified blocker-free FAU display successor checkpoint 1181; exact 20-decision recommendation map; bounded evidence challenge.",
-    "authorization": "Owner Proceed; read-only proposal rehearsal only; no Gate 1 approval or tracked mutation."
+    "origin": "Verified blocked proposal 1182: sole strict HOME gap CBBG-0123884. Bounded evidence-backed successor changes only FAU-0114 site decision and paired registered venue/location patches.",
+    "authorization": "Owner Continue; read-only permanent proposal rehearsal. Preserve other 19 recommendations; no Gate 1 approval, tracked mutation or tooling changes."
   },
   "authority": {
     "owner_gate_1": false,
@@ -38,8 +38,8 @@
     "sha256": "6e7b4d0e98b9d61c5093c229bc3843c14e64247a75e880264cf770f7c3de0849"
   },
   "recommendation_map": {
-    "path": ".remote-implementation/payloads/florida-atlantic-stage2-proposal-0008/recommendation-map.json",
-    "sha256": "e8fadc029fe4992be25dd64fc600fc6c6477a62e9347ab0706d32d6a2551d36f"
+    "path": ".remote-implementation/payloads/florida-atlantic-stage2-proposal-0009/recommendation-map.json",
+    "sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4"
   },
   "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
   "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
