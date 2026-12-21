@@ -1226,15 +1226,15 @@
     "florida-atlantic-stage1-0001",
     "florida-atlantic-stage1-0003"
   ],
-  "active_expected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "florida-atlantic-stage1-0003",
-  "active_request_sha256": "9eeef9b1865ac3faa19fba9d805c36e9b2f52194cbaab816a33fcac282623019",
-  "active_school_key": "florida-atlantic",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2417,31 +2417,23 @@
     "uab-release-preview-0014",
     "uab-release-gate2-0015",
     "uab-release-production-0016",
-    "florida-atlantic-recover-stage1-0002"
+    "florida-atlantic-recover-stage1-0002",
+    "florida-atlantic-stage1-0003"
   ],
-  "current_sequence": 1177,
+  "current_sequence": 1178,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "disposition": "ABANDONED_NOT_ATTEMPTED",
-    "operation": "RECOVER",
-    "recovered_request_id": "florida-atlantic-stage1-0001",
-    "recovery_manifest": {
-      "actual_target_sha": null,
-      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
-      "lock_commit": null,
-      "mutation_classification": "NOT_ATTEMPTED",
-      "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
-      "recovered_request_id": "florida-atlantic-stage1-0001",
-      "request_id": "florida-atlantic-recover-stage1-0002",
-      "schema_version": 1,
-      "target_branch": null
-    }
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage1-0003/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "0c91c57d55d5ba0621b92e661c533069299213986a4ee0bd9e003f19275403ef",
+    "operation": "STAGE1_INVENTORY",
+    "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+    "request_id": "florida-atlantic-stage1-0003",
+    "school_key": "florida-atlantic",
+    "stage1_reconciliation_sha256": "6ab68864bfbc5a2d3f4aac29e584b10e99f7dbf9b0234b19a7cd681a92d6bd14",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "50846752031",
-  "lock_acquisition_request_commit": "6ec75c9031f24ea170ac1489cceaa66dc2b07fa2",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
