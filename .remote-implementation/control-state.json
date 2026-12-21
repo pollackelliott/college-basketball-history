@@ -1216,18 +1216,19 @@
     "uab-stage2-proposal-0008",
     "uab-stage2-gate1-fill-0009",
     "uab-stage2-preseal-0010",
-    "uab-stage2-seal-0011"
+    "uab-stage2-seal-0011",
+    "uab-stage2-apply-0012"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:50752205249:1",
+  "active_operation": "STAGE2_SEALED_APPLY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-stage2-apply-0012",
+  "active_request_sha256": "3ecef00ea380ddb1d45b968d7161fe6b4a1c5ebfe2459e15f688f8937b5c22a7",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2433,8 +2434,11 @@
     "target_branch": "data/uab-onboarding",
     "target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50752205249",
+  "lock_acquisition_request_commit": "f75bbc80802aa32bcffa7849e01f34d17da49d48",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
