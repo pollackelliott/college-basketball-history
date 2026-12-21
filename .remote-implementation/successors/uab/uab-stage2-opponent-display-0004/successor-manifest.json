@@ -1,0 +1,109 @@
+{
+  "actual_published_target_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "changed_file_sha256": {
+    "schools/uab/opponents.csv": "e47c01c61d43d1a440a91a1decf6d4af14d457209bcbe1b304617b3b79bdf9c1",
+    "schools/uab/source-games.csv": "de465a2cf9c12f0b42fb8b0cfd6d78311889d2e3ec652244b928820ab7d35134"
+  },
+  "changed_paths": [
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "american-puerto-rico",
+    "benedictine-kansas",
+    "saint-marys-minnesota"
+  ],
+  "expected_target_predecessor_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "field_level_proof_sha256": "b83f80e17c8d23b55debdc29482eefa028f0d161398fed0b9a2ee6a47bbf899f",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "922439d1826c52abcf4ac23a6a53539fe8e5102d",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "acb022cb5c719f2cec8b87a4b882e9fe7771acad85bb4cbb82b439e470abed01",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "931cd62197890c1970333d6e37801fb37202f99e12361b9409624d0b56e684eb",
+      "implementation-stage2-status.json": "358f638a3caf88de933cd4fd776592ecc60d4a6c9751f4a545690ec1415326ee",
+      "plan.json": "9ae097aa057e55862747a7a958b16e874e2bb87f646e146570bb32ff944b8bac",
+      "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+      "review.md": "dcd06f766b6df8daf48212f7096c81e9c348c5fc65a747d50243913653ef1915"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "931cd62197890c1970333d6e37801fb37202f99e12361b9409624d0b56e684eb",
+      "implementation-stage2-status.json": "15534da5f96d6b03ec175683a842c91f58a7fb24c26b78c7ad79fbd86f76c946",
+      "plan.json": "31d802f48fcd06243a7796e6b33072c609ed1df8211c2c5c56eaa59f314a4556",
+      "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+      "review.md": "0a6d50eb970b67506698a678184b796826e40a0902b382a2aa3d60c4f240ce79"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 12,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "canonical_game_ids": [
+          "CBBG-0021529"
+        ],
+        "classification": "PREEXISTING_SHARED_CANONICAL_SITE_REPAIR_REQUIRED",
+        "count": 1,
+        "topology": "preexisting_partial_canonical_site_on_touched_game"
+      }
+    ],
+    "command_exit_code": 1,
+    "decision_count": 33,
+    "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "stage2_status": "BLOCKED",
+    "tracked_mutation_proof": {
+      "after_head_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+      "after_status": "",
+      "after_tree_sha": "87f7310a33dd42e326249730ab10565f5dfcd17e",
+      "before_head_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+      "before_status": "",
+      "before_tree_sha": "87f7310a33dd42e326249730ab10565f5dfcd17e",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "prepared_parent_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "prepared_tree_sha": "87f7310a33dd42e326249730ab10565f5dfcd17e",
+  "protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "uab-stage2-opponent-display-0004",
+  "request_sha256": "f27243b7c18ef348579525e3ccc2e1f9a7153c01f1e3d7f203c3c7415e4e1a5c",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_drift_after": {
+    "baseline_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+    "school_key": "uab",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+    "school_key": "uab",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "source_game_normalized_name_row_count": 3,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/uab/uab-stage2-census-0003/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "b044f434d183cdb0fe01b25bcdc61c5e001dd4d27517d54133373aac073d38d9",
+  "target_branch": "data/uab-onboarding",
+  "writeahead_commit": "26ac7a7d80d302622f61304d83a8fb6703815f10",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/uab/uab-stage2-opponent-display-0004/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "dbc8ad342428140132811c9fe01255f44210588688ecc14b15f7c590a6200d89"
+}
