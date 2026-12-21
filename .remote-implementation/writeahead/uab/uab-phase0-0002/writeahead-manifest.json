@@ -1,0 +1,1506 @@
+{
+  "allowed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/uab/conferences.csv",
+    "schools/uab/notes.md",
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv",
+    "schools/uab/source-notes.md",
+    "schools/uab/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/program-top-level-scope.csv": "dc22de65021c3257aabba5ab66633ea0e1868afab21d15635e15391f11290ad7",
+    "data/reference/programs.csv": "3907e91fc2d57a17763f2b92b8709c1f0c3eadd62c346d2caf9a724973a87728",
+    "data/reference/venue-names.csv": "b4f09dd31b5fd0e76403fab74e795b06815ee0fcf36980a085ab442e82607c08",
+    "data/reference/venues.csv": "354c3c9f272624822cd1a853f87a019886362fcd26ec4c4e30ff1f7626425090",
+    "schools/uab/conferences.csv": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+    "schools/uab/notes.md": "dd01f295fa753144a602f196c13a9c77792fb160b9390a48354fe365a155dba9",
+    "schools/uab/opponents.csv": "c3054f8e7028452bacda04231a74b855339479b38d60f51f89622179327fa6db",
+    "schools/uab/source-games.csv": "97ddbd6e61a6a39736249819881756ba912b716e9b8418674d39dba22007687d",
+    "schools/uab/source-notes.md": "3335053214160a7bd208672dc4431822f766a275e22ac72ca03e3be860898cc6",
+    "schools/uab/venues.csv": "c290dabfd7da31caa69e2a7b1ecb6e899d41a8036fac072cf67e259b6ae1eb52"
+  },
+  "changed_paths": [
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/uab/conferences.csv",
+    "schools/uab/notes.md",
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv",
+    "schools/uab/source-notes.md",
+    "schools/uab/venues.csv"
+  ],
+  "commit_message": "Add Uab onboarding source package",
+  "conference_mapping": [],
+  "conference_reconciliation": null,
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "961a52a183b7588e4e5827c8991d71775f481740",
+  "history_scope": {
+    "history_scope_basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "history_scope_intervals": "",
+    "history_scope_notes": "Owner-authorized complete-institutional INCEPTION+ scope; UAB Research Freeze 0037, institutional inception 1978-79 through 2025-26. Preserve all 1553 games and 980-573 record.",
+    "history_scope_status": "OWNER_CONFIRMED",
+    "history_start_season": "1978-1979",
+    "top_level_scope_reference": {
+      "accepted_top_level_scope": "INCEPTION+",
+      "action": "UPDATED",
+      "changed": true,
+      "prior_top_level_scope": "1978-79+",
+      "school": "UAB"
+    }
+  },
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "package_member_sha256": {
+    "conferences.csv": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+    "notes.md": "dd01f295fa753144a602f196c13a9c77792fb160b9390a48354fe365a155dba9",
+    "opponents.csv": "c3054f8e7028452bacda04231a74b855339479b38d60f51f89622179327fa6db",
+    "source-games.csv": "97ddbd6e61a6a39736249819881756ba912b716e9b8418674d39dba22007687d",
+    "source-notes.md": "3335053214160a7bd208672dc4431822f766a275e22ac72ca03e3be860898cc6",
+    "venues.csv": "c290dabfd7da31caa69e2a7b1ecb6e899d41a8036fac072cf67e259b6ae1eb52"
+  },
+  "prepared_commit_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "prepared_parent_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "prepared_tree_sha": "abce72e125f9cab68ba6bb5e8161c8fa78569a43",
+  "program_alias_mapping": [],
+  "protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "repository_validation": "PASS",
+  "request_id": "uab-phase0-0002",
+  "request_sha256": "348f773518cebc02ed895d480099ae6a8b3cfe4ceeefbac992893f4f5747ca1e",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_checkpoint_sha256": "e6e9396d8f38697ce26361941f7f1859be11713533b7dff66116485155b3dcd0",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "sidecars": {
+    "integration-freeze.json": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+    "stage1-reconciliation.json": "12f4bbacf36a8240fff0b7aaae0ec74fbe93916fb5735538d7eec002c8e19ba5"
+  },
+  "target_branch": "data/uab-onboarding",
+  "venue_mapping": [
+    {
+      "canonical_name": "A.J. Palumbo Center",
+      "final_venue_id": "VEN-000863",
+      "final_venue_key": "aj-palumbo-center",
+      "research_venue_id": "VEN-000863",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "aj-palumbo-center"
+    },
+    {
+      "canonical_name": "Allen Fieldhouse",
+      "final_venue_id": "VEN-000003",
+      "final_venue_key": "allen-fieldhouse",
+      "research_venue_id": "VEN-000003",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "allen-fieldhouse"
+    },
+    {
+      "canonical_name": "Allstate Arena",
+      "final_venue_id": "VEN-000004",
+      "final_venue_key": "allstate-arena",
+      "research_venue_id": "VEN-000004",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "allstate-arena"
+    },
+    {
+      "canonical_name": "Alumni Hall",
+      "final_venue_id": "VEN-000006",
+      "final_venue_key": "alumni-hall-depaul",
+      "research_venue_id": "VEN-000006",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "alumni-hall-depaul"
+    },
+    {
+      "canonical_name": "Alumni Memorial Fieldhouse",
+      "final_venue_id": "VEN-000302",
+      "final_venue_key": "alumni-memorial-fieldhouse-saint-josephs",
+      "research_venue_id": "VEN-000302",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "alumni-memorial-fieldhouse-saint-josephs"
+    },
+    {
+      "canonical_name": "Amerant Bank Arena",
+      "final_venue_id": "VEN-000009",
+      "final_venue_key": "amerant-bank-arena",
+      "research_venue_id": "VEN-000009",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amerant-bank-arena"
+    },
+    {
+      "canonical_name": "Amica Mutual Pavilion",
+      "final_venue_id": "VEN-000011",
+      "final_venue_key": "amica-mutual-pavilion",
+      "research_venue_id": "VEN-000011",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amica-mutual-pavilion"
+    },
+    {
+      "canonical_name": "Arena-Auditorium",
+      "final_venue_id": "VEN-000364",
+      "final_venue_key": "arena-auditorium",
+      "research_venue_id": "VEN-000364",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "arena-auditorium"
+    },
+    {
+      "canonical_name": "Autry Court",
+      "final_venue_id": "VEN-000554",
+      "final_venue_key": "autry-court",
+      "research_venue_id": "VEN-000554",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "autry-court"
+    },
+    {
+      "canonical_name": "Barnhill Arena",
+      "final_venue_id": "VEN-000021",
+      "final_venue_key": "barnhill-arena",
+      "research_venue_id": "VEN-000021",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "barnhill-arena"
+    },
+    {
+      "canonical_name": "Bartow Arena",
+      "final_venue_id": "VEN-000527",
+      "final_venue_key": "bartow-arena",
+      "research_venue_id": "VEN-000527",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bartow-arena"
+    },
+    {
+      "canonical_name": "Beard-Eaves-Memorial Coliseum",
+      "final_venue_id": "VEN-000022",
+      "final_venue_key": "beard-eaves-memorial-coliseum",
+      "research_venue_id": "VEN-000022",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "beard-eaves-memorial-coliseum"
+    },
+    {
+      "canonical_name": "Blackham Coliseum",
+      "final_venue_id": "VEN-001267",
+      "final_venue_key": "blackham-coliseum",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "blackham-coliseum"
+    },
+    {
+      "canonical_name": "Bob Devaney Sports Center",
+      "final_venue_id": "VEN-000023",
+      "final_venue_key": "bob-devaney-sports-center",
+      "research_venue_id": "VEN-000023",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bob-devaney-sports-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "Bradley Center",
+      "final_venue_id": "VEN-000026",
+      "final_venue_key": "bradley-center",
+      "research_venue_id": "VEN-000026",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bradley-center"
+    },
+    {
+      "canonical_name": "Bren Events Center",
+      "final_venue_id": "VEN-000314",
+      "final_venue_key": "bren-events-center",
+      "research_venue_id": "VEN-000314",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bren-events-center"
+    },
+    {
+      "canonical_name": "Bud Walton Arena",
+      "final_venue_id": "VEN-000032",
+      "final_venue_key": "bud-walton-arena",
+      "research_venue_id": "VEN-000032",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bud-walton-arena"
+    },
+    {
+      "canonical_name": "Cameron Indoor Stadium",
+      "final_venue_id": "VEN-000035",
+      "final_venue_key": "cameron-indoor-stadium",
+      "research_venue_id": "VEN-000035",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cameron-indoor-stadium"
+    },
+    {
+      "canonical_name": "Carnesecca Arena",
+      "final_venue_id": "VEN-000456",
+      "final_venue_key": "carnesecca-arena",
+      "research_venue_id": "VEN-000456",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "carnesecca-arena"
+    },
+    {
+      "canonical_name": "Carolina Coliseum",
+      "final_venue_id": "VEN-000344",
+      "final_venue_key": "carolina-coliseum",
+      "research_venue_id": "VEN-000344",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "carolina-coliseum"
+    },
+    {
+      "canonical_name": "Cassell Coliseum",
+      "final_venue_id": "VEN-000329",
+      "final_venue_key": "cassell-coliseum",
+      "research_venue_id": "VEN-000329",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cassell-coliseum"
+    },
+    {
+      "canonical_name": "Addition Financial Arena",
+      "final_venue_id": "VEN-000038",
+      "final_venue_key": "cfe-arena",
+      "research_venue_id": "VEN-000038",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cfe-arena"
+    },
+    {
+      "canonical_name": "Chaifetz Arena",
+      "final_venue_id": "VEN-001014",
+      "final_venue_key": "chaifetz-arena",
+      "research_venue_id": "VEN-001014",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "chaifetz-arena"
+    },
+    {
+      "canonical_name": "Charles E. Smith Center",
+      "final_venue_id": "VEN-000434",
+      "final_venue_key": "charles-e-smith-center",
+      "research_venue_id": "VEN-000434",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charles-e-smith-center"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000041",
+      "final_venue_key": "charlotte-coliseum-1988",
+      "research_venue_id": "VEN-000041",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1988"
+    },
+    {
+      "canonical_name": "CHI Health Center Omaha",
+      "final_venue_id": "VEN-000043",
+      "final_venue_key": "chi-health-center",
+      "research_venue_id": "VEN-000043",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "chi-health-center"
+    },
+    {
+      "canonical_name": "Chicago Stadium",
+      "final_venue_id": "VEN-000044",
+      "final_venue_key": "chicago-stadium",
+      "research_venue_id": "VEN-000044",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "chicago-stadium"
+    },
+    {
+      "canonical_name": "Cincinnati Gardens",
+      "final_venue_id": "VEN-000285",
+      "final_venue_key": "cincinnati-gardens",
+      "research_venue_id": "VEN-000285",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cincinnati-gardens"
+    },
+    {
+      "canonical_name": "Coleman Coliseum",
+      "final_venue_id": "VEN-000048",
+      "final_venue_key": "coleman-coliseum",
+      "research_venue_id": "VEN-000048",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "coleman-coliseum"
+    },
+    {
+      "canonical_name": "Coleman Coliseum",
+      "final_venue_id": "VEN-000048",
+      "final_venue_key": "coleman-coliseum",
+      "research_venue_id": "VEN-000048",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "coleman-coliseum"
+    },
+    {
+      "canonical_name": "Colonial Life Arena",
+      "final_venue_id": "VEN-000049",
+      "final_venue_key": "colonial-life-arena",
+      "research_venue_id": "VEN-000049",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "colonial-life-arena"
+    },
+    {
+      "canonical_name": "Crisler Center",
+      "final_venue_id": "VEN-000261",
+      "final_venue_key": "crisler-center",
+      "research_venue_id": "VEN-000261",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "crisler-center"
+    },
+    {
+      "canonical_name": "Dean Smith Center",
+      "final_venue_id": "VEN-000053",
+      "final_venue_key": "dean-smith-center",
+      "research_venue_id": "VEN-000053",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dean-smith-center"
+    },
+    {
+      "canonical_name": "Dee Events Center",
+      "final_venue_id": "VEN-000054",
+      "final_venue_key": "dee-events-center",
+      "research_venue_id": "VEN-000054",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dee-events-center"
+    },
+    {
+      "canonical_name": "Desert Financial Arena",
+      "final_venue_id": "VEN-000056",
+      "final_venue_key": "desert-financial-arena",
+      "research_venue_id": "VEN-000056",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "desert-financial-arena"
+    },
+    {
+      "canonical_name": "Desert Financial Arena",
+      "final_venue_id": "VEN-000056",
+      "final_venue_key": "desert-financial-arena",
+      "research_venue_id": "VEN-000056",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "desert-financial-arena"
+    },
+    {
+      "canonical_name": "Dickies Arena",
+      "final_venue_id": "VEN-000057",
+      "final_venue_key": "dickies-arena",
+      "research_venue_id": "VEN-000057",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dickies-arena"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "E.A. Diddle Arena",
+      "final_venue_id": "VEN-000059",
+      "final_venue_key": "e-a-diddle-arena",
+      "research_venue_id": "VEN-000059",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "e-a-diddle-arena"
+    },
+    {
+      "canonical_name": "E.A. Diddle Arena",
+      "final_venue_id": "VEN-000059",
+      "final_venue_key": "e-a-diddle-arena",
+      "research_venue_id": "VEN-000059",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "e-a-diddle-arena"
+    },
+    {
+      "canonical_name": "Enterprise Center",
+      "final_venue_id": "VEN-000060",
+      "final_venue_key": "enterprise-center",
+      "research_venue_id": "VEN-000060",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "enterprise-center"
+    },
+    {
+      "canonical_name": "Enterprise Center",
+      "final_venue_id": "VEN-000060",
+      "final_venue_key": "enterprise-center",
+      "research_venue_id": "VEN-000060",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "enterprise-center"
+    },
+    {
+      "canonical_name": "Eugenio Guerra Sports Complex",
+      "final_venue_id": "VEN-000371",
+      "final_venue_key": "eugenio-guerra-sports-complex",
+      "research_venue_id": "VEN-000371",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "eugenio-guerra-sports-complex"
+    },
+    {
+      "canonical_name": "ExtraMile Arena",
+      "final_venue_id": "VEN-000061",
+      "final_venue_key": "extramile-arena",
+      "research_venue_id": "VEN-000061",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "extramile-arena"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "Fifth Third Arena",
+      "final_venue_id": "VEN-000350",
+      "final_venue_key": "fifth-third-arena",
+      "research_venue_id": "VEN-000350",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fifth-third-arena"
+    },
+    {
+      "canonical_name": "Fifth Third Arena",
+      "final_venue_id": "VEN-000350",
+      "final_venue_key": "fifth-third-arena",
+      "research_venue_id": "VEN-000350",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fifth-third-arena"
+    },
+    {
+      "canonical_name": "Fitzgerald Field House",
+      "final_venue_id": "VEN-000437",
+      "final_venue_key": "fitzgerald-field-house",
+      "research_venue_id": "VEN-000437",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fitzgerald-field-house"
+    },
+    {
+      "canonical_name": "Frank Erwin Center",
+      "final_venue_id": "VEN-000068",
+      "final_venue_key": "frank-erwin-center",
+      "research_venue_id": "VEN-000068",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "frank-erwin-center"
+    },
+    {
+      "canonical_name": "Freedom Hall",
+      "final_venue_id": "VEN-000069",
+      "final_venue_key": "freedom-hall",
+      "research_venue_id": "VEN-000069",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "freedom-hall"
+    },
+    {
+      "canonical_name": "Freedom Hall",
+      "final_venue_id": "VEN-000069",
+      "final_venue_key": "freedom-hall",
+      "research_venue_id": "VEN-000069",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "freedom-hall"
+    },
+    {
+      "canonical_name": "Gainbridge Fieldhouse",
+      "final_venue_id": "VEN-000070",
+      "final_venue_key": "gainbridge-fieldhouse",
+      "research_venue_id": "VEN-000070",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gainbridge-fieldhouse"
+    },
+    {
+      "canonical_name": "Gallagher-Iba Arena",
+      "final_venue_id": "VEN-000072",
+      "final_venue_key": "gallagher-iba-arena",
+      "research_venue_id": "VEN-000072",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gallagher-iba-arena"
+    },
+    {
+      "canonical_name": "Hampton Coliseum",
+      "final_venue_id": "VEN-000702",
+      "final_venue_key": "hampton-coliseum",
+      "research_venue_id": "VEN-000702",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hampton-coliseum"
+    },
+    {
+      "canonical_name": "Harrah's Cherokee Center",
+      "final_venue_id": "VEN-000353",
+      "final_venue_key": "harrahs-cherokee-center",
+      "research_venue_id": "VEN-000353",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "harrahs-cherokee-center"
+    },
+    {
+      "canonical_name": "Hearnes Center",
+      "final_venue_id": "VEN-000077",
+      "final_venue_key": "hearnes-center",
+      "research_venue_id": "VEN-000077",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hearnes-center"
+    },
+    {
+      "canonical_name": "Heart O' Texas Coliseum",
+      "final_venue_id": "VEN-000336",
+      "final_venue_key": "heart-o-texas-coliseum",
+      "research_venue_id": "VEN-000336",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "heart-o-texas-coliseum"
+    },
+    {
+      "canonical_name": "Hilton Coliseum",
+      "final_venue_id": "VEN-000079",
+      "final_venue_key": "hilton-coliseum",
+      "research_venue_id": "VEN-000079",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hilton-coliseum"
+    },
+    {
+      "canonical_name": "Hinkle Fieldhouse",
+      "final_venue_id": "VEN-000080",
+      "final_venue_key": "hinkle-fieldhouse",
+      "research_venue_id": "VEN-000080",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hinkle-fieldhouse"
+    },
+    {
+      "canonical_name": "Hofheinz Pavilion",
+      "final_venue_id": "VEN-000291",
+      "final_venue_key": "hofheinz-pavilion",
+      "research_venue_id": "VEN-000291",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hofheinz-pavilion"
+    },
+    {
+      "canonical_name": "Hofheinz Pavilion",
+      "final_venue_id": "VEN-000291",
+      "final_venue_key": "hofheinz-pavilion",
+      "research_venue_id": "VEN-000291",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hofheinz-pavilion"
+    },
+    {
+      "canonical_name": "HP Field House",
+      "final_venue_id": "VEN-000084",
+      "final_venue_key": "hp-field-house",
+      "research_venue_id": "VEN-000084",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hp-field-house"
+    },
+    {
+      "canonical_name": "Hugh S. Greer Field House",
+      "final_venue_id": "VEN-000829",
+      "final_venue_key": "hugh-s-greer-field-house",
+      "research_venue_id": "VEN-000829",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hugh-s-greer-field-house"
+    },
+    {
+      "canonical_name": "Humphrey Coliseum",
+      "final_venue_id": "VEN-000087",
+      "final_venue_key": "humphrey-coliseum",
+      "research_venue_id": "VEN-000087",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "humphrey-coliseum"
+    },
+    {
+      "canonical_name": "Imperial Arena",
+      "final_venue_id": "VEN-000088",
+      "final_venue_key": "imperial-arena",
+      "research_venue_id": "VEN-000088",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "imperial-arena"
+    },
+    {
+      "canonical_name": "Jacksonville Memorial Coliseum",
+      "final_venue_id": "VEN-000489",
+      "final_venue_key": "jacksonville-memorial-coliseum",
+      "research_venue_id": "VEN-000489",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jacksonville-memorial-coliseum"
+    },
+    {
+      "canonical_name": "Jersey Mike's Arena",
+      "final_venue_id": "VEN-000095",
+      "final_venue_key": "jersey-mikes-arena",
+      "research_venue_id": "VEN-000095",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jersey-mikes-arena"
+    },
+    {
+      "canonical_name": "Tom Gola Arena",
+      "final_venue_id": "VEN-000864",
+      "final_venue_key": "john-e-glaser-arena",
+      "research_venue_id": "VEN-000864",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "john-e-glaser-arena"
+    },
+    {
+      "canonical_name": "John Gray Gymnasium",
+      "final_venue_id": "VEN-001096",
+      "final_venue_key": "john-gray-gymnasium",
+      "research_venue_id": "VEN-001096",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "john-gray-gymnasium"
+    },
+    {
+      "canonical_name": "John Paul Jones Arena",
+      "final_venue_id": "VEN-000317",
+      "final_venue_key": "john-paul-jones-arena",
+      "research_venue_id": "VEN-000317",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "john-paul-jones-arena"
+    },
+    {
+      "canonical_name": "Joyce Center",
+      "final_venue_id": "VEN-000098",
+      "final_venue_key": "joyce-center",
+      "research_venue_id": "VEN-000098",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "joyce-center"
+    },
+    {
+      "canonical_name": "KFC Yum! Center",
+      "final_venue_id": "VEN-000104",
+      "final_venue_key": "kfc-yum-center",
+      "research_venue_id": "VEN-000104",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "kfc-yum-center"
+    },
+    {
+      "canonical_name": "Leavey Center",
+      "final_venue_id": "VEN-000606",
+      "final_venue_key": "leavey-center",
+      "research_venue_id": "VEN-000606",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "leavey-center"
+    },
+    {
+      "canonical_name": "Leavey Center",
+      "final_venue_id": "VEN-000606",
+      "final_venue_key": "leavey-center",
+      "research_venue_id": "VEN-000606",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "leavey-center"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Lenovo Center",
+      "final_venue_id": "VEN-000110",
+      "final_venue_key": "lenovo-center",
+      "research_venue_id": "VEN-000110",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lenovo-center"
+    },
+    {
+      "canonical_name": "Los Angeles Memorial Sports Arena",
+      "final_venue_id": "VEN-000118",
+      "final_venue_key": "los-angeles-memorial-sports-arena",
+      "research_venue_id": "VEN-000118",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "los-angeles-memorial-sports-arena"
+    },
+    {
+      "canonical_name": "Madison Square Garden",
+      "final_venue_id": "VEN-000124",
+      "final_venue_key": "madison-square-garden-1968",
+      "research_venue_id": "VEN-000124",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "madison-square-garden-1968"
+    },
+    {
+      "canonical_name": "Maples Pavilion",
+      "final_venue_id": "VEN-000542",
+      "final_venue_key": "maples-pavilion",
+      "research_venue_id": "VEN-000542",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "maples-pavilion"
+    },
+    {
+      "canonical_name": "Marriott Center",
+      "final_venue_id": "VEN-000405",
+      "final_venue_key": "marriott-center",
+      "research_venue_id": "VEN-000405",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "marriott-center"
+    },
+    {
+      "canonical_name": "McArthur Center",
+      "final_venue_id": "VEN-001055",
+      "final_venue_key": "mcarthur-center-st-petersburg-fl",
+      "research_venue_id": "VEN-001055",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mcarthur-center-st-petersburg-fl"
+    },
+    {
+      "canonical_name": "McArthur Court",
+      "final_venue_id": "VEN-000126",
+      "final_venue_key": "mcarthur-court",
+      "research_venue_id": "VEN-000126",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mcarthur-court"
+    },
+    {
+      "canonical_name": "McKale Center",
+      "final_venue_id": "VEN-000127",
+      "final_venue_key": "mckale-center",
+      "research_venue_id": "VEN-000127",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mckale-center"
+    },
+    {
+      "canonical_name": "McKale Center",
+      "final_venue_id": "VEN-000127",
+      "final_venue_key": "mckale-center",
+      "research_venue_id": "VEN-000127",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mckale-center"
+    },
+    {
+      "canonical_name": "McNichols Sports Arena",
+      "final_venue_id": "VEN-000128",
+      "final_venue_key": "mcnichols-sports-arena",
+      "research_venue_id": "VEN-000128",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mcnichols-sports-arena"
+    },
+    {
+      "canonical_name": "Memorial Athletic and Convocation Center",
+      "final_venue_id": "VEN-000442",
+      "final_venue_key": "memorial-athletic-convocation-center",
+      "research_venue_id": "VEN-000442",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memorial-athletic-convocation-center"
+    },
+    {
+      "canonical_name": "Memorial Gymnasium",
+      "final_venue_id": "VEN-000130",
+      "final_venue_key": "memorial-gymnasium",
+      "research_venue_id": "VEN-000130",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memorial-gymnasium"
+    },
+    {
+      "canonical_name": "Memorial Gymnasium",
+      "final_venue_id": "VEN-000130",
+      "final_venue_key": "memorial-gymnasium",
+      "research_venue_id": "VEN-000130",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memorial-gymnasium"
+    },
+    {
+      "canonical_name": "Memphis Pyramid",
+      "final_venue_id": "VEN-000131",
+      "final_venue_key": "memphis-pyramid",
+      "research_venue_id": "VEN-000131",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memphis-pyramid"
+    },
+    {
+      "canonical_name": "Miami Arena",
+      "final_venue_id": "VEN-000134",
+      "final_venue_key": "miami-arena",
+      "research_venue_id": "VEN-000134",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "miami-arena"
+    },
+    {
+      "canonical_name": "Mid-South Coliseum",
+      "final_venue_id": "VEN-000136",
+      "final_venue_key": "mid-south-coliseum",
+      "research_venue_id": "VEN-000136",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mid-south-coliseum"
+    },
+    {
+      "canonical_name": "Mitchell Center",
+      "final_venue_id": "VEN-000719",
+      "final_venue_key": "mitchell-center",
+      "research_venue_id": "VEN-000719",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mitchell-center"
+    },
+    {
+      "canonical_name": "Moody Coliseum",
+      "final_venue_id": "VEN-000141",
+      "final_venue_key": "moody-coliseum",
+      "research_venue_id": "VEN-000141",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "moody-coliseum"
+    },
+    {
+      "canonical_name": "MVP Arena",
+      "final_venue_id": "VEN-000145",
+      "final_venue_key": "mvp-arena",
+      "research_venue_id": "VEN-000145",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mvp-arena"
+    },
+    {
+      "canonical_name": "Nassau Coliseum",
+      "final_venue_id": "VEN-000147",
+      "final_venue_key": "nassau-coliseum",
+      "research_venue_id": "VEN-000147",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "nassau-coliseum"
+    },
+    {
+      "canonical_name": "Nationwide Arena",
+      "final_venue_id": "VEN-000148",
+      "final_venue_key": "nationwide-arena",
+      "research_venue_id": "VEN-000148",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "nationwide-arena"
+    },
+    {
+      "canonical_name": "Neal S. Blaisdell Center",
+      "final_venue_id": "VEN-000149",
+      "final_venue_key": "neal-s-blaisdell-center",
+      "research_venue_id": "VEN-000149",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "neal-s-blaisdell-center"
+    },
+    {
+      "canonical_name": "Neville Arena",
+      "final_venue_id": "VEN-000150",
+      "final_venue_key": "neville-arena",
+      "research_venue_id": "VEN-000150",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "neville-arena"
+    },
+    {
+      "canonical_name": "Numerica Veterans Arena",
+      "final_venue_id": "VEN-000152",
+      "final_venue_key": "numerica-veterans-arena",
+      "research_venue_id": "VEN-000152",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "numerica-veterans-arena"
+    },
+    {
+      "canonical_name": "Ocean Center",
+      "final_venue_id": "VEN-000482",
+      "final_venue_key": "ocean-center",
+      "research_venue_id": "VEN-000482",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ocean-center"
+    },
+    {
+      "canonical_name": "O'Connell Center",
+      "final_venue_id": "VEN-000154",
+      "final_venue_key": "oconnell-center",
+      "research_venue_id": "VEN-000154",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "oconnell-center"
+    },
+    {
+      "canonical_name": "Omni Coliseum",
+      "final_venue_id": "VEN-000157",
+      "final_venue_key": "omni-coliseum",
+      "research_venue_id": "VEN-000157",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "omni-coliseum"
+    },
+    {
+      "canonical_name": "Orleans Arena",
+      "final_venue_id": "VEN-000356",
+      "final_venue_key": "orleans-arena",
+      "research_venue_id": "VEN-000356",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "orleans-arena"
+    },
+    {
+      "canonical_name": "Pete Maravich Assembly Center",
+      "final_venue_id": "VEN-000163",
+      "final_venue_key": "pete-maravich-assembly-center",
+      "research_venue_id": "VEN-000163",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "pete-maravich-assembly-center"
+    },
+    {
+      "canonical_name": "Pizzitola Sports Center",
+      "final_venue_id": "VEN-001268",
+      "final_venue_key": "pizzitola-sports-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "pizzitola-sports-center"
+    },
+    {
+      "canonical_name": "PPG Paints Arena",
+      "final_venue_id": "VEN-000167",
+      "final_venue_key": "ppg-paints-arena",
+      "research_venue_id": "VEN-000167",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ppg-paints-arena"
+    },
+    {
+      "canonical_name": "Adams-Jenkins Community Sports & Music Complex",
+      "final_venue_id": "VEN-001200",
+      "final_venue_key": "provisional-adams-jenkins-complex-jacksonville",
+      "research_venue_id": "VEN-001200",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "provisional-adams-jenkins-complex-jacksonville"
+    },
+    {
+      "canonical_name": "Ford Center at The Star",
+      "final_venue_id": "VEN-001201",
+      "final_venue_key": "provisional-ford-center-at-the-star-frisco",
+      "research_venue_id": "VEN-001201",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "canonical_name": "Mobile Civic Center",
+      "final_venue_id": "VEN-000472",
+      "final_venue_key": "provisional-mobile-civic-center",
+      "research_venue_id": "VEN-000472",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "provisional-mobile-civic-center"
+    },
+    {
+      "canonical_name": "Reliant Arena",
+      "final_venue_id": "VEN-001203",
+      "final_venue_key": "provisional-rice-reliant-arena",
+      "research_venue_id": "VEN-001203",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "provisional-rice-reliant-arena"
+    },
+    {
+      "canonical_name": "Raider Arena",
+      "final_venue_id": "VEN-000271",
+      "final_venue_key": "raider-arena",
+      "research_venue_id": "VEN-000271",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "raider-arena"
+    },
+    {
+      "canonical_name": "Donald W. Reynolds Center",
+      "final_venue_id": "VEN-000583",
+      "final_venue_key": "reynolds-center",
+      "research_venue_id": "VEN-000583",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "reynolds-center"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Riverfront Coliseum",
+      "final_venue_id": "VEN-000176",
+      "final_venue_key": "riverfront-coliseum",
+      "research_venue_id": "VEN-000176",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "riverfront-coliseum"
+    },
+    {
+      "canonical_name": "Riverfront Coliseum",
+      "final_venue_id": "VEN-000176",
+      "final_venue_key": "riverfront-coliseum",
+      "research_venue_id": "VEN-000176",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "riverfront-coliseum"
+    },
+    {
+      "canonical_name": "Roberts Municipal Stadium",
+      "final_venue_id": "VEN-000177",
+      "final_venue_key": "roberts-municipal-stadium",
+      "research_venue_id": "VEN-000177",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "roberts-municipal-stadium"
+    },
+    {
+      "canonical_name": "Robins Center",
+      "final_venue_id": "VEN-000324",
+      "final_venue_key": "robins-center",
+      "research_venue_id": "VEN-000324",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "robins-center"
+    },
+    {
+      "canonical_name": "Rupp Arena",
+      "final_venue_id": "VEN-000181",
+      "final_venue_key": "rupp-arena",
+      "research_venue_id": "VEN-000181",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "rupp-arena"
+    },
+    {
+      "canonical_name": "Daniel-Meyer Coliseum",
+      "final_venue_id": "VEN-000370",
+      "final_venue_key": "schollmaier-arena",
+      "research_venue_id": "VEN-000370",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "schollmaier-arena"
+    },
+    {
+      "canonical_name": "Selland Arena",
+      "final_venue_id": "VEN-000374",
+      "final_venue_key": "selland-arena",
+      "research_venue_id": "VEN-000374",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "selland-arena"
+    },
+    {
+      "canonical_name": "Siegel Center",
+      "final_venue_id": "VEN-000705",
+      "final_venue_key": "siegel-center",
+      "research_venue_id": "VEN-000705",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "siegel-center"
+    },
+    {
+      "canonical_name": "Assembly Hall",
+      "final_venue_id": "VEN-000186",
+      "final_venue_key": "simon-skjodt-assembly-hall",
+      "research_venue_id": "VEN-000186",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "simon-skjodt-assembly-hall"
+    },
+    {
+      "canonical_name": "Smoothie King Center",
+      "final_venue_id": "VEN-000188",
+      "final_venue_key": "smoothie-king-center",
+      "research_venue_id": "VEN-000188",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "smoothie-king-center"
+    },
+    {
+      "canonical_name": "South Padre Island Convention Center",
+      "final_venue_id": "VEN-000445",
+      "final_venue_key": "south-padre-island-convention-center",
+      "research_venue_id": "VEN-000445",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "south-padre-island-convention-center"
+    },
+    {
+      "canonical_name": "Sports and Fitness Center",
+      "final_venue_id": "VEN-000191",
+      "final_venue_key": "sports-and-fitness-center",
+      "research_venue_id": "VEN-000191",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "sports-and-fitness-center"
+    },
+    {
+      "canonical_name": "Springfield Civic Center",
+      "final_venue_id": "VEN-000326",
+      "final_venue_key": "springfield-civic-center",
+      "research_venue_id": "VEN-000326",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "springfield-civic-center"
+    },
+    {
+      "canonical_name": "St. Louis Arena",
+      "final_venue_id": "VEN-000193",
+      "final_venue_key": "st-louis-arena",
+      "research_venue_id": "VEN-000193",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "st-louis-arena"
+    },
+    {
+      "canonical_name": "Stan Sheriff Center",
+      "final_venue_id": "VEN-000194",
+      "final_venue_key": "stan-sheriff-center",
+      "research_venue_id": "VEN-000194",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "stan-sheriff-center"
+    },
+    {
+      "canonical_name": "Stan Sheriff Center",
+      "final_venue_id": "VEN-000194",
+      "final_venue_key": "stan-sheriff-center",
+      "research_venue_id": "VEN-000194",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "stan-sheriff-center"
+    },
+    {
+      "canonical_name": "Stegeman Coliseum",
+      "final_venue_id": "VEN-000198",
+      "final_venue_key": "stegeman-coliseum",
+      "research_venue_id": "VEN-000198",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "stegeman-coliseum"
+    },
+    {
+      "canonical_name": "Sullivan Arena",
+      "final_venue_id": "VEN-000361",
+      "final_venue_key": "sullivan-arena",
+      "research_venue_id": "VEN-000361",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "sullivan-arena"
+    },
+    {
+      "canonical_name": "T-Mobile Center",
+      "final_venue_id": "VEN-000202",
+      "final_venue_key": "t-mobile-center",
+      "research_venue_id": "VEN-000202",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "t-mobile-center"
+    },
+    {
+      "canonical_name": "Tad Smith Coliseum",
+      "final_venue_id": "VEN-000240",
+      "final_venue_key": "tad-smith-coliseum",
+      "research_venue_id": "VEN-000240",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tad-smith-coliseum"
+    },
+    {
+      "canonical_name": "TD Arena",
+      "final_venue_id": "VEN-000280",
+      "final_venue_key": "td-arena",
+      "research_venue_id": "VEN-000280",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "td-arena"
+    },
+    {
+      "canonical_name": "The Dome at America's Center",
+      "final_venue_id": "VEN-000204",
+      "final_venue_key": "the-dome-at-america-s-center",
+      "research_venue_id": "VEN-000204",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-dome-at-america-s-center"
+    },
+    {
+      "canonical_name": "The Summit",
+      "final_venue_id": "VEN-000210",
+      "final_venue_key": "the-summit",
+      "research_venue_id": "VEN-000210",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-summit"
+    },
+    {
+      "canonical_name": "The Venue at UCF",
+      "final_venue_id": "VEN-000694",
+      "final_venue_key": "the-venue-at-ucf",
+      "research_venue_id": "VEN-000694",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-venue-at-ucf"
+    },
+    {
+      "canonical_name": "Thomas & Mack Center",
+      "final_venue_id": "VEN-000377",
+      "final_venue_key": "thomas-and-mack-center",
+      "research_venue_id": "VEN-000377",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "thomas-and-mack-center"
+    },
+    {
+      "canonical_name": "Thompson-Boling Arena",
+      "final_venue_id": "VEN-000211",
+      "final_venue_key": "thompson-boling-arena",
+      "research_venue_id": "VEN-000211",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "thompson-boling-arena"
+    },
+    {
+      "canonical_name": "Tully Gymnasium",
+      "final_venue_id": "VEN-000720",
+      "final_venue_key": "tully-gymnasium",
+      "research_venue_id": "VEN-000720",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tully-gymnasium"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "United Supermarkets Arena",
+      "final_venue_id": "VEN-000218",
+      "final_venue_key": "united-supermarkets-arena",
+      "research_venue_id": "VEN-000218",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "united-supermarkets-arena"
+    },
+    {
+      "canonical_name": "University of Dayton Arena",
+      "final_venue_id": "VEN-000221",
+      "final_venue_key": "university-of-dayton-arena",
+      "research_venue_id": "VEN-000221",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "university-of-dayton-arena"
+    },
+    {
+      "canonical_name": "University of Dayton Arena",
+      "final_venue_id": "VEN-000221",
+      "final_venue_key": "university-of-dayton-arena",
+      "research_venue_id": "VEN-000221",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "university-of-dayton-arena"
+    },
+    {
+      "canonical_name": "UNT Coliseum",
+      "final_venue_id": "VEN-000273",
+      "final_venue_key": "unt-coliseum",
+      "research_venue_id": "VEN-000273",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "unt-coliseum"
+    },
+    {
+      "canonical_name": "UTSA Convocation Center",
+      "final_venue_id": "VEN-001011",
+      "final_venue_key": "utsa-convocation-center",
+      "research_venue_id": "VEN-001011",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "utsa-convocation-center"
+    },
+    {
+      "canonical_name": "UW-Milwaukee Panther Arena",
+      "final_venue_id": "VEN-000224",
+      "final_venue_key": "uw-milwaukee-panther-arena",
+      "research_venue_id": "VEN-000224",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "uw-milwaukee-panther-arena"
+    },
+    {
+      "canonical_name": "Williams Arena",
+      "final_venue_id": "VEN-000230",
+      "final_venue_key": "williams-arena",
+      "research_venue_id": "VEN-000230",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "williams-arena"
+    },
+    {
+      "canonical_name": "WVU Coliseum",
+      "final_venue_id": "VEN-000235",
+      "final_venue_key": "wvu-coliseum",
+      "research_venue_id": "VEN-000235",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "wvu-coliseum"
+    },
+    {
+      "canonical_name": "Xfinity Mobile Arena",
+      "final_venue_id": "VEN-000237",
+      "final_venue_key": "xfinity-mobile-arena",
+      "research_venue_id": "VEN-000237",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "xfinity-mobile-arena"
+    }
+  ],
+  "venue_reconciliation": null
+}
