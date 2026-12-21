@@ -1,0 +1,128 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "dfbf588c716e40a2a7a35667cc42ec4a10c0d9b8d4a07ad6c923d6e835b47025",
+    "implementation-stage2-status.json": "41106ad5779f62a5ac39b733b6abf0ebb997ae580edf9ffb4080ec7661b8df11",
+    "plan.json": "07ce1934d7c35f14e328eec95098b7a7da9a7fb71d5c5b8fd60981c821fa4aea",
+    "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+    "review.md": "2bae597c320ccc3f1364448d16ae6c17c7e8867af5ed23ea223c83b9c66d98fe"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "dfbf588c716e40a2a7a35667cc42ec4a10c0d9b8d4a07ad6c923d6e835b47025",
+    "implementation-stage2-status.json": "eb0ffb6861fd943826d3a049e80090113f79325912cd81acb772fa3885c50ae7",
+    "plan.json": "ec1ef2ec5ba9723b224f1c570733e213b2b838df2847d5dfa3c16ec0599089d5",
+    "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+    "review.md": "3488492e97c26cd86ca8f38c629f1564538ae0810ae645c88640fe905c6b8709"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "dfbf588c716e40a2a7a35667cc42ec4a10c0d9b8d4a07ad6c923d6e835b47025",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 3,
+      "discrepancy": 26,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 33,
+    "decision_fields": {
+      "game_date": 6,
+      "game_identity": 2,
+      "overtime_periods": 3,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "score": 8,
+      "site_type": 12
+    },
+    "site_or_han_review_decision_ids": [
+      "DISCREPANCY-UAB-R0029-SITE_TYPE",
+      "DISCREPANCY-UAB-R0118-SITE_TYPE",
+      "DISCREPANCY-UAB-R0288-SITE_TYPE",
+      "DISCREPANCY-UAB-R0296-SITE_TYPE",
+      "DISCREPANCY-UAB-R0352-SITE_TYPE",
+      "DISCREPANCY-UAB-R0361-SITE_TYPE",
+      "DISCREPANCY-UAB-R0382-SITE_TYPE",
+      "DISCREPANCY-UAB-R0419-SITE_TYPE",
+      "DISCREPANCY-UAB-R0539-SITE_TYPE",
+      "DISCREPANCY-UAB-R0645-SITE_TYPE",
+      "DISCREPANCY-UAB-R0664-SITE_TYPE",
+      "DISCREPANCY-UAB-R0665-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 12,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "uab"
+  ],
+  "phase0_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "phase0_successor_path": ".remote-implementation/successors/uab/uab-phase0-0002/successor-manifest.json",
+  "phase0_successor_sha256": "24fc98b59272f09d2de0f17e9de6e74fa63f8ead523526414f3049b6471635df",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 3,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 3,
+      "discrepancy": 26,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 33,
+    "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "discrepancies_to_add": 26,
+    "existing_game_matches": 683,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 868,
+    "plan_path": ".onboarding/uab/plan.json",
+    "review_path": ".onboarding/uab/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "request_id": "uab-stage2-census-0007",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/uab/uab-stage2-current-main-refresh-0006/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "9c8c9cd9003e58d12a2a7ebc308aafa062561a575ca0df17674e74cd3b1369b9",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/uab/uab-stage2-current-main-refresh-0006/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/uab/uab-stage2-opponent-display-0004/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "3b89ac9bbf88c03e43165f8a14e63cf5ccf1b4123e40d396cbb3b3b4c298c41b",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/uab/uab-stage2-opponent-display-0004/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+  "target_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+    "after_status": "",
+    "after_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+    "before_head_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+    "before_status": "",
+    "before_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

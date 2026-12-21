@@ -1,0 +1,44 @@
+{
+  "branch": "remote-stage2-census/uab-8076d8d68d9a",
+  "capability_census": {
+    "path": ".onboarding/uab/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 1
+  },
+  "head_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+  "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "integration_semantic_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 3,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 3,
+      "discrepancy": 26,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 33,
+    "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "discrepancies_to_add": 26,
+    "existing_game_matches": 683,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 868,
+    "plan_path": ".onboarding/uab/plan.json",
+    "review_path": ".onboarding/uab/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
