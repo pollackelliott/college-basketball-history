@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "florida-atlantic-stage2-proposal-0008",
+  "school_key": "florida-atlantic",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "9859abf7b225de639f3684cd5f86eb5e6bd0667c",
+  "previous_control_state_sha256": "ff44188c5019667aba1d6d175fdd5dbc09dc7a24b4303705c73ca7f5a159f695",
+  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "creation_provenance": {
+    "origin": "Verified blocker-free FAU display successor checkpoint 1181; exact 20-decision recommendation map; bounded evidence challenge.",
+    "authorization": "Owner Proceed; read-only proposal rehearsal only; no Gate 1 approval or tracked mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/florida-atlantic/florida-atlantic-stage2-opponent-display-0006/successor-manifest.json",
+    "sha256": "6e7b4d0e98b9d61c5093c229bc3843c14e64247a75e880264cf770f7c3de0849"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/florida-atlantic-stage2-proposal-0008/recommendation-map.json",
+    "sha256": "e8fadc029fe4992be25dd64fc600fc6c6477a62e9347ab0706d32d6a2551d36f"
+  },
+  "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb"
+}
