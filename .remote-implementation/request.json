@@ -1,55 +1,59 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-stage2-gate1-fill-0010",
-  "school_key": "florida-atlantic",
-  "operation": "STAGE2_GATE1_FILL",
-  "previous_control_state_commit": "c5ca9cc16bf8a3feb49146a7fcd381bd636bd30e",
-  "previous_control_state_sha256": "bb606d4c88ed756c1da7d6b5d8661ee5c4a0b618216dadd4c4b7abbc2c94fa7b",
-  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
-  "creation_provenance": {
-    "origin": "Explicit owner Gate 1 approval in response to independently verified FAU checkpoint 1183 and exact proposal 0009.",
-    "authorization": "Exact owner approval quoted in owner_gate_1_approval; permanent fill-to-apply continuation only. No release or Gate 2 authority."
-  },
+  "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522",
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": true
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "target_branch": "data/florida-atlantic-onboarding",
-  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage2-proposal-0009/checkpoint-manifest.json",
-    "sha256": "d1360563ffdbc198e5566571de17e891753e9f4899a86450a7ae2c3fe0994e89"
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from florida-atlantic-stage2-gate1-fill-0010",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-stage2-proposal-0009/stage2-proposal-rehearsal-verification.json",
-    "sha256": "b5a32102a11acc775ebe3358a3e1ee75ef4505b273c7640beed00307de14c1a2"
-  },
-  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
-  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "decision_id_set_sha256": "c6a677e692e0622d3cf53976a2d6b6a980f475f9e398256bb811578626e51e2d",
   "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
-  "recommendation_map_sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4",
-  "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522",
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to independently verified OWNER GATE 1 READY checkpoint 1183: exact 20-decision packet, five USE_SOURCE, six NORMALIZE_SOURCE_TO_CANONICAL, four LEAVE_UNRESOLVED, three existing identity matches, accomplishments verification and publication decision. Preserve all 1140 institutional games, 1988-89 through 2025-26, owner-approved 1993-94+ top-level scope, immutable 490-650 Freeze record and all 56 approved NON_D1 identities. Preserve documented neutral-site uncertainty. No Gate 2 or release approval.",
-    "proposal_checkpoint_sha256": "d1360563ffdbc198e5566571de17e891753e9f4899a86450a7ae2c3fe0994e89",
-    "decision_universe_sha256": "d334fbb3a55d4fd4712e05a2ab920c69eaba5a56a310452a9c8741543e7d97fa",
-    "recommendation_map_sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4",
-    "approved_plan_hash_preview": "d4ccaba75f720856efeecfce06cbc7b57ae1e998043ccfb0a39230ea49277522"
-  },
+  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "filled_review_sha256": "e657a3da56b9b9de506f11ab65879ee07b08167bda713f1c85211794a4b3c588",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "florida-atlantic-stage2-apply-0013",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "florida-atlantic-stage2-preseal-0011",
-    "seal_request_id": "florida-atlantic-stage2-seal-0012",
-    "apply_request_id": "florida-atlantic-stage2-apply-0013"
-  }
+    "seal_request_id": "florida-atlantic-stage2-seal-0012"
+  },
+  "previous_control_state_commit": "c2a7463f18314488aa8faa6fb334ac40cb7bc315",
+  "previous_control_state_sha256": "ad0b7d14ffd83a2cde64a145a6fafef57954bebb382867fdf5832063635ac4a5",
+  "recommendation_map_sha256": "9549fa1f9d1228f6ebdb67b387a7dec8809bd443a10334440827933ac05c3cc4",
+  "request_id": "florida-atlantic-stage2-preseal-0011",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage2-gate1-fill-0010/checkpoint-manifest.json",
+    "sha256": "9dede15938b8ad3416712d3ce415b60392096d8afc9947deb1b27b3fe04c0d80"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-stage2-gate1-fill-0010/stage2-gate1-fill-verification.json",
+    "sha256": "e91580a1331653bf70f5cb01509449a16631c3beaf2cd123edaa52b80cdd07d2"
+  },
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb"
 }
