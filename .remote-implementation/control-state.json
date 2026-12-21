@@ -1209,18 +1209,19 @@
     "tulane-release-production-0026",
     "uab-stage1-0001",
     "uab-phase0-0002",
-    "uab-stage2-census-0003"
+    "uab-stage2-census-0003",
+    "uab-stage2-opponent-display-0004"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:50707879125:1",
+  "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-stage2-opponent-display-0004",
+  "active_request_sha256": "f27243b7c18ef348579525e3ccc2e1f9a7153c01f1e3d7f203c3c7415e4e1a5c",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2408,8 +2409,11 @@
     "target_branch": "data/uab-onboarding",
     "target_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50707879125",
+  "lock_acquisition_request_commit": "ee41067dfe8e14f40d25acca04d8b9bb50d67922",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
