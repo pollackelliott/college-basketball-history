@@ -1237,17 +1237,18 @@
     "florida-atlantic-release-readiness-0014",
     "florida-atlantic-release-preview-0015",
     "florida-atlantic-release-gate2-0016",
-    "florida-atlantic-release-production-0017"
+    "florida-atlantic-release-production-0017",
+    "south-florida-stage1-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "south-florida-stage1-0001",
+  "active_request_sha256": "167fccc2b8901f41b85b36611849b44050acdafb7913448b7aa48a0d69a80efc",
+  "active_school_key": "south-florida",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2465,8 +2466,11 @@
     "request_id": "florida-atlantic-release-production-0017",
     "school_key": "florida-atlantic"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50909411349",
+  "lock_acquisition_request_commit": "4004008f40fb7156fd7d88432ca9c237f34a3698",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
