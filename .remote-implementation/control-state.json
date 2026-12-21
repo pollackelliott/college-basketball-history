@@ -1207,18 +1207,19 @@
     "tulane-release-preview-0024",
     "tulane-release-gate2-0025",
     "tulane-release-production-0026",
-    "uab-stage1-0001"
+    "uab-stage1-0001",
+    "uab-phase0-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:50697749217:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-phase0-0002",
+  "active_request_sha256": "348f773518cebc02ed895d480099ae6a8b3cfe4ceeefbac992893f4f5747ca1e",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2399,8 +2400,11 @@
     "stage1_reconciliation_sha256": "12f4bbacf36a8240fff0b7aaae0ec74fbe93916fb5735538d7eec002c8e19ba5",
     "stage1_status": "PASS"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50697749217",
+  "lock_acquisition_request_commit": "616f7783f329bfb96bb065fdc90bfe55945c4c4e",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }

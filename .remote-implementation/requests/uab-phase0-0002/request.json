@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-phase0-0002",
+  "school_key": "uab",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "781582200c2c8751b37e227947445c3ab239c942",
+  "previous_control_state_sha256": "c1ce696362ed26623f4dff8cd70835b3e765eb83ff6edaf6a3f535afdeaa32a2",
+  "expected_protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "creation_provenance": {
+    "origin": "Stage 1 PASS checkpoint 1162 at 781582200c2c8751b37e227947445c3ab239c942; registered Freeze 0037; explicit exclusive Implementation authorization and owner Continue.",
+    "authorization": "Guarded ordinary Phase 0 and automatic first Stage 2 census. Preserve all 1553 games, 980-573, INCEPTION+ 1978-79 through 2025-26 and accepted historical authority. No owner gates, release or shared maintenance."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": true,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "e6e9396d8f38697ce26361941f7f1859be11713533b7dff66116485155b3dcd0",
+    "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "a8b3ace9c4d5c22e81ad64b3125cce5966e29fa4",
+      "path_prefix": "uab-freeze-0037.part-0000.b64",
+      "part_count": 1,
+      "sha256": "e6e9396d8f38697ce26361941f7f1859be11713533b7dff66116485155b3dcd0"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "target_branch": "data/uab-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-stage1-0001/checkpoint-manifest.json",
+    "sha256": "343492ef11cbef0463a99d9e7bcbf9fd7abef4dabe6582419253aeaa29c4b9d9"
+  },
+  "history_scope": {
+    "start_season": "1978-1979",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; UAB Research Freeze 0037, institutional inception 1978-79 through 2025-26. Preserve all 1553 games and 980-573 record."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "uab-stage2-census-0003"
+  }
+}
