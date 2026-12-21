@@ -1,0 +1,79 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 3,
+  "change_row_count": 3,
+  "changes": [
+    {
+      "authority_names": [
+        "American (Puerto Rico)",
+        "American-Puerto Rico"
+      ],
+      "authority_signature": "americanpuertorico",
+      "canonical_opponent_key": "american-puerto-rico",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "American University of Puerto Rico"
+      ],
+      "target_row_count": 1,
+      "to_name": "American-Puerto Rico"
+    },
+    {
+      "authority_names": [
+        "Benedictine"
+      ],
+      "authority_signature": "benedictine",
+      "canonical_opponent_key": "benedictine-kansas",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Benedictine (KS)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Benedictine"
+    },
+    {
+      "authority_names": [
+        "Saint Mary's University of Minnesota"
+      ],
+      "authority_signature": "saintmarysuniversityofminnesota",
+      "canonical_opponent_key": "saint-marys-minnesota",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Saint Mary’s (MN)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Saint Mary's University of Minnesota"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "uab",
+  "source_game_display_change_keys": 3,
+  "source_game_display_change_rows": 3,
+  "source_game_display_changes": [
+    {
+      "from_name": "Benedictine (KS)",
+      "normalized_opponent_key": "benedictine-kansas",
+      "source_game_id": "UAB-R0089",
+      "to_name": "Benedictine"
+    },
+    {
+      "from_name": "Saint Mary’s (MN)",
+      "normalized_opponent_key": "saint-marys-minnesota",
+      "source_game_id": "UAB-R0153",
+      "to_name": "Saint Mary's University of Minnesota"
+    },
+    {
+      "from_name": "American University of Puerto Rico",
+      "normalized_opponent_key": "american-puerto-rico",
+      "source_game_id": "UAB-R0511",
+      "to_name": "American-Puerto Rico"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1216,15 +1216,15 @@
   "active_lock_commit": "922439d1826c52abcf4ac23a6a53539fe8e5102d",
   "active_lock_owner": "github-actions:50707879125:1",
   "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "active_prepared_tree_sha": "87f7310a33dd42e326249730ab10565f5dfcd17e",
   "active_request_id": "uab-stage2-opponent-display-0004",
   "active_request_sha256": "f27243b7c18ef348579525e3ccc2e1f9a7153c01f1e3d7f203c3c7415e4e1a5c",
   "active_school_key": "uab",
   "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/uab/uab-stage2-opponent-display-0004/writeahead-manifest.json",
+  "active_writeahead_sha256": "dbc8ad342428140132811c9fe01255f44210588688ecc14b15f7c590a6200d89",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2415,5 +2415,5 @@
   "lock_acquisition_request_commit": "ee41067dfe8e14f40d25acca04d8b9bb50d67922",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

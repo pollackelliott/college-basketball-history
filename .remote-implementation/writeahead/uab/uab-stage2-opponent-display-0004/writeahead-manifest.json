@@ -1,0 +1,68 @@
+{
+  "allowed_paths": [
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/uab/opponents.csv": "e47c01c61d43d1a440a91a1decf6d4af14d457209bcbe1b304617b3b79bdf9c1",
+    "schools/uab/source-games.csv": "de465a2cf9c12f0b42fb8b0cfd6d78311889d2e3ec652244b928820ab7d35134"
+  },
+  "changed_paths": [
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv"
+  ],
+  "commit_message": "Normalize uab historical opponent display representation",
+  "expected_blocker_keys": [
+    "american-puerto-rico",
+    "benedictine-kansas",
+    "saint-marys-minnesota"
+  ],
+  "expected_target_predecessor_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "field_level_proof_sha256": "b83f80e17c8d23b55debdc29482eefa028f0d161398fed0b9a2ee6a47bbf899f",
+  "global_lock_commit": "922439d1826c52abcf4ac23a6a53539fe8e5102d",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "acb022cb5c719f2cec8b87a4b882e9fe7771acad85bb4cbb82b439e470abed01",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "prepared_parent_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "prepared_tree_sha": "87f7310a33dd42e326249730ab10565f5dfcd17e",
+  "protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "repository_validation": "PASS",
+  "request_id": "uab-stage2-opponent-display-0004",
+  "request_sha256": "f27243b7c18ef348579525e3ccc2e1f9a7153c01f1e3d7f203c3c7415e4e1a5c",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_drift_after": {
+    "baseline_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+    "school_key": "uab",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+    "integration_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+    "school_key": "uab",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "b044f434d183cdb0fe01b25bcdc61c5e001dd4d27517d54133373aac073d38d9",
+    "field-level-proof.json": "b83f80e17c8d23b55debdc29482eefa028f0d161398fed0b9a2ee6a47bbf899f",
+    "integration-freeze.json": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+    "normalization-report.json": "acb022cb5c719f2cec8b87a4b882e9fe7771acad85bb4cbb82b439e470abed01",
+    "semantic-drift-proof.json": "fb0052770c771bd90c09d00b00d762d4ff34fbe11927df946517802e43c6d0fd"
+  },
+  "source_game_normalized_name_row_count": 3,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/uab/uab-stage2-census-0003/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "b044f434d183cdb0fe01b25bcdc61c5e001dd4d27517d54133373aac073d38d9",
+  "sync_current_d1": false,
+  "target_branch": "data/uab-onboarding"
+}
