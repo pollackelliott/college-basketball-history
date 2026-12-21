@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0025",
+  "stage": "3A-2",
+  "status": "OWNER_CARD_REVIEW_READY",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "current_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "parent_registration_commit": "2fc622df84f19d7954730d4805db29ce260fe16f",
+  "parent_artifact_sha256": "0e32af97eb0a5e4cac9419f39a8c08cc1e3f5f5d5ba9be22e301a4eb4d816979",
+  "artifact_filename": "charlotte-stage3a2-card-review-0025.zip",
+  "artifact_bytes": 34849117,
+  "artifact_sha256": "bd7e1d936d0dac24fa562ca0712739065bb1a7d5ea2509a7cd3cbaba950dbb10",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 132,
+  "unchanged_original_members": 123,
+  "ledger_sha256": "e70079690c8748945eb2f4b054736974c6407cadd9b2d19cd24e5bcd5dc500f1",
+  "authoring_venues_sha256": "fc059f6a394a7c5ae921c9595b1b2c9bb5e858794c2642e9d6b60c60d31c6abd",
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "regular_season_site_census": {
+    "HOME": 828,
+    "OPPONENT_HOME": 718,
+    "NEUTRAL": 124,
+    "UNKNOWN": 0
+  },
+  "home_venue_and_geography_assigned": 828,
+  "principal_facilities": 6,
+  "card_model_sha256": "3de9ade3ab3dc84ae75149dcf0918f1ef3ab31d8d9ac164adce41dcfe85f36ea",
+  "card_preview_sha256": "3b274a4216b8d667161c01f9213106a3e9b878da84c29c1c5f0754055028dd28",
+  "permanent_preview_tool_git_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+  "owner_card_corrections": [
+    "Belk Gymnasium: omit Mine Shaft nickname.",
+    "Independence Arena: Formerly Charlotte Coliseum I.",
+    "Charlotte Coliseum (1988): display as Charlotte Coliseum II."
+  ],
+  "verification": "PASS: authenticated exact tool bytes; parent preview reproduced; corrected preview reproduced twice and separately from successor ZIP; manifest and historical member byte equivalence verified. No actual website renderer, external CI or deployment claim.",
+  "stage3a2_complete": false,
+  "stage3a_complete": false,
+  "next_action": "Obtain explicit final card approval, record durably, close Stage 3A-2, then proceed to Stage 3A-3 under existing owner authorization. FAU retains exclusive Implementation."
+}
