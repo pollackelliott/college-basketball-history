@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "02b3666eab7636d98e72950ed3ec7101f95e8b4dfc7ea3d919d77114ae77022d",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/uab/uab-release-readiness-0013/pr-body.md",
+  "body_sha256": "fc1aff0705d8a816f3ccad4a7f27eb65d45e24a1e3678e205d385ad5c81d9e5b",
+  "head_branch": "data/uab-onboarding",
+  "head_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish UAB history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "uab-release-preview-0014",
+  "readiness_request_id": "uab-release-readiness-0013",
+  "release_manifest_sha256": "fd0f960bfe8aab9879b126f891a45c1908fe24eca3a1e97da3a64d7c89bf2488",
+  "schema_version": 1,
+  "school_key": "uab"
+}

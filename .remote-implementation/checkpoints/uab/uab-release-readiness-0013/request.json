@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-release-readiness-0013",
+  "school_key": "uab",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "b2cc195169542a13772c77c3b5b5e4807044ea8f",
+  "previous_control_state_sha256": "6d3a355e9e114843c76ee92bc7bb703663dfc2f77325de2682d086f9aed603e9",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "creation_provenance": {
+    "origin": "Owner Continue after fresh independently verified sealed apply checkpoint 1172.",
+    "authorization": "Ordinary release preparation through exact fresh Preview only. No Gate 2 or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/uab/uab-stage2-apply-0012/successor-manifest.json",
+    "sha256": "2af2fc255da7d21a177952fc612aa2898659d59c2c282ce2557bbd9b99c88014"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/uab/uab-stage2-apply-0012/stage2-sealed-apply-verification.json",
+    "sha256": "8a10eb83f5f76a4485f7e46d93be210e0131fd76878f9b6911d3401ff83f8077"
+  },
+  "approved_plan_hash": "02b3666eab7636d98e72950ed3ec7101f95e8b4dfc7ea3d919d77114ae77022d",
+  "release_manifest_sha256": "fd0f960bfe8aab9879b126f891a45c1908fe24eca3a1e97da3a64d7c89bf2488",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "uab-release-preview-0014"
+  }
+}
