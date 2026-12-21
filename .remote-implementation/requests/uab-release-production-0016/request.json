@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-release-production-0016",
+  "school_key": "uab",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "291ab7a3c5289d7f018073b759ebfd29a53cafe9",
+  "previous_control_state_sha256": "e0e2d9df90524247c50b94d289534d9e18bf6607ec2743e93c9b2a0722ac1609",
+  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "creation_provenance": {
+    "origin": "Fresh independently verified Gate 2 checkpoint 1175 and exact-head two-parent merge of PR 866; merged PR and protected main reauthenticated.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+  "pr_number": 866,
+  "merge_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-release-gate2-0015/checkpoint-manifest.json",
+    "sha256": "236a6bcaf37edf9916876ef634cb7e9cadd1aa0a9f426da8d03b276262748380"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/uab/uab-release-gate2-0015/gate2-approval-verification.json",
+    "sha256": "d1d8cacbd621df6081623a27cade5dacb0ea55e5cfb970dab94d263e421f60de"
+  }
+}
