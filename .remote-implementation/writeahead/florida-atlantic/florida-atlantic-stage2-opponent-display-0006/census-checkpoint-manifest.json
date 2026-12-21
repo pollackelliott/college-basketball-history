@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "3dd974794e46fdf74774008119f5a67eae35f0f485deb8bd47675e0dec0b2b17",
+    "implementation-stage2-status.json": "3a74ba2860a9922a266ac8317cf8fe562c79f3657fbe3a0092b6f5207b3aa0a9",
+    "plan.json": "5c532c737cc425fc3ee593bdb7b7b902d530e352b0adbb9415f59e76c8846088",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "49a89b451dfe5095d0b54a4ff46eb3e83220fc7691799741156d70092a91914c"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "3dd974794e46fdf74774008119f5a67eae35f0f485deb8bd47675e0dec0b2b17",
+    "implementation-stage2-status.json": "9d8329392a0419c30d31ffd6eebb8159deadaa166226ef279395c7a0485c91b0",
+    "plan.json": "d9df99d6027e88eceb21a381c175eb442681051c4ff74ad5660fe2e2d2effa68",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "49628ec2b9b92e8a5003941e81f37c45401dc0bff6035cb2ec396c45c455bace"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "3dd974794e46fdf74774008119f5a67eae35f0f485deb8bd47675e0dec0b2b17",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 6,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 6,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "florida-atlantic"
+  ],
+  "phase0_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "phase0_successor_path": ".remote-implementation/successors/florida-atlantic/florida-atlantic-phase0-0004/successor-manifest.json",
+  "phase0_successor_sha256": "a6ab1edf57cc8df33d05404c9471cddc96aef8825a26dad3181d5c9a7364276e",
+  "preflight": {
+    "blocker_count": 6,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/florida-atlantic/plan.json",
+    "review_path": ".onboarding/florida-atlantic/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "request_id": "florida-atlantic-stage2-census-0005",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "target_tree_sha": "ad9c7306a768e2a8a0439b92b72d2f7e2036bf5f",
+  "tracked_mutation_proof": {
+    "after_head_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+    "after_status": "",
+    "after_tree_sha": "ad9c7306a768e2a8a0439b92b72d2f7e2036bf5f",
+    "before_head_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+    "before_status": "",
+    "before_tree_sha": "ad9c7306a768e2a8a0439b92b72d2f7e2036bf5f",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

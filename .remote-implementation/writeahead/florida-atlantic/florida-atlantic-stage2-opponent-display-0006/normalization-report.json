@@ -1,0 +1,159 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 6,
+  "change_row_count": 6,
+  "changes": [
+    {
+      "authority_names": [
+        "Central State"
+      ],
+      "authority_signature": "centralstate",
+      "canonical_opponent_key": "central-state-ohio",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Central State (OH)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Central State"
+    },
+    {
+      "authority_names": [
+        "Concordia College (NY)"
+      ],
+      "authority_signature": "concordiacollegeny",
+      "canonical_opponent_key": "concordia-new-york",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Concordia (NY)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Concordia College (NY)"
+    },
+    {
+      "authority_names": [
+        "Mercy"
+      ],
+      "authority_signature": "mercy",
+      "canonical_opponent_key": "mercy",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Mercy University"
+      ],
+      "target_row_count": 1,
+      "to_name": "Mercy"
+    },
+    {
+      "authority_names": [
+        "Methodist"
+      ],
+      "authority_signature": "methodist",
+      "canonical_opponent_key": "methodist",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Methodist University"
+      ],
+      "target_row_count": 1,
+      "to_name": "Methodist"
+    },
+    {
+      "authority_names": [
+        "Shepherd University"
+      ],
+      "authority_signature": "shepherduniversity",
+      "canonical_opponent_key": "shepherd",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Shepherd"
+      ],
+      "target_row_count": 1,
+      "to_name": "Shepherd University"
+    },
+    {
+      "authority_names": [
+        "Southeastern University"
+      ],
+      "authority_signature": "southeasternuniversity",
+      "canonical_opponent_key": "southeastern-florida",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Southeastern University (FL)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Southeastern University"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "source_game_display_change_keys": 6,
+  "source_game_display_change_rows": 9,
+  "source_game_display_changes": [
+    {
+      "from_name": "Concordia (NY)",
+      "normalized_opponent_key": "concordia-new-york",
+      "source_game_id": "FAU-0016",
+      "to_name": "Concordia College (NY)"
+    },
+    {
+      "from_name": "Southeastern University (FL)",
+      "normalized_opponent_key": "southeastern-florida",
+      "source_game_id": "FAU-0034",
+      "to_name": "Southeastern University"
+    },
+    {
+      "from_name": "Concordia (NY)",
+      "normalized_opponent_key": "concordia-new-york",
+      "source_game_id": "FAU-0043",
+      "to_name": "Concordia College (NY)"
+    },
+    {
+      "from_name": "Methodist University",
+      "normalized_opponent_key": "methodist",
+      "source_game_id": "FAU-0044",
+      "to_name": "Methodist"
+    },
+    {
+      "from_name": "Mercy University",
+      "normalized_opponent_key": "mercy",
+      "source_game_id": "FAU-0045",
+      "to_name": "Mercy"
+    },
+    {
+      "from_name": "Shepherd",
+      "normalized_opponent_key": "shepherd",
+      "source_game_id": "FAU-0070",
+      "to_name": "Shepherd University"
+    },
+    {
+      "from_name": "Mercy University",
+      "normalized_opponent_key": "mercy",
+      "source_game_id": "FAU-0074",
+      "to_name": "Mercy"
+    },
+    {
+      "from_name": "Central State (OH)",
+      "normalized_opponent_key": "central-state-ohio",
+      "source_game_id": "FAU-0103",
+      "to_name": "Central State"
+    },
+    {
+      "from_name": "Central State (OH)",
+      "normalized_opponent_key": "central-state-ohio",
+      "source_game_id": "FAU-0136",
+      "to_name": "Central State"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,71 @@
+{
+  "allowed_paths": [
+    "schools/florida-atlantic/opponents.csv",
+    "schools/florida-atlantic/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/florida-atlantic/opponents.csv": "76e465b31fbc692f5954272a4a2442ba6458d8aca22392f3b8343887c225e763",
+    "schools/florida-atlantic/source-games.csv": "4ca2b9ec463248b8aeaba347283b62a991c6131b0c910d98a0d76e7c5b418797"
+  },
+  "changed_paths": [
+    "schools/florida-atlantic/opponents.csv",
+    "schools/florida-atlantic/source-games.csv"
+  ],
+  "commit_message": "Normalize florida-atlantic historical opponent display representation",
+  "expected_blocker_keys": [
+    "central-state-ohio",
+    "concordia-new-york",
+    "mercy",
+    "methodist",
+    "shepherd",
+    "southeastern-florida"
+  ],
+  "expected_target_predecessor_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "field_level_proof_sha256": "3b2a0c9ef7b3394e31c7dce0b4a864ac76ffb5de63ac588017bab7eec3c3d91e",
+  "global_lock_commit": "73d9c97beacd3cf1ebe53d833444fd66393fd22e",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "a255cd34ca078c534a24fa0a37a1d55a4f151fbd57aec5e225ccc6f3e2fcb8c9",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "935ea6360cb8ef09090f983f0170374e727ac9bb",
+  "prepared_parent_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "prepared_tree_sha": "ecac753eaf4a9487e6627d2787484921a01ae189",
+  "protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "repository_validation": "PASS",
+  "request_id": "florida-atlantic-stage2-opponent-display-0006",
+  "request_sha256": "81084e06e64bf7796d1168dbd2e3e1377aa0b07efef6210e66d90d20dfd6125f",
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "semantic_drift_after": {
+    "baseline_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+    "integration_base_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+    "school_key": "florida-atlantic",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+    "integration_base_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+    "school_key": "florida-atlantic",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "13dc158357aa33fd17e034ab1965208cee11aaa049ba596f6f4d3cff89e6c80b",
+    "field-level-proof.json": "3b2a0c9ef7b3394e31c7dce0b4a864ac76ffb5de63ac588017bab7eec3c3d91e",
+    "integration-freeze.json": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+    "normalization-report.json": "a255cd34ca078c534a24fa0a37a1d55a4f151fbd57aec5e225ccc6f3e2fcb8c9",
+    "semantic-drift-proof.json": "ccbe7d8fcbd3e0116bbdadda7cb2b6236b3e7797c89181dd24028f5103f0b94e"
+  },
+  "source_game_normalized_name_row_count": 9,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage2-census-0005/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "13dc158357aa33fd17e034ab1965208cee11aaa049ba596f6f4d3cff89e6c80b",
+  "sync_current_d1": false,
+  "target_branch": "data/florida-atlantic-onboarding"
+}
