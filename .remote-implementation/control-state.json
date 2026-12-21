@@ -1221,17 +1221,18 @@
     "uab-release-readiness-0013",
     "uab-release-preview-0014",
     "uab-release-gate2-0015",
-    "uab-release-production-0016"
+    "uab-release-production-0016",
+    "florida-atlantic-stage1-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "florida-atlantic-stage1-0001",
+  "active_request_sha256": "1a68ec341b6dccac7abc71a5c4c0f0dfd287f0af8d9ceb732ab2ea867d9867c4",
+  "active_school_key": "florida-atlantic",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2434,8 +2435,11 @@
     "request_id": "uab-release-production-0016",
     "school_key": "uab"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50823117348",
+  "lock_acquisition_request_commit": "8a51111d05b85c86f3bacccefe6a7093f6a830a8",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
