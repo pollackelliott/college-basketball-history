@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-stage1-0003",
+  "request_id": "florida-atlantic-phase0-0004",
   "school_key": "florida-atlantic",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "c8f9c6cb49fc5bd6bf18c38bd5f811ad6dc0d1be",
-  "previous_control_state_sha256": "373e131d58c013a1ae8572b79ccba534212e015b14ec2a41a5f343a1361a9ed1",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "0fe149338eb96e0d6de3f88979e525314d3f7e89",
+  "previous_control_state_sha256": "1b4c380b68a549d0a8c3ac5a0bcafb20eac1a13e04e73b508152765595188911",
   "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "creation_provenance": {
     "origin": "Control Center exclusive Florida Atlantic ordinary Implementation authorization; Research Freeze 0025 registered at 4f88c79cf2a94e0cfaa8bd04be9a394cca1787c2; owner-uploaded exact transport verified at e3d5d6aedd5c01b102e9f1db820b2fa58d41a0d4; transport newline corrected without changing ZIP; recovery checkpoint 1177 verified; owner Continue",
-    "authorization": "Read-only Stage 1 inventory only. Preserve all 1140 games, 490-650, complete institutional history 1988-89 through 2025-26, approved 1993-94+ Division I scope and 56 approved NON_D1 identities. No Phase 0, shared maintenance, owner gates or release."
+    "authorization": "Owner Continue after verified zero-blocker Stage 1; bounded ordinary Phase 0 with independently verified read-only first Stage 2 census continuation. No repair, recommendations, owner gates or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -33,5 +33,20 @@
     }
   },
   "venue_reconciliation": null,
-  "conference_reconciliation": null
+  "conference_reconciliation": null,
+  "target_branch": "data/florida-atlantic-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage1-0003/checkpoint-manifest.json",
+    "sha256": "0c91c57d55d5ba0621b92e661c533069299213986a4ee0bd9e003f19275403ef"
+  },
+  "history_scope": {
+    "start_season": "1993-1994",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1993-94+",
+    "notes": "Owner-approved top-level scope 1993-94+ matches current main reference. Complete institutional inception 1988-89 through 2025-26; preserve all 1140 games, 490-650 record and 56 approved NON_D1 identities. Scope classifies, never clips institutional history."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "florida-atlantic-stage2-census-0005"
+  }
 }
