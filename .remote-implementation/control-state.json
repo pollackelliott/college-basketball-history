@@ -1231,15 +1231,15 @@
   "active_lock_commit": "e495dd683b50e88996c92bc2caf50f7ecb26cf7e",
   "active_lock_owner": "github-actions:50849920867:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "active_prepared_tree_sha": "ad9c7306a768e2a8a0439b92b72d2f7e2036bf5f",
   "active_request_id": "florida-atlantic-phase0-0004",
   "active_request_sha256": "33ee25ebb0120a4a6a66d103b5c286332506707e87157e84c14f76a8fc31d9d9",
   "active_school_key": "florida-atlantic",
   "active_target_branch": "data/florida-atlantic-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/florida-atlantic/florida-atlantic-phase0-0004/writeahead-manifest.json",
+  "active_writeahead_sha256": "95bb78b8ba182beb143025697ecd55c9b4b2b079d609be8db9e44d3f3da1d80e",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2439,5 +2439,5 @@
   "lock_acquisition_request_commit": "974487f3e9a1c48254b08987066b7a07336e7869",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
