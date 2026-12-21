@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0018",
+  "stage": 2,
+  "status": "COMPLETE",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "current_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "parent_registration_commit": "cae27827e0275a5281b150fec09547cf212dbaab",
+  "parent_artifact_sha256": "18036bee54c15763801c992cbd7e4ec94f08b5a132b012730e418ec49253a5c1",
+  "artifact_filename": "charlotte-stage2-closeout-0018.zip",
+  "artifact_bytes": 31085268,
+  "artifact_sha256": "b694ec05f5765cf99d5d24496015c206e9635d4a8ca17b2b8408cce291d13028",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 73,
+  "preserved_parent_members": 60,
+  "ledger_byte_preserved": true,
+  "stage1_ledger_sha256": "7bbe6a8250a5c4b081724b237cab4dfda6b632dae61c8eea218e117ffa77f179",
+  "structured_stage2_ledger_sha256": "b3dd4150e02f7cf5b81ce49ea76ba862694bd50e07d2c0b02e83e53108e043b3",
+  "authoring_opponents_sha256": "aa50a0dc71788fc91bdc1add16e6b0e12e7e911c572215adc2a1b91ff6e164db",
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "seasons": 61,
+  "literal_labels": 780,
+  "normalized_families": 318,
+  "resolved_labels": 780,
+  "resolved_games": 1791,
+  "distinct_opponents": 278,
+  "current_d1": {
+    "identities": 213,
+    "games": 1626
+  },
+  "non_d1": {
+    "identities": 65,
+    "games": 165
+  },
+  "unassigned_games": 0,
+  "registry_display_corrections": 1,
+  "bounded_non_d1_adjudications": [
+    "CHA-1972-025 Clark Atlanta",
+    "CHA-1971-021 Florida Tech",
+    "CHA-1966-001 King"
+  ],
+  "source_conflict_notes_member": "stage2-source-conflict-notes-0018.json",
+  "verification": {
+    "result": "PASS",
+    "method": "Separate local read-only mechanical replay of exact ZIP, parent manifest, original row preservation, registry projection membership, row-to-label mapping, counts and authoring capsule; not external CI or Stage 3A-0"
+  },
+  "global_non_d1_key_reconciliation": "PENDING_CURRENT_MAIN_IMPLEMENTATION",
+  "stage2_complete": true,
+  "next_action": "STOP_AT_STAGE_3A_AUTHORIZATION; permanent Stage 3A-0 is first authorized operation; no Stage 1 reopen or Implementation changes."
+}
