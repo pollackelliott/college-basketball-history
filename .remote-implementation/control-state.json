@@ -1225,18 +1225,19 @@
     "uab-release-production-0016",
     "florida-atlantic-stage1-0001",
     "florida-atlantic-stage1-0003",
-    "florida-atlantic-phase0-0004"
+    "florida-atlantic-phase0-0004",
+    "florida-atlantic-stage2-census-0005"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "florida-atlantic-stage2-census-0005",
+  "active_request_sha256": "ba872e00debf5ab361df793e04e2be6a8a9123f3782b7f078a9477ae8d6fc52d",
+  "active_school_key": "florida-atlantic",
+  "active_target_branch": "data/florida-atlantic-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2439,8 +2440,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/florida-atlantic/florida-atlantic-phase0-0004/writeahead-manifest.json",
     "writeahead_manifest_sha256": "95bb78b8ba182beb143025697ecd55c9b4b2b079d609be8db9e44d3f3da1d80e"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50851000531",
+  "lock_acquisition_request_commit": "a9af5258001f2a9121f8bd5465bf31857dfa9a76",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
