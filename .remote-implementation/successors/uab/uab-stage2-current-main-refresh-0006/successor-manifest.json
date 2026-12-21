@@ -1,0 +1,68 @@
+{
+  "actual_published_target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "81e377d0b00d982f3e6ef8918afcddb4f4b7a23da9474f7419101ed6241b2cb8",
+    "site/data/teams/tennessee.json": "243de1a83616d8555939d18bb6725312d44722db8f9d0e22ef03c5f2e78320d5"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "site/data/teams/tennessee.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "final_transaction_state": "COMPLETE",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "main_changed_paths": [
+    "data/canonical/games.csv",
+    "site/data/teams/tennessee.json"
+  ],
+  "merge_base_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+    "notes.md": "dd01f295fa753144a602f196c13a9c77792fb160b9390a48354fe365a155dba9",
+    "opponents.csv": "e47c01c61d43d1a440a91a1decf6d4af14d457209bcbe1b304617b3b79bdf9c1",
+    "source-games.csv": "de465a2cf9c12f0b42fb8b0cfd6d78311889d2e3ec652244b928820ab7d35134",
+    "source-notes.md": "3335053214160a7bd208672dc4431822f766a275e22ac72ca03e3be860898cc6",
+    "venues.csv": "c290dabfd7da31caa69e2a7b1ecb6e899d41a8036fac072cf67e259b6ae1eb52"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+  "prepared_main_parent_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "prepared_parent_sha": "95523a1f837bac2154a826df1358cc0278f5a8fc",
+  "prepared_parents": [
+    "95523a1f837bac2154a826df1358cc0278f5a8fc",
+    "5f3d4d67422c2f37112a9a857e2ab0218b31f444"
+  ],
+  "prepared_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+  "prior_refresh_successor_path": null,
+  "prior_refresh_successor_sha256": null,
+  "protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "refresh_proof_sha256": "a86909a08b17a6413ed1336659f5df3a8dd2ec3469a8461fdfdad4fbf22b7a24",
+  "repository_validation": "PASS",
+  "request_id": "uab-stage2-current-main-refresh-0006",
+  "request_sha256": "cbc22d8b4681b1b86b97e0735032273c684d321b8c655ead03041f7e9b4da5e1",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "target_branch": "data/uab-onboarding",
+  "target_changed_paths": [
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/uab/conferences.csv",
+    "schools/uab/notes.md",
+    "schools/uab/opponents.csv",
+    "schools/uab/source-games.csv",
+    "schools/uab/source-notes.md",
+    "schools/uab/venues.csv"
+  ],
+  "writeahead_commit": "e6222e4f317ecdd5108cc3ccd88eea0141f4bb6a",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/uab/uab-stage2-current-main-refresh-0006/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "5a74767de35d9dc6f9952b27123dbb97f4abab970c465da0274f858d50cf811d"
+}
