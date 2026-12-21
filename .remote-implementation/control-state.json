@@ -1208,18 +1208,19 @@
     "tulane-release-gate2-0025",
     "tulane-release-production-0026",
     "uab-stage1-0001",
-    "uab-phase0-0002"
+    "uab-phase0-0002",
+    "uab-stage2-census-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-stage2-census-0003",
+  "active_request_sha256": "43717a30fcc2a76ab140e47ceab374e2837de19beffffd23c0b7e751bde28f83",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2406,8 +2407,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/uab/uab-phase0-0002/writeahead-manifest.json",
     "writeahead_manifest_sha256": "94ffa6b371d322026dba4ae7356b7ed2a4d1c0c0e908a9941ac6c7fc9fb76d18"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50698431776",
+  "lock_acquisition_request_commit": "71a70356044f019e4ed77c3d26b1175bf31adc72",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
