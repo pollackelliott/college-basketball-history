@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0019",
+  "stage": "3A-0",
+  "status": "COMPLETE",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "current_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "parent_registration_commit": "6992a3ee7c6ffd9e56e10f29e12d1a6a3edd40e7",
+  "parent_artifact_sha256": "b694ec05f5765cf99d5d24496015c206e9635d4a8ca17b2b8408cce291d13028",
+  "artifact_filename": "charlotte-stage3a0-census-0019.zip",
+  "artifact_bytes": 31751170,
+  "artifact_sha256": "bfe339ce424dacf5dc79dc322760bb2fc590362765cc8b360e434302b21eccdb",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 88,
+  "permanent_tool_manifest_entries_verified": 12,
+  "stage3a0_status_sha256": "b1945955f543478e74a232b89a87ff11a850ff822fea12ced535708467bad456",
+  "tool_git_blobs": {
+    "research_stage3a0.py": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "research_authoring_capsule.py": "031da60fb09cda92e668e09b8a14f1a9ab2026d3"
+  },
+  "verification": "Separate local exact-tool replay; 10 exact deterministic files and semantic status equivalent; no external CI claim",
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "partition": {
+    "regular_season": 1670,
+    "postseason": 121,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 3,
+    "OPPONENT_HOME": 1,
+    "NEUTRAL": 0,
+    "UNKNOWN": 1666
+  },
+  "stage3a_complete": false,
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY; Stage 3A-1 H/A/N completion under existing owner authorization. No historical research in 3A-0."
+}
