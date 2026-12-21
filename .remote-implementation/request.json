@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-release-preview-0015",
+  "request_id": "florida-atlantic-release-gate2-0016",
   "school_key": "florida-atlantic",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "cda5499f1b83b8f969551c041a827e724145e5fc",
-  "previous_control_state_sha256": "9d21336fa49afb66914cc48bcfa47f9a77e15c61d24cc2f0b750777f00779881",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "3d66b72e5f7e5c7b680971d4dcabe3dc663c0bed",
+  "previous_control_state_sha256": "858be78cc2dee184bdb96feaf646edab7898d7d39690f411c374cf930f12e135",
   "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "creation_provenance": {
-    "origin": "Independent FAU readiness checkpoint 1188 and exact packet-created PR #867.",
-    "authorization": "Existing release preparation through Owner Gate 2 readiness only; no merge or Production authority."
+    "origin": "Independently verified FAU checkpoint 1189, exact PR 867 and Preview deployment 8736852690.",
+    "authorization": "Owner explicitly replied 'Approved' following exact Preview presentation and request for Gate 2 approval. Final release phase authorized only for this exact sealed head."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,19 +26,36 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true
+    "release_preview_verify": false,
+    "release_gate2_approval": true
   },
   "target_branch": "data/florida-atlantic-onboarding",
   "target_sha": "3e346411dd3c69f9489d27e05dcda099587a3169",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-release-readiness-0014/checkpoint-manifest.json",
-    "sha256": "e38a062dbc400fbef52e45c6907850f06f4d112ed9b02dc62c0ec7eca951627c"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-release-readiness-0014/release-readiness-verification.json",
-    "sha256": "e71c7bc97ecbed06112d19792afad851c25e11ed0280b702128097fdccec0a7c"
-  },
   "approved_plan_hash": "0d4570550689d7b7b513bc9227f7e5d3cac3ea69fda6f62c70bf884c444283e5",
   "release_manifest_sha256": "27349272196c7736642185bf1b4cd5286b3b583e7bea30e8acb7e973e9b6b927",
-  "pr_number": 867
+  "pr_number": 867,
+  "preview_deployment_id": 8736852690,
+  "preview_url": "https://college-basketball-history-dwhmhhmxt-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-release-preview-0015/checkpoint-manifest.json",
+    "sha256": "064eb2453bfcb1f483afddce7829f8f090c81eabc3b07176d5305c81f52cc262"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-release-preview-0015/release-preview-verification.json",
+    "sha256": "0494f8de0038e37dffd730ad028f5b2d66ee71c8c8e2274ad93ddd21e9c8e237"
+  },
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved' following presentation of independently verified checkpoint 1189, exact PR 867 and Preview, 1140 institutional games, 490-650 record, inception 1988-89 and 1993-94+ top-level scope. Authorizes guarded merge and independent Production proof for this exact head only.",
+    "preview_checkpoint_sha256": "064eb2453bfcb1f483afddce7829f8f090c81eabc3b07176d5305c81f52cc262",
+    "preview_verification_sha256": "0494f8de0038e37dffd730ad028f5b2d66ee71c8c8e2274ad93ddd21e9c8e237",
+    "pr_number": 867,
+    "pr_head_sha": "3e346411dd3c69f9489d27e05dcda099587a3169",
+    "preview_deployment_id": 8736852690,
+    "preview_url": "https://college-basketball-history-dwhmhhmxt-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "florida-atlantic-release-production-0017"
+  }
 }
