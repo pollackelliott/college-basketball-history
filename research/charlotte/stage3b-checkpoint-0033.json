@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0033",
+  "stage": "3B",
+  "status": "CONFERENCE_SITE_OWNER_CONFLICTS_PENDING",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "current_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "observed_main_at_registration": "44815faebdda942b1d8b773affb849df732fc398",
+  "main_advancement": {
+    "classification": "FAU_PUBLICATION_DELTA",
+    "commits": 4,
+    "controlling_policy_changes": 0,
+    "venue_registry_removed_rows": 0,
+    "venue_registry_added_rows": 6,
+    "venue_names_removed_rows": 0,
+    "venue_names_added_rows": 18,
+    "FAU_Charlotte_source_rows": 19,
+    "FAU_Charlotte_postseason_rows": 1,
+    "postseason_delta": "FAU-1105 agrees with checkpoint CHA-2024-033: March 13 2025 neutral Dickies Arena Fort Worth, second round.",
+    "regular_season_delta": "18 reciprocal rows reserved for bounded Stage 6 current-main reconciliation. No Stage 3A reopening or tracked shared mutations.",
+    "execution_pin": "Checkpoint remains bound to exact earlier main used for execution. Refresh new main before next work. No FAU completion or lane-transfer claim."
+  },
+  "parent_registration_commit": "b29339961ae0242ce610eef68d10f95ced879061",
+  "parent_artifact_sha256": "b26e7bb77449cbb2d9ba7b4a6e690a7ca192d10d9e65f6a841fd284d1cdc9917",
+  "artifact_filename": "charlotte-stage3b-conference-0033.zip",
+  "artifact_bytes": 35982719,
+  "artifact_sha256": "1885fcd58957c81c007fbff7b75015a6aa28ab83c284206e2242af6e01373eef",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 205,
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "regular_season_unchanged": 1670,
+  "regular_season_home_unchanged": 828,
+  "postseason_rows": 121,
+  "ncaa_resolved": 19,
+  "conference_rows": 78,
+  "conference_sites_resolved": 71,
+  "conference_owner_conflicts": 7,
+  "conference_round_review_pending": 47,
+  "remaining_nit": 11,
+  "remaining_other_postseason": 13,
+  "postseason_sites_resolved": 90,
+  "remaining_site_rows": 31,
+  "byu_owner_approval": {
+    "exact_text": "Approved. Proceed  ",
+    "game_id": "CHA-1987-031",
+    "accepted_venue": "Omni Coliseum, Atlanta, GA",
+    "approval_sha256": "e33eb51f477fff6c551264082d1b241a69ff67deba485a7312bdc3b8ff7ec5fa"
+  },
+  "owner_conflicts": [
+    {
+      "id": "CHA-1988-028",
+      "recommendation": "HOME at Charlotte Coliseum II, not Bojangles Coliseum"
+    },
+    {
+      "id": "CHA-1989-029",
+      "recommendation": "NEUTRAL, Legacy Arena"
+    },
+    {
+      "id": "CHA-1992-028",
+      "recommendation": "OPPONENT_HOME, Freedom Hall"
+    },
+    {
+      "id": "CHA-2005-030",
+      "recommendation": "NEUTRAL, Riverfront Coliseum (U.S. Bank Arena)"
+    },
+    {
+      "id": "CHA-2016-030",
+      "recommendation": "NEUTRAL, Legacy Arena"
+    },
+    {
+      "id": "CHA-2022-032",
+      "recommendation": "NEUTRAL, Ford Center at The Star, Frisco, TX"
+    },
+    {
+      "id": "CHA-2024-032",
+      "recommendation": "NEUTRAL, UNT Coliseum (Super Pit), Denton, TX"
+    }
+  ],
+  "authoritative_ledger": "stage3b-working-ledger.csv",
+  "authoritative_ledger_sha256": "ea87f855c511267fd27bf54e902c13c5a981ba4e22fe9582786923d8bfef7a10",
+  "stage4_authoring_venues_sha256": "27034917109b11313ebf0c1aacdcfac976caf294aeac2c39972099b1f7da7a66",
+  "status_sha256": "314c4d959c12a3dc45a4d1ba06fd453da11598b9d127d7ae83d16b20c141b027",
+  "evidence_sha256": "628c13f6fb02a528663363fae6d18877694bbc09bf84eb4400935c38690af83d",
+  "conflict_sha256": "f977203829f9d46fd92acb5428e8885fc26683648cd419fc4132765735cc2fd1",
+  "reference_git_blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+  "reference_query_sha256": "62b717933f4dbb5ce37149e488bbd42b27a3f1dc6a8c05bf0bdd91dd64ab321d",
+  "authoring_relationship_rows": 130,
+  "verified_named_assignments": 989,
+  "verification": "Exact parent ZIP and 194 members verified. Authenticated project evidence snapshot and exact reference blob decoded with gzip CRC/length validation, scoped reference query serialized. Separate local successor replay 205/205 hashes and sizes, permanent capsule continuity, venue summary consistency, 989 exact relationship selections, 1670 regular-season rows unchanged, 828 regular-season HOME unchanged. No external CI or deployment claim.",
+  "limitations": [
+    "47 conference rows have exact accepted sites but round metadata remains to review; no speculative championship tags.",
+    "1991 USF score variant in Sun Belt record book retained as discrepancy; USF official schedule agrees with accepted Charlotte 68-73.",
+    "Reference query subset manually serialized from authenticated connector-decoded CSV due unavailable direct archive transport."
+  ],
+  "stage3a_complete": true,
+  "stage3b_complete": false,
+  "next_action": "Obtain seven exact owner conflict dispositions, authenticate latest main, finish conference round review, then NIT/other postseason. No Implementation authority transferred."
+}
