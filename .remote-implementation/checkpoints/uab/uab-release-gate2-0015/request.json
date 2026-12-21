@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-release-gate2-0015",
+  "school_key": "uab",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "9300ed25c6da91bab6863c80c329a89ab6ab1da4",
+  "previous_control_state_sha256": "85797254635bf1c788720844bbff182b82788b5ede287a6b158456445349090b",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "creation_provenance": {
+    "origin": "Independently verified UAB checkpoint 1174, exact PR 866 and Preview deployment 8720675239.",
+    "authorization": "Owner explicitly replied 'Approved. Proceed' following exact Preview presentation. Final release phase authorized only for this sealed head."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": true,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": true
+  },
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+  "approved_plan_hash": "02b3666eab7636d98e72950ed3ec7101f95e8b4dfc7ea3d919d77114ae77022d",
+  "release_manifest_sha256": "fd0f960bfe8aab9879b126f891a45c1908fe24eca3a1e97da3a64d7c89bf2488",
+  "pr_number": 866,
+  "preview_deployment_id": 8720675239,
+  "preview_url": "https://college-basketball-history-lkl1bg6vy-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-release-preview-0014/checkpoint-manifest.json",
+    "sha256": "18e5a4a5337989f2e4414f6cf05dca2391c561033630e93ff4cb99c9654ae479"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/uab/uab-release-preview-0014/release-preview-verification.json",
+    "sha256": "dbd7744bd5f0c98c97948b0751eff2424266e34954ea4544868e3e36de219a09"
+  },
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' following presentation of independently verified checkpoint 1174, exact PR 866 and Preview, 1553 institutional games, 980-573 record, INCEPTION+ 1978-79 scope. Authorizes guarded merge and independent Production proof.",
+    "preview_checkpoint_sha256": "18e5a4a5337989f2e4414f6cf05dca2391c561033630e93ff4cb99c9654ae479",
+    "preview_verification_sha256": "dbd7744bd5f0c98c97948b0751eff2424266e34954ea4544868e3e36de219a09",
+    "pr_number": 866,
+    "pr_head_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+    "preview_deployment_id": 8720675239,
+    "preview_url": "https://college-basketball-history-lkl1bg6vy-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "uab-release-production-0016"
+  }
+}
