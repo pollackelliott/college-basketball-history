@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "florida-atlantic-stage2-opponent-display-0006",
+  "school_key": "florida-atlantic",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "1f793dc06973935176ff36f885396adfc1353600",
+  "previous_control_state_sha256": "4baf41dbdeb967e8e37b11a87864a74e6f89bf3abd2504a415744cb6036bc7e6",
+  "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
+  "creation_provenance": {
+    "origin": "Independently verified FAU Stage 2 census checkpoint 1180; six exclusively display-only blockers; exclusive ordinary Implementation authority.",
+    "authorization": "Owner Proceed; permanent census-bound representation-only display normalization and automatic verified recensus. No historical changes, unrelated repair, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-stage2-census-0005/checkpoint-manifest.json",
+    "sha256": "13dc158357aa33fd17e034ab1965208cee11aaa049ba596f6f4d3cff89e6c80b"
+  },
+  "target_branch": "data/florida-atlantic-onboarding",
+  "target_sha": "88f576a18d350d0dab4ffe689ac2f7ae46bdb309",
+  "integration_freeze_sha256": "4a4a7a4b928fc89b8eef6f54bc4d539b6cd89f68ae35f7b85b907819f8be9aaa",
+  "semantic_snapshot_sha256": "abd8fb2f53852c3f88e37bcc21ca6a59a5cb5a38fce4adac75746e244bbeeeda",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "florida-atlantic-stage2-census-0005",
+    "display_request_id": "florida-atlantic-stage2-opponent-display-0006",
+    "recensus_request_id": "florida-atlantic-stage2-census-0007"
+  }
+}
