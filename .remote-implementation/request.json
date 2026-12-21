@@ -1,4 +1,16 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-stage2-opponent-display-0004",
+  "school_key": "uab",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "3e6ec3b8d64fec6e5888f4d47fed16ae4c90060b",
+  "previous_control_state_sha256": "e13d2792a2eba13ff1158c4b74df7593ff9e76a78b330683d0898679a5b0f4d7",
+  "expected_protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "creation_provenance": {
+    "origin": "Independently verified UAB Stage 2 census 1164; exact three display-only blockers; existing exclusive ordinary Implementation authority.",
+    "authorization": "Permanent census-bound representation-only display normalization and automatic verified recensus. No historical changes, unrelated repair, owner gate or release."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -10,35 +22,29 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from uab-phase0-0002",
-    "origin": "repository-owned Stage 2 phase continuation"
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "b044f434d183cdb0fe01b25bcdc61c5e001dd4d27517d54133373aac073d38d9"
   },
-  "expected_protected_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
-  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/uab/uab-phase0-0002/successor-manifest.json",
-    "sha256": "24fc98b59272f09d2de0f17e9de6e74fa63f8ead523526414f3049b6471635df"
-  },
-  "previous_control_state_commit": "e94d99924bc3dc1cda7c158295318cabcb106fe3",
-  "previous_control_state_sha256": "216116c1ccdec4e3abdbf6237ee226a797acdaf15b222d33fd5c7eaef0c9bad2",
-  "request_id": "uab-stage2-census-0003",
-  "schema_version": 1,
-  "school_key": "uab",
-  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
   "target_branch": "data/uab-onboarding",
-  "target_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56"
+  "target_sha": "33d4a07b004aa546b3a7ab7b12b53e3acfea8e56",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "uab-stage2-census-0003",
+    "display_request_id": "uab-stage2-opponent-display-0004",
+    "recensus_request_id": "uab-stage2-census-0005"
+  }
 }
