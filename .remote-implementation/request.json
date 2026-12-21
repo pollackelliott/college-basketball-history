@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "florida-atlantic-release-readiness-0014",
+  "request_id": "florida-atlantic-release-preview-0015",
   "school_key": "florida-atlantic",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "6a09759952964618662860a1e1bf1a8011fe2636",
-  "previous_control_state_sha256": "6abb476e9b031c7d40f2691898a9a6b86ef9bf664ea97ccc52756eea0c183596",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "cda5499f1b83b8f969551c041a827e724145e5fc",
+  "previous_control_state_sha256": "9d21336fa49afb66914cc48bcfa47f9a77e15c61d24cc2f0b750777f00779881",
   "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "creation_provenance": {
-    "origin": "Owner Proceed after independently verified FAU sealed apply checkpoint 1187.",
-    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+    "origin": "Independent FAU readiness checkpoint 1188 and exact packet-created PR #867.",
+    "authorization": "Existing release preparation through Owner Gate 2 readiness only; no merge or Production authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/florida-atlantic-onboarding",
   "target_sha": "3e346411dd3c69f9489d27e05dcda099587a3169",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/florida-atlantic/florida-atlantic-stage2-apply-0013/successor-manifest.json",
-    "sha256": "329fc30636b99a578df182d3717756a9cc47bd0389cc981c6304ca78b89327bc"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/florida-atlantic/florida-atlantic-release-readiness-0014/checkpoint-manifest.json",
+    "sha256": "e38a062dbc400fbef52e45c6907850f06f4d112ed9b02dc62c0ec7eca951627c"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-stage2-apply-0013/stage2-sealed-apply-verification.json",
-    "sha256": "5222533432f3f9f9cacfde5ed25a11e66896fc662fa3b33eafc7afe553438b3d"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/florida-atlantic/florida-atlantic-release-readiness-0014/release-readiness-verification.json",
+    "sha256": "e71c7bc97ecbed06112d19792afad851c25e11ed0280b702128097fdccec0a7c"
   },
   "approved_plan_hash": "0d4570550689d7b7b513bc9227f7e5d3cac3ea69fda6f62c70bf884c444283e5",
   "release_manifest_sha256": "27349272196c7736642185bf1b4cd5286b3b583e7bea30e8acb7e973e9b6b927",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "florida-atlantic-release-preview-0015"
-  }
+  "pr_number": 867
 }
