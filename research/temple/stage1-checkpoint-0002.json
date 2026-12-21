@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "temple",
+  "checkpoint": "0002",
+  "stage": "1",
+  "status": "INCOMPLETE_SEASON_RECONCILIATION",
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "current_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "parent_artifact_filename": "temple-stage1-extraction-0001.zip",
+  "parent_artifact_sha256": "3bb3400b1faacac06b5932970d92038e23fe168e7898d3ab039aa75b725f919d",
+  "artifact_filename": "temple-stage1-reconciliation-0002.zip",
+  "artifact_bytes": 193391,
+  "artifact_sha256": "94164b23e0b96dedbc1a8d0d3bc39bc07d5ff9a72b0be9bc55d6472ecc622a9f",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 35,
+  "program_inception_season": "1894-95",
+  "top_level_scope": "INCEPTION+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "active_seasons": 130,
+  "inactive_seasons": [
+    "1900-01",
+    "1918-19"
+  ],
+  "candidate_games": 3212,
+  "candidate_wins": 2024,
+  "candidate_losses": 1188,
+  "remaining_season_count_discrepancy": {
+    "season": "1897-98",
+    "reported": "22-5",
+    "identified": "20-5",
+    "unresolved": true
+  },
+  "stage1_complete": false,
+  "next_action": "Bounded founding-era evidence search and remaining score/date/inclusion/type reconciliation; Stage 2 not authorized",
+  "implementation_authority": "UAB exclusively"
+}
