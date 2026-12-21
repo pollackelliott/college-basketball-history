@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "checkpoint": "0018",
+  "stage": "3A-3",
+  "status": "IN_PROGRESS_MODERN_COMPLETE",
+  "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "current_main_sha": "b6523f6fc3d087fdcdbb9e489452dd661d4d4ed4",
+  "parent_registration_commit": "0287ad7fa3547027cdbbf6a638e18d38dee009db",
+  "parent_artifact_sha256": "a60166ce896c663ee942fcb0b50df3ef8187c83cc1bf567b0d6b88e3e67b732c",
+  "artifact_filename": "usf-stage3a3-modern-complete-0018.zip",
+  "artifact_bytes": 1134450,
+  "artifact_sha256": "4f449d1dc22ff75169bb31aaaf40ef788bde4d3209bbfe0faca642a5840b6ea2",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 94,
+  "prior_members_byte_preserved": 86,
+  "games": 1628,
+  "regular_season_site_census": {
+    "HOME": 823,
+    "AWAY": 620,
+    "NEUTRAL": 92
+  },
+  "postseason": 93,
+  "owner_decisions_applied": 4,
+  "owner_pending": 0,
+  "owner_ruling": "Morgan state game was a USF home game played at a special onetime venue : Bayfront Center in St Petersburg. \n\nApprove the other three",
+  "accepted": [
+    {
+      "game_id": "USF-0793",
+      "date": "2000-01-03",
+      "site": "HOME",
+      "venue": "Bayfront Center",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "venue_key": "bayfront-center-st-petersburg",
+      "venue_id": "VEN-000649",
+      "authority": "EXPLICIT_OWNER_RULING",
+      "relationship": "PER_GAME_ACCEPTED_HOME_ASSIGNMENT",
+      "independently_corroborated": false
+    },
+    {
+      "game_id": "USF-0936",
+      "site": "HOME",
+      "venue": "Sun Dome"
+    },
+    {
+      "game_id": "USF-1597",
+      "site": "HOME",
+      "venue": "Yuengling Center"
+    },
+    {
+      "game_id": "USF-1603",
+      "site": "HOME",
+      "venue": "Yuengling Center"
+    }
+  ],
+  "complete_neutral": 69,
+  "terminal_researched_modern": 1,
+  "remaining_modern": 0,
+  "remaining_historical": 22,
+  "stage3a3_ledger_sha256": "7dfb92d9452bfe500fab5332b02c30962522cc72150455632cfd52c64c73addb",
+  "authoring_venues_sha256": "18551d9942c14ceae5e7e8278c77de69a36eb42d25184c47ec3c5128ce99bc5e",
+  "owner_approval_sha256": "3bfd4e8808a813c4bbf2b9eaab2dedd01018a459a20bcdbbe1a04cf0751bbb0c",
+  "remaining_queue_sha256": "2396712a6d301382a2ce636e6249d98b3d11a261cc5830642e0d01052a7e5648",
+  "status_sha256": "4f7b08354f6aa89550c9d1f4637dd24a62382ae72f2dbb024d33f84963ce4a96",
+  "audit_sha256": "2d58407547fb45e7242310b02a0271940189ec0113a48c56b56ff4e95321b78b",
+  "approved_card_preserved": true,
+  "local_validation": "PASS",
+  "independent_remote_verification": false,
+  "next_action": "Historical neutral location-enrichment pass only (22 games); no renewed modern research."
+}
