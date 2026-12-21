@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-stage2-proposal-0008",
+  "school_key": "uab",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "ff4126543a44c685de6973a19e2813c3a9a30d2d",
+  "previous_control_state_sha256": "14f37b084b99f9f0a29b9b7c8ef40359dd724316e80b824563436f25fce4f705",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "creation_provenance": {
+    "origin": "Fresh verified blocker-free UAB census checkpoint 1167, 33 exact decisions; reciprocal challenge and evidence-backed recommendation map.",
+    "authorization": "Existing exclusive UAB Stage 2 Control Center authority through Gate 1 readiness, issue #864. Read-only proposal rehearsal; no owner approval or tracked historical mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/uab/uab-stage2-census-0007/checkpoint-manifest.json",
+    "sha256": "3f47a8247f3900507aca6045f0206fac3f2902e2dfae093d6839baf3ca75f745"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/uab-stage2-proposal-0008/recommendation-map.json",
+    "sha256": "aa065d7bc75595fb77e5a29bf2aa32ca091eddfd5ff2c0554ae2abcda61bd2bf"
+  },
+  "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda"
+}

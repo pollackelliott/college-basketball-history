@@ -1,0 +1,192 @@
+{
+  "action_counts": {
+    "ENABLE_PUBLIC_PAGE": 1,
+    "LEAVE_UNRESOLVED": 4,
+    "MATCH_CANONICAL:CBBG-0145902": 1,
+    "MATCH_CANONICAL:CBBG-0203953": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+    "USE_SOURCE": 19,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "c538ee5e7fe4dc221024c26fc05117c5058de5504e8b69751e858e42ada41140",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "311b6d251374fed9ae4e116d3b6a6874aad8b99cbb7ce8ac12cae051f0e9e119",
+    "implementation-stage2-status.json": "50825f22d3dda924de4e1a38cd80b29667ca48ecfbf588a3b5a4c90fb4f4768e",
+    "last-rehearsal-site-gate.json": "95dd227624bc763afd452ea6c37fe821b7993ad168d6a07fa77261bbfe85b536",
+    "plan.json": "07ce1934d7c35f14e328eec95098b7a7da9a7fb71d5c5b8fd60981c821fa4aea",
+    "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+    "review.md": "2bae597c320ccc3f1364448d16ae6c17c7e8867af5ed23ea223c83b9c66d98fe"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "311b6d251374fed9ae4e116d3b6a6874aad8b99cbb7ce8ac12cae051f0e9e119",
+    "implementation-stage2-status.json": "d90f574d797319439fef6319dbb53627646f06710bcb20df26aae945b17b2600",
+    "last-rehearsal-site-gate.json": "95dd227624bc763afd452ea6c37fe821b7993ad168d6a07fa77261bbfe85b536",
+    "plan.json": "8a47be65427c53aeaae6739c745ff28039cccc2d8829205aa39db6f4ae1c7699",
+    "review.csv": "1facc9c52654c62988faa9db623f106a82422da1cd2797cdd612237934f48855",
+    "review.md": "3eb5669e048b2661e943a1ce95be54a42fa5722bc2fd05213cb7416dd1f799fb"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 12,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "changed_path_count": 112,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "runtime_decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "befb0f7b83b8e73d65c3e8017cea8d9a873572ba2fde54f7392187edc52b49a2",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "uab",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 3,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 3,
+      "discrepancy": 26,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 33,
+    "decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+    "discrepancies_to_add": 26,
+    "existing_game_matches": 683,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 868,
+    "plan_path": ".onboarding/uab/plan.json",
+    "review_path": ".onboarding/uab/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 4,
+      "MATCH_CANONICAL:CBBG-0145902": 1,
+      "MATCH_CANONICAL:CBBG-0203953": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+      "USE_SOURCE": 19,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "c538ee5e7fe4dc221024c26fc05117c5058de5504e8b69751e858e42ada41140",
+    "changed_path_count": 112
+  },
+  "protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 4,
+      "MATCH_CANONICAL:CBBG-0145902": 1,
+      "MATCH_CANONICAL:CBBG-0203953": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 6,
+      "USE_SOURCE": 19,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "c538ee5e7fe4dc221024c26fc05117c5058de5504e8b69751e858e42ada41140",
+    "decision_count": 33,
+    "path": "/tmp/remote-stage2-proposal-map-cxcw8kuz/recommendation-map.json",
+    "sha256": "aa065d7bc75595fb77e5a29bf2aa32ca091eddfd5ff2c0554ae2abcda61bd2bf"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/uab/uab-stage2-proposal-0008/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/uab-stage2-proposal-0008/recommendation-map.json",
+  "recommendation_map_sha256": "aa065d7bc75595fb77e5a29bf2aa32ca091eddfd5ff2c0554ae2abcda61bd2bf",
+  "request_id": "uab-stage2-proposal-0008",
+  "request_sha256": "fa77bdc1f9965f8d028618f095b3282ac375c047332e583f4a841e0b57aaee35",
+  "runtime_commit_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "runtime_decision_universe_sha256": "d7f5b2dcf6fd51d8057f310567b765cba405e876291950532af4bde6b5e6044f",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "072802890c1d5f4430c40ec1e04868d6c887c84980a6a5708ee92f468a89edab",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "uab",
+  "semantic_snapshot_sha256": "b4386e748c121c1ae1abcd04864bea2f4564a76d91986e5e4dee0902277ee079",
+  "site_diagnostic": {
+    "counts": {
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_venue": 45,
+      "public_gap_rows": 45,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1553,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [],
+    "examples": {
+      "neutral_missing_venue": [
+        "CBBG-0001579",
+        "CBBG-0013120",
+        "CBBG-0021529",
+        "CBBG-0021655",
+        "CBBG-0034573",
+        "CBBG-0042365",
+        "CBBG-0042432",
+        "CBBG-0049668",
+        "CBBG-0093463",
+        "CBBG-0103218",
+        "CBBG-0140904",
+        "CBBG-0145902"
+      ]
+    },
+    "history_start_season": "1978-1979",
+    "school_key": "uab",
+    "source_site_counts": {
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 45,
+      "neutral_missing_venue": 45,
+      "researched_gap_rows": 45,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 1553
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/uab/uab-stage2-census-0007/checkpoint-manifest.json",
+  "stage2_authority_sha256": "3f47a8247f3900507aca6045f0206fac3f2902e2dfae093d6839baf3ca75f745",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+  "target_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+    "after_status": "",
+    "after_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+    "before_head_sha": "8076d8d68d9a3b40a35cc46ae022914fc21efcda",
+    "before_status": "",
+    "before_tree_sha": "3b1e2c022c54d9181b855358279433ccedd42283",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
