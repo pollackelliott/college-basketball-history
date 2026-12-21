@@ -1,0 +1,66 @@
+{
+  "identity": {},
+  "decisions": {
+    "DISCREPANCY-FAU-0114-SITE_TYPE": "LEAVE_UNRESOLVED",
+    "IDENTITY-FAU-0127": "MATCH_CANONICAL:CBBG-0136752",
+    "CONDITIONAL-DISCREPANCY-FAU-0127-CBBG-0136752-GAME_DATE": "LEAVE_UNRESOLVED",
+    "IDENTITY-FAU-0157": "MATCH_CANONICAL:CBBG-0089030",
+    "CONDITIONAL-DISCREPANCY-FAU-0157-CBBG-0089030-GAME_DATE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-FAU-0160-GAME_DATE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-FAU-0179-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-FAU-0209-GAME_DATE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-FAU-0215-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-FAU-0247-SCORE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-FAU-0353-GAME_DATE": "USE_SOURCE",
+    "DISCREPANCY-FAU-0450-SCORE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "IDENTITY-FAU-0535": "MATCH_CANONICAL:CBBG-0196127",
+    "CONDITIONAL-DISCREPANCY-FAU-0535-CBBG-0196127-GAME_DATE": "USE_SOURCE",
+    "DISCREPANCY-FAU-0820-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-FAU-0914-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-FAU-1028-SCORE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-FAU-1114-SITE_TYPE": "USE_SOURCE",
+    "ACCOMPLISHMENTS-FLORIDA-ATLANTIC": "VERIFY_REFERENCE_VALUES",
+    "PUBLICATION-FLORIDA-ATLANTIC": "ENABLE_PUBLIC_PAGE"
+  },
+  "basis_by_decision": {
+    "DISCREPANCY-FAU-0114-SITE_TYPE": "FAU guide and official schedule explicitly away Orlando, reciprocal canonical home FAU. No independently verified contemporary venue or reciprocal site correction; preserve both. https://fausports.com/sports/mens-basketball/schedule/text/1992",
+    "IDENTITY-FAU-0127": "Unique same-season pair and 55-80 score; FAU official series lists only one 1992-93 meeting. https://fausports.com/sports/mbball/opponent-history/virginia-tech/344",
+    "CONDITIONAL-DISCREPANCY-FAU-0127-CBBG-0136752-GAME_DATE": "FAU official series January 19; reciprocal Virginia Tech January 9. No contemporary tie-breaker established. https://fausports.com/sports/mbball/opponent-history/virginia-tech/344",
+    "IDENTITY-FAU-0157": "Both official series list exactly one 1993-94 meeting, 54-86, Ames; date differs. https://cyclones.com/sports/mens-basketball/opponent-history/florida-atlantic-university/185 ; https://fausports.com/sports/mbball/opponent-history/iowa-state/309",
+    "CONDITIONAL-DISCREPANCY-FAU-0157-CBBG-0089030-GAME_DATE": "Official Iowa State January 24 versus FAU January 26; no contemporary tie-breaker. https://cyclones.com/sports/mens-basketball/opponent-history/florida-atlantic-university/185 ; https://fausports.com/sports/mbball/opponent-history/iowa-state/309",
+    "DISCREPANCY-FAU-0160-GAME_DATE": "Auburn guide February 5 versus frozen FAU February 4, also printed in 2016-17 prospectus. No contemporary tie-breaker. https://storage.googleapis.com/auburn-prod/2024/05/16/XsvmrdXKX1qxzUm10aBCu4lcYXNwdbGCPKmxJpGJ.pdf#page=109",
+    "DISCREPANCY-FAU-0179-GAME_DATE": "Georgetown official schedule January 19 and older FAU prospectus also January 19, same 55-70. https://guhoyas.com/sports/mens-basketball/schedule/1994-95?grid=true ; https://nyc3.digitaloceanspaces.com/sportsarchive-documents/prod/65fbdbf231591/_fau_m_baskbl_2016_17_prospectus__prospectus.pdf#page=21",
+    "DISCREPANCY-FAU-0209-GAME_DATE": "FAU historical series January 26 versus UCF reciprocal January 25; no decisive contemporary source located. https://fausports.com/documents/download/2022/4/1/2021_22_MBB_Record_Book.pdf#page=13",
+    "DISCREPANCY-FAU-0215-GAME_DATE": "Saint Louis archived exact box score February 12, 65-55, two regulation halves, Kiel Center. https://saintlouisu_ftp.sidearmsports.com/custompages/MBB/stats/199596Stats.pdf#page=6",
+    "DISCREPANCY-FAU-0247-SCORE": "FAU 2021-22 record book series table independently agrees with UCF reciprocal 81-66, not frozen 81-56. https://fausports.com/documents/download/2022/4/1/2021_22_MBB_Record_Book.pdf#page=13",
+    "DISCREPANCY-FAU-0353-GAME_DATE": "Contemporary FAU recap dated Saturday February 3, 2001, exact 62-55 home game. https://fausports.com/news/2001/2/3/FAU_Men_s_Basketball_Defeats_UCF_62_55",
+    "DISCREPANCY-FAU-0450-SCORE": "Contemporary FAU preview and Florida recap both 90-45, Florida archived box totals 45; later FAU digital box and guide 47 conflict. https://fausports.com/news/2004/11/28/Owls_to_Face_Hurricanes ; https://floridagators.com/documents/download/2005/4/15/20041229130000.pdf#page=18",
+    "IDENTITY-FAU-0535": "Unique same-season pair and exact 63-90 score; contemporary FAU season opener November 9, subsequent November 11 preview confirms. https://fausports.com/news/2007/11/9/FAU_Men_s_Basketball_Drops_Opener_at_Rhode_Island",
+    "CONDITIONAL-DISCREPANCY-FAU-0535-CBBG-0196127-GAME_DATE": "Contemporary FAU exact recap November 9 and November 11 preview confirm Friday opener, not November 19. https://fausports.com/news/2007/11/9/FAU_Men_s_Basketball_Drops_Opener_at_Rhode_Island ; https://fausports.com/news/2007/11/11/FAU_Continues_Northeast_Swing_at_Boston_College",
+    "DISCREPANCY-FAU-0820-GAME_DATE": "Local Honolulu tipoff November 14 at 11:15 PM HT, FAU eastern listing November 15 4:15 AM; local date controls. https://hawaiiathletics.com/sports/mens-basketball/schedule/2016-2017 ; https://fausports.com/news/2016/11/15/Owls_Drop_Heartbreaker_to_Hawaii_64_63",
+    "DISCREPANCY-FAU-0914-SITE_TYPE": "Alabama official exact box confirms Coleman Coliseum Tuscaloosa, Alabama home, 78-59. https://rolltide.com/sports/mens-basketball/stats/2019-20/florida-atlantic/boxscore/12135",
+    "DISCREPANCY-FAU-1028-SCORE": "FAU exact official box score 106-66, halves 45+61. https://fausports.com/sports/mens-basketball/stats/2022/utsa/boxscore/20253",
+    "DISCREPANCY-FAU-1114-SITE_TYPE": "FAU official series and American conference schedule both neutral Daytona Beach; frozen exact Ocean Center. https://fausports.com/sports/mbball/opponent-history/george-mason-university/83 ; https://theamerican.org/schedule.aspx?schedule=1408",
+    "ACCOMPLISHMENTS-FLORIDA-ATLANTIC": "Official FAU championship list confirms regular season 2011 and 2023, tournament 2002 and 2023, NCAA 2002/2023/2024, Final Four 2023. https://fausports.com/sports/2018/5/25/ot-championships-html",
+    "PUBLICATION-FLORIDA-ATLANTIC": "All 1140 institutional rows preserved, 1001 top-level source rows, 1993-94+ scope, zero blockers. Publication only after both owner gates and independent Production proof."
+  },
+  "source_patch_by_decision": {},
+  "canonical_patch_by_decision": {
+    "DISCREPANCY-FAU-0914-SITE_TYPE": {
+      "venue_key": "coleman-coliseum",
+      "venue_id": "VEN-000048",
+      "site_city": "Tuscaloosa",
+      "site_state": "AL"
+    },
+    "DISCREPANCY-FAU-1114-SITE_TYPE": {
+      "venue_key": "ocean-center",
+      "venue_id": "VEN-000482",
+      "site_city": "Daytona Beach",
+      "site_state": "FL"
+    }
+  },
+  "venue_relationship_patch_by_decision": {},
+  "defaults": {
+    "not_applicable_basis": "Unselected candidate only; no fabricated assertion."
+  }
+}
