@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "uab-release-production-0016",
-  "school_key": "uab",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "previous_control_state_commit": "291ab7a3c5289d7f018073b759ebfd29a53cafe9",
-  "previous_control_state_sha256": "e0e2d9df90524247c50b94d289534d9e18bf6607ec2743e93c9b2a0722ac1609",
+  "request_id": "florida-atlantic-stage1-0001",
+  "school_key": "florida-atlantic",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "faa94cb0ee4af6b184d0e72681c30577f5f0f089",
+  "previous_control_state_sha256": "afcaadaa66459af891e84ebcc77a02ad57748cd7a81caa0cd55642a84aa0f464",
   "expected_protected_main_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
   "creation_provenance": {
-    "origin": "Fresh independently verified Gate 2 checkpoint 1175 and exact-head two-parent merge of PR 866; merged PR and protected main reauthenticated.",
-    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
+    "origin": "Control Center exclusive Florida Atlantic ordinary Implementation authorization; Research Freeze 0025 registered at 4f88c79cf2a94e0cfaa8bd04be9a394cca1787c2; owner-uploaded exact transport verified at e3d5d6aedd5c01b102e9f1db820b2fa58d41a0d4",
+    "authorization": "Read-only Stage 1 inventory only. Preserve all 1140 games, 490-650, complete institutional history 1988-89 through 2025-26, approved 1993-94+ Division I scope and 56 approved NON_D1 identities. No Phase 0, shared maintenance, owner gates or release."
   },
   "authority": {
     "owner_gate_1": false,
@@ -19,27 +19,19 @@
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
-    "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": true
+    "stage2_proposal_rehearsal": false
   },
-  "target_branch": "data/uab-onboarding",
-  "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
-  "pr_number": 866,
-  "merge_sha": "f7fbde9f9d7dee490e0aa260b062171aafa83cc2",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/uab/uab-release-gate2-0015/checkpoint-manifest.json",
-    "sha256": "236a6bcaf37edf9916876ef634cb7e9cadd1aa0a9f426da8d03b276262748380"
+  "research_checkpoint": {
+    "sha256": "ba2b413db8d30ea1788d799ae90c027f0891bef8aa69c6285aa10054b8ff4a1b",
+    "research_base_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "e3d5d6aedd5c01b102e9f1db820b2fa58d41a0d4",
+      "path_prefix": "fau-freeze-0025.part-0000.b64",
+      "part_count": 1,
+      "sha256": "ba2b413db8d30ea1788d799ae90c027f0891bef8aa69c6285aa10054b8ff4a1b"
+    }
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/uab/uab-release-gate2-0015/gate2-approval-verification.json",
-    "sha256": "d1d8cacbd621df6081623a27cade5dacb0ea55e5cfb970dab94d263e421f60de"
-  }
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
 }
