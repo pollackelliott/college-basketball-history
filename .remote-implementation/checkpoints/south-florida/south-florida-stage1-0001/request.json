@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-stage1-0001",
+  "school_key": "south-florida",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "5c0c0d8db3052d6df8e6301440985f00ca226e71",
+  "previous_control_state_sha256": "6b86fa3d9b5a4a891a2d742fed39c0f011f93a34df41f8acf2b5df6fd4ca583d",
+  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "creation_provenance": {
+    "origin": "Control Center exclusive ordinary Implementation authorization; immutable Research Freeze 0034 registered at 3bcc8618260e1b209d6469dd0ea3b4e97b631da8; exact uploaded 89330-byte ZIP and six member SHA-256 values verified; FAU independent Production proof checkpoint 1191 PASS.",
+    "authorization": "Owner: Begin Stage 1. Proceed. Read-only current-main inventory only; no historical, gate, release or tracked mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
+  },
+  "research_checkpoint": {
+    "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6",
+    "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "ec4cef700882605ec480290f3ecf2139a67809b5",
+      "path_prefix": "transport/south-florida-research-freeze-0034/part-",
+      "part_count": 1,
+      "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6"
+    }
+  }
+}
