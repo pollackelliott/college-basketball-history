@@ -1219,18 +1219,19 @@
     "uab-stage2-seal-0011",
     "uab-stage2-apply-0012",
     "uab-release-readiness-0013",
-    "uab-release-preview-0014"
+    "uab-release-preview-0014",
+    "uab-release-gate2-0015"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "uab-release-gate2-0015",
+  "active_request_sha256": "cfc49e64f28509570acbb72cf55b0c42202c49e6876892406c12736a6fcf3f6e",
+  "active_school_key": "uab",
+  "active_target_branch": "data/uab-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2431,8 +2432,11 @@
     "target_branch": "data/uab-onboarding",
     "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50810495000",
+  "lock_acquisition_request_commit": "c9efae3f768531eead089101bece727509b1d391",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }
