@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "uab-release-preview-0014",
+  "school_key": "uab",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "9c09ff540524a3eee2ce06e46fc16b7cc52ee3f3",
+  "previous_control_state_sha256": "8bec810be77e44fb9e8647905b3443eb31c908d3ac49ac703c7b85561636af96",
+  "expected_protected_main_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "creation_provenance": {
+    "origin": "Independent release readiness checkpoint 1173 and exact packet-created PR #866.",
+    "authorization": "Existing release preparation through Owner Gate 2 readiness only; no merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/uab-onboarding",
+  "target_sha": "23dd6ef60501a304094de3cc04a06d4cc03d1936",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/uab/uab-release-readiness-0013/checkpoint-manifest.json",
+    "sha256": "5c35761e8b5a934a8fc1049ff772cf4a4a0dc5af55a0bf9823e34a1dae1332a0"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/uab/uab-release-readiness-0013/release-readiness-verification.json",
+    "sha256": "18d32ffbf93a9eff40c33bed670c7f8fe2e7ee7233972fad1510d5709e6028dc"
+  },
+  "approved_plan_hash": "02b3666eab7636d98e72950ed3ec7101f95e8b4dfc7ea3d919d77114ae77022d",
+  "release_manifest_sha256": "fd0f960bfe8aab9879b126f891a45c1908fe24eca3a1e97da3a64d7c89bf2488",
+  "pr_number": 866
+}
