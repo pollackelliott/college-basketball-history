@@ -25,10 +25,10 @@ jobs:
       - name: Authenticate exact candidate and run unchanged permanent card validator
         run: |
           set -euo pipefail
-          git fetch origin main refs/pull/874/head
+          git fetch origin main:refs/remotes/origin/main refs/pull/874/head:refs/arena-proof/candidate
           test "$(git rev-parse HEAD)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
           test "$(git rev-parse origin/main)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
-          test "$(git rev-parse FETCH_HEAD)" = "2c1d1ac3abb389a0331ec623f77471c3a6205c01"
+          test "$(git rev-parse refs/arena-proof/candidate)" = "2c1d1ac3abb389a0331ec623f77471c3a6205c01"
           test "$(git rev-parse 2c1d1ac3abb389a0331ec623f77471c3a6205c01^)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
           python tools/card_presentation.py --base 558a2cd24b8090db8c38a69600bf5b147a5e0b1c --head 2c1d1ac3abb389a0331ec623f77471c3a6205c01 --school south-florida
       - name: Independently rehearse exact actual-data renderer
