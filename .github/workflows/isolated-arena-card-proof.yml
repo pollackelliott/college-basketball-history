@@ -1,0 +1,57 @@
+name: Isolated arena card proof (temporary; never merge)
+on:
+  push:
+    branches:
+      - validation/arena-card-maintenance-20261222
+    paths:
+      - .github/workflows/isolated-arena-card-proof.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 558a2cd24b8090db8c38a69600bf5b147a5e0b1c
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate exact candidate and run unchanged permanent card validator
+        run: |
+          set -euo pipefail
+          git fetch origin main refs/pull/874/head
+          test "$(git rev-parse HEAD)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
+          test "$(git rev-parse origin/main)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
+          test "$(git rev-parse FETCH_HEAD)" = "2c1d1ac3abb389a0331ec623f77471c3a6205c01"
+          test "$(git rev-parse 2c1d1ac3abb389a0331ec623f77471c3a6205c01^)" = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
+          python tools/card_presentation.py --base 558a2cd24b8090db8c38a69600bf5b147a5e0b1c --head 2c1d1ac3abb389a0331ec623f77471c3a6205c01 --school south-florida
+      - name: Independently rehearse exact actual-data renderer
+        run: |
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          from card_presentation import git, split_config, verify_direct_renderer, render_card_state
+          repo = Path.cwd()
+          base = "558a2cd24b8090db8c38a69600bf5b147a5e0b1c"
+          head = "2c1d1ac3abb389a0331ec623f77471c3a6205c01"
+          old = git(repo, "show", base + ":site/index.html")
+          new = git(repo, "show", head + ":site/index.html")
+          entry = split_config(new)[2]["programs"]["south-florida"]
+          proof = verify_direct_renderer(repo, base, "south-florida", old, new, {"entry": entry})
+          rows = render_card_state(repo, base, "south-florida", new, entry)
+          assert rows["homeRows"] == [["VEN-000535","Curtis Hixon Hall","1971–1980",1971,False],["VEN-000238","Yuengling Center","1980–Present",1980,True]]
+          assert rows["home"].count("Formerly USF Sun Dome") == 2
+          for school in ("arizona", "utah-state"):
+              a = render_card_state(repo, base, school, old, {})
+              b = render_card_state(repo, base, school, new, {})
+              assert a == b
+          print(json.dumps(proof, sort_keys=True))
+          print("PASS: exact target display and unchanged Arizona/Utah State cards")
+          PY
