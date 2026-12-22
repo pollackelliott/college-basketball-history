@@ -1,0 +1,47 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": true
+  },
+  "creation_provenance": {
+    "origin": "South Florida serialized Implementation",
+    "authorization": "Issue #868 and final Control Center authorization https://github.com/pollackelliott/college-basketball-history/pull/870#issuecomment-7949304917. Original request durably abandoned NOT_ATTEMPTED. PR #870 merged and authenticated; refreshed plan run 51051143511 PASS. Exact original spec, fresh single-use request. No unrelated mutation authority."
+  },
+  "expected_plan_sha256": "21010748cea9e46038839e54bdd845dad5a408f06d73ab055091f6c41d0ca04d",
+  "expected_protected_main_sha": "f9831d7ab7090f658cb958a5a319c6399d03529c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "https://github.com/pollackelliott/college-basketball-history/issues/868 — normalize VEN-001096 George Town, Grand Cayman to George Town, Cayman Islands, then absorb into VEN-000470; preserve aliases, provenance, source evidence, games and unrelated rows.",
+    "spec_sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
+  },
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "b5db01006ed2030c2be05bda7d272dbd77963c4d",
+  "previous_control_state_sha256": "d30e8306d9922e380a2d2f40f2c5a6f376179c1a208cab17101c9c5fc09157f7",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
+  "request_id": "south-florida-venue-maintenance-0002",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "target_branch": "maintenance/south-florida-stage1-john-gray-identity",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/south-florida-venue-maintenance-0002/venue-maintenance-spec.json",
+    "sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
+  }
+}
