@@ -1,57 +1,44 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "south-florida-phase0-0001",
-  "school_key": "south-florida",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "924258adf01e87d8bce41b34d12b681f99f5ef06",
-  "previous_control_state_sha256": "2cabd6b05ce8ee0c06f50388a2a9600c7c2988dbb93b52f495b5b2d446783a7e",
-  "expected_protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
-  "creation_provenance": {
-    "origin": "Control Center exclusive ordinary Implementation authorization; immutable Research Freeze 0034 registered at 3bcc8618260e1b209d6469dd0ea3b4e97b631da8; exact uploaded 89330-byte ZIP and six member SHA-256 values verified; FAU independent Production proof checkpoint 1191 PASS.",
-    "authorization": "Owner Continue after verified zero-blocker refreshed Stage 1. Issue #868 maintenance independently proven in Production run 51057767429. Ordinary bounded Phase 0 and Integration Freeze only; no Stage 2 census, owner gate or release authority."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
-    "stage2_census": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false
+    "venue_identity_maintenance": false
   },
-  "research_checkpoint": {
-    "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6",
-    "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "ec4cef700882605ec480290f3ecf2139a67809b5",
-      "path_prefix": "transport/south-florida-research-freeze-0034/part-",
-      "part_count": 1,
-      "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6"
-    }
+  "creation_provenance": {
+    "origin": "South Florida serialized ordinary Implementation; independently verified Phase 0 checkpoint 28612e1bf644221d262d62febc193f7e0b634850",
+    "authorization": "Owner Proceed authorizes Stage 2 through consolidated Owner Gate 1 readiness. This request is read-only census only; no tracked repair, owner gate approval or release authority."
   },
-  "venue_reconciliation": null,
-  "conference_reconciliation": null,
+  "expected_protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/south-florida/south-florida-phase0-0001/successor-manifest.json",
+    "sha256": "297d1eff96784a26f1e5e7ebae3b238904dea2473fd32e6c5b509f785b5558e8"
+  },
+  "previous_control_state_commit": "28612e1bf644221d262d62febc193f7e0b634850",
+  "previous_control_state_sha256": "faefcbe2c36837683b5c31a0781327831759b151e836186091ad340d2a41d753",
+  "request_id": "south-florida-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
   "target_branch": "data/south-florida-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage1-0002/checkpoint-manifest.json",
-    "sha256": "9bf2e4b70d6bf0e057487bbc46f535971fcb7f3ecedd70dfc32500be754d663b"
-  },
-  "history_scope": {
-    "start_season": "1973-1974",
-    "basis": "TOP_LEVEL_INTERVALS",
-    "intervals": "1973-74+",
-    "notes": "Owner-approved top-level scope 1973-74+ matches current main reference. Preserve complete accepted institutional history from 1971-72 through 2025-26, including all 1,628 games and 753-875 record, and approved NON_D1 identities. Scope classifies, never clips institutional history."
-  }
+  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653"
 }
