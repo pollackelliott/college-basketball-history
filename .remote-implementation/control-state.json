@@ -1249,15 +1249,15 @@
   "active_lock_commit": "8da4583e3fb24ff6a744e5c019fc51fa8c3a8318",
   "active_lock_owner": "github-actions:51060363817:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "active_prepared_tree_sha": "fe2fef1a3fe4ea01f684f8b0c14848621afc7eea",
   "active_request_id": "south-florida-phase0-0001",
   "active_request_sha256": "f6ec847e478a69a65b2c1c7ce4974f6c9ec56312afbc3051b4d5a3308317a9fb",
   "active_school_key": "south-florida",
   "active_target_branch": "data/south-florida-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/south-florida/south-florida-phase0-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "1759ef5284c6db288bad05f6e8dcae4137fe61fbbf79ede496b9eceea7cbc796",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2474,5 +2474,5 @@
   "lock_acquisition_request_commit": "50232e40a6516edefd06f5e5591aa18acf4f9df7",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
