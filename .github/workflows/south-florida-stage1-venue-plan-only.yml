@@ -12,13 +12,13 @@ jobs:
       - name: Checkout exact protected main
         uses: actions/checkout@v4
         with:
-          ref: 44815faebdda942b1d8b773affb849df732fc398
+          ref: f9831d7ab7090f658cb958a5a319c6399d03529c
           fetch-depth: 1
           persist-credentials: false
       - name: Materialize exact authorized spec
         shell: bash
         run: |
-          test "$(git rev-parse HEAD)" = "44815faebdda942b1d8b773affb849df732fc398"
+          test "$(git rev-parse HEAD)" = "f9831d7ab7090f658cb958a5a319c6399d03529c"
           mkdir -p data/reconciliation/venue-identity-maintenance
           cat > data/reconciliation/venue-identity-maintenance/south-florida-stage1.json <<'SPEC'
           {
