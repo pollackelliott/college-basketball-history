@@ -1,0 +1,100 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "f48a0ba9f33ce9c0f6301042be5712f7f740b0cd046a27d2d5ca4a95d324b976",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350",
+    "data/reference/venue-names.csv": "e2c0b55d8f0e7e96e8e4b4dee4f8f01ec6ed44c86b6e3fc7dbf3dea1d884f89d",
+    "data/reference/venues.csv": "e6714d2cc0bd2865ca65d283a34d8362d5c95eeca4e8b1227e40975e9d222372",
+    "schools/george-mason/venues.csv": "3b1fb4e838092d78e5ae730bbbac95d31b77200e83f6077f076e11fb2512b24a",
+    "schools/george-washington/venues.csv": "6284872ee6e1dd3089c0029f781e74144c05b3a6142d894b5b3b1e8df252418a",
+    "schools/richmond/venues.csv": "02492f4186235a9e1c2d9ab85c2edb33fd1033dea7f2d46f9a2afd925c32fe23",
+    "schools/uab/venues.csv": "c290dabfd7da31caa69e2a7b1ecb6e899d41a8036fac072cf67e259b6ae1eb52",
+    "schools/wyoming/venues.csv": "def0f8cffd279534f3f983b6b8a570d2c5324e5e2b4cb1cf0142ddf4c000b679"
+  },
+  "geography_corrections": [
+    {
+      "canonical_rows": 12,
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "from_city": "George Town",
+      "from_state": "Grand Cayman",
+      "ncaa_evidence_rows": 0,
+      "resolution_basis": "Control Center issue #868: same George Town locality, island versus territory label. Normalize to the existing survivor geography; preserve literal source assertions and documentary evidence.",
+      "school_files": [
+        {
+          "path": "schools/george-mason/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/george-washington/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/richmond/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/uab/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/wyoming/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 5,
+      "source_assertion_rows": 0,
+      "to_city": "George Town",
+      "to_state": "Cayman Islands",
+      "venue_id": "VEN-001096",
+      "venue_key": "john-gray-gymnasium"
+    }
+  ],
+  "git_head": "f9831d7ab7090f658cb958a5a319c6399d03529c",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001096",
+      "absorbed_venue_key": "john-gray-gymnasium",
+      "assertion_rows": 0,
+      "canonical_rows": 12,
+      "city": "George Town",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 12,
+      "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows.",
+      "school_files": [
+        {
+          "path": "schools/george-mason/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/george-washington/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/richmond/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/uab/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/wyoming/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 5,
+      "state": "Cayman Islands",
+      "survivor_venue_id": "VEN-000470",
+      "survivor_venue_key": "provisional-john-gray-gym",
+      "venue_name_rows": 2
+    }
+  ],
+  "plan_sha256": "21010748cea9e46038839e54bdd845dad5a408f06d73ab055091f6c41d0ca04d",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json"
+}

@@ -1,0 +1,137 @@
+{
+  "allowed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions.csv",
+    "data/evidence/ncaa-tournament-sites.csv",
+    "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
+    "data/reconciliation/venue-maintenance-chronology-proofs/south-florida-stage1.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/george-mason/venues.csv",
+    "schools/george-washington/venues.csv",
+    "schools/richmond/venues.csv",
+    "schools/uab/venues.csv",
+    "schools/wyoming/venues.csv"
+  ],
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 12,
+    "canonical_identity_rows_updated": 12,
+    "canonical_rows_updated": 24,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "21010748cea9e46038839e54bdd845dad5a408f06d73ab055091f6c41d0ca04d",
+    "provenance_markers_updated": 12,
+    "school_geography_rows_updated": 5,
+    "school_identity_rows_updated": 5,
+    "school_rows_updated": 10,
+    "site_files_refreshed": 7,
+    "venue_geography_corrections": 1,
+    "venue_name_rows_reassigned": 2,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "23d595fba072b7f4a682314313fd6d61971e7de7012fd9d072e5abc014c73279",
+    "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350",
+    "data/reconciliation/venue-maintenance-chronology-proofs/south-florida-stage1.json": "7dd3827ea58d5c01dd4ec954805d4fa347146a838122e5be60d9051101e722e8",
+    "data/reference/venue-names.csv": "c8578dcd9ec9c170cf761c11201bb8ad625aab6eaa9a17f7106a9ec77a4c4ca7",
+    "data/reference/venues.csv": "e74900f30c7084f1e77f380dc5731e2b97b89e2b22c61ce4b89d0d1bd5e2efa6",
+    "schools/george-mason/venues.csv": "eb360fecb888d4617ef33502f04b841e7822be460cf82b91fd1a40e68aa1cb19",
+    "schools/george-washington/venues.csv": "b4cf2d97864ab5f086c88f32161b7006c9863d64bb28709a56cafde31ea388a3",
+    "schools/richmond/venues.csv": "bac6eea2f7b50d03b7c0808e170c2d64bc89b264859f25b25b2c1f7a59b82fcb",
+    "schools/uab/venues.csv": "50e49e66ace3b5fc52a826ef62a724441204e2433bc4a34911f5bb4ffd0ee790",
+    "schools/wyoming/venues.csv": "0a436b61bcc338282b1bd060606288d1650f0c8ae128d67a00d05f9ed982e30f",
+    "site/data/teams/george-mason.json": "5ad7f706b056b8b7033d7ff38cceab382e01247c9e913aafcb24fc9ba8a3e46f",
+    "site/data/teams/george-washington.json": "862b9f8660a38616662d28474335b5887a3dd3b2ea6e117f64b4f8a6aa6aca35",
+    "site/data/teams/iowa.json": "a8139896cd23ed7ed604ce8047a86c4a8086a1b76282e9cf3ae12eac67f3c9d4",
+    "site/data/teams/nebraska.json": "801bd6a1adf47b386c205065f57c7861f5f02380c79641394071a8db884d6e56",
+    "site/data/teams/richmond.json": "9cbcbd6c4856ac82bbd0aed7b5bb38a9e8cb2b35071e6866ccae02558ca7b133",
+    "site/data/teams/uab.json": "fcc9cf97627a1c2480a4095887281407565e4d62028421818fc8f30515179bad",
+    "site/data/teams/wyoming.json": "b4a84453b0a39c2db316292fe871d517e3d2c4ea09128e28a93133bf9374dbe3"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
+    "data/reconciliation/venue-maintenance-chronology-proofs/south-florida-stage1.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/george-mason/venues.csv",
+    "schools/george-washington/venues.csv",
+    "schools/richmond/venues.csv",
+    "schools/uab/venues.csv",
+    "schools/wyoming/venues.csv",
+    "site/data/teams/george-mason.json",
+    "site/data/teams/george-washington.json",
+    "site/data/teams/iowa.json",
+    "site/data/teams/nebraska.json",
+    "site/data/teams/richmond.json",
+    "site/data/teams/uab.json",
+    "site/data/teams/wyoming.json"
+  ],
+  "commit_message": "Reconcile shared venue references for south-florida",
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "9129510e610f6054584d4c07304f2a6355d954e7",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001096",
+      "absorbed_venue_key": "john-gray-gymnasium",
+      "assertion_rows": 0,
+      "canonical_rows": 12,
+      "city": "George Town",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 12,
+      "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows.",
+      "school_files": [
+        {
+          "path": "schools/george-mason/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/george-washington/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/richmond/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/uab/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/wyoming/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 5,
+      "state": "Cayman Islands",
+      "survivor_venue_id": "VEN-000470",
+      "survivor_venue_key": "provisional-john-gray-gym",
+      "venue_name_rows": 2
+    }
+  ],
+  "plan_sha256": "21010748cea9e46038839e54bdd845dad5a408f06d73ab055091f6c41d0ca04d",
+  "prepared_commit_sha": "9a9dad70c5758f81d199deab7afbc6c622ba0eb8",
+  "prepared_parent_sha": "f9831d7ab7090f658cb958a5a319c6399d03529c",
+  "prepared_tree_sha": "4c65e7be71100eb08e816e16de0afa84dbf3c378",
+  "protected_main_sha": "f9831d7ab7090f658cb958a5a319c6399d03529c",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
+  "repository_spec_sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350",
+  "repository_validation": "PASS",
+  "request_id": "south-florida-venue-maintenance-0002",
+  "request_sha256": "1510fd8d390abc0f9658e9460de5c3c512bdd167d952e85b233cd9712037dd1b",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "sidecars": {
+    "apply-result.json": "164782a3808cead7804104d079a64a394c1ba88112f64f5215348a8b0cc13e09",
+    "transaction-plan.json": "348cb8101589e479ab6b1e8c9f5d80ee833cd57af6520ffce0df171b59823b20",
+    "venue-maintenance-spec.json": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
+  },
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/south-florida-stage1-john-gray-identity"
+}
