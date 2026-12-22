@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-stage1-0002",
+  "school_key": "south-florida",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "f7e20db66029f342733f58c864a5a0fe2e6e7bdc",
+  "previous_control_state_sha256": "fd406974f747309d8fbd45accae5de6d5966acbae26455275ebc8a67cd46e6a1",
+  "expected_protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "creation_provenance": {
+    "origin": "Control Center exclusive ordinary Implementation authorization; immutable Research Freeze 0034 registered at 3bcc8618260e1b209d6469dd0ea3b4e97b631da8; exact uploaded 89330-byte ZIP and six member SHA-256 values verified; FAU independent Production proof checkpoint 1191 PASS.",
+    "authorization": "Control Center issue #868 and final authorization PR #870 comment 7949304917 require refreshed read-only Stage 1 after maintenance. PR #871 exact merge authenticated; independent maintenance run 51052572785 and Production proof run 51057767429 PASS. Preserve identical Research Freeze 0034. No Phase 0, Gate 1, release, or tracked mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
+  },
+  "research_checkpoint": {
+    "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6",
+    "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "ec4cef700882605ec480290f3ecf2139a67809b5",
+      "path_prefix": "transport/south-florida-research-freeze-0034/part-",
+      "part_count": 1,
+      "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6"
+    }
+  }
+}
