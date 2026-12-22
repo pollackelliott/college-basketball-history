@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-release-readiness-0001",
+  "school_key": "south-florida",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "e6ab840b2a06cc2a429d2f56ac5a07ff003754b4",
+  "previous_control_state_sha256": "b558d1f6e0f2efb786b43f27efe617197c3df6e55047db21b0acc370eb20f508",
+  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "creation_provenance": {
+    "origin": "Owner Proceed following independently verified South Florida sealed apply checkpoint e6ab840b2a06cc2a429d2f56ac5a07ff003754b4.",
+    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/south-florida/south-florida-stage2-apply-0001/successor-manifest.json",
+    "sha256": "2f835e36468cafa489e6c910ae126f9be907b1fb0ba793a5fd80d22f4bd714cb"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "dfd5473aacb035a96075e0f71e521dd0a2d1bc90f1216dcc8a6a3a050bff68c4"
+  },
+  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
+  "release_manifest_sha256": "e6cb87aa506d1adbacaec347b1256f88f53b38f863eb323f9e42c69c2b442aec",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "south-florida-release-preview-0001"
+  }
+}

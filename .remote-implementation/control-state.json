@@ -1252,18 +1252,19 @@
     "south-florida-stage2-gate1-fill-0001",
     "south-florida-stage2-preseal-0001",
     "south-florida-stage2-seal-0001",
-    "south-florida-stage2-apply-0001"
+    "south-florida-stage2-apply-0001",
+    "south-florida-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "south-florida-release-readiness-0001",
+  "active_request_sha256": "708d112d161a4772fb7382b2a285a6b6448086a02bf9184cb7faffaa40fa5ed2",
+  "active_school_key": "south-florida",
+  "active_target_branch": "data/south-florida-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2498,8 +2499,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/south-florida/south-florida-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "34ee6f93e86285df6475143e36403d67ca3c5deecb6b87ee220e49d8a6a2911f"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "51124757936",
+  "lock_acquisition_request_commit": "429ea1bc1d81f0105941619695b4a1e49cfe6ec8",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
