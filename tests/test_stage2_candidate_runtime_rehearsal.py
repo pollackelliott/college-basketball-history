@@ -544,7 +544,7 @@ class CandidateRuntimeWorkflowRecoveryTests(unittest.TestCase):
         self.assertIn("recovery.get('target_branch') is None", workflow)
         self.assertIn("recovery.get('actual_target_sha') is None", workflow)
         self.assertIn(
-            "not (read_only_not_attempted or mutation_target)",
+            "not (read_only_not_attempted or mutation_target or absent_maintenance_target)",
             workflow,
         )
         self.assertIn("if mutation_target:", workflow)
@@ -742,6 +742,93 @@ class CandidateRuntimeWorkflowRecoveryTests(unittest.TestCase):
             "recovered-idle target no longer equals classified unpublished target",
             workflow,
         )
+
+
+
+class AbsentMaintenanceRecoveryTests(unittest.TestCase):
+    def test_exact_absent_target_and_invalid_authority(self):
+        from unittest.mock import patch
+        import stage2_candidate_runtime_rehearsal as route
+        from types import SimpleNamespace
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            control = root / "control"
+            candidate = root / "candidate"
+            school, rid, original = "sample", "sample-recovery-0001", "sample-maintenance-0001"
+            target = "maintenance/sample-duplicate"
+            main, lock, predecessor = "a"*40, "b"*40, "c"*40
+            manifest = {"schema_version": 1, "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+                        "request_id": rid, "recovered_request_id": original,
+                        "lock_commit": lock, "protected_main_sha": main, "target_branch": target,
+                        "actual_target_sha": None, "mutation_classification": "NOT_ATTEMPTED"}
+            state = {"transaction_state": "ABANDONED_NOT_ATTEMPTED",
+                     "accepted_request_ids": [original], "abandoned_request_ids": [original],
+                     "consumed_request_ids": [rid], "last_operation": {
+                         "operation": "RECOVER", "disposition": "ABANDONED_NOT_ATTEMPTED",
+                         "recovered_request_id": original, "recovery_manifest": manifest}}
+            request = {"operation": "VENUE_IDENTITY_MAINTENANCE", "request_id": original,
+                       "school_key": school, "target_branch": target,
+                       "expected_protected_main_sha": main,
+                       "authority": {"venue_identity_maintenance": True}}
+            raw = json.dumps(request).encode()
+            locked = {"lifecycle_state": "ACTIVE", "transaction_state": "LOCKED",
+                      "recovery_required": True, "active_operation": "VENUE_IDENTITY_MAINTENANCE",
+                      "active_request_id": original, "active_school_key": school,
+                      "active_lock_commit": lock, "active_expected_main_sha": main,
+                      "active_target_branch": target,
+                      "active_request_sha256": hashlib.sha256(raw).hexdigest()}
+            old = json.dumps(locked).encode()
+            recovery = {"operation": "RECOVER", "request_id": rid, "school_key": school,
+                        "expected_protected_main_sha": main, "authority": {"recovery": True},
+                        "previous_control_state_commit": predecessor,
+                        "previous_control_state_sha256": hashlib.sha256(old).hexdigest(),
+                        "recovery": {"abandoned_request_id": original, "lock_commit": lock,
+                                     "target_branch": target}}
+
+            def save(path, payload):
+                path = control / path
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(payload)
+
+            save(".remote-implementation/request.json", json.dumps(recovery).encode())
+            save(f".remote-implementation/requests/{original}/request.json", raw)
+            save(f".remote-implementation/recoveries/{school}/{rid}/recovery-manifest.json",
+                 json.dumps(manifest).encode())
+
+            def show(commit, path, **kwargs):
+                return old if path.endswith("control-state.json") else raw
+
+            # Isolate the added checks; schema and ordinary idle validation
+            # have their own existing tests and are exercised in exact-head CI.
+            with patch.object(route, "candidate_pr_idle_route", return_value=False), \
+                 patch("remote_implementation_control.validate_control_state"), \
+                 patch("remote_implementation_control.validate_request"), \
+                 patch.object(route, "git_show_bytes", side_effect=show), \
+                 patch.object(route, "_run_git", return_value=SimpleNamespace(
+                     stdout="", returncode=0)) as git:
+                check = lambda s=state: route.authenticate_absent_maintenance_recovery(s, control, candidate)
+                self.assertTrue(check())
+                git.assert_called_with(candidate, "ls-remote", "origin", "refs/heads/" + target)
+                for key, value in (("consumed_request_ids", []), ("abandoned_request_ids", [])):
+                    bad = copy.deepcopy(state)
+                    bad[key] = value
+                    with self.assertRaisesRegex(Stop, "REQUEST_DISPOSITION_MISMATCH"):
+                        check(bad)
+                for key, value in (("actual_target_sha", main), ("mutation_classification", "DIVERGED_STOP"),
+                                   ("target_branch", "maintenance/other-duplicate"),
+                                   ("lock_commit", "d"*40)):
+                    bad = copy.deepcopy(state)
+                    bad["last_operation"]["recovery_manifest"][key] = value
+                    with self.assertRaises(Stop):
+                        check(bad)
+                git.return_value.stdout = main + " refs/heads/" + target
+                with self.assertRaisesRegex(Stop, "TARGET_REF_PRESENT"):
+                    check()
+                git.return_value.stdout = ""
+                git.side_effect = Stop("transport failure")
+                with self.assertRaisesRegex(Stop, "transport failure"):
+                    check()
 
 
 if __name__ == "__main__":

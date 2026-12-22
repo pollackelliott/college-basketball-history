@@ -147,6 +147,103 @@ def candidate_pr_idle_route(state: dict[str, Any]) -> bool:
     raise Stop("CANDIDATE_RUNTIME_UNSUPPORTED_IDLE_TRANSACTION")
 
 
+
+def authenticate_absent_maintenance_recovery(state: dict[str, Any], control: Path,
+                                             candidate_repo: Path) -> bool:
+    """Authenticate only a consumed, unpublished maintenance abandonment.
+
+    Never infer absence from the manifest alone: query the exact remote ref.
+    All other recovered-IDLE topologies retain their existing checks.
+    """
+    from remote_implementation_control import validate_control_state, validate_request
+
+    def require(ok, reason):
+        if not ok:
+            raise Stop("CANDIDATE_MAINTENANCE_RECOVERY_" + reason)
+
+    def sha(value):
+        return isinstance(value, str) and bool(re.fullmatch(r"[0-9a-f]{40}", value))
+
+    require(not candidate_pr_idle_route(state), "NOT_RECOVERED_IDLE")
+    last = state.get("last_operation") or {}
+    manifest = last.get("recovery_manifest") or {}
+    rid, original = manifest.get("request_id"), manifest.get("recovered_request_id")
+    require(all(isinstance(v, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", v)
+                for v in (rid, original)), "INVALID_REQUEST_IDS")
+    require(state.get("transaction_state") == last.get("disposition") == "ABANDONED_NOT_ATTEMPTED"
+            and last.get("operation") == "RECOVER"
+            and manifest.get("schema_version") == 1
+            and manifest.get("kind") == "REMOTE_IMPLEMENTATION_RECOVERY"
+            and manifest.get("mutation_classification") == "NOT_ATTEMPTED"
+            and manifest.get("actual_target_sha") is None
+            and last.get("recovered_request_id") == original
+            and sha(manifest.get("protected_main_sha"))
+            and sha(manifest.get("lock_commit")), "INVALID_MANIFEST")
+    require(rid in state["consumed_request_ids"] and rid not in state["abandoned_request_ids"]
+            and original in state["accepted_request_ids"] and original in state["abandoned_request_ids"]
+            and original not in state["consumed_request_ids"], "REQUEST_DISPOSITION_MISMATCH")
+
+    inbox = ".remote-implementation/request.json"
+    recovery = json.loads((control / inbox).read_bytes())
+    validate_request(recovery)
+    school = recovery.get("school_key")
+    require(isinstance(school, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", school),
+            "INVALID_SCHOOL")
+    target = manifest.get("target_branch")
+    require(isinstance(target, str) and re.fullmatch(
+                r"maintenance/" + re.escape(school) + r"-[a-z0-9][a-z0-9._-]*", target)
+            and ".." not in target, "INVALID_MAINTENANCE_TARGET")
+    require(recovery.get("operation") == "RECOVER" and recovery.get("request_id") == rid
+            and recovery.get("expected_protected_main_sha") == manifest["protected_main_sha"]
+            and recovery.get("authority", {}).get("recovery") is True
+            and recovery.get("recovery") == {"abandoned_request_id": original,
+                "lock_commit": manifest["lock_commit"], "target_branch": target},
+            "RECOVERY_REQUEST_MISMATCH")
+    saved = control / f".remote-implementation/recoveries/{school}/{rid}/recovery-manifest.json"
+    require(json.loads(saved.read_bytes()) == manifest, "DURABLE_MANIFEST_MISMATCH")
+    predecessor = recovery["previous_control_state_commit"]
+    require(sha(predecessor)
+            and _run_git(control, "merge-base", "--is-ancestor", predecessor, "HEAD",
+                         check=False).returncode == 0
+            and _run_git(control, "merge-base", "--is-ancestor", manifest["lock_commit"], predecessor,
+                         check=False).returncode == 0, "LOCK_ANCESTRY_MISMATCH")
+    old_bytes = git_show_bytes(predecessor, ".remote-implementation/control-state.json", cwd=control)
+    require(sha256_bytes(old_bytes) == recovery["previous_control_state_sha256"],
+            "PREDECESSOR_HASH_MISMATCH")
+    locked = json.loads(old_bytes)
+    validate_control_state(locked)
+    require(locked.get("lifecycle_state") == "ACTIVE"
+            and locked.get("transaction_state") == "LOCKED"
+            and locked.get("recovery_required") is True
+            and locked.get("active_operation") == "VENUE_IDENTITY_MAINTENANCE"
+            and locked.get("active_request_id") == original
+            and locked.get("active_school_key") == school
+            and locked.get("active_lock_commit") == manifest["lock_commit"]
+            and locked.get("active_expected_main_sha") == manifest["protected_main_sha"]
+            and locked.get("active_target_branch") == target
+            and all(locked.get(key) is None for key in (
+                "active_prepared_commit_sha", "active_prepared_tree_sha",
+                "active_writeahead_commit", "active_writeahead_path", "active_writeahead_sha256")),
+            "LOCK_AUTHORITY_MISMATCH")
+    archived = (control / f".remote-implementation/requests/{original}/request.json").read_bytes()
+    require(sha256_bytes(archived) == locked.get("active_request_sha256")
+            and archived == git_show_bytes(predecessor, inbox, cwd=control),
+            "ORIGINAL_REQUEST_HASH_MISMATCH")
+    request = json.loads(archived)
+    validate_request(request)
+    require(request.get("operation") == "VENUE_IDENTITY_MAINTENANCE"
+            and request.get("request_id") == original and request.get("school_key") == school
+            and request.get("target_branch") == target
+            and request.get("expected_protected_main_sha") == manifest["protected_main_sha"]
+            and request.get("authority", {}).get("venue_identity_maintenance") is True,
+            "ORIGINAL_REQUEST_AUTHORITY_MISMATCH")
+    # A successful ls-remote with empty output proves absence; transport
+    # errors fail closed through _run_git, not as an empty result.
+    require(not _run_git(candidate_repo, "ls-remote", "origin",
+                         "refs/heads/" + target).stdout.strip(), "TARGET_REF_PRESENT")
+    return True
+
+
 def authenticate_stage1_candidate_route(
     state: dict[str, Any], control: Path, candidate_repo: Path,
     candidate_sha: str, pr_base_sha: str,
