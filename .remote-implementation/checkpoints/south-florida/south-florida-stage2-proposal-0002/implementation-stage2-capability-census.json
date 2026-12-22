@@ -1,0 +1,147 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 22,
+      "discrepancy": 35,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 67,
+    "decision_fields": {
+      "game_date": 18,
+      "game_identity": 8,
+      "game_type": 1,
+      "overtime_periods": 4,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 1,
+      "score": 11,
+      "site_type": 22
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-SITE_TYPE",
+      "DISCREPANCY-USF-0160-SITE_TYPE",
+      "DISCREPANCY-USF-0211-SITE_TYPE",
+      "DISCREPANCY-USF-0241-SITE_TYPE",
+      "DISCREPANCY-USF-0267-SITE_TYPE",
+      "DISCREPANCY-USF-0268-SITE_TYPE",
+      "DISCREPANCY-USF-0289-SITE_TYPE",
+      "DISCREPANCY-USF-0360-SITE_TYPE",
+      "DISCREPANCY-USF-0565-SITE_TYPE",
+      "DISCREPANCY-USF-0625-SITE_TYPE",
+      "DISCREPANCY-USF-0653-SITE_TYPE",
+      "DISCREPANCY-USF-0818-SITE_TYPE",
+      "DISCREPANCY-USF-1004-SITE_TYPE",
+      "DISCREPANCY-USF-1040-SITE_TYPE",
+      "DISCREPANCY-USF-1223-SITE_TYPE",
+      "DISCREPANCY-USF-1470-SITE_TYPE",
+      "DISCREPANCY-USF-1478-SITE_TYPE",
+      "DISCREPANCY-USF-1596-SITE_TYPE",
+      "DISCREPANCY-USF-1600-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 8,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_venue": 27,
+      "public_gap_rows": 35,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 8,
+      "researched_unresolved_home_venue_rows": 8,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1628,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0018736",
+        "CBBG-0024012",
+        "CBBG-0034440",
+        "CBBG-0053055",
+        "CBBG-0062275",
+        "CBBG-0066710",
+        "CBBG-0130821",
+        "CBBG-0130867",
+        "CBBG-0130974",
+        "CBBG-0138302",
+        "CBBG-0170915",
+        "CBBG-0197413"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0170915"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ]
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 22,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0136761",
+          "fixed_confident_source_game_ids": [
+            "USF-0604"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "USF-0596"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0203498",
+          "fixed_confident_source_game_ids": [
+            "USF-0493"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "USF-0475"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
