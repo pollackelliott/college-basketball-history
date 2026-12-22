@@ -1,0 +1,61 @@
+{
+  "changed_file_sha256": {
+    "tests/test_assertion_literal_whitespace.py": "fb6d3344bdf91541badcb65bf2a05fa2b0edb86e12ab503136561c46d2b1fd69",
+    "tools/onboard_school.py": "9a866e7d3998403399b2eac045fb711a70c6d725b9bc21017d9dd74ff67519c1"
+  },
+  "changed_paths": [
+    "tests/test_assertion_literal_whitespace.py",
+    "tools/onboard_school.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "main_changed_paths": [
+    "tests/test_assertion_literal_whitespace.py",
+    "tools/onboard_school.py"
+  ],
+  "merge_base_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "d5e31ce7a8e1e0a373fcc7a56ed4b3b71f91a34fca3687247c8ce2857c2dd430",
+    "notes.md": "1ff267c8d21868fe7adf1608325a826f509dbed9bd73bc579fc21776169219fd",
+    "opponents.csv": "71ac32deff20217c151c02155d09cbfb60cf94e020cba403bfc7caebb560710d",
+    "source-games.csv": "f0e1d97700e915c7f720c75bcd11bebac1d44f091121d4d71e05c6d84b6e7fdc",
+    "source-notes.md": "1d4ce6b76c90e95a54a372b8048cfe1ddba8ded136ee5f0b9ecdd6db8a98c8b3",
+    "venues.csv": "eb8fae35290a56fda64f89beb0b7ea7383a1eb87c58b428b6f0cca28f84e45e8"
+  },
+  "prepared_commit_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37",
+  "prepared_parents": [
+    "388a00e7c60a672bb19483ed88a264918f1db653",
+    "0260b0b6369b56964ed9f0a022f62369f4444df8"
+  ],
+  "prepared_tree_sha": "1ec3acf3831de6799db9ca3b2a5f2a131833fd86",
+  "preserved_target_file_sha256": {
+    "data/reference/programs.csv": "bcadd012d1f5421e3ebad2f9053cd9998347ce9783263b2a425b82f9541270d5",
+    "data/reference/venue-names.csv": "96e51354af22190c225ef1997b60fedcde83bcf9f4c4c21e96141800c4fb4525",
+    "data/reference/venues.csv": "ea59eb408f95f0e1e38a120c5f6d91c47ca29d9a94cf0bfa6499f75012991472",
+    "schools/south-florida/conferences.csv": "d5e31ce7a8e1e0a373fcc7a56ed4b3b71f91a34fca3687247c8ce2857c2dd430",
+    "schools/south-florida/notes.md": "1ff267c8d21868fe7adf1608325a826f509dbed9bd73bc579fc21776169219fd",
+    "schools/south-florida/opponents.csv": "71ac32deff20217c151c02155d09cbfb60cf94e020cba403bfc7caebb560710d",
+    "schools/south-florida/source-games.csv": "f0e1d97700e915c7f720c75bcd11bebac1d44f091121d4d71e05c6d84b6e7fdc",
+    "schools/south-florida/source-notes.md": "1d4ce6b76c90e95a54a372b8048cfe1ddba8ded136ee5f0b9ecdd6db8a98c8b3",
+    "schools/south-florida/venues.csv": "eb8fae35290a56fda64f89beb0b7ea7383a1eb87c58b428b6f0cca28f84e45e8"
+  },
+  "protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "target_branch": "data/south-florida-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/south-florida/conferences.csv",
+    "schools/south-florida/notes.md",
+    "schools/south-florida/opponents.csv",
+    "schools/south-florida/source-games.csv",
+    "schools/south-florida/source-notes.md",
+    "schools/south-florida/venues.csv"
+  ]
+}
