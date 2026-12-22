@@ -1,0 +1,138 @@
+## Summary
+
+- onboards `south-florida` through the permanent sealed-plan workflow
+- preserves 1,628 source rows (0 pre-cutoff)
+- matches 915 existing games and creates 705
+- applies 8 owner-approved identity decisions
+- records 44 dated discrepancy decisions
+- approved plan `c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d`
+- discrepancy dispositions: KEEP_CANONICAL=3, LEAVE_UNRESOLVED=12, NORMALIZE_SOURCE_TO_CANONICAL=9, USE_SOURCE=20
+
+## Validation
+
+- repository validation — PASS
+- target package no-op — PASS
+- implementation site completeness — PASS
+- accomplishment cross-check — PASS
+- deterministic site build — PASS
+- unit tests — PASS
+- changed-file whitespace check — PASS
+
+## Sealed apply boundary
+
+The paths below are the transactional sealed-plan mutation boundary. The full PR diff also includes committed Phase 0 package/reference changes already present on the onboarding branch.
+
+- `data/canonical/games.csv`
+- `data/evidence/game-assertions-0002.csv`
+- `data/reconciliation/discrepancies.csv`
+- `data/reconciliation/onboarding-decisions/south-florida-c4bd8dbc542d.json`
+- `data/reference/program-accomplishments.csv`
+- `data/reference/programs.csv`
+- `schools/south-florida/source-games.csv`
+- `schools/south-florida/venues.csv`
+- `site/data/manifest.json`
+- `site/data/primary-home-history.json`
+- `site/data/programs.json`
+- `site/data/teams/alabama.json`
+- `site/data/teams/arizona.json`
+- `site/data/teams/auburn.json`
+- `site/data/teams/baylor.json`
+- `site/data/teams/boston-college.json`
+- `site/data/teams/butler.json`
+- `site/data/teams/byu.json`
+- `site/data/teams/california.json`
+- `site/data/teams/central-connecticut.json`
+- `site/data/teams/cincinnati.json`
+- `site/data/teams/clemson.json`
+- `site/data/teams/colorado-state.json`
+- `site/data/teams/colorado.json`
+- `site/data/teams/creighton.json`
+- `site/data/teams/davidson.json`
+- `site/data/teams/dayton.json`
+- `site/data/teams/depaul.json`
+- `site/data/teams/duke.json`
+- `site/data/teams/duquesne.json`
+- `site/data/teams/fairleigh-dickinson.json`
+- `site/data/teams/florida-atlantic.json`
+- `site/data/teams/florida-state.json`
+- `site/data/teams/florida.json`
+- `site/data/teams/fordham.json`
+- `site/data/teams/george-mason.json`
+- `site/data/teams/george-washington.json`
+- `site/data/teams/georgetown.json`
+- `site/data/teams/georgia.json`
+- `site/data/teams/grand-canyon.json`
+- `site/data/teams/hawai-i.json`
+- `site/data/teams/houston.json`
+- `site/data/teams/indiana.json`
+- `site/data/teams/iowa-state.json`
+- `site/data/teams/iowa.json`
+- `site/data/teams/kansas.json`
+- `site/data/teams/kentucky.json`
+- `site/data/teams/la-salle.json`
+- `site/data/teams/long-island-university.json`
+- `site/data/teams/louisville.json`
+- `site/data/teams/loyola-chicago.json`
+- `site/data/teams/marquette.json`
+- `site/data/teams/maryland.json`
+- `site/data/teams/memphis.json`
+- `site/data/teams/miami.json`
+- `site/data/teams/michigan-state.json`
+- `site/data/teams/michigan.json`
+- `site/data/teams/minnesota.json`
+- `site/data/teams/mississippi-state.json`
+- `site/data/teams/nc-state.json`
+- `site/data/teams/nebraska.json`
+- `site/data/teams/new-mexico.json`
+- `site/data/teams/north-carolina.json`
+- `site/data/teams/north-texas.json`
+- `site/data/teams/notre-dame.json`
+- `site/data/teams/ohio-state.json`
+- `site/data/teams/oklahoma-state.json`
+- `site/data/teams/oklahoma.json`
+- `site/data/teams/ole-miss.json`
+- `site/data/teams/oregon-state.json`
+- `site/data/teams/penn-state.json`
+- `site/data/teams/pittsburgh.json`
+- `site/data/teams/providence.json`
+- `site/data/teams/rhode-island.json`
+- `site/data/teams/rice.json`
+- `site/data/teams/richmond.json`
+- `site/data/teams/rutgers.json`
+- `site/data/teams/saint-joseph-s.json`
+- `site/data/teams/saint-louis.json`
+- `site/data/teams/san-jose-state.json`
+- `site/data/teams/seton-hall.json`
+- `site/data/teams/smu.json`
+- `site/data/teams/south-carolina.json`
+- `site/data/teams/south-florida.json`
+- `site/data/teams/st-bonaventure.json`
+- `site/data/teams/st-john-s.json`
+- `site/data/teams/syracuse.json`
+- `site/data/teams/tcu.json`
+- `site/data/teams/tennessee.json`
+- `site/data/teams/texas-a-m.json`
+- `site/data/teams/texas-tech.json`
+- `site/data/teams/texas.json`
+- `site/data/teams/tulane.json`
+- `site/data/teams/tulsa.json`
+- `site/data/teams/uab.json`
+- `site/data/teams/ucf.json`
+- `site/data/teams/ucla.json`
+- `site/data/teams/uconn.json`
+- `site/data/teams/unlv.json`
+- `site/data/teams/usc.json`
+- `site/data/teams/utah-state.json`
+- `site/data/teams/utsa.json`
+- `site/data/teams/vanderbilt.json`
+- `site/data/teams/vcu.json`
+- `site/data/teams/villanova.json`
+- `site/data/teams/virginia-tech.json`
+- `site/data/teams/virginia.json`
+- `site/data/teams/wake-forest.json`
+- `site/data/teams/washington-state.json`
+- `site/data/teams/west-virginia.json`
+- `site/data/teams/wichita-state.json`
+- `site/data/teams/wisconsin.json`
+- `site/data/teams/wyoming.json`
+- `site/data/teams/xavier.json`
