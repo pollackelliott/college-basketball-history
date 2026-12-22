@@ -1,0 +1,24 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "request_id": "south-florida-stage1-0002",
+  "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "research_checkpoint_sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6",
+  "research_member_sha256": {
+    "conferences.csv": "d5e31ce7a8e1e0a373fcc7a56ed4b3b71f91a34fca3687247c8ce2857c2dd430",
+    "notes.md": "7efb10d25e6837296d6351dbd4a4f4028bc614041297ba43b20e5f17a97134bb",
+    "opponents.csv": "71ac32deff20217c151c02155d09cbfb60cf94e020cba403bfc7caebb560710d",
+    "source-games.csv": "f0e1d97700e915c7f720c75bcd11bebac1d44f091121d4d71e05c6d84b6e7fdc",
+    "source-notes.md": "1d4ce6b76c90e95a54a372b8048cfe1ddba8ded136ee5f0b9ecdd6db8a98c8b3",
+    "venues.csv": "0c681f09d02aa88ae1e9f7260d4149eff03c6697b39ff9b9eeda271b53769fd3"
+  },
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "sidecars": {
+    "request.json": "ee5da16bae13729b2cc28ebce26800c9c39c7f4f5758f87df41dae542c9fdfae",
+    "stage1-reconciliation.json": "e60f7140a6cb7fc9d390008b2e476f6873bb9da56738a23eb30c4889fccda79f"
+  },
+  "stage1_blocker_count": 0,
+  "stage1_status": "PASS"
+}
