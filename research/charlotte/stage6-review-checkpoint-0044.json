@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0044",
+  "stage": "STAGE_6",
+  "status": "BOUNDED_CORRECTIONS_PASS_OWNER_HAN_REVIEW_PENDING",
+  "stage6_complete": false,
+  "stage7_started": false,
+  "parent_registration_commit": "deca15d181d436dabdc979078e58a3e1dcbd4964",
+  "owner_scan_approval_commit": "deca15d181d436dabdc979078e58a3e1dcbd4964",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "stage4_artifact_sha256": "59b8cb70fdb483c580059fc63791baf3f48b8c88096af142cd2ba452c585347d",
+  "original_package_sha256": "1f0b3603fe0db32a4d5a151c11a490632837af583ef523ec14c0cf94cc1fcea7",
+  "candidate_package_sha256": "c0db69f155cfd988e881ae3351613b35577294fe4f937567d890a9e17224441b",
+  "artifact_filename": "charlotte-stage6-review-0044.zip",
+  "artifact_bytes": 38465752,
+  "artifact_sha256": "252a118844505ba3e644a098a38e7fb65188a5c0909cdea39a21cce83dcee79c",
+  "manifest_sha256": "973e03a13bf8bcd329cad99a64da79056b1e8870db7fcd95f48cbb16e74d6324",
+  "manifest_members_verified": 7,
+  "audit_sha256": "47aa7ad9f577359ac9985bbb4a159c733cc156c6aa662af2d5d1996f60178ff4",
+  "corrections_sha256": "3f7077be7cc221dbe81ed23f494b54f1c7d2e017e9a66794328297b903959a5d",
+  "permanent_acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "games": 1791,
+    "report_sha256": "0f629a95d5107aa9ad7db197aeb3cc53da9659c58dac80a76448cac6bd75f7ec"
+  },
+  "games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "source_rows_changed": 8,
+  "venue_rows_changed": 2,
+  "neutral_missing_location": 1,
+  "neutral_missing_venue": 54,
+  "unaccounted_site_gaps": 0,
+  "corrections": {
+    "dates": {
+      "CHA-1975-030": "1976-03-19 → 1976-03-21",
+      "CHA-1969-029": "1970-03-02 → 1970-03-03"
+    },
+    "overtime": {
+      "CHA-1975-027": "blank → 1"
+    },
+    "municipalities": {
+      "CHA-1966-002": "St. Petersburg, FL",
+      "CHA-1966-011": "Bridgewater, VA"
+    },
+    "event_labels": [
+      "CHA-1974-007",
+      "CHA-1974-008",
+      "CHA-1974-009"
+    ]
+  },
+  "confirmed_existing_scores": [
+    "CHA-1990-028",
+    "CHA-2002-029",
+    "CHA-2015-032"
+  ],
+  "owner_conflict": {
+    "game_id": "CHA-1978-005",
+    "date": "1978-12-09",
+    "opponent": "George Washington",
+    "score": "66–61 W",
+    "accepted": "NEUTRAL, Charlotte NC, building unresolved",
+    "recommended": "SOURCE_PROGRAM_HOME, Charlotte Coliseum (1955 building)",
+    "basis": "Charlotte source vs and opponent-section N conflict with exact GW institutional and published reciprocal away designation; Charlotte First Union Invitational exact event and prior day HOME Hofstra plus secondary exact-game venue support recommendation. Await explicit disposition; no H/A/N change yet."
+  },
+  "limitations": [
+    "2024–25 institutional tournament PDF screenshot failed, older 2023–24 page 54 was visually verified and both editions support localities; old Shepherd/Bridgewater scores swapped, accepted game score untouched.",
+    "Runtime verification initially detected generated Python cache files; fresh exact archive extraction verified 183/183 files.",
+    "CLI report is human-readable; permanent structured report obtained directly through same unchanged acceptance function and passed."
+  ],
+  "next_action": "Obtain genuine H/A/N conflict disposition; finish bounded current-main reciprocal population, NCAA bracket and physical identity self-challenge; rerun acceptance and independent readback; stop at Stage 7 authorization. No Freeze."
+}
