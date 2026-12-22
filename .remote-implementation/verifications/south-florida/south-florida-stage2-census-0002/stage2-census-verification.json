@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "d30286b7995a978a48ed5e42c4f2397e245713495cfb97da044f9cbeace94ed6",
+    "implementation-stage2-status.json": "99dc8b21d507b6d7dbcc6c9bf9d2a1b0bfa72999eb25841934e0f090d47e3f05",
+    "plan.json": "60a4aab7d60cb0b69653aa5866a12f72a95cc84607f1e25447a4565908a93fff",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "6612105ffde86bccb83704d5cc8e16b0bb174d63af2cc3d35e11eb79987de0a1"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "d30286b7995a978a48ed5e42c4f2397e245713495cfb97da044f9cbeace94ed6",
+    "implementation-stage2-status.json": "95aaab56322b74e0f3b637e61a56ed76c353cdd1d2d78720f3ba193838cc9c26",
+    "plan.json": "4c2c994ada9698d1f37e7952ebfdfced092076c42b6c193fa455e287a936f764",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "3734efb6035e065b4a7aae071f9413628319bd2e0e77fc102991a64d99f76bcd"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "south-florida-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37",
+  "target_tree_sha": "1ec3acf3831de6799db9ca3b2a5f2a131833fd86",
+  "tracked_stage2_mutation": "NONE"
+}
