@@ -1,4 +1,4 @@
-name: Isolated arena card Production proof (temporary; never merge)
+name: Isolated Utah State arena card proof (temporary; never merge)
 on:
   push:
     branches:
@@ -7,58 +7,53 @@ on:
       - .github/workflows/isolated-arena-card-proof.yml
 permissions:
   contents: read
-  deployments: read
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           ref: 1e8d3c066cc4297677f330d787740fe741e39142
           fetch-depth: 0
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Authenticate exact protected merge, Production deployment and unchanged live public data
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Authenticate exact candidate and run unchanged permanent card validator
         run: |
           set -euo pipefail
+          git fetch origin main:refs/remotes/origin/main refs/pull/876/head:refs/arena-proof/candidate
+          test "$(git rev-parse HEAD)" = "1e8d3c066cc4297677f330d787740fe741e39142"
+          test "$(git rev-parse origin/main)" = "1e8d3c066cc4297677f330d787740fe741e39142"
+          test "$(git rev-parse refs/arena-proof/candidate)" = "5808be78c721fa65912804c10d26ef8d38229ca2"
+          test "$(git rev-parse 5808be78c721fa65912804c10d26ef8d38229ca2^)" = "1e8d3c066cc4297677f330d787740fe741e39142"
+          python tools/card_presentation.py --base 1e8d3c066cc4297677f330d787740fe741e39142 --head 5808be78c721fa65912804c10d26ef8d38229ca2 --school utah-state
+      - name: Independently rehearse exact actual-data renderer
+        run: |
           python - <<'PY'
-          import json, sys, hashlib, urllib.request
+          import json, sys
           from pathlib import Path
           sys.path.insert(0,"tools")
-          from card_presentation import git, split_config, verify_direct_renderer
-          from release_school import wait_for_deployment, production_data_check, PRODUCTION_BASE
+          from card_presentation import git, split_config, verify_direct_renderer, render_card_state
           repo=Path.cwd()
-          base="178a570ceae1f4a8bed551ec0baf2aaba138b057"
-          head="a181cb9813b98f788f9d275a09c2b495f45c4bc0"
-          merge="1e8d3c066cc4297677f330d787740fe741e39142"
-          assert git(repo,"rev-parse","HEAD").decode().strip()==merge
-          assert git(repo,"rev-list","--parents","-n","1",merge).decode().split()==[merge,base,head]
-          assert git(repo,"rev-parse",merge+"^{tree}")==git(repo,"rev-parse",head+"^{tree}")
-          assert git(repo,"diff","--name-only",base,merge).decode().splitlines()==["site/index.html"]
-          assert git(repo,"rev-parse",base+":site/data")==git(repo,"rev-parse",merge+":site/data")
-          assert git(repo,"ls-remote","origin","refs/heads/main").decode().split()[0]==merge
+          base="1e8d3c066cc4297677f330d787740fe741e39142"
+          head="5808be78c721fa65912804c10d26ef8d38229ca2"
           old=git(repo,"show",base+":site/index.html")
-          new=git(repo,"show",merge+":site/index.html")
-          entry=split_config(new)[2]["programs"]["arizona"]
-          print(json.dumps(verify_direct_renderer(repo,merge,"arizona",old,new,{"entry":entry}),sort_keys=True))
-          deployment=wait_for_deployment(repo,"pollackelliott/college-basketball-history",merge,"Production",600)
-          assert deployment["sha"]==merge and deployment["state"]=="success"
-          print(json.dumps(deployment,sort_keys=True),flush=True)
-          req=urllib.request.Request(PRODUCTION_BASE+"/?release="+merge,headers={"Cache-Control":"no-cache","Accept-Encoding":"identity"})
-          with urllib.request.urlopen(req,timeout=60) as resp:
-              live=resp.read()
-          assert live==new, "Production HTML differs from exact merged asset"
-          files=sorted(str(p) for p in Path("site/data").rglob("*.json"))
-          checked=production_data_check(repo,"arizona",merge,files)
-          assert len(checked)==len(files)
-          assert git(repo,"ls-remote","origin","refs/heads/main").decode().split()[0]==merge
-          print(json.dumps({"status":"PASS","merge":merge,"production_html_sha256":hashlib.sha256(live).hexdigest(),"unchanged_public_json_verified":len(checked),"deployment":deployment},sort_keys=True))
+          new=git(repo,"show",head+":site/index.html")
+          entry=split_config(new)[2]["programs"]["utah-state"]
+          proof=verify_direct_renderer(repo,base,"utah-state",old,new,{"entry":entry})
+          before=render_card_state(repo,base,"utah-state",old,{})
+          after=render_card_state(repo,base,"utah-state",new,entry)
+          expected=[["VEN-000986","Thomas Smart Gymnasium","1912–1939",1912,False],["VEN-000987","George Nelson Fieldhouse","1939–1970",1939,False],["VEN-000378","Dee Glen Smith Spectrum","1970–Present",1970,True]]
+          assert after["homeRows"]==expected, after["homeRows"]
+          assert before["games"]==after["games"]==2969
+          for label in ("1912–1939","1939–1970"):
+              assert after["home"].count(label)==2
+          for school in ("south-florida","arizona"):
+              assert render_card_state(repo,base,school,old,{})==render_card_state(repo,base,school,new,{})
+          print(json.dumps(proof,sort_keys=True))
+          print("PASS: exact Utah State display and unchanged South Florida/Arizona cards")
           PY
