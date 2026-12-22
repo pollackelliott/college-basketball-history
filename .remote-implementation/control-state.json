@@ -1238,18 +1238,19 @@
     "florida-atlantic-release-preview-0015",
     "florida-atlantic-release-gate2-0016",
     "florida-atlantic-release-production-0017",
-    "south-florida-stage1-0001"
+    "south-florida-stage1-0001",
+    "south-florida-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:50934489895:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "south-florida-venue-maintenance-0001",
+  "active_request_sha256": "f52b37e253d8de67e4e0012d88f23d0824b8e91e718d42fcd99e662c2b1c06a1",
+  "active_school_key": "south-florida",
+  "active_target_branch": "maintenance/south-florida-stage1-john-gray-identity",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2460,8 +2461,11 @@
     "stage1_reconciliation_sha256": "37ca74bf0f2fc27a3fe12014851b633956c99cb137224e6fae316d5e90d6dd6f",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50934489895",
+  "lock_acquisition_request_commit": "325a606a58bdc4a606d11270a92b0aad7a63bfaf",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
