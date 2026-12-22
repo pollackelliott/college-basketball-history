@@ -1254,18 +1254,19 @@
     "south-florida-stage2-seal-0001",
     "south-florida-stage2-apply-0001",
     "south-florida-release-readiness-0001",
-    "south-florida-release-preview-0001"
+    "south-florida-release-preview-0001",
+    "south-florida-release-gate2-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "south-florida-release-gate2-0001",
+  "active_request_sha256": "0fc10ee67354d18730120429b8dae636424841ade9735f3aba10200008e3c8c8",
+  "active_school_key": "south-florida",
+  "active_target_branch": "data/south-florida-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2499,8 +2500,11 @@
     "target_branch": "data/south-florida-onboarding",
     "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "51143682696",
+  "lock_acquisition_request_commit": "5ff553db878b10eb69a06cdbd8b5236ca26cfd2e",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }
