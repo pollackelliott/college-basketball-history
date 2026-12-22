@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-release-preview-0001",
+  "school_key": "south-florida",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "f35186d4aa3f0430c88829edd3c348e0a770a04a",
+  "previous_control_state_sha256": "c9af3eecaf6efb78adcd9d2bf7ad8fbdfb087cef02a0f7bf7a7d9e57aa8c4386",
+  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "creation_provenance": {
+    "origin": "Independent South Florida release readiness checkpoint f35186d4aa3f0430c88829edd3c348e0a770a04a and exact packet-created PR #873.",
+    "authorization": "Existing owner-approved release preparation through Owner Gate 2 readiness only; no merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/south-florida/south-florida-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "689f54ee96da6ac0ade9b00077da99023cc200eba2455bb855df9ce8a4973e2e"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "d21fd977331eea8ef1129c3fd98434bee65e925d3abc22904cb644a5deaf4979"
+  },
+  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
+  "release_manifest_sha256": "e6cb87aa506d1adbacaec347b1256f88f53b38f863eb323f9e42c69c2b442aec",
+  "pr_number": 873
+}
