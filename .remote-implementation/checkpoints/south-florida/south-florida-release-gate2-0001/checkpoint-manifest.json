@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "b73303adb3801192a1293167a6b2ea8aad972f7807512e3065704a8673c25f0f",
+  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "south-florida-release-production-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/south-florida/south-florida-release-gate2-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "5801e9d0532891f82a1ec4581cb7f0efe22a93217d29a3b7cf0089313f62eefb",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc",
+  "pr_number": 873,
+  "preview_checkpoint_sha256": "45db5ec0263846862308f47b5f98df27ba3a278de71068d8eacaa8ce5b77db0b",
+  "preview_deployment_id": 8764952156,
+  "preview_url": "https://college-basketball-history-2z34q3vsi-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "ce34aac65a849344475b06bb280f7e3119d692903a6a681a0d2c9275e8bc89a7",
+  "production_proof": false,
+  "production_request_id": "south-florida-release-production-0001",
+  "protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "release_manifest_sha256": "e6cb87aa506d1adbacaec347b1256f88f53b38f863eb323f9e42c69c2b442aec",
+  "request_id": "south-florida-release-gate2-0001",
+  "request_sha256": "0fc10ee67354d18730120429b8dae636424841ade9735f3aba10200008e3c8c8",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc"
+}
