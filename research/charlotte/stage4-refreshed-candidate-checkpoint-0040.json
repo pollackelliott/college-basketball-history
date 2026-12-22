@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0040",
+  "stage": "STAGE_4",
+  "status": "REFRESHED_CANDIDATE_PASS_CI_PENDING",
+  "stage4_complete": false,
+  "parent_registration_commit": "45d11757631af5a4af5189d29897a6709790cca7",
+  "authoritative_stage3b_registration": "bad9322dea9537d5b1a11bee09ef7dd33811bac5",
+  "authoritative_stage3b_sha256": "7eaaa6f06c6236bda9736172ef862deeade768a05304da18ae96dbeb81e86415",
+  "preserved_0039_sha256": "d28fe76a6887fdb53a38370006f91baccc85454b88c85a842651ca7171e54e58",
+  "protected_main_sha": "4417ec6dcb6c67a4c51291d3c8e75fe3ee23b70e",
+  "original_candidate_head": "b95f9d20b0c8726229b7318976f705ecfb328df5",
+  "refreshed_candidate_head": "51952b53418f236857d4f931ad25592a8d2cf91c",
+  "refreshed_candidate_tree": "e04961bf4b763c878701cdb3392e6444e7d2fc8a",
+  "pull_request": 869,
+  "candidate_blobs": {
+    "tools/research_stage4.py": "69f9c0fc1a790856cfce28726808c848293a3025",
+    "tools/research_stage4_closeout.py": "9588701e1ad2e5a4f91c59ea187168c3195cc6a8",
+    "tests/test_research_stage4_partial_locality.py": "4b645708fb02ef8d60c0a9c329a1137ebc9e6562"
+  },
+  "south_florida_production_proof": {
+    "control_commit": "7c4638a34456904dc4a798a072aa7d2cd2f55958",
+    "sequence": 1209,
+    "verification": "PASS",
+    "production_json_count": 106
+  },
+  "candidate_runtime_artifact": 17595685521,
+  "runtime_verified_files": 183,
+  "candidate_artifact_filename": "charlotte-stage4-refreshed-candidate-0040.zip",
+  "candidate_artifact_bytes": 37700774,
+  "candidate_artifact_sha256": "2058993c2623f13e9146b65bebf55f8b6554cb3f63bc1d9b00cfc1300b2522fa",
+  "candidate_manifest_members_verified": 15,
+  "candidate_package_sha256": "1f0b3603fe0db32a4d5a151c11a490632837af583ef523ec14c0cf94cc1fcea7",
+  "six_file_package_equivalent_to_0039": true,
+  "source_games": 1791,
+  "wins": 951,
+  "losses": 840,
+  "unaccounted_site_gaps": 0,
+  "research_acceptance": "PASS",
+  "checks": [
+    {
+      "name": "known-good-witness (arizona-state)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013173/job/158065892624"
+    },
+    {
+      "name": "known-good-witness (houston)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013173/job/158065892574"
+    },
+    {
+      "name": "known-good-witness (vcu)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013173/job/158065892483"
+    },
+    {
+      "name": "known-good-witness (ucf)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013173/job/158065892447"
+    },
+    {
+      "name": "conformance-scope",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013173/job/158064822919"
+    },
+    {
+      "name": "rehearse-transaction",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013268/job/158064822590"
+    },
+    {
+      "name": "validate",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013268/job/158064821956"
+    },
+    {
+      "name": "regression",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/51178013117/job/158064821912"
+    }
+  ],
+  "next_action": "Require all refreshed exact-head CI, guarded merge under lifted hold, authenticate merged main and rerun permanent Stage 4 plus independent verification. Stop at Stage 5 authorization."
+}
