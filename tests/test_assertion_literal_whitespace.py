@@ -160,5 +160,78 @@ class SourceLiteralWhitespaceTests(unittest.TestCase):
         )
 
 
+
+
+class VenueLiteralWhitespaceTests(unittest.TestCase):
+    fields = [
+        "source_program_key", "venue_key", "venue_id", "source_basis", "notes",
+    ]
+    setUp = AssertionLiteralWhitespaceTests.setUp
+    write = AssertionLiteralWhitespaceTests.write
+
+    def row(self, basis, notes=""):
+        return ["example", "gym", "VEN-000001", basis, notes]
+
+    def test_exact_venue_evidence_and_repeated_relationship_identity(self):
+        path = self.source.with_name("venues.csv")
+        for ending in ("\n", "\r\n"):
+            with self.subTest(ending=ending):
+                self.write(path, [
+                    self.row('game row \t\n"Opponent",  \nlegend'),
+                    self.row("same venue, separate relationship \t\ncitation"),
+                ], ending)
+                before = path.read_bytes()
+                self.assertEqual(
+                    whitespace_errors(self.repo, ["schools/example/venues.csv"]), [],
+                )
+                self.assertEqual(path.read_bytes(), before)
+
+    def test_venue_notes_and_record_boundary_still_fail(self):
+        path = self.source.with_name("venues.csv")
+        self.write(path, [self.row("literal \t\ncitation", "ordinary \nnotes"),
+                          self.row("ordinary citation", "notes ")])
+        self.assertEqual(
+            whitespace_errors(self.repo, ["schools/example/venues.csv"]),
+            ["schools/example/venues.csv:3", "schools/example/venues.csv:5"],
+        )
+
+    def test_venue_malformed_record_fails(self):
+        path = self.source.with_name("venues.csv")
+        self.write(path, [self.row("literal \t\ncitation")])
+        path.write_bytes(path.read_bytes().replace(b'citation",', b'citation" ,'))
+        self.assertEqual(
+            whitespace_errors(self.repo, ["schools/example/venues.csv"]),
+            ["schools/example/venues.csv:2"],
+        )
+
+    def test_venue_missing_identity_fails(self):
+        path = self.source.with_name("venues.csv")
+        row = self.row("literal \t\ncitation")
+        row[2] = ""
+        self.write(path, [row])
+        self.assertEqual(
+            whitespace_errors(self.repo, ["schools/example/venues.csv"]),
+            ["schools/example/venues.csv:2"],
+        )
+
+    def test_venue_wrong_school_fails(self):
+        path = self.source.with_name("venues.csv")
+        row = self.row("literal \t\ncitation")
+        row[0] = "other"
+        self.write(path, [row])
+        self.assertEqual(
+            whitespace_errors(self.repo, ["schools/example/venues.csv"]),
+            ["schools/example/venues.csv:2"],
+        )
+
+    def test_other_package_file_not_exempt(self):
+        path = self.source.with_name("opponents.csv")
+        self.write(path, [self.row("literal \t\ncitation")])
+        self.assertEqual(
+            whitespace_errors(self.repo, ["schools/example/opponents.csv"]),
+            ["schools/example/opponents.csv:2"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
