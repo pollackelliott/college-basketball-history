@@ -91,7 +91,8 @@ def _validate_changed_paths(
     plan: dict[str, Any],
     repository_spec_path: str,
 ) -> list[str]:
-    allowed = {repository_spec_path}
+    from venue_maintenance_chronology import receipt_path
+    allowed = {repository_spec_path, receipt_path(repository_spec_path)}
     if plan.get("merges"):
         allowed |= MERGE_MUTATION_PATHS
     if plan.get("geography_corrections"):

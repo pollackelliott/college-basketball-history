@@ -445,8 +445,9 @@ def verify_applied_chronology(repo, approved, *, staged_venues_bytes):
     from onboarding_plan import canonical_json, sha256_text
     from frozen_venue_authority import (
         SEMANTIC_PHASE_POST_RECONCILIATION,
-        _venues_match_frozen_plus_sealed_relationships,
+        recover_frozen_venue_bytes,
     )
+    from venue_maintenance_chronology import recover_premaintenance_bytes
     school_key = approved["school_key"]
     digest = approved.get("approved_plan_hash")
     unhashed = dict(approved)
@@ -490,15 +491,17 @@ def verify_applied_chronology(repo, approved, *, staged_venues_bytes):
     )
     actual = venues_path.read_bytes()
     patches = [item for item in approved.get("decisions", []) if item.get("venue_relationship_patch")]
-    if patches:
-        matches = _venues_match_frozen_plus_sealed_relationships(
-            repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
-            semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
-        )
-    else:
-        matches = actual == staged_venues_bytes
-    if not matches:
-        raise ValueError("applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
+    def matches(raw):
+        if patches:
+            return recover_frozen_venue_bytes(
+                repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
+                semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION, current_bytes=raw,
+            ) == staged_venues_bytes
+        return raw == staged_venues_bytes
+    if not matches(actual):
+        prior = recover_premaintenance_bytes(repo, school_key, actual)
+        if not matches(prior):
+            raise ValueError("applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
     report = accounting_report(
         resolved, _rows(actual), school_key=school_key,
         research_base_sha=proof["research_base_sha"], required=True, require_registered=True,
@@ -585,15 +588,18 @@ def archived_publication_accounting(repo, school_key, *, approved_plan=None, all
     # when the exact approved plan actually authorizes additions. Otherwise
     # the entire applied file must equal the hash-bound frozen bytes.
     # The ordinary identity proof still validates the registered physical IDs.
-    if any(item.get("venue_relationship_patch") for item in approved["decisions"]):
-        staged = recover_frozen_venue_bytes(
-            repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
-            semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
-        )
-    else:
-        staged = venues_path.read_bytes()
-        if _sha(staged) != proof["staged_venues_sha256"]:
-            staged = None
+    def recover(raw):
+        if any(item.get("venue_relationship_patch") for item in approved["decisions"]):
+            return recover_frozen_venue_bytes(
+                repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
+                semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION, current_bytes=raw,
+            )
+        return raw if _sha(raw) == proof["staged_venues_sha256"] else None
+    actual = venues_path.read_bytes()
+    staged = recover(actual)
+    if staged is None:
+        from venue_maintenance_chronology import recover_premaintenance_bytes
+        staged = recover(recover_premaintenance_bytes(repo, school_key, actual))
     if staged is None:
         raise ValueError(f"{school_key}: applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
     verify_archived_chronology(repo, approved, staged_venues_bytes=staged)
