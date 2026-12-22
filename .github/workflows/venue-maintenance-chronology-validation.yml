@@ -1,0 +1,113 @@
+name: Venue maintenance frozen chronology compatibility
+on:
+  push:
+    branches:
+      - tooling/venue-maintenance-frozen-chronology
+  pull_request:
+    paths:
+      - 'tools/venue_maintenance_chronology.py'
+      - 'tools/venue_identity_transaction.py'
+      - 'tools/home_chronology_publication_authority.py'
+      - 'tools/frozen_venue_authority.py'
+      - 'tests/test_venue_maintenance_chronology.py'
+      - '.github/workflows/venue-maintenance-chronology-validation.yml'
+permissions:
+  contents: read
+jobs:
+  focused:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Focused positive and negative regressions
+        run: |
+          for pattern in test_venue_maintenance_chronology.py test_venue_identity_transaction.py test_remote_venue_maintenance.py 'test_home_chronology*.py'; do
+            python -m unittest discover -s tests -p "$pattern" || exit 1
+          done
+  actual-replay:
+    if: github.event_name == 'push' || github.event.pull_request.head.ref == 'tooling/venue-maintenance-frozen-chronology'
+    needs: focused
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        replay: [primary, independent]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact authorized mixed spec
+        run: |
+          spec=data/reconciliation/venue-identity-maintenance/south-florida-stage1.json
+          cat > "$spec" <<'SPEC'
+          {
+            "schema_version": 1,
+            "geography_corrections": [
+              {
+                "venue_id": "VEN-001096",
+                "venue_key": "john-gray-gymnasium",
+                "from_city": "George Town",
+                "from_state": "Grand Cayman",
+                "to_city": "George Town",
+                "to_state": "Cayman Islands",
+                "resolution_basis": "Control Center issue #868: same George Town locality, island versus territory label. Normalize to the existing survivor geography; preserve literal source assertions and documentary evidence."
+              }
+            ],
+            "merges": [
+              {
+                "survivor_venue_id": "VEN-000470",
+                "absorbed_venue_id": "VEN-001096",
+                "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows."
+              }
+            ]
+          }
+          SPEC
+          echo "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350  $spec" | sha256sum -c
+      - name: Guarded actual-data candidate rehearsal
+        shell: bash
+        run: |
+          set -euo pipefail
+          spec=data/reconciliation/venue-identity-maintenance/south-florida-stage1.json
+          python tools/venue_identity_transaction.py plan "$spec" --output /tmp/plan.json
+          plan=$(python -c 'import json; p=json.load(open("/tmp/plan.json")); assert not p["blockers"]; print(p["plan_sha256"])')
+          python tools/venue_identity_transaction.py apply "$spec" --expected-plan-sha256 "$plan" --apply
+          python tools/check_site_data_freshness.py
+          git add -A
+          git diff --cached --name-only > /tmp/changed-paths
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+          sys.path.insert(0,"tools")
+          from remote_implementation_venue_maintenance import _validate_changed_paths
+          from home_chronology_publication_authority import archived_publication_accounting
+          p=json.load(open("/tmp/plan.json"))
+          _validate_changed_paths(Path("/tmp/changed-paths").read_text().splitlines(),p,p["spec"])
+          assert archived_publication_accounting(Path.cwd(),"uab")
+          PY
+          git write-tree > /tmp/tree-sha
+          cat /tmp/tree-sha
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chronology-replay-${{ matrix.replay }}
+          path: /tmp/tree-sha
+  equivalence:
+    if: github.event_name == 'push' || github.event.pull_request.head.ref == 'tooling/venue-maintenance-frozen-chronology'
+    needs: actual-replay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chronology-replay-*
+          path: /tmp/replays
+      - run: |
+          cmp /tmp/replays/chronology-replay-primary/tree-sha /tmp/replays/chronology-replay-independent/tree-sha
+          cat /tmp/replays/chronology-replay-primary/tree-sha
