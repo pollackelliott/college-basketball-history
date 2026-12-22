@@ -1,0 +1,289 @@
+{
+  "identity": {},
+  "decisions": {
+    "DISCREPANCY-USF-0063-SCORE": "LEAVE_UNRESOLVED",
+    "IDENTITY-USF-0101": "MATCH_CANONICAL:CBBG-0209879",
+    "CONDITIONAL-DISCREPANCY-USF-0101-CBBG-0209879-GAME_DATE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-USF-0160-SITE_TYPE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-0211-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0241-SITE_TYPE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-0267-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0268-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0289-SITE_TYPE": "LEAVE_UNRESOLVED",
+    "IDENTITY-USF-0328": "MATCH_CANONICAL:CBBG-0170948",
+    "CONDITIONAL-DISCREPANCY-USF-0328-CBBG-0170948-SCORE": "USE_SOURCE",
+    "DISCREPANCY-USF-0355-OVERTIME_PERIODS": "KEEP_CANONICAL",
+    "DISCREPANCY-USF-0358-OVERTIME_PERIODS": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-USF-0360-SITE_TYPE": "USE_SOURCE",
+    "IDENTITY-USF-0384": "MATCH_CANONICAL:CBBG-0122634",
+    "CONDITIONAL-DISCREPANCY-USF-0384-CBBG-0122634-GAME_DATE": "USE_SOURCE",
+    "DISCREPANCY-USF-0401-SCORE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-USF-0429-OVERTIME_PERIODS": "KEEP_CANONICAL",
+    "IDENTITY-USF-0474": "MATCH_CANONICAL:CBBG-0019074",
+    "CONDITIONAL-DISCREPANCY-USF-0474-CBBG-0019074-GAME_DATE": "LEAVE_UNRESOLVED",
+    "CONDITIONAL-DISCREPANCY-USF-0474-CBBG-0019074-OVERTIME_PERIODS": "USE_SOURCE",
+    "IDENTITY-USF-0475": "MATCH_CANONICAL:CBBG-0203482",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203482-GAME_DATE": "LEAVE_UNRESOLVED",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-GAME_DATE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-SCORE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-SITE_TYPE": "NOT_APPLICABLE",
+    "DISCREPANCY-USF-0509-SCORE": "LEAVE_UNRESOLVED",
+    "DISCREPANCY-USF-0540-GAME_DATE": "KEEP_CANONICAL",
+    "DISCREPANCY-USF-0565-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0567-SCORE": "LEAVE_UNRESOLVED",
+    "IDENTITY-USF-0574": "MATCH_CANONICAL:CBBG-0136733",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136733-GAME_DATE": "LEAVE_UNRESOLVED",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-GAME_DATE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-SCORE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-SITE_TYPE": "NOT_APPLICABLE",
+    "IDENTITY-USF-0580": "MATCH_CANONICAL:CBBG-0136738",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-GAME_DATE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-SCORE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-SITE_TYPE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136738-GAME_DATE": "LEAVE_UNRESOLVED",
+    "IDENTITY-USF-0596": "MATCH_CANONICAL:CBBG-0136751",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136751-GAME_DATE": "LEAVE_UNRESOLVED",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-GAME_DATE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-SCORE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-SITE_TYPE": "NOT_APPLICABLE",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-RESULT_WINNER_TEAM_KEY": "NOT_APPLICABLE",
+    "DISCREPANCY-USF-0625-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0653-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0813-GAME_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-0818-SITE_TYPE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-0845-SCORE": "USE_SOURCE",
+    "DISCREPANCY-USF-0868-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-0906-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-1004-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-1040-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-1223-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-1304-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-1311-GAME_DATE": "USE_SOURCE",
+    "DISCREPANCY-USF-1451-SCORE": "USE_SOURCE",
+    "DISCREPANCY-USF-1464-GAME_DATE": "USE_SOURCE",
+    "DISCREPANCY-USF-1470-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-1477-GAME_DATE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-1478-SITE_TYPE": "USE_SOURCE",
+    "DISCREPANCY-USF-1596-SITE_TYPE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "DISCREPANCY-USF-1600-SITE_TYPE": "NORMALIZE_SOURCE_TO_CANONICAL",
+    "ACCOMPLISHMENTS-SOUTH-FLORIDA": "VERIFY_REFERENCE_VALUES",
+    "PUBLICATION-SOUTH-FLORIDA": "ENABLE_PUBLIC_PAGE"
+  },
+  "basis_by_decision": {
+    "DISCREPANCY-USF-0063-SCORE": "Unresolved. MSU archive collection search result mentions 86-82 and the game but may conflate adjacent article; inspect exact article before citing as decisive. Secondary references conflict. ; https://scholarsjunction.msstate.edu/ua-reflectors-1965-1975/index.6.html ; https://www.sports-reference.com/cbb/schools/south-florida/men/1974-schedule.html",
+    "IDENTITY-USF-0101": "same season and exact score; date conflict; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0101-CBBG-0209879-GAME_DATE": "Same game; USF official history confirms Nov 19, UCF source Nov 29; retain documented contradiction, prefer canonical pending contemporary evidence. ; https://gousfbulls.com/sports/mbball/opponent-history/ucf/34",
+    "DISCREPANCY-USF-0160-SITE_TYPE": "Both official schedules classify USF home / WVU away; St Petersburg supported by both; secondary results identify Bayfront Center. Frozen neutral event designation remains contrary evidence. https://gousfbulls.com/sports/mens-basketball/schedule/text/1977-78 ; https://wvusports.com/game-center/14750 ; https://www.sports-reference.com/cbb/schools/south-florida/men/1978-schedule.html",
+    "DISCREPANCY-USF-0211-SITE_TYPE": "USF explicit Bayfront Center HOME and secondary results versus UNC Springfield neutral. https://gousfbulls.com/sports/mens-basketball/schedule/1979-80 ; https://www.sports-reference.com/cbb/schools/south-florida/men/1980-schedule.html",
+    "DISCREPANCY-USF-0241-SITE_TYPE": "UNC explicit Greensboro Coliseum neutral; USF away. Preserve exact reciprocal site and event classification. https://www.tarheeltimes.com/schedulebasketball-1980.aspx ; https://gousfbulls.com/news/2009/10/5/204807899",
+    "DISCREPANCY-USF-0267-SITE_TYPE": "USF official HOME at Sun Dome, Florida explicit neutral Florida Four; recommend home, preserve competing classification. https://gousfbulls.com/sports/mens-basketball/schedule/text/1981-82",
+    "DISCREPANCY-USF-0268-SITE_TYPE": "USF official HOME at Sun Dome, FSU neutral Florida Four; preserve conflicting FSU classification. https://gousfbulls.com/sports/mens-basketball/schedule/text/1981-82",
+    "DISCREPANCY-USF-0289-SITE_TYPE": "LIU prior owner-approved neutral against USF away Brooklyn; preserve both, no building inference.",
+    "IDENTITY-USF-0328": "unique pair/season; LIU source undated and one-point discrepancy, corroborate; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0328-CBBG-0170948-SCORE": "Recommend USE_SOURCE, 88-64, official USF series and LIU secondary schedule agree; original LIU guide still contradictory. ; https://gousfbulls.com/sports/mbball/opponent-history/long-island/1360 ; https://www.sports-reference.com/cbb/schools/long-island-university/men/1984-schedule.html",
+    "DISCREPANCY-USF-0355-OVERTIME_PERIODS": "Recommend retain LIU explicit OT, USF series omits OT; no decisive contrary explicit evidence. ; https://gousfbulls.com/sports/mbball/opponent-history/long-island/1360",
+    "DISCREPANCY-USF-0358-OVERTIME_PERIODS": "11-point margin unusual but not impossible. USF historical OT register needs exact comparison; hold uncertainty pending comparison of Xavier source and USF OT register. ; https://gousfbulls.com/news/2009/10/5/204807830",
+    "DISCREPANCY-USF-0360-SITE_TYPE": "USF official HOME Sun Dome; Dayton guide conflicts; both secondary schedules corroborate Tampa. https://gousfbulls.com/sports/mens-basketball/schedule/text/1984-85 ; https://www.sports-reference.com/cbb/schools/dayton/men/1985-schedule.html",
+    "IDENTITY-USF-0384": "same season and exact score; date conflict; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0384-CBBG-0122634-GAME_DATE": "Recommend USE_SOURCE Nov 23; USF official schedule and both secondary team schedules corroborate. ; https://gousfbulls.com/sports/mens-basketball/schedule/text/1985-86 ; https://www.sports-reference.com/cbb/schools/cincinnati/men/1986-schedule.html",
+    "DISCREPANCY-USF-0401-SCORE": "Unresolved contradictory institutional scores; preserve both; no new corroboration verified.",
+    "DISCREPANCY-USF-0429-OVERTIME_PERIODS": "Recommend keep explicit VCU OT unless direct competing evidence; original VCU source marks OT.",
+    "IDENTITY-USF-0474": "same season and exact score; date and overtime conflict; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0474-CBBG-0019074-GAME_DATE": "Date unresolved; USF official historical OT register explicitly lists 1988-89 Florida loss 82-87 1OT; recommend USE_SOURCE OT. ; https://gousfbulls.com/news/2009/10/5/204807830",
+    "CONDITIONAL-DISCREPANCY-USF-0474-CBBG-0019074-OVERTIME_PERIODS": "Date unresolved; USF official historical OT register explicitly lists 1988-89 Florida loss 82-87 1OT; recommend USE_SOURCE OT. ; https://gousfbulls.com/news/2009/10/5/204807830",
+    "IDENTITY-USF-0475": "exact score, both sources USF HOME; exclude CBBG-0203498 already matched by USF-0493; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203482-GAME_DATE": "Match CBBG-0203482 exact score; competing USF/VCU dates, coordinated Florida/VCU sequence suggests shifted dates but not proof. Preserve both; recommend canonical date pending independent evidence.",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-GAME_DATE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-SCORE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0475-CBBG-0203498-SITE_TYPE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "DISCREPANCY-USF-0509-SCORE": "USF official schedule confirms 89-58, CCSU source and secondary schedules 89-59; recommend retain canonical with explicit unresolved competing evidence. ; https://gousfbulls.com/sports/mens-basketball/schedule/text/1989-90 ; https://www.sports-reference.com/cbb/schools/central-connecticut-state/men/1990-schedule.html",
+    "DISCREPANCY-USF-0540-GAME_DATE": "Maryland source and secondary schedule support Jan 19; recommend retain canonical, conflict documented. ; https://www.sports-reference.com/cbb/schools/south-florida/men/1991-schedule.html",
+    "DISCREPANCY-USF-0565-SITE_TYPE": "USF retrospective expressly calls Iowa victory home, Iowa source neutral; preserve tournament and exact arena. https://gousfbulls.com/news/2023/1/19/mens-basketball-alumni-day-remembering-the-1991-92-ncaa-tournament-team",
+    "DISCREPANCY-USF-0567-SCORE": "USF coach year-by-year supports 78-67; TCU 2002 advance notes explicitly say 76-67 for 1992 matchup. Recommend retain canonical, explicit unresolved historical conflict. ; https://gousfbulls.com/sports/2009/10/5/204807734 ; https://gofrogs.com/news/2002/1/4/tcu_prepares_for_c_usa_opener_at_south_florida",
+    "IDENTITY-USF-0574": "exact score and USF HOME; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136733-GAME_DATE": "Identities exact score/site, dates conflicting official records; use canonical dates provisionally and preserve USF explicit dates; seek contemporary confirmation only if bounded obvious path. ; https://gousfbulls.com/sports/mens-basketball/opponent-history/virginia-tech/208 ; https://stats.hokiesports.com/mbasketball/records/schedule.html",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-GAME_DATE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-SCORE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0574-CBBG-0136738-SITE_TYPE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "IDENTITY-USF-0580": "exact score and Virginia Tech HOME; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-GAME_DATE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-SCORE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136733-SITE_TYPE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0580-CBBG-0136738-GAME_DATE": "Identities exact score/site, dates conflicting official records; use canonical dates provisionally and preserve USF explicit dates; seek contemporary confirmation only if bounded obvious path. ; https://gousfbulls.com/sports/mens-basketball/opponent-history/virginia-tech/208 ; https://stats.hokiesports.com/mbasketball/records/schedule.html",
+    "IDENTITY-USF-0596": "exact score and Virginia Tech HOME; exclude CBBG-0136761 already matched by USF-0604; evidence checkpoint 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136751-GAME_DATE": "Identities exact score/site, dates conflicting official records; use canonical dates provisionally and preserve USF explicit dates; seek contemporary confirmation only if bounded obvious path. ; https://gousfbulls.com/sports/mens-basketball/opponent-history/virginia-tech/208 ; https://stats.hokiesports.com/mbasketball/records/schedule.html",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-GAME_DATE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-SCORE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-SITE_TYPE": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "CONDITIONAL-DISCREPANCY-USF-0596-CBBG-0136761-RESULT_WINNER_TEAM_KEY": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion.",
+    "DISCREPANCY-USF-0625-SITE_TYPE": "Frozen exact neutral GAME_SITE at ThunderDome, St Petersburg. Florida away classification conflicts.",
+    "DISCREPANCY-USF-0653-SITE_TYPE": "Both institutions say away, USF explicit Boca Raton, secondary results support FAU home but name Palm Beach Community College Gym. Do not infer normal home building. https://gousfbulls.com/sports/mens-basketball/opponent-history/florida-atlantic-university/62 ; https://fausports.com/sports/mbball/opponent-history/university-of-south-florida/193 ; https://www.sports-reference.com/cbb/schools/florida-atlantic/men/1995-schedule.html",
+    "DISCREPANCY-USF-0813-GAME_TYPE": "Recommend USE_SOURCE NIT; official Arizona State NIT schedule confirms USF at New Mexico. ; https://thesundevils.com/2000-nit-schedule",
+    "DISCREPANCY-USF-0818-SITE_TYPE": "Fordham MSG2 literal identifies 1968 Garden neutral, USF away Bronx conflicts. Reuse registered exact building.",
+    "DISCREPANCY-USF-0845-SCORE": "Recommend USE_SOURCE 104-84. Both institutions agree, Fordham original season stats list exact score. ; https://gousfbulls.com/sports/mbball/opponent-history/fordham/67 ; https://static.fordhamsports.com/custompages/stats/mbb/2001-02/TEAMSTAT.HTM",
+    "DISCREPANCY-USF-0868-GAME_DATE": "Recommend KEEP_CANONICAL Feb 12. Houston contemporary report and TCU advance corroborate Tuesday. ; https://uhcougars.com/news/2002/2/12/houston_beats_south_florida_91_75 ; https://gofrogs.com/news/2002/2/15/men_s_basketball_set_to_host_south_florida",
+    "DISCREPANCY-USF-0906-GAME_DATE": "Recommend KEEP_CANONICAL Nov 21; FAU official contemporary box. ; https://fausports.com/news/2003/11/21/USF_79_FAU_66",
+    "DISCREPANCY-USF-1004-SITE_TYPE": "Frozen exact neutral GAME_SITE and USF attendance records, opponent doubleheader preview; preserve neutral. https://gousfbulls.com/news/2010/4/1/204920468 ; https://godeacs.com/news/2006/12/26/Deacons_Back_In_Action_Friday_vs_South_Florida_On_ESPN2",
+    "DISCREPANCY-USF-1040-SITE_TYPE": "Frozen exact HOME assignment Tampa Forum; WVU neutral, same physical building. https://gousfbulls.com/news/2008/1/18/1371454",
+    "DISCREPANCY-USF-1223-SITE_TYPE": "Both institutional series GMU home Fairfax; contemporary preview Patriot Center and accepted Mason home chronology. https://gomason.com/sports/mens-basketball/opponent-history/south-florida/215 ; https://gousfbulls.com/sports/mens-basketball/opponent-history/george-mason-university/70 ; https://www.connect2mason.com/node/5166",
+    "DISCREPANCY-USF-1304-GAME_DATE": "Recommend KEEP_CANONICAL Feb 4, both official sources. ; https://gousfbulls.com/sports/mens-basketball/opponent-history/cincinnati/37 ; https://gobearcats.com/news/2016/02/4/caupain-clark-tally-double-doubles-in-88-57-win",
+    "DISCREPANCY-USF-1311-GAME_DATE": "Recommend USE_SOURCE Mar 5; both official box scores. ; https://gousfbulls.com/sports/mens-basketball/stats/2015-16/tulsa/boxscore/7921 ; https://tulsahurricane.com/sports/mens-basketball/stats/2015-16/usf/boxscore/7685",
+    "DISCREPANCY-USF-1451-SCORE": "Recommend USE_SOURCE 74-71. USF contemporary box confirms. ; https://gousfbulls.com/sports/mens-basketball/stats/2020/cincinnati/boxscore/11735",
+    "DISCREPANCY-USF-1464-GAME_DATE": "Recommend USE_SOURCE Mar 6, both official contemporaneous accounts. ; https://gousfbulls.com/news/2021/3/6/mens-basketball-bulls-fall-short-at-wichita-state-in-regular-season-finale ; https://goshockers.com/sports/mens-basketball/stats/2020-21/south-florida/boxscore/12421",
+    "DISCREPANCY-USF-1470-SITE_TYPE": "USF explicit neutral and frozen exact GAME_SITE Amalie, Auburn calls true road game; preserve competing designation. https://gousfbulls.com/sports/mens-basketball/schedule/2021-22",
+    "DISCREPANCY-USF-1477-GAME_DATE": "Recommend KEEP_CANONICAL Dec 23 local Honolulu; USF recap posted Dec 24 describes Thursday night, Hawaii official box Dec 23. ; https://hawaiiathletics.com/sports/mens-basketball/stats/2021-2022/south-florida/boxscore/26589 ; https://gousfbulls.com/news/2021/12/24/mens-basketball-usf-downs-tournament-host-rainbow-warriors",
+    "DISCREPANCY-USF-1478-SITE_TYPE": "Exact box and report confirm neutral Diamond Head Classic Honolulu, correct both frozen venue and canonical fields, reuse already registered USF venue. https://gousfbulls.com/sports/mens-basketball/stats/2021/wyoming/boxscore/12189 ; https://gousfbulls.com/news/2021/12/25/mens-basketball-cowboys-pull-away-from-bulls-in-second-half",
+    "DISCREPANCY-USF-1596-SITE_TYPE": "USF exact box and announcement confirm neutral Mohegan Sun Arena, Uncasville CT. https://gousfbulls.com/news/2025/11/7/mens-basketball-usf-mens-basketball-set-for-road-test-against-george-washington-at-mohegan-sun-arena ; https://gousfbulls.com/sports/mens-basketball/stats/2025-26/george-washington/boxscore/13873",
+    "DISCREPANCY-USF-1600-SITE_TYPE": "VCU reciprocal Battle 4 Atlantis neutral Imperial Arena Nassau, USF event recap agrees. https://gousfbulls.com/news/2025/11/26/mens-basketball-usf-falls-to-vcu-in-battle-4-atlantis-78-66",
+    "ACCOMPLISHMENTS-SOUTH-FLORIDA": "Verify reference values: 1990/1992/2012/2026 NCAA, regular season 2024/2026, tournament 1990/2026; 2012 R32 confirmed by retrospective. ; https://gousfbulls.com/news/2026/3/16/36-years-in-the-making-usf-mens-basketball-claims-american-conference-tournament-title-ncaa-tournament-bid ; https://gousfbulls.com/news/2026/9/30/mens-basketball-south-florida-mens-basketball-announces-2026-27-conference-slate ; https://gousfbulls.com/news/2026/3/16/before-the-fourth-a-look-back-at-usf-basketballs-three-ncaa-tournament-trips",
+    "PUBLICATION-SOUTH-FLORIDA": "Preserve all 1,628 institutional games, 1,578 top-level source rows, 1973-74+ classification and 35 approved NON_D1 identities. Publication only after both owner gates and independent Production proof."
+  },
+  "canonical_patch_by_decision": {
+    "DISCREPANCY-USF-0160-SITE_TYPE": {
+      "venue_key": "bayfront-center-st-petersburg",
+      "venue_id": "VEN-000649",
+      "site_city": "St. Petersburg",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0211-SITE_TYPE": {
+      "venue_key": "bayfront-center-st-petersburg",
+      "venue_id": "VEN-000649",
+      "site_city": "St. Petersburg",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0241-SITE_TYPE": {
+      "venue_key": "greensboro-coliseum",
+      "venue_id": "VEN-000076",
+      "site_city": "Greensboro",
+      "site_state": "NC"
+    },
+    "DISCREPANCY-USF-0267-SITE_TYPE": {
+      "venue_key": "yuengling-center",
+      "venue_id": "VEN-000238",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0268-SITE_TYPE": {
+      "venue_key": "yuengling-center",
+      "venue_id": "VEN-000238",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0360-SITE_TYPE": {
+      "venue_key": "yuengling-center",
+      "venue_id": "VEN-000238",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0565-SITE_TYPE": {
+      "venue_key": "yuengling-center",
+      "venue_id": "VEN-000238",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0625-SITE_TYPE": {
+      "venue_key": "tropicana-field",
+      "venue_id": "VEN-000214",
+      "site_city": "St. Petersburg",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0653-SITE_TYPE": {
+      "site_city": "Boca Raton",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-0818-SITE_TYPE": {
+      "venue_key": "madison-square-garden-1968",
+      "venue_id": "VEN-000124",
+      "site_city": "New York",
+      "site_state": "NY"
+    },
+    "DISCREPANCY-USF-1004-SITE_TYPE": {
+      "venue_key": "amalie-arena",
+      "venue_id": "VEN-000008",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-1040-SITE_TYPE": {
+      "venue_key": "amalie-arena",
+      "venue_id": "VEN-000008",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-1223-SITE_TYPE": {
+      "venue_key": "eaglebank-arena",
+      "venue_id": "VEN-000576",
+      "site_city": "Fairfax",
+      "site_state": "VA"
+    },
+    "DISCREPANCY-USF-1470-SITE_TYPE": {
+      "venue_key": "amalie-arena",
+      "venue_id": "VEN-000008",
+      "site_city": "Tampa",
+      "site_state": "FL"
+    },
+    "DISCREPANCY-USF-1478-SITE_TYPE": {
+      "venue_key": "stan-sheriff-center",
+      "venue_id": "VEN-000194",
+      "site_city": "Honolulu",
+      "site_state": "HI"
+    },
+    "DISCREPANCY-USF-1596-SITE_TYPE": {
+      "venue_key": "mohegan-sun-arena",
+      "venue_id": "VEN-000139",
+      "site_city": "Uncasville",
+      "site_state": "CT"
+    },
+    "DISCREPANCY-USF-1600-SITE_TYPE": {
+      "venue_key": "imperial-arena",
+      "venue_id": "VEN-000088",
+      "site_city": "Nassau",
+      "site_state": "BS"
+    }
+  },
+  "source_patch_by_decision": {
+    "DISCREPANCY-USF-0160-SITE_TYPE": {
+      "curated_venue_name": "Bayfront Center",
+      "city": "St. Petersburg",
+      "state": "FL"
+    },
+    "DISCREPANCY-USF-0241-SITE_TYPE": {
+      "curated_venue_name": "Greensboro Coliseum",
+      "city": "Greensboro",
+      "state": "NC"
+    },
+    "DISCREPANCY-USF-0818-SITE_TYPE": {
+      "curated_venue_name": "Madison Square Garden IV",
+      "city": "New York",
+      "state": "NY"
+    },
+    "DISCREPANCY-USF-1223-SITE_TYPE": {
+      "curated_venue_name": "Patriot Center",
+      "city": "Fairfax",
+      "state": "VA"
+    },
+    "DISCREPANCY-USF-1478-SITE_TYPE": {
+      "curated_venue_name": "Stan Sheriff Center",
+      "city": "Honolulu",
+      "state": "HI"
+    },
+    "DISCREPANCY-USF-1596-SITE_TYPE": {
+      "curated_venue_name": "Mohegan Sun Arena",
+      "city": "Uncasville",
+      "state": "CT"
+    },
+    "DISCREPANCY-USF-1600-SITE_TYPE": {
+      "curated_venue_name": "Imperial Arena",
+      "city": "Nassau",
+      "state": "BS"
+    }
+  },
+  "venue_relationship_patch_by_decision": {
+    "DISCREPANCY-USF-0241-SITE_TYPE": {
+      "venue_id": "VEN-000076",
+      "venue_key": "greensboro-coliseum"
+    }
+  },
+  "defaults": {
+    "not_applicable_basis": "Unselected canonical candidate; permanent parser determines applicability. No duplicate game or fabricated assertion."
+  }
+}

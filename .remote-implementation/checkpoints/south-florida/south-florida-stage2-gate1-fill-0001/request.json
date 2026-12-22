@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-stage2-gate1-fill-0001",
+  "school_key": "south-florida",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "bf30959304960cb9a7b7666d5a81cf8d1e8486cb",
+  "previous_control_state_sha256": "0667f5c64522685de050ea46cf770ba29d8a476b3b2141bcc75618c4f5ee8ca0",
+  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "creation_provenance": {
+    "origin": "Explicit owner response to independently verified South Florida OWNER_GATE_1_READY checkpoint bf30959304960cb9a7b7666d5a81cf8d1e8486cb, proposal 0002.",
+    "authorization": "Exact owner approval quoted in owner_gate_1_approval; permanent fill-to-apply continuation only. No release or Gate 2 authority."
+  },
+  "authority": {
+    "owner_gate_1": true,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": true
+  },
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37",
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-proposal-0002/checkpoint-manifest.json",
+    "sha256": "09cd2c7888383b6043daf57c73e38f950d45eecee4639d99b754dfd66d8c9b44"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-proposal-0002/stage2-proposal-rehearsal-verification.json",
+    "sha256": "f76585d58cdd3d6f6f624900945f6470095f2159c4c60d7fa47adf1f1e65f9be"
+  },
+  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
+  "approved_plan_hash_preview": "427fde1626043e8fd2a0b09792c1dbd15bb8c1bd83905d4bd4fca655902c2c28",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to the independently verified South Florida exact 67-decision packet: eight MATCH_CANONICAL, 20 USE_SOURCE, nine NORMALIZE_SOURCE_TO_CANONICAL, three KEEP_CANONICAL, 12 LEAVE_UNRESOLVED, 13 NOT_APPLICABLE, accomplishments verification and publication decision. Preserve all 1628 institutional source games, accepted 1973-74+ Division I scope, immutable Freeze and documented uncertainty. No Gate 2 or release approval.",
+    "proposal_checkpoint_sha256": "09cd2c7888383b6043daf57c73e38f950d45eecee4639d99b754dfd66d8c9b44",
+    "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
+    "approved_plan_hash_preview": "427fde1626043e8fd2a0b09792c1dbd15bb8c1bd83905d4bd4fca655902c2c28"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "south-florida-stage2-preseal-0001",
+    "seal_request_id": "south-florida-stage2-seal-0001",
+    "apply_request_id": "south-florida-stage2-apply-0001"
+  }
+}
