@@ -1,0 +1,33 @@
+{
+  "school_key": "charlotte",
+  "checkpoint": "0038",
+  "stage": "STAGE_4",
+  "status": "BLOCKED",
+  "current_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "parent_registration_commit": "bad9322dea9537d5b1a11bee09ef7dd33811bac5",
+  "parent_artifact_sha256": "7eaaa6f06c6236bda9736172ef862deeade768a05304da18ae96dbeb81e86415",
+  "diagnostic_filename": "charlotte-stage4-blocked-0038.zip",
+  "diagnostic_bytes": 86864,
+  "diagnostic_sha256": "39de503d27aee33dd515af9fef1225d81e8791646953d351d2a1a770b039ac9e",
+  "runtime_artifact_id": 17480843795,
+  "runtime_workflow_run_id": 50903606345,
+  "runtime_artifact_sha256": "0447ecd58a8d515d6b774806a91c034df832455ccaa1e42084eae2b1dc08ed88",
+  "runtime_members_verified": 182,
+  "author_exit_code": 1,
+  "preflight": "PASS",
+  "parent_semantic_comparison": "PASS",
+  "games": 1791,
+  "unexpected_semantic_mismatches": 0,
+  "home_chronology_conflicts": 0,
+  "venue_summary_consistency": "PASS",
+  "unaccounted_site_gaps": 0,
+  "research_acceptance": "FAIL",
+  "errors": [
+    "CHA-1966-002: normalized city/state must be both populated or both blank",
+    "CHA-1991-007: normalized city/state must be both populated or both blank"
+  ],
+  "classification": "PERMANENT_STAGE4_PARTIAL_LOCALITY_PROJECTION_GAP",
+  "detail": "Accepted neutral locality state FL/HI with unknown municipality. Current permanent tool supports only narrower contested-city projection, not this shape. No invented city, unsupported contested-city representation, historical mutation, or validator bypass. Exact 0037 remains authoritative. Diagnostic failed package is not Stage 4 acceptance.",
+  "stage4_complete": false,
+  "next_action": "Control Center bounded disposition of permanent representation gap. No Stage 5 or Implementation."
+}
