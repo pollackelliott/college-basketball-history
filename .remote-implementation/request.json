@@ -1,49 +1,48 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "south-florida-stage2-proposal-0001",
+  "request_id": "south-florida-stage2-current-main-refresh-0001",
   "school_key": "south-florida",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "49228881f8c777802b85dbb4df17dc4f1172213a",
-  "previous_control_state_sha256": "67c6353e26c8f263b6c7767e1e2e9ca91a3bd0800f5e9b980152e5112776ac60",
-  "expected_protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "e2b34af81d15476d080b71770f6ccf57e395c246",
+  "previous_control_state_sha256": "67fddae2e3e7908a23536744167784d8e372da53becb41e0dc6982d5ca9aeb6f",
+  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
   "creation_provenance": {
-    "origin": "Verified South Florida Stage 2 census checkpoint 49228881f8c777802b85dbb4df17dc4f1172213a; exact 67-decision recommendation map 92b954581f6787067b3c10750d757849981df9c4; bounded evidence checkpoints 82b9e0c7c3700061d79d85beba746296d73366ec and 380d10117149c57e3679ee325faaeb32ddb1ac8e.",
-    "authorization": "Owner Continue under existing Stage 2 authority. Read-only permanent proposal rehearsal only; no tracked mutation, Gate 1 approval, seal or release."
+    "origin": "Exact PR #872 two-file tooling-only merge authenticated; checkpoint 1198 blocked proposal; exact candidate runtime rehearsal 51085135803 RESOLVED_TO_GATE1, unchanged historical decision universe.",
+    "authorization": "Control Center authorized bounded repair and refresh through independently verified OWNER_GATE_1_READY. Owner Continue. Exact disjoint mechanical refresh and repository-owned continuation; no owner gate."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
-    "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_current_main_refresh": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": true,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_proposal_rehearsal": false
   },
-  "stage2_authority": {
-    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-census-0001/checkpoint-manifest.json",
-    "sha256": "439cff3add8b56568935ce8d6ff37fd53772536385f2b25a316ded3e57af2695"
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/south-florida/south-florida-phase0-0001/successor-manifest.json",
+    "sha256": "297d1eff96784a26f1e5e7ebae3b238904dea2473fd32e6c5b509f785b5558e8"
   },
-  "recommendation_map": {
-    "path": ".remote-implementation/payloads/south-florida-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
-  },
-  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
   "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
   "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
   "target_branch": "data/south-florida-onboarding",
-  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653"
+  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "Exact verified PR #872 merge 0260b0b6369b56964ed9f0a022f62369f4444df8; nine target-only paths and two main-only tooling/test paths, intersection empty. No shared historical changes."
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "south-florida-stage2-census-0002",
+    "proposal_request_id": "south-florida-stage2-proposal-0002",
+    "expected_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "recommendation_map": {
+      "path": ".remote-implementation/payloads/south-florida-stage2-proposal-0001/recommendation-map.json",
+      "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
+    }
+  }
 }
