@@ -1,4 +1,4 @@
-name: South Florida Stage 1 venue maintenance plan-only
+name: South Florida Stage 1 venue maintenance Production proof
 on:
   push:
     branches:
@@ -6,45 +6,49 @@ on:
 permissions:
   contents: read
 jobs:
-  plan:
+  proof:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout exact protected main
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: f9831d7ab7090f658cb958a5a319c6399d03529c
-          fetch-depth: 1
+          ref: 1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c
+          fetch-depth: 0
           persist-credentials: false
-      - name: Materialize exact authorized spec
+      - name: Independent exact merged-tree and affected Production JSON proof
         shell: bash
         run: |
-          test "$(git rev-parse HEAD)" = "f9831d7ab7090f658cb958a5a319c6399d03529c"
-          mkdir -p data/reconciliation/venue-identity-maintenance
-          cat > data/reconciliation/venue-identity-maintenance/south-florida-stage1.json <<'SPEC'
-          {
-            "schema_version": 1,
-            "geography_corrections": [
-              {
-                "venue_id": "VEN-001096",
-                "venue_key": "john-gray-gymnasium",
-                "from_city": "George Town",
-                "from_state": "Grand Cayman",
-                "to_city": "George Town",
-                "to_state": "Cayman Islands",
-                "resolution_basis": "Control Center issue #868: same George Town locality, island versus territory label. Normalize to the existing survivor geography; preserve literal source assertions and documentary evidence."
-              }
-            ],
-            "merges": [
-              {
-                "survivor_venue_id": "VEN-000470",
-                "absorbed_venue_id": "VEN-001096",
-                "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows."
-              }
-            ]
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c"
+          test "$(git rev-parse HEAD^{tree})" = "4c65e7be71100eb08e816e16de0afa84dbf3c378"
+          test "$(git rev-parse HEAD^1)" = "f9831d7ab7090f658cb958a5a319c6399d03529c"
+          test "$(git rev-parse HEAD^2)" = "9a9dad70c5758f81d199deab7afbc6c622ba0eb8"
+          python tools/validate_data.py
+          python tools/check_site_data_freshness.py
+          python - <<'PY'
+          import json, hashlib, subprocess, sys
+          from pathlib import Path
+          from urllib.parse import quote
+          sys.path.insert(0, "tools")
+          from release_school import remote_json, PRODUCTION_BASE
+          sha = "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c"
+          expected = {
+              "george-mason": "5ad7f706b056b8b7033d7ff38cceab382e01247c9e913aafcb24fc9ba8a3e46f",
+              "george-washington": "862b9f8660a38616662d28474335b5887a3dd3b2ea6e117f64b4f8a6aa6aca35",
+              "iowa": "a8139896cd23ed7ed604ce8047a86c4a8086a1b76282e9cf3ae12eac67f3c9d4",
+              "nebraska": "801bd6a1adf47b386c205065f57c7861f5f02380c79641394071a8db884d6e56",
+              "richmond": "9cbcbd6c4856ac82bbd0aed7b5bb38a9e8cb2b35071e6866ccae02558ca7b133",
+              "uab": "fcc9cf97627a1c2480a4095887281407565e4d62028421818fc8f30515179bad",
+              "wyoming": "b4a84453b0a39c2db316292fe871d517e3d2c4ea09128e28a93133bf9374dbe3",
           }
-          SPEC
-          sha256sum data/reconciliation/venue-identity-maintenance/south-florida-stage1.json
-      - name: Run unchanged permanent venue planner
-        shell: bash
-        run: |
-          python tools/venue_identity_transaction.py plan data/reconciliation/venue-identity-maintenance/south-florida-stage1.json --json
+          paths = {"site/data/teams/" + k + ".json": v for k,v in expected.items()}
+          changed = set(subprocess.check_output(["git","diff","--name-only","HEAD^1","HEAD"],text=True).splitlines())
+          assert {p for p in changed if p.startswith("site/data/") and p.endswith(".json")} == set(paths)
+          for path, digest in paths.items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest() == digest, path
+          for path in sorted(set(paths) | {"site/data/manifest.json","site/data/programs.json","site/data/primary-home-history.json"}):
+              public = "/" + path.removeprefix("site/")
+              assert remote_json(PRODUCTION_BASE + public + "?release=" + quote(sha)) == json.loads(Path(path).read_bytes()), path
+              print("PRODUCTION_JSON_PASS", public)
+          assert subprocess.check_output(["git","ls-remote","origin","refs/heads/main"],text=True).split()[0] == sha
+          print("EXACT_AFFECTED_PRODUCTION_PROOF=PASS")
+          PY
