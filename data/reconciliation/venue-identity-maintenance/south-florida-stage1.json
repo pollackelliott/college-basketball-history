@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "geography_corrections": [
+    {
+      "venue_id": "VEN-001096",
+      "venue_key": "john-gray-gymnasium",
+      "from_city": "George Town",
+      "from_state": "Grand Cayman",
+      "to_city": "George Town",
+      "to_state": "Cayman Islands",
+      "resolution_basis": "Control Center issue #868: same George Town locality, island versus territory label. Normalize to the existing survivor geography; preserve literal source assertions and documentary evidence."
+    }
+  ],
+  "merges": [
+    {
+      "survivor_venue_id": "VEN-000470",
+      "absorbed_venue_id": "VEN-001096",
+      "resolution_basis": "Control Center issue #868: current protected main registry and registered John Gray Gym/Gymnasium aliases establish duplicate physical identity in George Town, Cayman Islands. Retain VEN-000470 / provisional-john-gray-gym after geography normalization of VEN-001096; preserve aliases, provenance, literal source evidence, game identities/results and unrelated rows."
+    }
+  ]
+}
