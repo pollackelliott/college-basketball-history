@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0042",
+  "stage": "STAGE_5",
+  "status": "OWNER_NON_D1_SANITY_SCAN_READY_FOR_DISPOSITION",
+  "stage5_complete": false,
+  "stage6_started": false,
+  "parent_registration_commit": "27956701a225b0d241d33de7dd4ba2903798cfe0",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "stage4_artifact_sha256": "59b8cb70fdb483c580059fc63791baf3f48b8c88096af142cd2ba452c585347d",
+  "six_file_package_sha256": "1f0b3603fe0db32a4d5a151c11a490632837af583ef523ec14c0cf94cc1fcea7",
+  "scan_csv_sha256": "a6bcbb3cd08a923fe152b7dfb4a4613c9a3a873df90c820b846d7204e0482f97",
+  "scan_md_sha256": "6addd28d0b6062cb363b5730116cecda408922853cedf8b2ab4ad2345b348165",
+  "distinct_non_d1": 65,
+  "non_d1_games": 165,
+  "source_games": 1791,
+  "manifest_files_verified": 15,
+  "registry_programs_blob": "f9482a6d7e755448470a48244830bed38901105a",
+  "registry_program_names_blob": "e645609aacfb749ee201c41b9c3e5d364f6552cf",
+  "registry_exact_key_matches": 0,
+  "alias_comparison": "No exact normalized matches in current program-names for scan keys and variant labels checked; historical distinctions supported by existing Stage 2 evidence.",
+  "candidate_identities": [
+    "clark-atlanta",
+    "florida-tech"
+  ],
+  "candidate_evidence_limit": "Best-supported adjudications with alternative institutions excluded by complete schedules; no direct reciprocal exact-game confirmation. No new historical change.",
+  "owner_non_d1_scan_approved": false,
+  "next_action": "Present complete scan; obtain actual owner disposition. No Stage 6 or Freeze."
+}
