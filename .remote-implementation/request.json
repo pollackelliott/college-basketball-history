@@ -1,55 +1,47 @@
 {
-  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
-  "approved_plan_sha256": "346640af7ac3d68932f424167bc80c1a420bba6d1492c75d3a6708f3848b9fd4",
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-release-readiness-0001",
+  "school_key": "south-florida",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "e6ab840b2a06cc2a429d2f56ac5a07ff003754b4",
+  "previous_control_state_sha256": "b558d1f6e0f2efb786b43f27efe617197c3df6e55047db21b0acc370eb20f508",
+  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
+  "creation_provenance": {
+    "origin": "Owner Proceed following independently verified South Florida sealed apply checkpoint e6ab840b2a06cc2a429d2f56ac5a07ff003754b4.",
+    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
-    "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from south-florida-stage2-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "decision_id_set_sha256": "21e5b52661abfa719bc9bc6194289c3ecf8a12c21a8bd3ce8b55913a9a9fdf66",
-  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
-  "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
-  "filled_review_sha256": "b49023dd2d3d97e15b6f76be9e852ec025e504dc1c4a6e155c323667f56096e3",
-  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "3234d64186fb4a82381e9b9d00453ceda846d2fb7f738a08f50fa918fd8cd1c2",
-  "previous_control_state_commit": "03241f14de82c97f9716eb5741bf460945a307cd",
-  "previous_control_state_sha256": "84e336d9d39579993ec2f996e4218a41bda5f5090ff94fa016d9164393bbfd14",
-  "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
-  "request_id": "south-florida-stage2-apply-0001",
-  "schema_version": 1,
-  "school_key": "south-florida",
-  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-seal-0001/checkpoint-manifest.json",
-    "sha256": "0ba2555aa5a5d35d53c967017a3c70eb077f32192441bee2dd6d6be220413f8a"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "e038583ea6f3c7941c59edd64d7a6392f17933f125f1c8b9cfcb1e266d5c334e"
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
   },
   "target_branch": "data/south-florida-onboarding",
-  "target_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37"
+  "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/south-florida/south-florida-stage2-apply-0001/successor-manifest.json",
+    "sha256": "2f835e36468cafa489e6c910ae126f9be907b1fb0ba793a5fd80d22f4bd714cb"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "dfd5473aacb035a96075e0f71e521dd0a2d1bc90f1216dcc8a6a3a050bff68c4"
+  },
+  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
+  "release_manifest_sha256": "e6cb87aa506d1adbacaec347b1256f88f53b38f863eb323f9e42c69c2b442aec",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "south-florida-release-preview-0001"
+  }
 }
