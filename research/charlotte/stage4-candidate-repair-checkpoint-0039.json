@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0039",
+  "stage": "STAGE_4",
+  "status": "CANDIDATE_REHEARSAL_PASS_MERGE_HOLD",
+  "stage4_complete": false,
+  "parent_registration_commit": "c511411838c6200947e0f6dcbb926cc306741d6f",
+  "authoritative_stage3b_registration": "bad9322dea9537d5b1a11bee09ef7dd33811bac5",
+  "authoritative_stage3b_sha256": "7eaaa6f06c6236bda9736172ef862deeade768a05304da18ae96dbeb81e86415",
+  "base_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "observed_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "candidate_head": "b95f9d20b0c8726229b7318976f705ecfb328df5",
+  "candidate_tree": "2ed4a1c76917b92af674ec32f344cd37e32e05d5",
+  "pull_request": 869,
+  "coordination_issue_comment": 7934992628,
+  "artifact_filename": "charlotte-stage4-candidate-repair-0039.zip",
+  "artifact_bytes": 72986152,
+  "artifact_sha256": "d28fe76a6887fdb53a38370006f91baccc85454b88c85a842651ca7171e54e58",
+  "manifest_members_verified": 21,
+  "regression": "PASS (3 local tests with positive and negative subcases)",
+  "candidate_rehearsal": "PASS",
+  "independent_candidate_replay": "PASS; fresh verified base runtime plus exact three tested candidate blob bytes. All six package files byte-identical; outer checkpoint hashes differ.",
+  "candidate_checkpoint_sha256": "71d62f553351c204ba9c7bcc3d4572542c584f7aaa4e21d6ace246796f0213ec",
+  "independent_checkpoint_sha256": "34844e57dd13ddae8e71b2b5ccdd4e610e2f3df915131d600395569ea918a9e1",
+  "games": 1791,
+  "unaccounted_site_gaps": 0,
+  "changed_source_rows": {
+    "CHA-1966-002": [
+      "state",
+      "notes"
+    ],
+    "CHA-1991-007": [
+      "state",
+      "notes"
+    ]
+  },
+  "checks": [
+    {
+      "name": "known-good-witness (houston)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070796/job/157314258349"
+    },
+    {
+      "name": "known-good-witness (arizona-state)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070796/job/157314258333"
+    },
+    {
+      "name": "known-good-witness (ucf)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070796/job/157314258325"
+    },
+    {
+      "name": "known-good-witness (vcu)",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070796/job/157314258292"
+    },
+    {
+      "name": "independent-stage4-verification",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070743/job/157314068139"
+    },
+    {
+      "name": "independent-stage7-verification",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070743/job/157314068091"
+    },
+    {
+      "name": "stage7-freeze-author",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070743/job/157314067818"
+    },
+    {
+      "name": "transport-preflight",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070743/job/157314066677"
+    },
+    {
+      "name": "gate1-packet-preparation-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313622704"
+    },
+    {
+      "name": "ordinary-census-display-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313609314"
+    },
+    {
+      "name": "rehearse-candidate-runtime",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313608691"
+    },
+    {
+      "name": "ordinary-phase0-census-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313594682"
+    },
+    {
+      "name": "ordinary-stage1-startup-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313548068"
+    },
+    {
+      "name": "ordinary-startup-display-chain-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070735/job/157313547880"
+    },
+    {
+      "name": "conformance-scope",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070796/job/157313546023"
+    },
+    {
+      "name": "rehearse-transaction",
+      "status": "in_progress",
+      "conclusion": null,
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070742/job/157313545866"
+    },
+    {
+      "name": "regression",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070743/job/157313545767"
+    },
+    {
+      "name": "validate",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/50958070742/job/157313545518"
+    }
+  ],
+  "merge_hold": "South Florida active maintenance recovery/compatibility repair issue #868; Control Center sequencing required. No main mutation.",
+  "next_action": "Complete exact-head CI, coordinate safe guarded protected-main merge; rerun permanent Stage 4 from exact resulting protected-main runtime and independent verification; stop at Stage 5 authorization."
+}
