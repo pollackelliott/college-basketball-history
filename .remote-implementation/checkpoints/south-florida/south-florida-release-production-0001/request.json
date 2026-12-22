@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-release-production-0001",
+  "school_key": "south-florida",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "47231b7d55b644986bb163ee7e94472a5d3633e6",
+  "previous_control_state_sha256": "623b837fa329266016c2ea217878b197467692c3a9a741273801d39237793309",
+  "expected_protected_main_sha": "558a2cd24b8090db8c38a69600bf5b147a5e0b1c",
+  "creation_provenance": {
+    "origin": "Fresh independently verified South Florida Gate 2 checkpoint 47231b7d55b644986bb163ee7e94472a5d3633e6 and exact-head two-parent merge of PR 873; merged PR and protected main reauthenticated.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "49935423ac8b61b8a4628ec2f2b16f9276313edc",
+  "pr_number": 873,
+  "merge_sha": "558a2cd24b8090db8c38a69600bf5b147a5e0b1c",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/south-florida/south-florida-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "706582079b7706d480a64a69109c52de4eb0d6571a5f030a35dd61c77df2b5f4"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "95a447efe1dbbc6fe3076d21852fe7437ca5042057a3148640d884b06ad6f7f8"
+  }
+}
