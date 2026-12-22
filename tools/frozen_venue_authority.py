@@ -263,6 +263,7 @@ def recover_frozen_venue_bytes(
     approved: dict[str, Any] | None,
     *,
     semantic_phase: str,
+    current_bytes: bytes | None = None,
 ) -> bytes | None:
     """Recover only the hash-authenticated frozen prefix of the applied ledger."""
 
@@ -271,12 +272,13 @@ def recover_frozen_venue_bytes(
         or not venues_path.is_file()
     ):
         return None
-    current_bytes = venues_path.read_bytes()
+    if current_bytes is None:
+        current_bytes = venues_path.read_bytes()
     if semantic_phase != SEMANTIC_PHASE_POST_RECONCILIATION:
         return current_bytes if hashlib.sha256(current_bytes).hexdigest() == expected_frozen_hash else None
 
     line_ending = "\r\n" if b"\r\n" in current_bytes else "\n"
-    with venues_path.open(encoding="utf-8-sig", newline="") as handle:
+    with io.StringIO(current_bytes.decode("utf-8-sig"), newline="") as handle:
         reader = csv.DictReader(handle)
         fieldnames = list(reader.fieldnames or [])
         list(reader)

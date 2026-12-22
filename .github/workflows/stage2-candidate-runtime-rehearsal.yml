@@ -293,6 +293,14 @@ jobs:
                       valid_sha(target_sha)
                       and school.startswith('data/')
                   )
+                  absent_maintenance_target = False
+                  if (classification == 'NOT_ATTEMPTED'
+                          and recovery.get('actual_target_sha') is None
+                          and school.startswith('maintenance/')):
+                      from stage2_candidate_runtime_rehearsal import authenticate_absent_maintenance_recovery
+                      absent_maintenance_target = authenticate_absent_maintenance_recovery(
+                          state, Path('control'), Path('candidate'),
+                      )
                   if (recovery.get('kind') != 'REMOTE_IMPLEMENTATION_RECOVERY'
                           or not re.fullmatch(
                               r'[a-z0-9][a-z0-9-]*',
@@ -304,7 +312,7 @@ jobs:
                               'ABANDONED_NOT_ATTEMPTED': 'NOT_ATTEMPTED',
                           }.get(last.get('disposition'))
                           or not valid_sha(expected_main)
-                          or not (read_only_not_attempted or mutation_target)):
+                          or not (read_only_not_attempted or mutation_target or absent_maintenance_target)):
                       fail('recovered-idle control does not bind a valid recovery manifest')
                   if mutation_target:
                       remote_target = git(
