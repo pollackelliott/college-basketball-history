@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "home_missing_venue": 8,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_venue": 27,
+    "public_gap_rows": 35,
+    "reciprocal_research_accounted_gap": 1,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 8,
+    "researched_unresolved_home_venue_rows": 8,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 1628,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0030870",
+      "CBBG-0130913",
+      "CBBG-0206464",
+      "CBBG-0241295",
+      "CBBG-0241378",
+      "CBBG-0241379",
+      "CBBG-0241380",
+      "CBBG-0241381"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0018736",
+      "CBBG-0024012",
+      "CBBG-0034440",
+      "CBBG-0053055",
+      "CBBG-0062275",
+      "CBBG-0066710",
+      "CBBG-0130821",
+      "CBBG-0130867",
+      "CBBG-0130974",
+      "CBBG-0138302",
+      "CBBG-0170915",
+      "CBBG-0197413"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0170915"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0030870",
+      "CBBG-0130913",
+      "CBBG-0206464",
+      "CBBG-0241295",
+      "CBBG-0241378",
+      "CBBG-0241379",
+      "CBBG-0241380",
+      "CBBG-0241381"
+    ]
+  },
+  "history_start_season": "1973-1974",
+  "school_key": "south-florida",
+  "source_site_counts": {
+    "home_missing_venue": 8,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 34,
+    "neutral_missing_venue": 26,
+    "researched_gap_rows": 34,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 8,
+    "unaccounted_gap_rows": 0
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 1628
+  },
+  "status": "PASS",
+  "warnings": [
+    "site-research metadata is populated on rows with no material site gap; 1 row(s) affected; examples: USF-0160"
+  ]
+}

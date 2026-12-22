@@ -1,0 +1,238 @@
+{
+  "action_counts": {},
+  "approved_plan_hash_preview": "6dc893f78d0ba36ec32e0aeb15aaeca4a2b68cf35248b399686cc2e66ec7c0e1",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "bffd19cd13df8ef956e2bafcad3f128f9c0d4451f6560d65016c99989193afb1",
+    "implementation-stage2-status.json": "90c73b430818a10b8e160158976c594c2e21abab4696196c0bcfe399643a4eaa",
+    "last-rehearsal-site-gate.json": "9168c4ce5873cb1d82968678f6b81e9528c14983794a64a123ec068ee30068ca",
+    "plan.json": "cd7bfc939307146fa478a88098ab8d0d3382fe3a9b03c83dc82667e7226774d8",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "329846ee9a984b0a29eeeb42bfb1dabf527f9dbd396cf5eaf3b3980f569633f0"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "bffd19cd13df8ef956e2bafcad3f128f9c0d4451f6560d65016c99989193afb1",
+    "implementation-stage2-status.json": "f71e50d0ee0988179c81ca81886c9d84be83a0963be2332f446379b46918eda6",
+    "last-rehearsal-site-gate.json": "9168c4ce5873cb1d82968678f6b81e9528c14983794a64a123ec068ee30068ca",
+    "plan.json": "5f0e396da285c1c138d095caa5d4afdf2d3ca8ef3bce88d36eb07efa90e7aa52",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "03526e71bf7b775d1001921fe5d92a2fa7430f452ddfb91a29efecf62f2f30f5"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 22,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0136761",
+          "fixed_confident_source_game_ids": [
+            "USF-0604"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "USF-0596"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0203498",
+          "fixed_confident_source_game_ids": [
+            "USF-0493"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "USF-0475"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": null,
+  "command_exit_code": 1,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "runtime_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "south-florida",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 22,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 22,
+      "discrepancy": 35,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 67,
+    "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "discrepancies_to_add": 35,
+    "existing_game_matches": 915,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 705,
+    "plan_path": ".onboarding/south-florida/plan.json",
+    "review_path": ".onboarding/south-florida/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {},
+  "protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 3,
+      "LEAVE_UNRESOLVED": 12,
+      "MATCH_CANONICAL:CBBG-0019074": 1,
+      "MATCH_CANONICAL:CBBG-0122634": 1,
+      "MATCH_CANONICAL:CBBG-0136733": 1,
+      "MATCH_CANONICAL:CBBG-0136738": 1,
+      "MATCH_CANONICAL:CBBG-0136751": 1,
+      "MATCH_CANONICAL:CBBG-0170948": 1,
+      "MATCH_CANONICAL:CBBG-0203482": 1,
+      "MATCH_CANONICAL:CBBG-0209879": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 13,
+      "USE_SOURCE": 20,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "6dc893f78d0ba36ec32e0aeb15aaeca4a2b68cf35248b399686cc2e66ec7c0e1",
+    "decision_count": 67,
+    "path": "/tmp/remote-stage2-proposal-map-_iuahrqg/recommendation-map.json",
+    "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/south-florida-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
+  "request_id": "south-florida-stage2-proposal-0001",
+  "request_sha256": "a5f558033833b2d3f5881dc70a36366b8df707d73cc4f392e018a5ea2df780c5",
+  "runtime_commit_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "runtime_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "072802890c1d5f4430c40ec1e04868d6c887c84980a6a5708ee92f468a89edab",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 8,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_venue": 27,
+      "public_gap_rows": 35,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 8,
+      "researched_unresolved_home_venue_rows": 8,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1628,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0018736",
+        "CBBG-0024012",
+        "CBBG-0034440",
+        "CBBG-0053055",
+        "CBBG-0062275",
+        "CBBG-0066710",
+        "CBBG-0130821",
+        "CBBG-0130867",
+        "CBBG-0130974",
+        "CBBG-0138302",
+        "CBBG-0170915",
+        "CBBG-0197413"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0170915"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ]
+    },
+    "history_start_season": "1973-1974",
+    "school_key": "south-florida",
+    "source_site_counts": {
+      "home_missing_venue": 8,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 34,
+      "neutral_missing_venue": 26,
+      "researched_gap_rows": 34,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 8,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 1628
+    },
+    "status": "PASS",
+    "warnings": [
+      "site-research metadata is populated on rows with no material site gap; 1 row(s) affected; examples: USF-0160"
+    ]
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_authority_sha256": "439cff3add8b56568935ce8d6ff37fd53772536385f2b25a316ded3e57af2695",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "target_tree_sha": "fe2fef1a3fe4ea01f684f8b0c14848621afc7eea",
+  "tracked_mutation_proof": {
+    "after_head_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+    "after_status": "",
+    "after_tree_sha": "fe2fef1a3fe4ea01f684f8b0c14848621afc7eea",
+    "before_head_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+    "before_status": "",
+    "before_tree_sha": "fe2fef1a3fe4ea01f684f8b0c14848621afc7eea",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

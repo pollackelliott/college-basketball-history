@@ -1,0 +1,128 @@
+{
+  "branch": "remote-stage2-census/south-florida-388a00e7c60a",
+  "capability_census": {
+    "path": ".onboarding/south-florida/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 2
+  },
+  "head_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "integration_base_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "integration_semantic_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "last_error": "genuine trailing spaces/tabs in changed text files:\n  schools/south-florida/source-games.csv:2\n  schools/south-florida/source-games.csv:4\n  schools/south-florida/source-games.csv:6\n  schools/south-florida/source-games.csv:8\n  schools/south-florida/source-games.csv:9\n  schools/south-florida/source-games.csv:11\n  schools/south-florida/source-games.csv:13\n  schools/south-florida/source-games.csv:15\n  schools/south-florida/source-games.csv:17\n  schools/south-florida/source-games.csv:19\n  schools/south-florida/source-games.csv:21\n  schools/south-florida/source-games.csv:23\n  schools/south-florida/source-games.csv:25\n  schools/south-florida/source-games.csv:27\n  schools/south-florida/source-games.csv:29\n  schools/south-florida/source-games.csv:31\n  schools/south-florida/source-games.csv:33\n  schools/south-florida/source-games.csv:35\n  schools/south-florida/source-games.csv:37\n  schools/south-florida/source-games.csv:39\n  schools/south-florida/source-games.csv:41\n  schools/south-florida/source-games.csv:43\n  schools/south-florida/source-games.csv:45\n  schools/south-florida/source-games.csv:47\n  schools/south-florida/source-games.csv:49\n  schools/south-florida/source-games.csv:51\n  schools/south-florida/source-games.csv:53\n  schools/south-florida/source-games.csv:55\n  schools/south-florida/source-games.csv:57\n  schools/south-florida/source-games.csv:59\n  schools/south-florida/source-games.csv:61\n  schools/south-florida/source-games.csv:63\n  schools/south-florida/source-games.csv:65\n  schools/south-florida/source-games.csv:67\n  schools/south-florida/source-games.csv:69\n  schools/south-florida/source-games.csv:71\n  schools/south-florida/source-games.csv:73\n  schools/south-florida/source-games.csv:75\n  schools/south-florida/source-games.csv:77\n  schools/south-florida/source-games.csv:79\n  schools/south-florida/source-games.csv:81\n  schools/south-florida/source-games.csv:83\n  schools/south-florida/source-games.csv:85\n  schools/south-florida/source-games.csv:87\n  schools/south-florida/source-games.csv:89\n  schools/south-florida/source-games.csv:91\n  schools/south-florida/source-games.csv:93\n  schools/south-florida/source-games.csv:95\n  schools/south-florida/source-games.csv:97\n  schools/south-florida/source-games.csv:99",
+  "next_action": "Inspect the preserved site diagnostic and durable capability census. Classify the complete detected failure population before changing history or tooling; if generic permanent tooling is defective, define one consolidated repair scope before merging the first repair. Do not invent a replacement rehearsal wrapper.",
+  "origin_main_sha_at_integration_freeze": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 22,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 22,
+      "discrepancy": 35,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 67,
+    "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "discrepancies_to_add": 35,
+    "existing_game_matches": 915,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 705,
+    "plan_path": ".onboarding/south-florida/plan.json",
+    "review_path": ".onboarding/south-florida/review.csv",
+    "warning_count": 0
+  },
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 3,
+      "LEAVE_UNRESOLVED": 12,
+      "MATCH_CANONICAL:CBBG-0019074": 1,
+      "MATCH_CANONICAL:CBBG-0122634": 1,
+      "MATCH_CANONICAL:CBBG-0136733": 1,
+      "MATCH_CANONICAL:CBBG-0136738": 1,
+      "MATCH_CANONICAL:CBBG-0136751": 1,
+      "MATCH_CANONICAL:CBBG-0170948": 1,
+      "MATCH_CANONICAL:CBBG-0203482": 1,
+      "MATCH_CANONICAL:CBBG-0209879": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 13,
+      "USE_SOURCE": 20,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "6dc893f78d0ba36ec32e0aeb15aaeca4a2b68cf35248b399686cc2e66ec7c0e1",
+    "decision_count": 67,
+    "path": "/tmp/remote-stage2-proposal-map-_iuahrqg/recommendation-map.json",
+    "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
+  },
+  "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 8,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_venue": 27,
+      "public_gap_rows": 35,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 8,
+      "researched_unresolved_home_venue_rows": 8,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1628,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0018736",
+        "CBBG-0024012",
+        "CBBG-0034440",
+        "CBBG-0053055",
+        "CBBG-0062275",
+        "CBBG-0066710",
+        "CBBG-0130821",
+        "CBBG-0130867",
+        "CBBG-0130974",
+        "CBBG-0138302",
+        "CBBG-0170915",
+        "CBBG-0197413"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0170915"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0030870",
+        "CBBG-0130913",
+        "CBBG-0206464",
+        "CBBG-0241295",
+        "CBBG-0241378",
+        "CBBG-0241379",
+        "CBBG-0241380",
+        "CBBG-0241381"
+      ]
+    },
+    "path": ".onboarding/south-florida/last-rehearsal-site-gate.json",
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
