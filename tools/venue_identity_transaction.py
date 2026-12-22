@@ -623,6 +623,7 @@ def apply_transaction(
     originals = {path: path.read_bytes() for path in paths}
     site_originals = _snapshot_site_data(repo) if run_validation else {}
     site_files_refreshed = 0
+    chronology_receipt = None
 
     try:
         vfields, venues = read_csv(venue_path)
@@ -956,6 +957,14 @@ def apply_transaction(
                         f"evidence surface {preserved_path.relative_to(repo)}"
                     )
 
+        from venue_maintenance_chronology import prepare_receipt
+        receipt = prepare_receipt(repo, plan, originals)
+        if receipt is not None:
+            target, payload = receipt
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(payload)
+            chronology_receipt = target
+
         if run_validation:
             _run_validation(repo)
             _run_site_refresh(repo)
@@ -965,6 +974,8 @@ def apply_transaction(
             )
 
     except Exception:
+        if chronology_receipt is not None:
+            chronology_receipt.unlink(missing_ok=True)
         for path, data in originals.items():
             path.write_bytes(data)
         if run_validation:

@@ -2163,6 +2163,141 @@ function cardPresentationConfig() {
         ],
         "source": "rendered"
       }
+    },
+    "south-florida": {
+      "home": {
+        "source": "accounted",
+        "expected": [
+          [
+            "VEN-000535",
+            "Curtis Hixon Hall",
+            "1971-1972",
+            "1979-1980",
+            "primary",
+            "1971–1980",
+            1971,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000238",
+            "Yuengling Center",
+            "1980-1981",
+            "2010-2011",
+            "primary",
+            "1980–2011",
+            1980,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000238",
+            "Yuengling Center",
+            "2012-2013",
+            "PRESENT",
+            "primary",
+            "2012–Present",
+            2012,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000238",
+            "display_years": "1980–Present",
+            "start_year": 1980,
+            "role": "primary",
+            "former_names": [
+              "USF Sun Dome"
+            ]
+          }
+        ]
+      }
+    },
+    "arizona": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000619",
+            "Tucson High School",
+            "1925–1926",
+            1925,
+            false
+          ],
+          [
+            "VEN-000612",
+            "Bear Down Gym",
+            "1926–1942",
+            1926,
+            false
+          ],
+          [
+            "VEN-000619",
+            "Tucson High School",
+            "1942–1944",
+            1942,
+            false
+          ],
+          [
+            "VEN-000612",
+            "Bear Down Gym",
+            "1944–1971; 1972–1973",
+            1944,
+            false
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000619",
+            "display_years": "1925–1926; 1942–1944",
+            "start_year": 1925,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000612",
+            "display_years": "1926–1942; 1944–1973",
+            "start_year": 1926,
+            "role": "primary"
+          }
+        ]
+      }
+    },
+    "utah-state": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000986",
+            "Thomas Smart Gymnasium",
+            "1912–1917; 1920–1939",
+            1912,
+            false
+          ],
+          [
+            "VEN-000987",
+            "George Nelson Fieldhouse",
+            "1939–1943; 1944–1951; 1952–1970",
+            1939,
+            false
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000986",
+            "display_years": "1912–1939",
+            "start_year": 1912,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000987",
+            "display_years": "1939–1970",
+            "start_year": 1939,
+            "role": "primary"
+          }
+        ]
+      }
     }
   }
 }

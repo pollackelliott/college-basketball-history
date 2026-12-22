@@ -513,6 +513,90 @@ def _literal_assertion_whitespace(
     return exempt
 
 
+def _literal_source_whitespace(
+    path: Path, program: str, lines: list[bytes], flagged: set[int],
+) -> set[int]:
+    """Recognize internal newlines in explicit frozen package evidence fields.
+
+    This is CSV syntax classification, not evidence authentication. Package,
+    Integration Freeze, and sealed semantic-delta checks still authenticate
+    the evidence. Require strict, canonical complete records and school-local
+    identities; never exempt record boundaries or other fields. Source games
+    require unique IDs; venue relationship rows may share a physical identity.
+    """
+    def serialized(values: list[str], ending: str) -> bytes:
+        stream = io.StringIO(newline="")
+        csv.writer(stream, lineterminator=ending).writerow(values)
+        return stream.getvalue().encode("utf-8")
+
+    exempt: set[int] = set()
+    seen: set[str] = set()
+    try:
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.reader(handle, strict=True)
+            fields = next(reader, [])
+            if path.name == "source-games.csv":
+                required = {"source_program_key", "source_game_id", "raw_text"}
+                identity_fields = ("source_game_id",)
+                evidence_fields = ("raw_text", "site_research_basis")
+                unique_id = True
+            elif path.name == "venues.csv":
+                required = {
+                    "source_program_key", "venue_key", "venue_id", "source_basis",
+                }
+                identity_fields = ("venue_key", "venue_id")
+                evidence_fields = ("source_basis",)
+                unique_id = False
+            else:
+                return set()
+            if not required <= set(fields) or len(fields) != len(set(fields)):
+                return set()
+            literal_indices = [
+                fields.index(name) for name in evidence_fields if name in fields
+            ]
+            program_index = fields.index("source_program_key")
+            identity_indices = [fields.index(name) for name in identity_fields]
+            previous = reader.line_num
+            for row in reader:
+                first, last = previous + 1, reader.line_num
+                previous = last
+                if (
+                    len(row) != len(fields)
+                    or row[program_index] != program
+                    or any(not row[index].strip() for index in identity_indices)
+                    or (unique_id and row[identity_indices[0]] in seen)
+                ):
+                    return set()
+                if unique_id:
+                    seen.add(row[identity_indices[0]])
+                candidates = flagged.intersection(range(first, last + 1))
+                if not candidates or first == last:
+                    continue
+                record = b"".join(lines[first - 1:last])
+                ending = "\r\n" if record.endswith(b"\r\n") else "\n"
+                if record != serialized(row, ending):
+                    continue
+                suffix_len = len(ending)
+                for index in literal_indices:
+                    prefix = (
+                        serialized(row[:index], ending)[:-suffix_len] + b","
+                        if index else b""
+                    )
+                    field = serialized([row[index]], ending)[:-suffix_len]
+                    if not field.startswith(b'"'):
+                        continue
+                    field_start = first + max(0, len(prefix.splitlines()) - 1)
+                    exempt.update(
+                        field_start + offset
+                        for offset, line in enumerate(field.splitlines()[:-1])
+                        if line.endswith((b" ", b"\t"))
+                        and field_start + offset in candidates
+                    )
+    except (OSError, UnicodeError, csv.Error):
+        return set()
+    return exempt
+
+
 def whitespace_errors(repo: Path, paths: list[str]) -> list[str]:
     errors: list[str] = []
     for relative in paths:
@@ -528,6 +612,15 @@ def whitespace_errors(repo: Path, paths: list[str]) -> list[str]:
             r"data/evidence/game-assertions(?:-[0-9]{4})?\.csv", relative
         ):
             flagged -= _literal_assertion_whitespace(repo, path, lines, flagged)
+        elif flagged:
+            source = re.fullmatch(
+                r"schools/([a-z0-9][a-z0-9-]*)/(?:source-games|venues)\.csv",
+                relative
+            )
+            if source:
+                flagged -= _literal_source_whitespace(
+                    path, source.group(1), lines, flagged
+                )
         errors.extend(f"{relative}:{number}" for number in sorted(flagged))
     return errors
 
