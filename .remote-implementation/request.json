@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "427fde1626043e8fd2a0b09792c1dbd15bb8c1bd83905d4bd4fca655902c2c28",
+  "approved_plan_hash": "c4bd8dbc542d28b77d923605204dd52bf86b3e599ee8adcda2b328e1afe69e1d",
+  "approved_plan_sha256": "346640af7ac3d68932f424167bc80c1a420bba6d1492c75d3a6708f3848b9fd4",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from south-florida-stage2-preseal-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from south-florida-stage2-seal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "21e5b52661abfa719bc9bc6194289c3ecf8a12c21a8bd3ce8b55913a9a9fdf66",
   "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
-  "equivalence_sha256": "b4e20539b3a76b87e7e35e02a512c1bde784a7bdb96228c2988029cd38a45cc9",
   "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
   "filled_review_sha256": "b49023dd2d3d97e15b6f76be9e852ec025e504dc1c4a6e155c323667f56096e3",
   "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "3234d64186fb4a82381e9b9d00453ceda846d2fb7f738a08f50fa918fd8cd1c2",
-  "phase_continuation": {
-    "apply_request_id": "south-florida-stage2-apply-0001",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "south-florida-stage2-preseal-0001",
-    "seal_request_id": "south-florida-stage2-seal-0001"
-  },
-  "previous_control_state_commit": "365baa06383989a31bc80669e5beac226aa6471a",
-  "previous_control_state_sha256": "efbc1c97404da940af1d319503679dba40ba3015d18fb7ad8de8717cb8e39052",
+  "previous_control_state_commit": "03241f14de82c97f9716eb5741bf460945a307cd",
+  "previous_control_state_sha256": "84e336d9d39579993ec2f996e4218a41bda5f5090ff94fa016d9164393bbfd14",
   "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
-  "request_id": "south-florida-stage2-seal-0001",
+  "request_id": "south-florida-stage2-apply-0001",
   "schema_version": 1,
   "school_key": "south-florida",
   "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-preseal-0001/checkpoint-manifest.json",
-    "sha256": "9d71394bd789628d7ce7d64ddac062c9de6d68d3284c4d83927c0f367a05d676"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-seal-0001/checkpoint-manifest.json",
+    "sha256": "0ba2555aa5a5d35d53c967017a3c70eb077f32192441bee2dd6d6be220413f8a"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
-    "sha256": "c19c3899016127f941aa1b644de08bad0d1c97a7cb1cfe386bc209d457178c15"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/south-florida/south-florida-stage2-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "e038583ea6f3c7941c59edd64d7a6392f17933f125f1c8b9cfcb1e266d5c334e"
   },
   "target_branch": "data/south-florida-onboarding",
   "target_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37"
