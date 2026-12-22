@@ -28,9 +28,10 @@ jobs:
           git fetch origin main:refs/remotes/origin/main refs/pull/875/head:refs/arena-proof/candidate
           test "$(git rev-parse HEAD)" = "178a570ceae1f4a8bed551ec0baf2aaba138b057"
           test "$(git rev-parse origin/main)" = "178a570ceae1f4a8bed551ec0baf2aaba138b057"
-          test "$(git rev-parse refs/arena-proof/candidate)" = "5326f169ec3d734b2825766dd91f73947b4ae66c"
-          test "$(git rev-parse 5326f169ec3d734b2825766dd91f73947b4ae66c^)" = "178a570ceae1f4a8bed551ec0baf2aaba138b057"
-          python tools/card_presentation.py --base 178a570ceae1f4a8bed551ec0baf2aaba138b057 --head 5326f169ec3d734b2825766dd91f73947b4ae66c --school arizona
+          test "$(git rev-parse refs/arena-proof/candidate)" = "a181cb9813b98f788f9d275a09c2b495f45c4bc0"
+          test "$(git rev-parse a181cb9813b98f788f9d275a09c2b495f45c4bc0^)" = "5326f169ec3d734b2825766dd91f73947b4ae66c"
+          test "$(git merge-base a181cb9813b98f788f9d275a09c2b495f45c4bc0 178a570ceae1f4a8bed551ec0baf2aaba138b057)" = "178a570ceae1f4a8bed551ec0baf2aaba138b057"
+          python tools/card_presentation.py --base 178a570ceae1f4a8bed551ec0baf2aaba138b057 --head a181cb9813b98f788f9d275a09c2b495f45c4bc0 --school arizona
       - name: Independently rehearse exact actual-data renderer
         run: |
           python - <<'PY'
@@ -40,17 +41,17 @@ jobs:
           from card_presentation import git, split_config, verify_direct_renderer, render_card_state
           repo=Path.cwd()
           base="178a570ceae1f4a8bed551ec0baf2aaba138b057"
-          head="5326f169ec3d734b2825766dd91f73947b4ae66c"
+          head="a181cb9813b98f788f9d275a09c2b495f45c4bc0"
           old=git(repo,"show",base+":site/index.html")
           new=git(repo,"show",head+":site/index.html")
           entry=split_config(new)[2]["programs"]["arizona"]
           proof=verify_direct_renderer(repo,base,"arizona",old,new,{"entry":entry})
           before=render_card_state(repo,base,"arizona",old,{})
           after=render_card_state(repo,base,"arizona",new,entry)
-          expected=[["VEN-000614","Herring Hall","1904–1905; 1906–1908; 1912–1921",1904,False],["VEN-000620","Tucson National Guard Armory","1921–1925",1921,False],["VEN-000619","Tucson High School","1925–1926; 1942–1944",1925,False],["VEN-000612","Bear Down Gym","1926–1942; 1944–1971; 1972–1973",1926,False],["VEN-000127","McKale Center","1973–Present",1973,True]]
+          expected=[["VEN-000614","Herring Hall","1904–1905; 1906–1908; 1912–1921",1904,False],["VEN-000620","Tucson National Guard Armory","1921–1925",1921,False],["VEN-000619","Tucson High School","1925–1926; 1942–1944",1925,False],["VEN-000612","Bear Down Gym","1926–1942; 1944–1973",1926,False],["VEN-000127","McKale Center","1973–Present",1973,True]]
           assert after["homeRows"]==expected, after["homeRows"]
           assert before["games"]==after["games"]==3022
-          for label in ("1925–1926; 1942–1944","1926–1942; 1944–1971; 1972–1973"):
+          for label in ("1925–1926; 1942–1944","1926–1942; 1944–1973"):
               assert after["home"].count(label)==2
           for school in ("south-florida","utah-state"):
               assert render_card_state(repo,base,school,old,{})==render_card_state(repo,base,school,new,{})
