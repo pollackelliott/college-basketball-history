@@ -1,47 +1,40 @@
 {
-  "authority": {
-    "owner_gate_1": false,
-    "owner_gate_2": false,
-    "phase0": false,
-    "recovery": false,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": true
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "south-florida-venue-maintenance-recover-0001",
+  "school_key": "south-florida",
+  "operation": "RECOVER",
+  "previous_control_state_commit": "45e1a9b72868a64e2b70e6153b25decb598a4ee1",
+  "previous_control_state_sha256": "2aca59ed3676c9ebd7dbb29a74e09e2a4f362e748b6d9331abd58a3b43de4c7f",
+  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "recovery": {
+    "abandoned_request_id": "south-florida-venue-maintenance-0001",
+    "lock_commit": "cf7d15ffeeda03e8aba4c86a566119599ea71b7f",
+    "target_branch": "maintenance/south-florida-stage1-john-gray-identity"
   },
   "creation_provenance": {
     "origin": "South Florida serialized Implementation",
-    "authorization": "Control Center issue #868 explicitly authorizes exact geography normalization then consolidation, independently verified. Plan-only run 50919512774 PASS. This request grants no other operation or merge authority."
+    "authorization": "https://github.com/pollackelliott/college-basketball-history/issues/868#issuecomment-7933582775 — exact permanent RECOVER abandonment of failed request only, independently classify NOT_ATTEMPTED, no manual unlock or target reset. No maintenance apply or other mutation authority in recovery request."
   },
-  "expected_plan_sha256": "e1a815424dcbb3a5782ae967cb52f78cbc483d10a19570dc22e11f8e9dedef15",
-  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "maintenance_authorization": {
-    "approved": true,
-    "authority_kind": "CONTROL_CENTER_EXPLICIT",
-    "authorization_basis": "https://github.com/pollackelliott/college-basketball-history/issues/868 — normalize VEN-001096 George Town, Grand Cayman to George Town, Cayman Islands, then absorb into VEN-000470; preserve aliases, provenance, source evidence, games and unrelated rows.",
-    "spec_sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
-  },
-  "operation": "VENUE_IDENTITY_MAINTENANCE",
-  "previous_control_state_commit": "e9785ac793766393dd342a9d97f989da526abdfb",
-  "previous_control_state_sha256": "403cb6594c597c1ac876d58c2c0ec8d703fd8b4d52b8ee3d68e851827341f601",
-  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
-  "request_id": "south-florida-venue-maintenance-0001",
-  "schema_version": 1,
-  "school_key": "south-florida",
-  "target_branch": "maintenance/south-florida-stage1-john-gray-identity",
-  "venue_maintenance_spec": {
-    "path": ".remote-implementation/inputs/south-florida-venue-maintenance-0001/venue-maintenance-spec.json",
-    "sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": true,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_reconciliation_diagnostic": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false
   }
 }
