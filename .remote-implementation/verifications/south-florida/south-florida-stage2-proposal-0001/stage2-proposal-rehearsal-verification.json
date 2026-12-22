@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "6dc893f78d0ba36ec32e0aeb15aaeca4a2b68cf35248b399686cc2e66ec7c0e1",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "bffd19cd13df8ef956e2bafcad3f128f9c0d4451f6560d65016c99989193afb1",
+    "implementation-stage2-status.json": "90c73b430818a10b8e160158976c594c2e21abab4696196c0bcfe399643a4eaa",
+    "last-rehearsal-site-gate.json": "9168c4ce5873cb1d82968678f6b81e9528c14983794a64a123ec068ee30068ca",
+    "plan.json": "cd7bfc939307146fa478a88098ab8d0d3382fe3a9b03c83dc82667e7226774d8",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "329846ee9a984b0a29eeeb42bfb1dabf527f9dbd396cf5eaf3b3980f569633f0"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "bffd19cd13df8ef956e2bafcad3f128f9c0d4451f6560d65016c99989193afb1",
+    "implementation-stage2-status.json": "7dd6c8af0cc0fd9434011b6c9f3f72e51c35777291c61c1807e348e98b7e5587",
+    "last-rehearsal-site-gate.json": "9168c4ce5873cb1d82968678f6b81e9528c14983794a64a123ec068ee30068ca",
+    "plan.json": "adaceb390fa08b3911292a582cb4ed2c9d1061ef98321f066932fbdc3f407468",
+    "review.csv": "9d8ffd496354007bf34c3351c1bf729ac4d86c2e554798d185161e7ce8457161",
+    "review.md": "02805e0075e0cde07077e6fc41ed2ebcbb0a5609ec39b7dbfe21db2258c1c2a7"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "runtime_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "recommendation_map_sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "south-florida-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/south-florida-onboarding",
+  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "target_tree_sha": "fe2fef1a3fe4ea01f684f8b0c14848621afc7eea",
+  "tracked_stage2_mutation": "NONE"
+}
