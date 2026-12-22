@@ -1401,6 +1401,66 @@ def accepted_contested_neutral_locality(row: dict[str, str]) -> tuple[str, str, 
     return state, basis, detail
 
 
+def accepted_documented_neutral_partial_locality(row: dict[str, str]) -> tuple[str, str, str] | None:
+    """Recognize terminal historical neutral state-only evidence in compact ledgers.
+
+    The normalized pair stays blank; the exact state and accepted evidence must
+    survive in notes. This is not authority to resolve a city or waive site gates.
+    """
+    state = row.get("stage3a_final_venue_state", "").strip()
+    detail = row.get("venue_evidence_basis", "").strip()
+    basis = row.get("stage3a_site_research_basis", "").strip()
+    season = _first_parent_value(row, "season_label", "season")
+    if (row.get("stage3a_population") != "REGULAR_SEASON"
+            or effective_parent_game_type(row) != "REGULAR_SEASON"
+            or normalize_site(row.get("site_type", "")) != "NEUTRAL"
+            or not season[:4].isdigit() or int(season[:4]) > 1995
+            or row.get("venue_resolution_status") != "RESEARCHED_UNRESOLVED_HISTORICAL_LOCALITY"
+            or row.get("stage3a_site_research_status") != "RESEARCHED_UNRESOLVED"
+            or state not in "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split()
+            or row.get("venue_state", "").strip() != state
+            or row.get("venue_country", "").strip().upper() not in {"US", "USA"}
+            or not detail or basis != detail + " | Bounded Stage 3A-3 research completed; remaining locality or modern building fact not established."):
+        return None
+    if any(normalize_site(row[field]) != "NEUTRAL" for field in (
+        "curated_site_type", "stage3b_site_type", "stage3a_final_site_type", "stage3a_final_han",
+    ) if row.get(field, "").strip()):
+        return None
+    if any(row.get(field, "").strip() for field in (
+        "venue_key", "stage3b_venue_key", "stage3a_final_venue_key", "accepted_venue_key",
+        "stage3b_physical_venue_name", "stage3b_curated_venue_name",
+        "stage3a_final_physical_venue_name", "stage3a_final_venue_name",
+        "accepted_venue_name", "stage3a_curated_venue_name",
+        "stage3a2_physical_venue_name", "stage3a3_physical_venue_name",
+        "curated_venue_name", "venue_name", "stage3b_venue_city",
+        "stage3b_site_city", "stage3b_city", "curated_venue_city",
+        "stage3a_final_venue_city", "stage3a_final_city", "accepted_city",
+        "stage3a_site_city", "stage3a2_venue_city", "stage3a3_venue_city",
+        "curated_city", "city", "venue_city", "stage3b_site_research_status",
+        "stage3b_postseason_han_status", "postseason_site_research_status",
+    )):
+        return None
+    if any(row.get(field, "").strip() not in ("", state) for field in (
+        "stage3b_venue_state", "stage3b_site_state", "stage3b_state",
+        "curated_venue_state", "stage3a_final_state", "accepted_state",
+        "stage3a_site_state", "stage3a2_venue_state", "stage3a3_venue_state", "curated_state", "state",
+    )) or any(row.get(field, "").strip().upper() not in ("", "US", "USA") for field in (
+        "stage3b_venue_country", "stage3b_site_country", "stage3b_country", "curated_venue_country", "country",
+    )):
+        return None
+    return state, basis, detail
+
+
+def documented_neutral_partial_locality_note(accepted: tuple[str, str, str]) -> str:
+    state, basis, detail = accepted
+    return (
+        "Accepted incomplete US locality: state=" + repr(state)
+        + "; municipality unresolved; source evidence=" + basis
+        + "; accepted adjudication=" + detail
+        + "; normalized city/state pair left blank without resolving history."
+    )
+
+
 def _accepted_legacy_literal_enrichment_equivalent(
     parent: dict[str, str], package: dict[str, str], field: str,
 ) -> bool:
@@ -1463,6 +1523,19 @@ def _accepted_legacy_literal_enrichment_equivalent(
         research_status = _first_parent_value(parent, "stage3a_site_research_status", "site_research_status")
         basis = _first_parent_value(parent, "stage3a_site_research_basis", "site_research_basis")
         notes = package.get("notes", "")
+        documented = accepted_documented_neutral_partial_locality(parent)
+        if documented:
+            state, accepted_basis, _ = documented
+            return bool(
+                source_state == state and not source_city
+                and package.get("city", "") == "" and package.get("state", "") == ""
+                and package.get("curated_site_type") == "NEUTRAL"
+                and package.get("curated_game_type") == "REGULAR_SEASON"
+                and not package.get("curated_venue_name")
+                and package.get("site_research_status") == "RESEARCHED_UNRESOLVED"
+                and package.get("site_research_basis") == accepted_basis
+                and documented_neutral_partial_locality_note(documented) in notes
+            )
         neutral = accepted_contested_neutral_locality(parent)
         if neutral:
             state, accepted_basis, detail = neutral
