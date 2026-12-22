@@ -57,6 +57,8 @@ from research_stage4_closeout import (
     accepted_stage3a_han_debt,
     accepted_legacy_source_score_alias,
     accepted_contested_neutral_locality,
+    accepted_documented_neutral_partial_locality,
+    documented_neutral_partial_locality_note,
     validate_checkpoint_manifest,
     write_json,
 )
@@ -981,7 +983,13 @@ def _projection(
         )
         contested_state = ""
         accepted_neutral = accepted_contested_neutral_locality(row)
-        if (accepted_neutral and not provisional_city and not accepted_venue
+        documented = accepted_documented_neutral_partial_locality(row)
+        if (documented and not provisional_city and not accepted_venue
+                and research_status == "RESEARCHED_UNRESOLVED"
+                and (provisional_state, research_basis) == documented[:2]):
+            contested_state = provisional_state
+            location_note = documented_neutral_partial_locality_note(documented)
+        elif (accepted_neutral and not provisional_city and not accepted_venue
                 and research_status == "RESEARCHED_UNRESOLVED"
                 and (provisional_state, research_basis) == accepted_neutral[:2]):
             contested_state, accepted_basis, detail = accepted_neutral
@@ -1279,8 +1287,13 @@ def _semantic_projection_defects(
     parent_state = _first(parent, "stage3b_venue_state", "stage3b_site_state", "stage3b_state", "stage3a_final_venue_state", "stage3a_final_state")
     parent_city = _first(parent, "stage3b_venue_city", "stage3b_site_city", "stage3b_city", "stage3a_final_venue_city", "stage3a_final_city")
     if parent_state and not parent_city and not projected.get("state"):
-        if (f"state={parent_state!r}" not in projected.get("notes", "")
-            or "city remains contested" not in projected.get("notes", "")):
+        documented = accepted_documented_neutral_partial_locality(parent)
+        notes = projected.get("notes", "")
+        if documented:
+            locality_preserved = documented_neutral_partial_locality_note(documented) in notes
+        else:
+            locality_preserved = f"state={parent_state!r}" in notes and "city remains contested" in notes
+        if not locality_preserved:
             defects.append({"reason": "ACCEPTED_PARTIAL_LOCALITY_LOST", "source_game_id": game_id})
 
     effective_game_type = effective_parent_game_type(parent)
