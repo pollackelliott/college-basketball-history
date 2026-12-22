@@ -1,44 +1,47 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "south-florida-stage1-0001",
-  "school_key": "south-florida",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "5c0c0d8db3052d6df8e6301440985f00ca226e71",
-  "previous_control_state_sha256": "6b86fa3d9b5a4a891a2d742fed39c0f011f93a34df41f8acf2b5df6fd4ca583d",
-  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
-  "creation_provenance": {
-    "origin": "Control Center exclusive ordinary Implementation authorization; immutable Research Freeze 0034 registered at 3bcc8618260e1b209d6469dd0ea3b4e97b631da8; exact uploaded 89330-byte ZIP and six member SHA-256 values verified; FAU independent Production proof checkpoint 1191 PASS.",
-    "authorization": "Owner: Begin Stage 1. Proceed. Read-only current-main inventory only; no historical, gate, release or tracked mutation authority."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false
+    "venue_identity_maintenance": true
   },
-  "research_checkpoint": {
-    "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6",
-    "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "ec4cef700882605ec480290f3ecf2139a67809b5",
-      "path_prefix": "transport/south-florida-research-freeze-0034/part-",
-      "part_count": 1,
-      "sha256": "95a800091bf8d4a1fc0199b08dc9e3e704433594a42a78f75df2917f5a7b7ec6"
-    }
+  "creation_provenance": {
+    "origin": "South Florida serialized Implementation",
+    "authorization": "Control Center issue #868 explicitly authorizes exact geography normalization then consolidation, independently verified. Plan-only run 50919512774 PASS. This request grants no other operation or merge authority."
+  },
+  "expected_plan_sha256": "e1a815424dcbb3a5782ae967cb52f78cbc483d10a19570dc22e11f8e9dedef15",
+  "expected_protected_main_sha": "44815faebdda942b1d8b773affb849df732fc398",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "https://github.com/pollackelliott/college-basketball-history/issues/868 — normalize VEN-001096 George Town, Grand Cayman to George Town, Cayman Islands, then absorb into VEN-000470; preserve aliases, provenance, source evidence, games and unrelated rows.",
+    "spec_sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
+  },
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "e9785ac793766393dd342a9d97f989da526abdfb",
+  "previous_control_state_sha256": "403cb6594c597c1ac876d58c2c0ec8d703fd8b4d52b8ee3d68e851827341f601",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/south-florida-stage1.json",
+  "request_id": "south-florida-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "target_branch": "maintenance/south-florida-stage1-john-gray-identity",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/south-florida-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "b71b4958ec25c04ce6fbaf953b115c5f4270227f8453cb346a877a7e71a2e350"
   }
 }
