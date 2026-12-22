@@ -2214,6 +2214,55 @@ function cardPresentationConfig() {
           }
         ]
       }
+    },
+    "arizona": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000619",
+            "Tucson High School",
+            "1925–1926",
+            1925,
+            false
+          ],
+          [
+            "VEN-000612",
+            "Bear Down Gym",
+            "1926–1942",
+            1926,
+            false
+          ],
+          [
+            "VEN-000619",
+            "Tucson High School",
+            "1942–1944",
+            1942,
+            false
+          ],
+          [
+            "VEN-000612",
+            "Bear Down Gym",
+            "1944–1971; 1972–1973",
+            1944,
+            false
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000619",
+            "display_years": "1925–1926; 1942–1944",
+            "start_year": 1925,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000612",
+            "display_years": "1926–1942; 1944–1971; 1972–1973",
+            "start_year": 1926,
+            "role": "primary"
+          }
+        ]
+      }
     }
   }
 }
