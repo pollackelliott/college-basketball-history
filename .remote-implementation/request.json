@@ -10,48 +10,39 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from south-florida-stage2-current-main-refresh-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from south-florida-stage2-census-0002",
     "origin": "repository-owned Stage 2 phase continuation"
   },
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
   "expected_protected_main_sha": "0260b0b6369b56964ed9f0a022f62369f4444df8",
   "integration_freeze_sha256": "83f7ad768d032d1fc216fe2e515c4ec6aca53e45d96d796d9acc7dafd2183f96",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/south-florida/south-florida-phase0-0001/successor-manifest.json",
-    "sha256": "297d1eff96784a26f1e5e7ebae3b238904dea2473fd32e6c5b509f785b5558e8"
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "e5056da4ce1a6da469f0404513e1e4495174a96d",
+  "previous_control_state_sha256": "81edd2afd3284b22041bd7c4a8cccc62d4e6f67488e7940b0cde19414430733b",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/south-florida-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
   },
-  "phase_continuation": {
-    "census_request_id": "south-florida-stage2-census-0002",
-    "expected_decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
-    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
-    "proposal_request_id": "south-florida-stage2-proposal-0002",
-    "recommendation_map": {
-      "path": ".remote-implementation/payloads/south-florida-stage2-proposal-0001/recommendation-map.json",
-      "sha256": "3a988c24c1293571bb47539467cccdcd8c3d3c5b73d44b881ee2e4e10ed0bf0e"
-    }
-  },
-  "previous_control_state_commit": "0aa14d0eb49b33c854947b082c5fce3757a95fda",
-  "previous_control_state_sha256": "1ae366e583befa2669e99820a7dea3c958135cd47cb2524fff60ea756e388224",
-  "request_id": "south-florida-stage2-census-0002",
+  "request_id": "south-florida-stage2-proposal-0002",
   "schema_version": 1,
   "school_key": "south-florida",
   "semantic_snapshot_sha256": "91497e3f60e2e6cf70417b75db588caa736915fed134b979a5319d7cea49c859",
-  "stage2_current_main_refresh_successor": {
-    "path": ".remote-implementation/successors/south-florida/south-florida-stage2-current-main-refresh-0001/successor-manifest.json",
-    "sha256": "ac3c10c31d552a4e77abef9674440e24e185211255737fb5b343283370b2bcd2"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/south-florida/south-florida-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "9d8f38038a7d84e62a3a4c749a8cbffa4f55b48d50d8d8d99e22300708c5d533"
   },
   "target_branch": "data/south-florida-onboarding",
   "target_sha": "e23d7e88d4ca09300b357a0e69e8fd383c5ebd37"
