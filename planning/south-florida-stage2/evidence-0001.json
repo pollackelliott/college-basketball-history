@@ -1,0 +1,175 @@
+{
+  "kind": "BOUNDED_STAGE2_EVIDENCE_WORKING_CHECKPOINT",
+  "status": "PARTIAL_NOT_GATE1_READY",
+  "school_key": "south-florida",
+  "protected_main_sha": "1db5d83aad1040ee99ce7f54267bf7cfa4b1c20c",
+  "control_checkpoint": "49228881f8c777802b85dbb4df17dc4f1172213a",
+  "target_sha": "388a00e7c60a672bb19483ed88a264918f1db653",
+  "census_sha256": "d30286b7995a978a48ed5e42c4f2397e245713495cfb97da044f9cbeace94ed6",
+  "decision_universe_sha256": "83b8f8dbf9fe0a2914a84569960e14e2d7056414e4d9fe5e30b9ffebe17b3dcc",
+  "authority": "Read-only evidence working checkpoint. Not a recommendation map, owner approval, Integration Freeze mutation, or new historical authority. All tentative recommendations require permanent validation and consolidated Gate 1.",
+  "population": {
+    "source_games": 1628,
+    "maximum_overtime_periods": 4,
+    "review_decisions": 67,
+    "identity": 8,
+    "conditional": 22,
+    "definite_discrepancy": 35,
+    "site_type": 22,
+    "cardinality_constraints": 2
+  },
+  "identity_candidates": [
+    [
+      "USF-0101",
+      "CBBG-0209879",
+      "same season and exact score; date conflict"
+    ],
+    [
+      "USF-0328",
+      "CBBG-0170948",
+      "unique pair/season; LIU source undated and one-point discrepancy, corroborate"
+    ],
+    [
+      "USF-0384",
+      "CBBG-0122634",
+      "same season and exact score; date conflict"
+    ],
+    [
+      "USF-0474",
+      "CBBG-0019074",
+      "same season and exact score; date and overtime conflict"
+    ],
+    [
+      "USF-0475",
+      "CBBG-0203482",
+      "exact score, both sources USF HOME; exclude CBBG-0203498 already matched by USF-0493"
+    ],
+    [
+      "USF-0574",
+      "CBBG-0136733",
+      "exact score and USF HOME"
+    ],
+    [
+      "USF-0580",
+      "CBBG-0136738",
+      "exact score and Virginia Tech HOME"
+    ],
+    [
+      "USF-0596",
+      "CBBG-0136751",
+      "exact score and Virginia Tech HOME; exclude CBBG-0136761 already matched by USF-0604"
+    ]
+  ],
+  "site_review": [
+    [
+      "USF-0160",
+      "West Virginia 1977-12-10",
+      "USF frozen guide marker Big Sun Tournament St Petersburg neutral; WVU row St Petersburg opponent home; preserve supported locality and compare event host evidence."
+    ],
+    [
+      "USF-0211",
+      "UNC 1979-12-03",
+      "USF Bayfront Center St Petersburg home; UNC Springfield Civic Center Massachusetts neutral; Sports Reference Bayfront Center corroborates USF locality (secondary). Do not silently prefer; seek contemporary evidence.",
+      "https://www.sports-reference.com/cbb/schools/south-florida/men/1980-schedule.html"
+    ],
+    [
+      "USF-0241",
+      "UNC 1980-12-13",
+      "USF away; UNC Greensboro Coliseum neutral; preserve physical venue, assess designated site."
+    ],
+    [
+      "USF-0267",
+      "Florida 1981-12-04",
+      "USF home Sun Dome, Florida explicit neutral Florida Four; USF retrospective confirms Florida Four semifinal but not decisive H/A/N.",
+      "https://gousfbulls.com/news/2026/12/15/mens-basketball-usf-basketball-brings-momentum-into-wednesday-clash-with-alabama-in-yuengling-center"
+    ],
+    [
+      "USF-0268",
+      "Florida State 1981-12-05",
+      "USF home Sun Dome; FSU explicit neutral Florida Four Tampa; same event as USF-0267; preserve venue evidence."
+    ],
+    [
+      "USF-0289",
+      "LIU 1982-02-17",
+      "LIU accepted source notes explicitly preserve owner-approved neutral against USF official away Brooklyn. Genuine conflict; no automatic venue attribution."
+    ],
+    [
+      "USF-0360",
+      "Dayton 1984-12-22",
+      "USF home Sun Dome vs Dayton home UD Arena, attendance 4079. Genuine contradictory home site; corroborate."
+    ],
+    [
+      "USF-0565",
+      "Iowa 1991-12-28",
+      "USF home Sun Dome vs Iowa neutral; USF confirms Tampa Tribune Holiday Invitational title game; separate site classification from physical venue.",
+      "https://gousfbulls.com/news/2026/12/15/mens-basketball-usf-basketball-brings-momentum-into-wednesday-clash-with-alabama-in-yuengling-center",
+      "https://www.upi.com/amp/Archives/1991/12/29/South-Florida-85-No-23-Iowa-78/8696693982800/"
+    ],
+    [
+      "USF-0625",
+      "Florida 1994-01-11",
+      "USF neutral ThunderDome St Petersburg vs Florida away; assess event designation, preserve actual venue."
+    ],
+    [
+      "USF-0653",
+      "FAU 1995-01-21",
+      "Both institutional sources say away; requires independent location."
+    ],
+    [
+      "USF-0818",
+      "Fordham 2000-12-02",
+      "USF away, Fordham neutral Madison Square Garden 1968 building; compare event and preserve precise physical venue."
+    ],
+    [
+      "USF-1004",
+      "Wake Forest 2006-12-29",
+      "USF neutral St Pete Times Forum Tampa vs Wake Forest away; compare event and designated home."
+    ],
+    [
+      "USF-1040",
+      "West Virginia 2008-01-20",
+      "USF home Tampa Bay Times Forum vs WVU neutral St Pete Times Forum Tampa; same physical arena; compare host classification."
+    ],
+    [
+      "USF-1223",
+      "George Mason 2013-12-04",
+      "USF away vs GMU UNKNOWN with prior researched unresolved; recommend supported opponent-home subject to evidence and permanent rehearsal."
+    ],
+    [
+      "USF-1470",
+      "Auburn 2021-11-19",
+      "USF official schedule and series classify neutral; USF advance release says host, Auburn describes true road game. Genuine classification conflict; venue Amalie Arena Tampa certain.",
+      "https://gousfbulls.com/sports/mens-basketball/schedule/2021-22",
+      "https://gousfbulls.com/news/2021/9/27/mens-basketball-mens-basketball-to-host-auburn-at-amalie-arena-on-november-19th",
+      "https://auburntigers.com/news/2021/11/18/tigers-face-first-true-road-test-at-south-florida"
+    ],
+    [
+      "USF-1478",
+      "Wyoming 2021-12-25",
+      "Both frozen USF and Wyoming venue fields incorrectly point to Arena-Auditorium Laramie. USF contemporary game report and Wyoming advance confirm Diamond Head Classic in Honolulu; neutral. Recommend exact game-specific site/venue correction through Gate1, not change Freeze; confirm venue from official box score.",
+      "https://gousfbulls.com/news/2021/12/25/mens-basketball-cowboys-pull-away-from-bulls-in-second-half",
+      "https://gousfbulls.com/sports/mens-basketball/stats/2021-22/university-of-wyoming/boxscore/12189",
+      "https://gowyo.com/news/2021/12/24/cowboys-close-non-conference-play-at-diamond-head-classic-against-usf"
+    ],
+    [
+      "USF-1596",
+      "GW 2025-11-08",
+      "USF curated away incorrect; both official reports explicitly establish neutral Mohegan Sun Arena Uncasville CT. Recommend retaining canonical neutral.",
+      "https://gousfbulls.com/news/2025/11/7/mens-basketball-usf-mens-basketball-set-for-road-test-against-george-washington-at-mohegan-sun-arena",
+      "https://gwsports.com/news/2025/11/8/mens-basketball-outlasts-south-florida-99-95"
+    ],
+    [
+      "USF-1600",
+      "VCU 2025-11-26",
+      "USF curated away incorrect; both official evidence and canonical neutral Battle 4 Atlantis Nassau Bahamas Imperial Arena. Recommend retaining canonical neutral.",
+      "https://gousfbulls.com/news/2025/11/26/mens-basketball-usf-falls-to-vcu-in-battle-4-atlantis-78-66",
+      "https://gousfbulls.com/news/2025/8/7/mens-basketball-usf-mens-basketball-draws-vcu-in-opening-round-of-battle-4-atlantis"
+    ]
+  ],
+  "other_material_conflicts": [
+    "USF-0401 VCU 1986-02-01 USF 77-54 vs VCU 77-67; USF-0429 VCU 1987-01-31 both 66-68 but VCU indicates OT; exact review.csv controls.",
+    "USF-0813 2000-03-15 New Mexico NIT vs generic POSTSEASON; verify specific NIT classification.",
+    "Accomplishments: 4 NCAA appearances, round of 32 2012, two regular-season and two conference tournament titles; verify exact authority before recommending."
+  ],
+  "next": "Complete bounded date/score/OT and site recommendation evidence; verify accomplishments; use permanent exact recommendation map parser and disposable rehearsal. No tracked changes. No owner gate yet."
+}
