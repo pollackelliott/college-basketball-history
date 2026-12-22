@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "checkpoint": "0043",
+  "stage": "STAGE_5",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_APPROVED",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "parent_registration_commit": "d0959c90b2c4a54bcfd585495c30d33aadfa466e",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "stage4_artifact_sha256": "59b8cb70fdb483c580059fc63791baf3f48b8c88096af142cd2ba452c585347d",
+  "six_file_package_sha256": "1f0b3603fe0db32a4d5a151c11a490632837af583ef523ec14c0cf94cc1fcea7",
+  "owner_non_d1_scan_approved": true,
+  "owner_approval": {
+    "exact_text": "Approved. Proceed",
+    "approved_checkpoint": "0042",
+    "registration_commit": "d0959c90b2c4a54bcfd585495c30d33aadfa466e",
+    "csv_sha256": "a6bcbb3cd08a923fe152b7dfb4a4613c9a3a873df90c820b846d7204e0482f97",
+    "md_sha256": "6addd28d0b6062cb363b5730116cecda408922853cedf8b2ab4ad2345b348165",
+    "distinct_identities": 65,
+    "games": 165,
+    "flagged_identities": 0
+  },
+  "next_action": "Complete authorized Stage 6 self-challenge. Stop at Stage 7 authorization."
+}
