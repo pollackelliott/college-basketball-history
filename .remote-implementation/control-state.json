@@ -1265,15 +1265,15 @@
   "active_lock_commit": "f90dcfb811a947cb6cf90b0d98f0c30f437ceebf",
   "active_lock_owner": "github-actions:52017233762:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "active_prepared_tree_sha": "476b3cff715dc7ba5bbcd44e0c67b36ad037308d",
   "active_request_id": "charlotte-phase0-0001",
   "active_request_sha256": "e031cadbd65c28d78deedcebdda52a52b798ae81fe030f5e4409529d4c2bf6e5",
   "active_school_key": "charlotte",
   "active_target_branch": "data/charlotte-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/charlotte/charlotte-phase0-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "b5abd8c43553b21c9e3e2e9c4f3b79d892b6f4cfe3b02ee026d9b865ce61c7a9",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2506,5 +2506,5 @@
   "lock_acquisition_request_commit": "01949ed2ed47fe32ac012e458f17c6c5d3991018",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

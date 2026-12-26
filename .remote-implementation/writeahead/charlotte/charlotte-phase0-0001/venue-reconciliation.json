@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "school_key": "charlotte",
+  "owner_approval_basis": "Accepted immutable Research Freeze 0046 explicitly reuses VEN-000267; Control Center authorized current-main rebase and continued after checkpoint 1210 identified locality-code reconciliation. Representation only; preserve historical source evidence.",
+  "expected_research_zip_sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc",
+  "expected_venues_sha256": "0131b55b7138bc265f5172c878fded4a5ff8474148c0877ab74c74242a0d1bd7",
+  "mappings": [
+    {
+      "action": "REUSE_CURRENT_IDENTITY",
+      "local_venue_key": "baha-mar-convention-center",
+      "expected_local_name": "Baha Mar Convention Center",
+      "expected_local_city": "Nassau",
+      "expected_local_state": "New Providence",
+      "global_venue_id": "VEN-000267",
+      "global_venue_key": "baha-mar-convention-center",
+      "expected_global_city": "Nassau",
+      "expected_global_state": "BS",
+      "allow_locality_variant": true,
+      "locality_variant_basis": "Nassau, New Providence is the same Bahamas locality represented by Nassau, BS in the existing registry. Exact frozen key, ID, name and city agree; no second physical identity.",
+      "resolution_basis": "Explicit existing registry reuse in frozen venue row and matching protected-main venue VEN-000267. Retain literal source evidence and use current-main locality representation only."
+    }
+  ]
+}
