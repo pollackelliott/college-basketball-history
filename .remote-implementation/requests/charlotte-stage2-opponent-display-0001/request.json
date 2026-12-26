@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage2-opponent-display-0001",
+  "school_key": "charlotte",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "6938bc462cdff656a5147b380952971b4ab76fce",
+  "previous_control_state_sha256": "52290b57ad3b16cc8aa69f2e70fdf229e48e3334edf3a69782701f43ab6bcfd2",
+  "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "creation_provenance": {
+    "origin": "Charlotte independently verified Stage 2 census checkpoint 1213; exactly one display-only blocker shepherd; no other currently detectable topology.",
+    "authorization": "Existing owner Stage 2 Proceed and Continue; permanent census-bound representation-only normalization and automatic independently verified recensus. No historical changes, generic engineering, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "788a67624943b8749eb00f8b1a3e7bf0d85a78fce40a55cf193fffd9c06a4a0c"
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "charlotte-stage2-census-0001",
+    "display_request_id": "charlotte-stage2-opponent-display-0001",
+    "recensus_request_id": "charlotte-stage2-census-0002"
+  }
+}
