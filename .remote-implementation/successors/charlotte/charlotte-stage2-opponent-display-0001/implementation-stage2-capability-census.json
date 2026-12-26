@@ -1,0 +1,127 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 24,
+      "discrepancy": 36,
+      "identity": 9,
+      "publication": 1
+    },
+    "decision_count": 73,
+    "decision_fields": {
+      "game_date": 17,
+      "game_identity": 9,
+      "game_type": 1,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 2,
+      "score": 10,
+      "site_metadata": 2,
+      "site_type": 30
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0136680",
+      "CANONICAL-SITE-PATCH-CBBG-0196228",
+      "CONDITIONAL-DISCREPANCY-CHA-1991-026-CBBG-0136727-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-1991-026-CBBG-0136743-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-1992-012-CBBG-0136766-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-2005-029-CBBG-0205302-SITE_TYPE",
+      "DISCREPANCY-CHA-1975-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1976-013-SITE_TYPE",
+      "DISCREPANCY-CHA-1976-021-SITE_TYPE",
+      "DISCREPANCY-CHA-1977-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1977-006-SITE_TYPE",
+      "DISCREPANCY-CHA-1978-024-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-004-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-008-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1980-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1981-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1981-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1982-025-SITE_TYPE",
+      "DISCREPANCY-CHA-1983-013-SITE_TYPE",
+      "DISCREPANCY-CHA-1984-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1985-006-SITE_TYPE",
+      "DISCREPANCY-CHA-1986-008-SITE_TYPE",
+      "DISCREPANCY-CHA-1987-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1989-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1991-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1991-028-SITE_TYPE",
+      "DISCREPANCY-CHA-1993-007-SITE_TYPE",
+      "DISCREPANCY-CHA-1996-005-SITE_TYPE",
+      "DISCREPANCY-CHA-2000-003-SITE_TYPE",
+      "DISCREPANCY-CHA-2015-007-SITE_TYPE",
+      "DISCREPANCY-CHA-2021-010-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "CENSUS_CAPTURED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 32,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0136727",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136743",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-029"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136766",
+          "fixed_confident_source_game_ids": [
+            "CHA-1992-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1992-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0205302",
+          "fixed_confident_source_game_ids": [
+            "CHA-2005-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-2005-029"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
