@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "kind": "STAGE1_OWNER_TERMINAL_ACCOUNTING_APPROVAL",
+  "status": "OWNER_APPROVED",
+  "owner_verbatim": "Approved. Proceed",
+  "proposal_registration_commit": "fa410536a3407a35174cf7b770e4e4e42f473c22",
+  "proposal_git_blob_sha": "048ef078388d6f9f7f8ab5dc2a185812c2f76e72",
+  "checkpoint_sha256": "1581ebb3e5a6c37f5cba2d825080fc00609f7eb5c7e4657177837ee1496a21ed",
+  "candidate_ledger_sha256": "9569ebb1b510fbdfdd3c2fc4eeef2fb87864a4a9c493de639e6a7161663dd105",
+  "season_census_sha256": "c96b8a3736cbc21a0574cd9f64870675b9273016fcf7ff8f880e2ebac40ea68f",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "approved_population": [
+    [
+      "1931-32",
+      "8-9",
+      "7-10",
+      "CONTRADICTION"
+    ],
+    [
+      "1939-40",
+      "11-7",
+      "11-5",
+      "AGGREGATE_CANDIDATE"
+    ],
+    [
+      "1944-45",
+      "8-6",
+      "8-5",
+      "CONTRADICTION_WITH_COMPETING_INDIVIDUAL_ASSERTIONS"
+    ],
+    [
+      "1946-47",
+      "17-10",
+      "14-11",
+      "CONTRADICTION"
+    ],
+    [
+      "1947-48",
+      "13-11",
+      "13-10",
+      "AGGREGATE_CANDIDATE"
+    ],
+    [
+      "1949-50",
+      "16-7",
+      "15-8",
+      "CONTRADICTION"
+    ],
+    [
+      "1951-52",
+      "14-11",
+      "15-10",
+      "CONTRADICTION"
+    ],
+    [
+      "1961-62",
+      "15-12",
+      "16-11",
+      "CONTRADICTION"
+    ]
+  ],
+  "scope": "Exact eight season-accounting dispositions; coverage differences are season-level only, contradictions diagnostic only; preserve all identified games and competing assertions. No validator bypass.",
+  "stage1_complete": false
+}
