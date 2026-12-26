@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0016",
+  "stage": "STAGE_1",
+  "status": "INCOMPLETE_RECIPROCAL_ADMISSION_AND_SOURCE_PREFERENCE_PENDING",
+  "stage1_complete": false,
+  "stage2_started": false,
+  "parent_registration_commit": "27a14343efbaa12745b6579f453801e7b7a03e26",
+  "owner_approval_commit": "bd2a99386ecb7857838610b55506b3af9468bb17",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "artifact_filename": "east-carolina-stage1-reciprocal-authentication-0016.zip",
+  "artifact_bytes": 2244169,
+  "artifact_sha256": "223322a7c73c01a594fe97c1d9e76cbbbfbf21f0272283f2b873024d19d82d55",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "d5efdec71b66ebc5d80ad4cfcb4ea6f18763a9f9faba0000980c35351a50e00d",
+  "manifest_files_verified": 36,
+  "parent_artifact_sha256": "b35948a01247d050f89317cee960eeaf8ec644fc5e35296a79bcb547ea217797",
+  "candidate_ledger_sha256": "68eeaac6d9e9943abedc4cfba9093413d04dbcbeaea4f290596149b8237cab9e",
+  "season_census_sha256": "fe2c2b602a956da8c7728816bd138f3fa7bd74fa5faf679cc0a5aa13a3e61b2c",
+  "candidate_games": 2433,
+  "provisional_wins": 1174,
+  "provisional_losses": 1259,
+  "active_seasons": 94,
+  "open_aggregate_mismatch_seasons": 10,
+  "owner_approved_decisions": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "verified_new_game": {
+    "id": "ECU-1938-39-S001",
+    "date": "1939-01-21",
+    "opponent": "Elon",
+    "result": "L",
+    "score": "20-46",
+    "evidence": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/elon.sidearmsports.com/documents/2021/7/19/2021_MBB_Record_Book.pdf#page=5"
+  },
+  "proposed_1936_37_source_preference": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "add": [
+      "Naval Apprentice School L25-43",
+      "Washington All-Stars W57-31",
+      "Naval Apprentice School L30-35"
+    ],
+    "correct": "Louisburg return W54-15 to L30-41",
+    "prospective_record": "13-11",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Tecoan_%28IA_tecoan1937east%29.pdf#page=187"
+  },
+  "unassigned_claims": 10,
+  "preservation": "Exact parent embedded and all 2432 original ledger rows unchanged. One visually verified reciprocal omitted game admitted. Alternate OCR of 1939 and 1945 yearbooks supports opponent claims but not independent historical evidence; original imagery inaccessible. No authority inferred for new source-preference proposal.",
+  "independent_stage1_acceptance": "NOT_RUN",
+  "next_action": "Obtain exact 1936-37 source preference decision; remaining bounded corroboration of 1938-39 and 1944-45; no repeated blocked archival retrievals. No Stage 2."
+}
