@@ -1,0 +1,41 @@
+{
+  "blockers": [
+    "historical opponent display conflict: shepherd: ['Shepherd', 'Shepherd University']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/charlotte-42b51ba5739f",
+  "capability_census": {
+    "path": ".onboarding/charlotte/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "integration_base_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "integration_semantic_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "preflight": {
+    "blocker_count": 1,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/charlotte/plan.json",
+    "review_path": ".onboarding/charlotte/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}

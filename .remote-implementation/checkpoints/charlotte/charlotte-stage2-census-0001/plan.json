@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "charlotte",
+  "created_at": "2026-12-26T23:09:18.826315+00:00",
+  "input_fingerprint": {
+    "sha256": "4626563d81a011223eeefb0b224054b1cdf147e5ee77af38a3f9ba4369d70ac8",
+    "git_head": "42b51ba5739fc66585d4850afaf65b25d0936637",
+    "files": {
+      "schools/charlotte/source-games.csv": "b2fa6c670d94ce1e6760ab065e1ca9e6ceb9448dac55f5b26a8719182e5429cb",
+      "schools/charlotte/opponents.csv": "98220f135482b1cf8cb59521bf2a33f0d9f7b40e7421fc3d25f270afefe5b96e",
+      "schools/charlotte/venues.csv": "932d21f4b9134e43fbe65f2471a4a30fe28e2b29e36b1f8e748b1726f368c946",
+      "schools/charlotte/conferences.csv": "10488ace140b9d306613770fa2decc6c2f54200a4d75f11c01222cbb5347873a",
+      "schools/charlotte/notes.md": "5688df604e64231b68f5c68e9883124a8e44e9a180907444ffbf87f855ab6ba0",
+      "schools/charlotte/source-notes.md": "42494a460e56db9e851a2e248b605f1d04f5af1cab51a0e8fa9f8afce13fd47a",
+      "data/canonical/games.csv": "613e220b577fdd90d679973870ea6b6a6d0badd3511c96d0551d556529dfc02b",
+      "data/reconciliation/discrepancies.csv": "2a3c6ac89c23f409a29e9a10be491f2a7d1cc69bd1fb2dbd152d775a8e0040e2",
+      "data/reference/programs.csv": "ddc911a3482788a4e55b4455039fea7e879850d9081210defa2d979b19f7131c",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "8f4e16d624c6988bf8c2843ab6e0284c69e9b9bda2585e19e9d42d6890c17910",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "b2bcd43d6e66afc112d6e628fb73ebf37853cd9a7e607ee8c5284a0ce410c019",
+      "data/reference/venues.csv": "088e3f1db5a9215a3817abded791088715bdbfda4d59dc3f9b262d9c6785c0a9",
+      "data/reference/venue-names.csv": "4e0056c4a11c3125a252f434483f8ecae907e6959842891cf1216d3786f66dcd",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "55ec6d7c09211935130430ccaf1f33954f48aa804e5f51ede033c2c068f3be76",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/game_assertion_store.py": "e2f21c89858ccd9b17441b996d4f8cfad1ed6f7d18e1fe18c30197b292f52a5a",
+      "tools/ingest_school.py": "e12231fac72c50cbe55bfbe9e5ab9782dc167b45642dbb54e098c8ef55cde475",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "9a866e7d3998403399b2eac045fb711a70c6d725b9bc21017d9dd74ff67519c1",
+      "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+      "tools/program_history.py": "42a4fa32771888bda662b73b8fe14a8a63e1f72e02f370c108e51b29e5279802",
+      "tools/validate_data.py": "4692a839d4398a3253f281a21611f4fec1a181740205201238287d9e56400b59",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb",
+      "tools/primary_home_history.py": "c7c94b5b9aade56e12c4653e642611e54e4fc015e13a8eaff7caf70343cf8245",
+      "tools/home_arena_annotation_overrides.py": "3a7a1b3f4d360fc796f7f6c84be9f251eb20f1c883fa084f37c6ec0bab9de40c",
+      "tools/home_chronology_contract.py": "e5de40a7a5ba5387be0e622033a272482b3113c0c1ba610972af4f3d2321bbf7",
+      "tools/home_chronology_accounting.py": "4d5c98ba934bcff4c442cbe45a01dbf744045348bb5962e3a11a4dd1e5a46853",
+      "tools/home_chronology_applicability.py": "6607f7aee30814ce16983f1a70c2b265862ca0f590692c63bc81179d6c489197",
+      "tools/home_chronology_publication_authority.py": "3985b4d06de8bf6e96cdefcdf62630199616c9beacde2b3f2d3beb067c5eddb3",
+      "tools/expansion_venue_phase0_contract.py": "872c842fd3d5e03dc3072c6b6c0226606d5b7b1951a20fa3388ff0f32f236ece",
+      "tools/all_history_expansion_display_successor_guard.py": "5129c5414421248f4eb6ab6e9b9f316f5c852308acbc0ab87ab9374284ca9b33",
+      "tools/integration_freeze_guard.py": "347efe7c488c962d432456175626faeae0212d27e57bcf84658113a5e295a44a",
+      "tools/site_completeness.py": "f87edc2a5d3018e2b34a7cdf14e1468e3351e894e8ab0c9fea84e4b030797b23",
+      "tools/plan_home_chronology_remediation.py": "7e4bbcbc8246b38550579e012f6c29b773ef934f5881ba1d6c533491c7552fbe",
+      "tools/apply_home_chronology_remediation.py": "279c506d3e56d8c7152e55b97473d650ae454f6e888a7da678d2b9a9fb29aa25",
+      "tools/venue_reference.py": "d57f3bb5d14b498378effe3d2788e9ddd1424d2f7287187b1a4af880f34103bd",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/evidence/game-assertions-0002.csv": "26aacf236770359f540c6bb4a71d6ee7d326e1ff23cbc393e26f68bef7db3320",
+      ".onboarding/charlotte/integration-freeze.json": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: shepherd: ['Shepherd', 'Shepherd University']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 1791,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 780,
+      "venues": 159,
+      "conference_intervals": 8,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: shepherd: ['Shepherd', 'Shepherd University']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}
