@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0019",
+  "stage": "STAGE_1",
+  "status": "INCOMPLETE_OWNER_1938_39_1944_45_DECISIONS_APPLIED_CLOSEOUT_PREREQUISITES",
+  "stage1_complete": false,
+  "stage2_started": false,
+  "parent_registration_commit": "ec78abdcdd43685f07d14b2c15ad9d46c2d5bd9b",
+  "owner_approval_commit": "ec78abdcdd43685f07d14b2c15ad9d46c2d5bd9b",
+  "owner_approval_git_blob_sha": "fefc1f22f40282e16357d406a8929fe87b8d0c83",
+  "prior_owner_approval_commits": [
+    "87ebfe989c17e0e9580dca9f12f29bd271524112",
+    "bd2a99386ecb7857838610b55506b3af9468bb17"
+  ],
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "artifact_filename": "east-carolina-stage1-owner-adjudicated-0019.zip",
+  "artifact_bytes": 2866252,
+  "artifact_sha256": "1581ebb3e5a6c37f5cba2d825080fc00609f7eb5c7e4657177837ee1496a21ed",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "762ecf724b0ef6156aa2fce8b3b69a25f13aa7d1f386399f7629a3d0db85e160",
+  "manifest_files_verified": 48,
+  "parent_artifact_sha256": "0fa4a7fa7764a7dd98df51744056204e667666683bb004fab8e074805c869b44",
+  "candidate_ledger_sha256": "9569ebb1b510fbdfdd3c2fc4eeef2fb87864a4a9c493de639e6a7161663dd105",
+  "season_census_sha256": "c96b8a3736cbc21a0574cd9f64870675b9273016fcf7ff8f880e2ebac40ea68f",
+  "closeout_prerequisite_review_sha256": "a58b5da484107fd7c31470289090f5d7a2cc52495337ff09a8e9b1013df79334",
+  "candidate_games": 2441,
+  "identified_wins": 1177,
+  "identified_losses": 1264,
+  "active_seasons": 94,
+  "numerical_matches_active": 83,
+  "explained_differences_pending_closeout": 3,
+  "open_aggregate_mismatch_seasons": 8,
+  "missing_exact_source_dates": 578,
+  "missing_curated_scores": 8,
+  "known_outcomes": 2441,
+  "score_result_contradictions": 0,
+  "owner_accepted_top_level_scope": "1965-66+",
+  "remaining_accounting_cases": [
+    [
+      "1931-32",
+      "8-9",
+      "7-10",
+      "CONTRADICTION"
+    ],
+    [
+      "1939-40",
+      "11-7",
+      "11-5",
+      "AGGREGATE_CANDIDATE"
+    ],
+    [
+      "1944-45",
+      "8-6",
+      "8-5",
+      "CONTRADICTION_WITH_COMPETING_INDIVIDUAL_ASSERTIONS"
+    ],
+    [
+      "1946-47",
+      "17-10",
+      "14-11",
+      "CONTRADICTION"
+    ],
+    [
+      "1947-48",
+      "13-11",
+      "13-10",
+      "AGGREGATE_CANDIDATE"
+    ],
+    [
+      "1949-50",
+      "16-7",
+      "15-8",
+      "CONTRADICTION"
+    ],
+    [
+      "1951-52",
+      "14-11",
+      "15-10",
+      "CONTRADICTION"
+    ],
+    [
+      "1961-62",
+      "15-12",
+      "16-11",
+      "CONTRADICTION"
+    ]
+  ],
+  "preservation": "Exact parent ZIP embedded, all 2436 prior IDs and literal fields preserved; 5 owner-approved admissions and one curated result change; exhibition assertion nonadmitted and competing claims retained. No fabricated dates or games.",
+  "permanent_stage1_acceptance": "NOT_RUN",
+  "independent_stage1_acceptance": "NOT_RUN",
+  "mandatory_closeout_blocker": "Exact permanent mixed-accounting input, evidence/exhaustion predicates, owner-approved population and protected-main registry authority not yet established. No East Carolina case in either registry. Do not treat diagnostic differences as recovered games.",
+  "next_action": "Complete exact permanent accounting exception authorization and verification; no optional archival refinement, repeated approvals of accepted games, or Stage 2."
+}
