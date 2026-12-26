@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage1-0002",
+  "school_key": "charlotte",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "e9ed35c6aecce57de016bb44606a36ce2c087385",
+  "previous_control_state_sha256": "a56e0ba88e94dc0fc887d463a93a8043054f07e521f0406a26d22bd07fdc0cf4",
+  "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "creation_provenance": {
+    "origin": "Charlotte checkpoint 1210 BLOCKED: exactly one venue locality variant and one missing historical conference registration. Immutable Freeze 0046 and all eight frozen conference rows authenticated.",
+    "authorization": "Continue under existing Control Center Stage 1 current-main reconciliation authority; read-only rerun with exact two representation inputs. No Phase 0, Stage 2, new historical authority, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
+  },
+  "research_checkpoint": {
+    "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc",
+    "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "05760f24cc5dbecd7a2196a21e927b35d1d29164",
+      "path_prefix": "charlotte-freeze-0046.part-",
+      "part_count": 1,
+      "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc"
+    }
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/payloads/charlotte-stage1-0002/venue-reconciliation.json",
+    "sha256": "f3ba11d2618b464452acd9e242077911fca987e57e1dc7f21da1e502ebc05834"
+  },
+  "conference_reconciliation": {
+    "path": ".remote-implementation/payloads/charlotte-stage1-0002/conference-reconciliation.json",
+    "sha256": "bd805a0573b80a7fddde89151e7a5f9469472d2cba5fa275c622a8e478bc3590"
+  }
+}

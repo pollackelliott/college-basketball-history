@@ -1257,17 +1257,18 @@
     "south-florida-release-preview-0001",
     "south-florida-release-gate2-0001",
     "south-florida-release-production-0001",
-    "charlotte-stage1-0001"
+    "charlotte-stage1-0001",
+    "charlotte-stage1-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "charlotte-stage1-0002",
+  "active_request_sha256": "1033834ae6560b2f51d951a4caf38f9bc477fddde4dcce1635da00fdac0b8567",
+  "active_school_key": "charlotte",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2497,8 +2498,11 @@
     "stage1_reconciliation_sha256": "b4048f270238adbabdb2f80cefd424e5ed22c7c671bb3f0ada9ee5640110ac33",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52016364858",
+  "lock_acquisition_request_commit": "742df8d0062c0c17035b5d8b537e9c7d0acc6651",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "STAGE1_RUNNING"
 }
