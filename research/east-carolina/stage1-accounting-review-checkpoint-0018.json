@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0018",
+  "stage": "STAGE_1",
+  "status": "INCOMPLETE_CONSOLIDATED_SOURCE_PREFERENCE_REVIEW",
+  "stage1_complete": false,
+  "stage2_started": false,
+  "parent_registration_commit": "889a84243f3f162a8a1ec00a4483438a0003c65d",
+  "owner_approval_commit": "87ebfe989c17e0e9580dca9f12f29bd271524112",
+  "prior_owner_approval_commit": "bd2a99386ecb7857838610b55506b3af9468bb17",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "artifact_filename": "east-carolina-stage1-accounting-review-0018.zip",
+  "artifact_bytes": 2645344,
+  "artifact_sha256": "0fa4a7fa7764a7dd98df51744056204e667666683bb004fab8e074805c869b44",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "0155b0fea23ea01891b35150c69e6b92c5d7861baca0845293aea2848c63efe0",
+  "manifest_files_verified": 42,
+  "parent_artifact_sha256": "47898e01ea30c9283849318d3b1f73d20ca98ad51434f0d0790a7905f671ce9d",
+  "candidate_ledger_sha256": "001f9aeaee46c3c4ad425b7533a46050251e5c113a91c1786782dbc8bcbeb792",
+  "season_census_sha256": "9d5641411dda2b9e3bbe488643170adc101ef6c96aa18028b5e8637d600555da",
+  "owner_review_member": "accounting-owner-review-0018.json",
+  "owner_review_sha256": "5ac9d0b7ed94b0d1d15362625afbde60eeee0f4b26be8d9d5d9530a8be03f247",
+  "candidate_games": 2436,
+  "provisional_wins": 1174,
+  "provisional_losses": 1262,
+  "active_seasons": 94,
+  "open_aggregate_mismatch_seasons": 9,
+  "proposed_1938_39": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "add": [
+      "Louisburg L22-35",
+      "Western Carolina Teachers W38-30",
+      "Western Carolina Teachers L36-43",
+      "High Point L45-51",
+      "Lynchburg W49-32"
+    ],
+    "nonadmit": "Williamston Martins W45-32 exhibition",
+    "retain": "Existing Chowan and Naval Base outcomes; preserve competing assertions. Leave proposed admission dates blank.",
+    "prospective_record": "17-10"
+  },
+  "proposed_1944_45": {
+    "status": "PROPOSED_NOT_APPROVED",
+    "correct": "ECU-1944-45-008 Walstonburg L5-28 to W54-28",
+    "retain": "Jamesville and Greenville Marines identified rows and competing unassigned assertions; no new admissions or reassignments",
+    "prospective_record": "8-5"
+  },
+  "preservation": "Exact parent ZIP embedded; ledger and census byte-identical. New January 13 1939 Teco Echo indexed text identifies Williamston clinic exhibition and scheduled return fixtures. Original screenshots blocked. No new admissions or owner authority. Five admissions and one result correction proposed, with distinct identity and conflicting score evidence retained.",
+  "independent_stage1_acceptance": "NOT_RUN",
+  "next_action": "Obtain exact owner disposition of two season proposals, recompute accounting cases, pursue permanent audit; no Stage 2."
+}
