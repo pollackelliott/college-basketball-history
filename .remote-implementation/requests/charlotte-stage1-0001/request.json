@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage1-0001",
+  "school_key": "charlotte",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "7c4638a34456904dc4a798a072aa7d2cd2f55958",
+  "previous_control_state_sha256": "a9f8982b95ffdb4d09e09c93ebd2e7b07394695a1efc89d8db130bbec9c6156d",
+  "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "creation_provenance": {
+    "origin": "Control Center exclusive ordinary Implementation authorization for Charlotte; immutable Research Freeze 0046 registered at 717697875a501c1ee35e894de08022628794145e; uploaded transport exact decoded 681341-byte ZIP SHA-256 verified; South Florida independent Production proof checkpoint 1209 PASS.",
+    "authorization": "Owner: initialize exclusive ordinary Implementation, perform required current-main rebase under permanent safeguards, begin Stage 1; Control Center Freeze transport redirection and successful upload. This request is read-only Stage 1 inventory; no Phase 0, Stage 2, Owner Gate, release or tracked basketball mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
+  },
+  "research_checkpoint": {
+    "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc",
+    "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "05760f24cc5dbecd7a2196a21e927b35d1d29164",
+      "path_prefix": "charlotte-freeze-0046.part-",
+      "part_count": 1,
+      "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc"
+    }
+  }
+}
