@@ -1,63 +1,44 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "charlotte-phase0-0001",
+  "request_id": "charlotte-stage2-census-0001",
   "school_key": "charlotte",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "f87428a01cbbb5dee7287266047c001540f17feb",
-  "previous_control_state_sha256": "17510b08f016bc92ae0f12fd78e5d9278406716b7405740eae252b140952cc50",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "19f61be0cfd279feb3a860aa01d946ea0fc0e2d5",
+  "previous_control_state_sha256": "5b3518f95c5e1c0cf3d85743acf38525cc890edd9a8263aa4949d4c48706f6a3",
   "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
   "creation_provenance": {
-    "origin": "Charlotte immutable Research Freeze 0046; guarded Stage 1 checkpoint 1211 PASS, zero blockers; all manifest sidecars and both reconciliation payloads hash verified.",
-    "authorization": "Owner Continue following Stage 1 PASS; ordinary bounded Phase 0 and Integration Freeze only under existing Control Center exclusive Implementation authority. No Stage 2 census, owner gates or release."
+    "origin": "Charlotte serialized ordinary Implementation; independently verified Phase 0 checkpoint 1212 at 19f61be0cfd279feb3a860aa01d946ea0fc0e2d5",
+    "authorization": "Owner Proceed authorizes Stage 2 through consolidated Owner Gate 1 readiness. This request is read-only census only; no tracked repair, owner gate approval or release authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
-    "stage2_census": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false
-  },
-  "research_checkpoint": {
-    "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc",
-    "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "05760f24cc5dbecd7a2196a21e927b35d1d29164",
-      "path_prefix": "charlotte-freeze-0046.part-",
-      "part_count": 1,
-      "sha256": "520aea2eeefad4ea42ed9fd90c8be93758569de3516a9f2f9b3ec09793cbc7dc"
-    }
-  },
-  "venue_reconciliation": {
-    "path": ".remote-implementation/payloads/charlotte-stage1-0002/venue-reconciliation.json",
-    "sha256": "f3ba11d2618b464452acd9e242077911fca987e57e1dc7f21da1e502ebc05834"
-  },
-  "conference_reconciliation": {
-    "path": ".remote-implementation/payloads/charlotte-stage1-0002/conference-reconciliation.json",
-    "sha256": "bd805a0573b80a7fddde89151e7a5f9469472d2cba5fa275c622a8e478bc3590"
+    "venue_identity_maintenance": false
   },
   "target_branch": "data/charlotte-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage1-0002/checkpoint-manifest.json",
-    "sha256": "151f4b5828ead7b9bfd38aefeb0dfec1a00e7d41a497fc7e91cbaf591f3b4961"
+  "target_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/charlotte/charlotte-phase0-0001/successor-manifest.json",
+    "sha256": "4f43a4ad10f9b56a1b9821a515a53fa1933e55c4e1eb62dc1e736c83b2edc3c4"
   },
-  "history_scope": {
-    "start_season": "1972-1973",
-    "basis": "TOP_LEVEL_INTERVALS",
-    "intervals": "1972-73+",
-    "notes": "Owner-approved top-level scope 1972-73+ matches current main reference. Preserve complete accepted institutional history from 1965-66 through 2025-26, all 1791 games and 951-840 record, 65 approved NON_D1 identities, 51 accounted historical venue gaps and 14 separately preserved predecessor games. Scope classifies, never clips institutional history."
-  }
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153"
 }
