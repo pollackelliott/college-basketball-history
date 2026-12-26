@@ -1260,15 +1260,15 @@
     "charlotte-stage1-0001",
     "charlotte-stage1-0002"
   ],
-  "active_expected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "charlotte-stage1-0002",
-  "active_request_sha256": "1033834ae6560b2f51d951a4caf38f9bc477fddde4dcce1635da00fdac0b8567",
-  "active_school_key": "charlotte",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2484,25 +2484,23 @@
     "south-florida-release-preview-0001",
     "south-florida-release-gate2-0001",
     "south-florida-release-production-0001",
-    "charlotte-stage1-0001"
+    "charlotte-stage1-0001",
+    "charlotte-stage1-0002"
   ],
-  "current_sequence": 1210,
+  "current_sequence": 1211,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/charlotte/charlotte-stage1-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "87d0fa62b9e4efda39a2035db1054a0a7fa0583aca55b279bee4cc665df6972d",
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/charlotte/charlotte-stage1-0002/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "151f4b5828ead7b9bfd38aefeb0dfec1a00e7d41a497fc7e91cbaf591f3b4961",
     "operation": "STAGE1_INVENTORY",
     "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
-    "request_id": "charlotte-stage1-0001",
+    "request_id": "charlotte-stage1-0002",
     "school_key": "charlotte",
-    "stage1_reconciliation_sha256": "b4048f270238adbabdb2f80cefd424e5ed22c7c671bb3f0ada9ee5640110ac33",
-    "stage1_status": "BLOCKED"
+    "stage1_reconciliation_sha256": "7059b644cf0201e3ea4592b72f0f231c25fbe579b3bbdbb57cd3691a2fbbe2b4",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "52016364858",
-  "lock_acquisition_request_commit": "742df8d0062c0c17035b5d8b537e9c7d0acc6651",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
