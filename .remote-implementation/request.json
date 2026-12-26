@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "charlotte-stage1-0002",
+  "request_id": "charlotte-phase0-0001",
   "school_key": "charlotte",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "e9ed35c6aecce57de016bb44606a36ce2c087385",
-  "previous_control_state_sha256": "a56e0ba88e94dc0fc887d463a93a8043054f07e521f0406a26d22bd07fdc0cf4",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "f87428a01cbbb5dee7287266047c001540f17feb",
+  "previous_control_state_sha256": "17510b08f016bc92ae0f12fd78e5d9278406716b7405740eae252b140952cc50",
   "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
   "creation_provenance": {
-    "origin": "Charlotte checkpoint 1210 BLOCKED: exactly one venue locality variant and one missing historical conference registration. Immutable Freeze 0046 and all eight frozen conference rows authenticated.",
-    "authorization": "Continue under existing Control Center Stage 1 current-main reconciliation authority; read-only rerun with exact two representation inputs. No Phase 0, Stage 2, new historical authority, owner gates or release."
+    "origin": "Charlotte immutable Research Freeze 0046; guarded Stage 1 checkpoint 1211 PASS, zero blockers; all manifest sidecars and both reconciliation payloads hash verified.",
+    "authorization": "Owner Continue following Stage 1 PASS; ordinary bounded Phase 0 and Integration Freeze only under existing Control Center exclusive Implementation authority. No Stage 2 census, owner gates or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -48,5 +48,16 @@
   "conference_reconciliation": {
     "path": ".remote-implementation/payloads/charlotte-stage1-0002/conference-reconciliation.json",
     "sha256": "bd805a0573b80a7fddde89151e7a5f9469472d2cba5fa275c622a8e478bc3590"
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage1-0002/checkpoint-manifest.json",
+    "sha256": "151f4b5828ead7b9bfd38aefeb0dfec1a00e7d41a497fc7e91cbaf591f3b4961"
+  },
+  "history_scope": {
+    "start_season": "1972-1973",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1972-73+",
+    "notes": "Owner-approved top-level scope 1972-73+ matches current main reference. Preserve complete accepted institutional history from 1965-66 through 2025-26, all 1791 games and 951-840 record, 65 approved NON_D1 identities, 51 accounted historical venue gaps and 14 separately preserved predecessor games. Scope classifies, never clips institutional history."
   }
 }
