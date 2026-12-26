@@ -1,0 +1,46 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c4c46e5d7bc2b1d3655edfb0f00fe42cb50cfab06c79b42cb1e852962070c955",
+    "implementation-stage2-status.json": "39018204ff69da7c26cac1917ee0760ee3c3ae17a87b41cb4861ff41ddd45540",
+    "plan.json": "8c53454af2fc70f072752b0dd12cd47d93c4334c29803d28c48795a6cc4f2451",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "fa491ed56735c1cfc5426429653f8c8e746135b6539ed0c8299fe46d68391c66"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c4c46e5d7bc2b1d3655edfb0f00fe42cb50cfab06c79b42cb1e852962070c955",
+    "implementation-stage2-status.json": "0adabe097d97a4cd7a6d569c25853b3af527db5311cded1e5e0e00cadd83f563",
+    "plan.json": "f91605af0a80be14fb124494ec2bfd8bf8d2d95823f1f6fadf4ed4939d521577",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "8b45f1fb2d78f028dd8f46f29a4e947dcec1f66726441de3176673fb91e505a9"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/charlotte/opponents.csv",
+    "schools/charlotte/source-games.csv"
+  ],
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "expected_blocker_keys": [
+    "shepherd"
+  ],
+  "field_level_proof_sha256": "58b22038105ad96607aec65163a16fbb161ba76abe950f8b225c3e436a571c4c",
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "0274be27fc18fa1a607e490a1a0ba0f4d298389dec939070156a6a3c79f94190",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "charlotte-stage2-opponent-display-0001",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/charlotte-onboarding",
+  "target_predecessor_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "target_sha": "69cec01bb4c11bfe4081bb5eb215232123456964",
+  "target_tree_sha": "cfb0ab827561efd2c1298172b50d2efff7135982",
+  "tracked_stage2_mutation": "NONE"
+}
