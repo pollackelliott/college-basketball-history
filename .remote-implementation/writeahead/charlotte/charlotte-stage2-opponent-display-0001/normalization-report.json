@@ -1,0 +1,36 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 1,
+  "change_row_count": 1,
+  "changes": [
+    {
+      "authority_names": [
+        "Shepherd University"
+      ],
+      "authority_signature": "shepherduniversity",
+      "canonical_opponent_key": "shepherd",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Shepherd"
+      ],
+      "target_row_count": 1,
+      "to_name": "Shepherd University"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "source_game_display_change_keys": 1,
+  "source_game_display_change_rows": 1,
+  "source_game_display_changes": [
+    {
+      "from_name": "Shepherd",
+      "normalized_opponent_key": "shepherd",
+      "source_game_id": "CHA-1966-011",
+      "to_name": "Shepherd University"
+    }
+  ],
+  "status": "PASS"
+}

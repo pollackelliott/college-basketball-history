@@ -1,0 +1,66 @@
+{
+  "allowed_paths": [
+    "schools/charlotte/opponents.csv",
+    "schools/charlotte/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/charlotte/opponents.csv": "dbba33a555d9c51e3207f818638b857039d88a7e36e6a7d87ea168848665b1ba",
+    "schools/charlotte/source-games.csv": "7a795f379e643c942aeab93aa2bafa0cde98a8f660c6d3f2cd526fa397054390"
+  },
+  "changed_paths": [
+    "schools/charlotte/opponents.csv",
+    "schools/charlotte/source-games.csv"
+  ],
+  "commit_message": "Normalize charlotte historical opponent display representation",
+  "expected_blocker_keys": [
+    "shepherd"
+  ],
+  "expected_target_predecessor_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "field_level_proof_sha256": "58b22038105ad96607aec65163a16fbb161ba76abe950f8b225c3e436a571c4c",
+  "global_lock_commit": "e677eb9a1e6ccb01e362789f3682b305ef86142e",
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "0274be27fc18fa1a607e490a1a0ba0f4d298389dec939070156a6a3c79f94190",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "69cec01bb4c11bfe4081bb5eb215232123456964",
+  "prepared_parent_sha": "42b51ba5739fc66585d4850afaf65b25d0936637",
+  "prepared_tree_sha": "cfb0ab827561efd2c1298172b50d2efff7135982",
+  "protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "repository_validation": "PASS",
+  "request_id": "charlotte-stage2-opponent-display-0001",
+  "request_sha256": "299240f730bdf485ecd02a4480206a38b01a2600e9793b10313b97d46caf8bbd",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_drift_after": {
+    "baseline_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+    "integration_base_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+    "school_key": "charlotte",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+    "integration_base_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+    "school_key": "charlotte",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "788a67624943b8749eb00f8b1a3e7bf0d85a78fce40a55cf193fffd9c06a4a0c",
+    "field-level-proof.json": "58b22038105ad96607aec65163a16fbb161ba76abe950f8b225c3e436a571c4c",
+    "integration-freeze.json": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+    "normalization-report.json": "0274be27fc18fa1a607e490a1a0ba0f4d298389dec939070156a6a3c79f94190",
+    "semantic-drift-proof.json": "7bf9c128b80d9d4128ecbaa8e5caa068af149ed5265dd10e215f41a93948bf4e"
+  },
+  "source_game_normalized_name_row_count": 1,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "788a67624943b8749eb00f8b1a3e7bf0d85a78fce40a55cf193fffd9c06a4a0c",
+  "sync_current_d1": false,
+  "target_branch": "data/charlotte-onboarding"
+}
