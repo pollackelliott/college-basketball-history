@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage2-census-0003",
+  "school_key": "charlotte",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "6e707967ad1fa5ea5401c19d87b24a30159683dc",
+  "previous_control_state_sha256": "8c04932ec3559f7636779370cdbb4d8c956d55d6d7b185c9f904943cd1881ada",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "creation_provenance": {
+    "origin": "Charlotte independently verified disjoint current-main refresh checkpoint 1216; all six package members preserved, exact two-path main import, immutable Freeze and semantic authority unchanged.",
+    "authorization": "Existing owner Stage 2 Proceed and Continue; read-only fresh census following guarded refresh. No tracked repair, Gate 1 or release authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/charlotte/charlotte-phase0-0001/successor-manifest.json",
+    "sha256": "4f43a4ad10f9b56a1b9821a515a53fa1933e55c4e1eb62dc1e736c83b2edc3c4"
+  },
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/charlotte/charlotte-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "b105bc0755fd79dae7390d4747b3dc571e8b35703106b5665ec47db8a3c7d68b"
+  },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/charlotte/charlotte-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "4ea76cafb97a0f5af90121bf2e62399d5fe8d42a79a4eb50625dcf077ea72145"
+  }
+}

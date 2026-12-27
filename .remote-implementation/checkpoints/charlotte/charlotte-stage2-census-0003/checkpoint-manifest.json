@@ -1,0 +1,203 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c4c46e5d7bc2b1d3655edfb0f00fe42cb50cfab06c79b42cb1e852962070c955",
+    "implementation-stage2-status.json": "e2c12bf29ea4748d4d426049201a780795b74ee33bae6073e9cb9325496f24a7",
+    "plan.json": "f12880f3c5040120e3bcf12e42724db3fdda3b7a53bcff8e907dbe70777308fc",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "c2da7ccccbaba846a72436c28d8998979a1c68d6e54100dd72fe4f7a559813a3"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c4c46e5d7bc2b1d3655edfb0f00fe42cb50cfab06c79b42cb1e852962070c955",
+    "implementation-stage2-status.json": "7b66b66dad76583d623e880fa5cbdea2646719533d35595362254d751861309e",
+    "plan.json": "be6975dba74b93c47d99ba49ccd228931aa5b07175207dbeed8456cedfaea1af",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "71382f50b2143b019babc94beeebc4a8956fc08899cc73404e9c270de9140275"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "c4c46e5d7bc2b1d3655edfb0f00fe42cb50cfab06c79b42cb1e852962070c955",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 24,
+      "discrepancy": 36,
+      "identity": 9,
+      "publication": 1
+    },
+    "decision_count": 73,
+    "decision_fields": {
+      "game_date": 17,
+      "game_identity": 9,
+      "game_type": 1,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 2,
+      "score": 10,
+      "site_metadata": 2,
+      "site_type": 30
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0136680",
+      "CANONICAL-SITE-PATCH-CBBG-0196228",
+      "CONDITIONAL-DISCREPANCY-CHA-1991-026-CBBG-0136727-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-1991-026-CBBG-0136743-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-1992-012-CBBG-0136766-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-CHA-2005-029-CBBG-0205302-SITE_TYPE",
+      "DISCREPANCY-CHA-1975-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1976-013-SITE_TYPE",
+      "DISCREPANCY-CHA-1976-021-SITE_TYPE",
+      "DISCREPANCY-CHA-1977-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1977-006-SITE_TYPE",
+      "DISCREPANCY-CHA-1978-024-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-004-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-008-SITE_TYPE",
+      "DISCREPANCY-CHA-1979-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1980-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1981-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1981-026-SITE_TYPE",
+      "DISCREPANCY-CHA-1982-025-SITE_TYPE",
+      "DISCREPANCY-CHA-1983-013-SITE_TYPE",
+      "DISCREPANCY-CHA-1984-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1985-006-SITE_TYPE",
+      "DISCREPANCY-CHA-1986-008-SITE_TYPE",
+      "DISCREPANCY-CHA-1987-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1989-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1991-005-SITE_TYPE",
+      "DISCREPANCY-CHA-1991-028-SITE_TYPE",
+      "DISCREPANCY-CHA-1993-007-SITE_TYPE",
+      "DISCREPANCY-CHA-1996-005-SITE_TYPE",
+      "DISCREPANCY-CHA-2000-003-SITE_TYPE",
+      "DISCREPANCY-CHA-2015-007-SITE_TYPE",
+      "DISCREPANCY-CHA-2021-010-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 32,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0136727",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136743",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-029"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136766",
+          "fixed_confident_source_game_ids": [
+            "CHA-1992-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1992-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0205302",
+          "fixed_confident_source_game_ids": [
+            "CHA-2005-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-2005-029"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "charlotte"
+  ],
+  "phase0_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "phase0_successor_path": ".remote-implementation/successors/charlotte/charlotte-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "4f43a4ad10f9b56a1b9821a515a53fa1933e55c4e1eb62dc1e736c83b2edc3c4",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 24,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 24,
+      "discrepancy": 36,
+      "identity": 9,
+      "publication": 1
+    },
+    "decision_count": 73,
+    "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "discrepancies_to_add": 36,
+    "existing_game_matches": 862,
+    "identity_cardinality_constraints": 4,
+    "new_canonical_games": 920,
+    "plan_path": ".onboarding/charlotte/plan.json",
+    "review_path": ".onboarding/charlotte/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "request_id": "charlotte-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/charlotte/charlotte-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "4ea76cafb97a0f5af90121bf2e62399d5fe8d42a79a4eb50625dcf077ea72145",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/charlotte/charlotte-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/charlotte/charlotte-stage2-opponent-display-0001/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "b105bc0755fd79dae7390d4747b3dc571e8b35703106b5665ec47db8a3c7d68b",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/charlotte/charlotte-stage2-opponent-display-0001/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "target_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+  "tracked_mutation_proof": {
+    "after_head_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+    "after_status": "",
+    "after_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+    "before_head_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+    "before_status": "",
+    "before_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
