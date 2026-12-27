@@ -1,0 +1,19 @@
+{
+  "approved_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "authority_statement": "Exact connector-owned merge packet after fresh Owner Gate 2 approval. The school Implementation lane may merge only this PR at this exact head with a two-parent merge commit while protected main remains at approved_main_sha, then submit only the bound Production-proof request. No other merge or release authority is granted.",
+  "base_branch": "main",
+  "gate2_request_id": "charlotte-release-gate2-0001",
+  "kind": "REMOTE_IMPLEMENTATION_GATE2_MERGE_PACKET",
+  "merge_method": "merge",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
+  "pr_number": 878,
+  "preview_deployment_id": 8876744676,
+  "preview_url": "https://college-basketball-history-80ny5x7ty-elliott-pollacks-projects.vercel.app",
+  "production_proof": false,
+  "production_request_id": "charlotte-release-production-0001",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "target_branch": "data/charlotte-onboarding"
+}
