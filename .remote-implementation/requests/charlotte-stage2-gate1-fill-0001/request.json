@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage2-gate1-fill-0001",
+  "school_key": "charlotte",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "ea66c5422e2b6d00357678be93c635aa39f28669",
+  "previous_control_state_sha256": "7f77954f77b897e77741da25482a8a3c723d77c34cab197dfc2347d13f7d87a5",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "creation_provenance": {
+    "origin": "Explicit owner response to independently verified Charlotte OWNER_GATE_1_READY checkpoint 1219 ea66c5422e2b6d00357678be93c635aa39f28669; proposal 0002.",
+    "authorization": "Exact owner approval quoted in owner_gate_1_approval; permanent fill-to-apply continuation only. No release or Gate 2 authority."
+  },
+  "authority": {
+    "owner_gate_1": true,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": true
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-proposal-0002/checkpoint-manifest.json",
+    "sha256": "8c17bf40a2f8529710b90859468bee378838133f40b22f4b6dd8d675d448fee5"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-stage2-proposal-0002/stage2-proposal-rehearsal-verification.json",
+    "sha256": "1d90c82568ca753207a76d87f9ad4a5d9ffc103e15830be848cf1b8ef916b0ef"
+  },
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "recommendation_map_sha256": "4ddbaa0ec9698648a969a3d3fd3f762e9c9d4cf4876ebdfa2f177b2060ccb918",
+  "approved_plan_hash_preview": "53e2cab08f050b4b5e785985d4efecca735db297c5be03a6ccb5332370671a99",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to independently verified Charlotte OWNER_GATE_1_READY checkpoint 1219 and the exact consolidated 73-decision recommendation map. Includes nine identity matches, 20 USE_SOURCE, two NORMALIZE_SOURCE_TO_CANONICAL (owner-corrected USC December 7 1996 HOME Charlotte Coliseum 1988; VCU March 7 1992 temporary HOME Belk Arena Davidson NC), five KEEP_CANONICAL, 20 LEAVE_UNRESOLVED (including two conditionally inapplicable site patches), 15 conditional NOT_APPLICABLE, 1977 Final Four accomplishment correction and enable publication. Preserve all 1791 institutional games, 1972-73+ scope, immutable Research and Integration Freezes, accepted predecessor evidence and documented uncertainty. No Gate 2 or release approval.",
+    "proposal_checkpoint_sha256": "8c17bf40a2f8529710b90859468bee378838133f40b22f4b6dd8d675d448fee5",
+    "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "recommendation_map_sha256": "4ddbaa0ec9698648a969a3d3fd3f762e9c9d4cf4876ebdfa2f177b2060ccb918",
+    "approved_plan_hash_preview": "53e2cab08f050b4b5e785985d4efecca735db297c5be03a6ccb5332370671a99"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "charlotte-stage2-preseal-0001",
+    "seal_request_id": "charlotte-stage2-seal-0001",
+    "apply_request_id": "charlotte-stage2-apply-0001"
+  }
+}
