@@ -1,0 +1,55 @@
+{
+  "approved_plan_hash": "3cfb508043e4ecc034ed5051a9243c66ea7efc9168f03eadb51299a3155ff8de",
+  "approved_plan_sha256": "5630ea6a33eed92f00948d40382ae457e502ffabbe58a7f2780a50f3b5da836b",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": true,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from charlotte-stage2-seal-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "bc8c6526746649aa9858428f9795f4740258bf393c608a68292d207452be562a",
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "filled_review_sha256": "1fdd18c4d4c67bc8c8508311432d1011b924041bf0c9fb38e5eccfc63e43700f",
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "228ca7363acf0e73aaca6fbdcec45c6b920362d024fdfee3afc8bee9d9ec5ca5",
+  "previous_control_state_commit": "b0a08a9d7018821f15aa570627d75decddde4412",
+  "previous_control_state_sha256": "b0e42ea6c1cfef75af95209945b9607c8eb96d38547e96631810214e77109111",
+  "recommendation_map_sha256": "4ddbaa0ec9698648a969a3d3fd3f762e9c9d4cf4876ebdfa2f177b2060ccb918",
+  "request_id": "charlotte-stage2-apply-0001",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-seal-0001/checkpoint-manifest.json",
+    "sha256": "81643df6503697c1438c56038321562757f5257fa1c71df33e272fea778a89bd"
+  },
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-stage2-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "7d5966cc6dc4055402c37bbbd606c894f642cf4c5bced6e90fea8d36293f240d"
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc"
+}
