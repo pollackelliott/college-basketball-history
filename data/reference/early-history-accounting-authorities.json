@@ -2399,6 +2399,386 @@
           ]
         }
       ]
+    },
+    {
+      "accounting_contradiction_seasons": [
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0576",
+            "ECU-R0583"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "8-9 overall",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 17,
+                "losses": 9,
+                "wins": 8
+              },
+              "source_citation": "ECU 2026-27 record book, season 1931-32, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            },
+            {
+              "authority": "institutional timeline record",
+              "literal_excerpt": "timeline printed page 89 describes 20 games, 10-10.",
+              "member_sha256": "b62b68bb15d871038169949975ab99e0f99c7ac96675e77ad8132bbdc7de4495",
+              "record": {
+                "games": 20,
+                "losses": 10,
+                "wins": 10
+              },
+              "source_citation": "ECU 2026-27 record book, printed p89 timeline, preserved source-accounting residual ECU-R0583",
+              "source_member": "residual-dispositions-0019.csv"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "duplicate-review-evidence-0011.json"
+          ],
+          "identified_record": {
+            "games": 17,
+            "losses": 10,
+            "wins": 7
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 17,
+            "losses": 9,
+            "wins": 8
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": -1,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1931-32",
+          "source_note": "printed 8-9; candidate 7-10"
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0579"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "8-6 overall",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 14,
+                "losses": 6,
+                "wins": 8
+              },
+              "source_citation": "ECU 2026-27 record book, season 1944-45, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            },
+            {
+              "authority": "target institutional earlier annual record",
+              "literal_excerpt": "1944-45 11 5",
+              "member_sha256": "31c92a546358bc8561c654a3560b5997f0a1e9ec6fd06d07782ec68712a381ab",
+              "record": {
+                "games": 16,
+                "losses": 5,
+                "wins": 11
+              },
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2014/11/11/fact-book-history.pdf#page=4",
+              "source_member": "evidence/2014-record-book-and-coverage-source-checks.json"
+            },
+            {
+              "accounting_conflict": "Owner approved preservation without admission or reassignment; no arithmetic allocation.",
+              "asserted_result": "W",
+              "assertion_id": "ECU-YB-1944-45-06",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "contemporary institutional yearbook extracted assertion, original image unavailable",
+              "blocker_id": "ECU-R0579",
+              "literal_excerpt": "1944-45,ECU-YB-1944-45-06,,Greenville Marines,W,38-32,,,,OWNER_APPROVED_RETAIN_OR_NONADMIT,OWNER_APPROVED_COMPETING_ASSERTIONS_PRESERVED",
+              "member_sha256": "6f9536b37046f59a7f3fed65899ce8871c5685f28cfd676a5b554c8af9181a06",
+              "opponent_literal": "Greenville Marines",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1944-45",
+              "source_citation": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Tecoan_%28IA_tecoan1945east%29.pdf#page=117",
+              "source_member": "contemporary-accounting-claims-0019.csv"
+            },
+            {
+              "accounting_conflict": "Owner approved preservation without admission or reassignment; no arithmetic allocation.",
+              "asserted_result": "W",
+              "assertion_id": "ECU-YB-1944-45-07",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "contemporary institutional yearbook extracted assertion, original image unavailable",
+              "blocker_id": "ECU-R0579",
+              "literal_excerpt": "1944-45,ECU-YB-1944-45-07,,Jamesville All-Stars,W,48-39,ECU-1944-45-010,L,59-69,OWNER_APPROVED_RETAIN_OR_NONADMIT,OWNER_APPROVED_COMPETING_ASSERTIONS_PRESERVED",
+              "member_sha256": "6f9536b37046f59a7f3fed65899ce8871c5685f28cfd676a5b554c8af9181a06",
+              "opponent_literal": "Jamesville All-Stars",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1944-45",
+              "source_citation": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Tecoan_%28IA_tecoan1945east%29.pdf#page=117",
+              "source_member": "contemporary-accounting-claims-0019.csv"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "contemporary-accounting-claims-0019.csv",
+            "accounting-owner-review-0018.json",
+            "evidence/2014-record-book-and-coverage-source-checks.json"
+          ],
+          "identified_record": {
+            "games": 13,
+            "losses": 5,
+            "wins": 8
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 14,
+            "losses": 6,
+            "wins": 8
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 1,
+            "losses": 1,
+            "wins": 0
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1944-45",
+          "source_note": "printed 8-6; candidate 7-6"
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0580"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "17-10 overall",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 27,
+                "losses": 10,
+                "wins": 17
+              },
+              "source_citation": "ECU 2026-27 record book, season 1946-47, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "duplicate-review-evidence-0011.json"
+          ],
+          "identified_record": {
+            "games": 25,
+            "losses": 11,
+            "wins": 14
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 27,
+            "losses": 10,
+            "wins": 17
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 2,
+            "losses": -1,
+            "wins": 3
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1946-47",
+          "source_note": "printed 17-10; candidate 14-11"
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0582"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "16-7 overall, 9-7 North State",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 23,
+                "losses": 7,
+                "wins": 16
+              },
+              "source_citation": "ECU 2026-27 record book, season 1949-50, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "western-carolina-evidence-0009.json"
+          ],
+          "identified_record": {
+            "games": 23,
+            "losses": 8,
+            "wins": 15
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 23,
+            "losses": 7,
+            "wins": 16
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": -1,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1949-50",
+          "source_note": "Institutional 16-7 vs identified 15-8 after recovering Feb 6 1950 loss. Count equal; result conflict remains."
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0630"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "14-11 overall, 10-4 North State",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 25,
+                "losses": 11,
+                "wins": 14
+              },
+              "source_citation": "ECU 2026-27 record book, season 1951-52, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "conference-accounting-evidence-0012.json"
+          ],
+          "identified_record": {
+            "games": 25,
+            "losses": 10,
+            "wins": 15
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 25,
+            "losses": 11,
+            "wins": 14
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": 1,
+            "wins": -1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1951-52",
+          "source_note": "Identified 15-10 after conference-supported Atlantic Christian result correction vs institutional 14-11. Camp Lejeune result conflict still open; no speculative offset."
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "ECU-R0593"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional",
+              "literal_excerpt": "15-12 overall, 11-6 North State",
+              "member_sha256": "da4ca0851f620c7e22c300c72d696905d7def00694d87d8e64f1895544dd828d",
+              "record": {
+                "games": 27,
+                "losses": 12,
+                "wins": 15
+              },
+              "source_citation": "ECU 2026-27 record book, season 1961-62, detailed heading; original coordinates in evidence member",
+              "source_member": "evidence/modern-guide-season-headings.json"
+            }
+          ],
+          "evidence_members": [
+            "evidence/modern-guide-season-headings.json",
+            "residual-dispositions-0019.csv",
+            "candidate-stage1-ledger.csv",
+            "evidence/owner-accounting-approval.json",
+            "1961-63-reciprocal-evidence.json"
+          ],
+          "identified_record": {
+            "games": 27,
+            "losses": 11,
+            "wins": 16
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 27,
+            "losses": 12,
+            "wins": 15
+          },
+          "limits": "Retain exact approved source preferences and competing assertions, including inaccessible original archival images. Bounded systematic reconciliation completed; no unresolved actionable identity supported by current evidence. Diagnostic differences not missing-game counts.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": 1,
+            "wins": -1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1961-62",
+          "source_note": "15-12 source aggregate versus 16-11 candidate after verified Elon result correction. No speculative offsetting change. https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/elon.sidearmsports.com/documents/2021/7/19/2021_MBB_Record_Book.pdf#page=7 ; https://southernappalachiandigitalcollections.org/browse/search/western-carolinian-volume-27-number-11-43650"
+        }
+      ],
+      "active_unquantified_seasons": [],
+      "aggregate_only_seasons": [],
+      "blocker_partition": {
+        "accounting": [
+          "ECU-R0576",
+          "ECU-R0579",
+          "ECU-R0580",
+          "ECU-R0582",
+          "ECU-R0583",
+          "ECU-R0593",
+          "ECU-R0630"
+        ],
+        "aggregate": [
+          "ECU-R0578",
+          "ECU-R0581"
+        ],
+        "eligibility_exclusion": [],
+        "unknown_result": [],
+        "unquantified": []
+      },
+      "blocking_residuals_sha256": "1e2a33087d46e21d3aacdeed5a4efd4eac05d72424df3b76ea425f8c2a81ae1b",
+      "component_evidence_sha256": "ae6077ee24c1e5b37c190676a5a1ee66a0698d5fcce920ab03b7bb9a37948a4d",
+      "eligibility_exclusions": [],
+      "identified_ledger_sha256": "46e5adf218325ef41c903661f739ae8a0ab5bcf69ebaa943fba4f9a12aeda3de",
+      "identified_rows": 2441,
+      "input_schema": "COMPOSED_COVERAGE_V2",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/commit/09f1e41cb26c7178b71c4012ff496fb94e42ecc7",
+      "parent_checkpoint_sha256": "0cdb12e5483a0a9d69e38391d10ff10e495857fb757bf916efcb803a55b9ce08",
+      "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+      "school_key": "east-carolina",
+      "season_census_sha256": "943e2de6e204928edc675e33ae1a686bdabd9ccaec6dce242321f7674bf8b1bf"
     }
   ],
   "schema_version": 1
