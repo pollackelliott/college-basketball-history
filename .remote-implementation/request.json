@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "charlotte-release-preview-0001",
+  "request_id": "charlotte-release-gate2-0001",
   "school_key": "charlotte",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "4f81501bd186e24d36fa252d84c6cb03577e0bd3",
-  "previous_control_state_sha256": "18ddde61ca2d5bd77934a8e432eb604b993bc002b90b02e87c68b01c81ef9eaa",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "2f6b91187f433a7a3b5fae3713527cfbf56b96b4",
+  "previous_control_state_sha256": "adac173e670d373a8d6d03298847bcbf11f1a3f10148357c4aea697ffd17310c",
   "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
   "creation_provenance": {
-    "origin": "Independent Charlotte release readiness checkpoint 1224 4f81501bd186e24d36fa252d84c6cb03577e0bd3 and exact packet-created PR #878.",
-    "authorization": "Existing owner-authorized release preparation through Owner Gate 2 readiness only; no merge or Production authority."
+    "origin": "Independently verified Charlotte checkpoint 1225 2f6b91187f433a7a3b5fae3713527cfbf56b96b4, exact PR 878 and Preview deployment 8876744676.",
+    "authorization": "Owner explicitly replied 'Approved. Proceed' following exact Preview presentation and request for Gate 2 approval. Final release phase authorized only for this exact sealed head."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,19 +26,36 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true
+    "release_preview_verify": false,
+    "release_gate2_approval": true
   },
   "target_branch": "data/charlotte-onboarding",
   "target_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/charlotte/charlotte-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "4221b7887289a376aff0fafa62b31b85c329a8acec6cf956539da839ef3e13fc"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/charlotte/charlotte-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "4cd2f01b0bb3c16fc212f22becf66c0a84695b1ec7ee1fc98abb55942ccdc1f8"
-  },
   "approved_plan_hash": "3cfb508043e4ecc034ed5051a9243c66ea7efc9168f03eadb51299a3155ff8de",
   "release_manifest_sha256": "7b3f9278e64007d406d971aa3bc71f73bb8416f68fc1f709b14f07ed86adf95f",
-  "pr_number": 878
+  "pr_number": 878,
+  "preview_deployment_id": 8876744676,
+  "preview_url": "https://college-basketball-history-80ny5x7ty-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "81bcd89a9542a7b5c01d3eb79e61482c9101c425fd6e922b1c6364c417bbaf4a"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-release-preview-0001/release-preview-verification.json",
+    "sha256": "e5982e9f714329b1cfb9743fba566e9ff75a4fbc4ea9a4b49bcc713762aad9df"
+  },
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' following presentation of independently verified Charlotte OWNER_GATE_2_READY checkpoint 1225 2f6b91187f433a7a3b5fae3713527cfbf56b96b4, exact PR 878 and Preview. Authorizes guarded merge and independently verified Production proof for this exact head only; preserve all 1791 institutional games, accepted 1972-73+ Division I scope, and accepted historical authority.",
+    "preview_checkpoint_sha256": "81bcd89a9542a7b5c01d3eb79e61482c9101c425fd6e922b1c6364c417bbaf4a",
+    "preview_verification_sha256": "e5982e9f714329b1cfb9743fba566e9ff75a4fbc4ea9a4b49bcc713762aad9df",
+    "pr_number": 878,
+    "pr_head_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
+    "preview_deployment_id": 8876744676,
+    "preview_url": "https://college-basketball-history-80ny5x7ty-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "charlotte-release-production-0001"
+  }
 }
