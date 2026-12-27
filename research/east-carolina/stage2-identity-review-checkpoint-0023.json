@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0023",
+  "stage": "STAGE_2",
+  "status": "SYSTEMATIC_IDENTITY_REVIEW_PARTIAL",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "parent_registration_commit": "714c32fe66cd25b36ac21289ff1f95c8cb2d415b",
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_artifact_sha256": "25bd9ba871bd2379a10368fff58963fb5c1479cdaee2465b7a21626c641eff1f",
+  "artifact_filename": "east-carolina-stage2-identity-review-0023.zip",
+  "artifact_bytes": 6703439,
+  "artifact_sha256": "fb7c4d06c38810deb36a6ea77ed41aa99b63160a5f499ed5681b28a45158b911",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "088054fded2813b139a85a892253ce4cb6f1b20a2be1c2f58b3173aa38db913e",
+  "manifest_members_verified": 7,
+  "review_sha256": "8102b635da293e3cc68493ee7972cc4c0c6c36dfbd514471aa10b16aa6ed335d",
+  "remaining_queue_sha256": "279c2ed4919b9c166a76ce7f26baacb2c2c360812738dbc52f69d63108096164",
+  "unchanged_stage1_ledger_sha256": "46e5adf218325ef41c903661f739ae8a0ab5bcf69ebaa943fba4f9a12aeda3de",
+  "identified_games": 2441,
+  "literal_labels": 710,
+  "identity_accepted": {
+    "labels": 574,
+    "games": 2180
+  },
+  "identity_established_key_review": {
+    "labels": 105,
+    "games": 217
+  },
+  "identity_research_pending": {
+    "labels": 31,
+    "games": 44,
+    "comparison_labels": 27
+  },
+  "base_program_registry_blob": "963493b06212ca1d7529545c86a90a22d32b360f",
+  "current_program_registry_blob": "f9482a6d7e755448470a48244830bed38901105a",
+  "material_findings": [
+    "Saint Francis PA institutional series book p19 visually verifies eight meetings; four unqualified St. Francis labels resolved, competing score and site claims not silently changed.",
+    "1954 Benedictine game: contemporary report identifies St Benedict's of Atchison; conflicting secondary Illinois attribution retained; working key pending shared-key review.",
+    "Norfolk Division identity supported by official ODU history, distinct from Williamsburg William & Mary.",
+    "Chowan junior-college continuity supported by institutional athletics history and ECU all-time series count; working key pending collision review."
+  ],
+  "preservation": "All 2441 Stage 1 rows, scope and season coverage unchanged; exact parent embedded. No final opponents.csv or permanent Stage 2 acceptance yet. Working keys remain candidates; no shared registry mutation. No Implementation activity.",
+  "next_action": "Resolve the 27 comparison-label collision/identity questions and finalize reuse for 105 literal labels, then serialize Stage 2 ledger, exact package-ready opponents.csv, and permanent closeout. Preserve competing source claims. No Stage 3."
+}
