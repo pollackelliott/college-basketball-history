@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0022",
+  "stage": "STAGE_2",
+  "status": "OPPONENT_IDENTITY_CENSUS_CANDIDATES_NOT_ACCEPTED",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "owner_stage2_authorization": "Authorized. Proceed",
+  "parent_registration_commit": "56143954eaeeed3d36e27897d630e13f5d9f2c55",
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_stage1_sha256": "0985ed368b90f80f200314a8a77beae9f7ef037612d59ad589a49313062eeb86",
+  "artifact_filename": "east-carolina-stage2-opponent-census-0022.zip",
+  "artifact_bytes": 6554600,
+  "artifact_sha256": "25bd9ba871bd2379a10368fff58963fb5c1479cdaee2465b7a21626c641eff1f",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "e6859a9f5d410c312912bb0b0132de0c398835da051a0a7971ee192aa5e9801e",
+  "manifest_members_verified": 6,
+  "census_sha256": "a9647da56edd6884eee33cd69c34f3881e479183da09aa6c7a8815cf4ac332a7",
+  "unchanged_stage1_ledger_sha256": "46e5adf218325ef41c903661f739ae8a0ab5bcf69ebaa943fba4f9a12aeda3de",
+  "identified_games": 2441,
+  "literal_labels": 710,
+  "comparison_labels": 400,
+  "base_program_registry_blob": "963493b06212ca1d7529545c86a90a22d32b360f",
+  "current_program_registry_blob": "f9482a6d7e755448470a48244830bed38901105a",
+  "registry_key_name_display_current_d1_projection_equivalence": "365/365 PASS",
+  "direct_name_candidate_comparisons": 182,
+  "candidate_counts": {
+    "REGISTRY_NAME_CANDIDATE": {
+      "labels": 425,
+      "games": 1727
+    },
+    "HISTORICAL_OR_ORTHOGRAPHIC_ALIAS_CANDIDATE": {
+      "labels": 82,
+      "games": 177
+    },
+    "PUBLISHED_HISTORICAL_IDENTITY_CANDIDATE": {
+      "labels": 51,
+      "games": 248
+    },
+    "NEEDS_IDENTITY_RESEARCH": {
+      "labels": 152,
+      "games": 289
+    }
+  },
+  "preservation": "Exact Stage 1 ZIP embedded; ledger and coverage/scope sidecars unchanged. Comparison-only decoration removal retains identity-bearing N.D. qualifier. All Stage 2 mappings provisional, including historical aliases; no final classification or accepted identity implied. No Implementation activity.",
+  "next_action": "Verify aliases and historical reuse, resolve remaining identity queue and collision candidates, serialize full game-level Stage 2 ledger and package-ready accepted opponents mapping, then required acceptance. No Stage 3 authorization."
+}
