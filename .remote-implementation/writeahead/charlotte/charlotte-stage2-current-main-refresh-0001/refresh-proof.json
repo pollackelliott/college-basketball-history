@@ -1,0 +1,63 @@
+{
+  "changed_file_sha256": {
+    "data/reference/early-aggregate-coverage-authorities.json": "05e3c91eb030a52af9023bd9b742bd926160825a98126b5a134cd1b658ab9868",
+    "data/reference/early-history-accounting-authorities.json": "54b99009c2cf9dfa9ecd308779da294f87d33641a598724b088b72f5a7d32c63"
+  },
+  "changed_paths": [
+    "data/reference/early-aggregate-coverage-authorities.json",
+    "data/reference/early-history-accounting-authorities.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "69cec01bb4c11bfe4081bb5eb215232123456964",
+  "main_changed_paths": [
+    "data/reference/early-aggregate-coverage-authorities.json",
+    "data/reference/early-history-accounting-authorities.json"
+  ],
+  "merge_base_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "10488ace140b9d306613770fa2decc6c2f54200a4d75f11c01222cbb5347873a",
+    "notes.md": "5688df604e64231b68f5c68e9883124a8e44e9a180907444ffbf87f855ab6ba0",
+    "opponents.csv": "dbba33a555d9c51e3207f818638b857039d88a7e36e6a7d87ea168848665b1ba",
+    "source-games.csv": "7a795f379e643c942aeab93aa2bafa0cde98a8f660c6d3f2cd526fa397054390",
+    "source-notes.md": "42494a460e56db9e851a2e248b605f1d04f5af1cab51a0e8fa9f8afce13fd47a",
+    "venues.csv": "932d21f4b9134e43fbe65f2471a4a30fe28e2b29e36b1f8e748b1726f368c946"
+  },
+  "prepared_commit_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "prepared_parents": [
+    "69cec01bb4c11bfe4081bb5eb215232123456964",
+    "e30379216ccf60af2f304195c118cd4e5d5c372f"
+  ],
+  "prepared_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+  "preserved_target_file_sha256": {
+    "data/reference/conferences.csv": "b2bcd43d6e66afc112d6e628fb73ebf37853cd9a7e607ee8c5284a0ce410c019",
+    "data/reference/programs.csv": "ddc911a3482788a4e55b4455039fea7e879850d9081210defa2d979b19f7131c",
+    "data/reference/venue-names.csv": "4e0056c4a11c3125a252f434483f8ecae907e6959842891cf1216d3786f66dcd",
+    "data/reference/venues.csv": "088e3f1db5a9215a3817abded791088715bdbfda4d59dc3f9b262d9c6785c0a9",
+    "schools/charlotte/conferences.csv": "10488ace140b9d306613770fa2decc6c2f54200a4d75f11c01222cbb5347873a",
+    "schools/charlotte/notes.md": "5688df604e64231b68f5c68e9883124a8e44e9a180907444ffbf87f855ab6ba0",
+    "schools/charlotte/opponents.csv": "dbba33a555d9c51e3207f818638b857039d88a7e36e6a7d87ea168848665b1ba",
+    "schools/charlotte/source-games.csv": "7a795f379e643c942aeab93aa2bafa0cde98a8f660c6d3f2cd526fa397054390",
+    "schools/charlotte/source-notes.md": "42494a460e56db9e851a2e248b605f1d04f5af1cab51a0e8fa9f8afce13fd47a",
+    "schools/charlotte/venues.csv": "932d21f4b9134e43fbe65f2471a4a30fe28e2b29e36b1f8e748b1726f368c946"
+  },
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "target_branch": "data/charlotte-onboarding",
+  "target_changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/charlotte/conferences.csv",
+    "schools/charlotte/notes.md",
+    "schools/charlotte/opponents.csv",
+    "schools/charlotte/source-games.csv",
+    "schools/charlotte/source-notes.md",
+    "schools/charlotte/venues.csv"
+  ]
+}
