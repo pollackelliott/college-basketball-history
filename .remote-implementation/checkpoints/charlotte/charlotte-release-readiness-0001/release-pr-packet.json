@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "3cfb508043e4ecc034ed5051a9243c66ea7efc9168f03eadb51299a3155ff8de",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/charlotte/charlotte-release-readiness-0001/pr-body.md",
+  "body_sha256": "9e7c18385b01c44143c733a7ca40da7df4641ca5cca8cf691674715f1a9c8160",
+  "head_branch": "data/charlotte-onboarding",
+  "head_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish Charlotte history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "charlotte-release-preview-0001",
+  "readiness_request_id": "charlotte-release-readiness-0001",
+  "release_manifest_sha256": "7b3f9278e64007d406d971aa3bc71f73bb8416f68fc1f709b14f07ed86adf95f",
+  "schema_version": 1,
+  "school_key": "charlotte"
+}
