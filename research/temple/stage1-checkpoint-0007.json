@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "school_key": "temple",
+  "checkpoint": "0007",
+  "stage": "1",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_authorized": false,
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "current_main_sha": "f9a68f1d94cde8bda4aee3e340b005d1b4eb35f2",
+  "parent_registration_commit": "9dedea21a980318ad4e199f2f0763205bb05439c",
+  "parent_artifact_sha256": "d64c2d02d7ab36aaa4bd3c8b70bad3affb531e01a7e64bec29f0836b7c742c31",
+  "artifact_filename": "temple-stage1-complete-0007.zip",
+  "artifact_bytes": 2052934,
+  "artifact_sha256": "0b6e5efc2de228609af0d8f730dcd40be60da494ca2df8f3698da8f667f4b634",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 65,
+  "identified_games": 3213,
+  "wins": 2024,
+  "losses": 1189,
+  "ledger_sha256": "2bcc83539e336ba6a7e6e8978d230087c673e4b4e411a77f03e956ccc2839c0f",
+  "census_sha256": "03581b0430d10c09ace5dec663c2683928b6a2bab7ee8c99ee2f427aceba5eb8",
+  "scope": "INCEPTION+",
+  "cutoff": "2025-26",
+  "blocking_residuals": 0,
+  "terminal_accounting_contradictions": [
+    {
+      "season": "1894-95",
+      "institutional": "8-3",
+      "identified": "8-4"
+    },
+    {
+      "season": "1897-98",
+      "institutional": "22-5",
+      "identified": "20-5"
+    }
+  ],
+  "nonadmitted_unverified_claims": 1,
+  "owner_disposition_commit": "81659306ef620a644ce4060fa47c2f54fc684c38",
+  "authority_pr": 880,
+  "authority_merge_sha": "f9a68f1d94cde8bda4aee3e340b005d1b4eb35f2",
+  "independent_verification": {
+    "status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "defects": [],
+    "stage1_complete": true,
+    "report_sha256": "6dff206bdc079b6270f9e1cc35d450b2ae494aeec57870e2f3d91aeeb9b59710",
+    "audit_sha256": "32ff28fa922234a729e47cf15b22bc6fe9e9c800d517e9c43a8df5e5313d5a87",
+    "ledger_and_census_unchanged": true
+  },
+  "runtime_transport": {
+    "mode": "EXACT_AUTHENTICATED_TARGET_SCHOOL_REGISTRY_PROJECTION",
+    "limitation": "Direct repository transport DNS unavailable. Full registries inspected via authenticated GitHub connector, complete school-key case populations projected with exact canonical SHA-256. All unrelated school cases omitted solely from disposable runtime, no source registry edits or tool changes. Independent CLI verify-closeout reran unchanged permanent auditor in separate process.",
+    "runtime_proof_sha256": "49f704ec3e957b55278252f5b309ecc94780836bfd663ffd46f40f7f22077e91",
+    "accounting_registry_blob": "1cc2253a1c05829b4a07b098d72eca29b0534f24",
+    "aggregate_registry_blob": "42132608abe305969e3b4e78f9670b8d05aff6c7",
+    "accounting_target_case_count": 1,
+    "aggregate_target_case_count": 0,
+    "accounting_projection_sha256": "94b415899dbdedca36f89acff033c28de63f7135fd3daf03991b1af160e1376f",
+    "aggregate_projection_sha256": "d8581d4c341d5e435c35c95b77b7f86e21b73665bcee707978f87c9de77d82b8",
+    "runtime_git_blobs": {
+      "aggregate_coverage": "925cfa733340e99f6e2e1400b7a7a894b49592ff",
+      "early_accounting_closeout": "db161eeb3a9fd32e3849be17b028ae0a1cb00333",
+      "early_history_uncertainty": "3fd7f546ff6f0bc5cd0da7c00b8e7076d6078e9b"
+    }
+  },
+  "note": "Permanent successor preserves descriptive historical status fields from candidate; authenticated merge SHA and current disposition recorded here. No historical core drift. Stage 2 requires ordinary owner authorization.",
+  "next_action": "STAGE_2_AFTER_OWNER_AUTHORIZATION"
+}
