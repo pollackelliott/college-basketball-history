@@ -1271,18 +1271,19 @@
     "charlotte-stage2-preseal-0001",
     "charlotte-stage2-seal-0001",
     "charlotte-stage2-apply-0001",
-    "charlotte-release-readiness-0001"
+    "charlotte-release-readiness-0001",
+    "charlotte-release-preview-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PREVIEW_VERIFY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "charlotte-release-preview-0001",
+  "active_request_sha256": "ba036d957ff6737fae2f3416b9a90f7de6e4835e2f79bc1b5abfe53b4ccad642",
+  "active_school_key": "charlotte",
+  "active_target_branch": "data/charlotte-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2531,8 +2532,11 @@
     "target_branch": "data/charlotte-onboarding",
     "target_sha": "20c33a7b17daa4e45144d10d1031712b9136d650"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52104561383",
+  "lock_acquisition_request_commit": "a81954f06974effaab53fd1e288df91e4a6da9ba",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PREVIEW_RUNNING"
 }
