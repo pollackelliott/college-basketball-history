@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-release-production-0001",
+  "school_key": "charlotte",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "ec8b1ecae26fcbeac20373233540386cc4732e55",
+  "previous_control_state_sha256": "b1ee28083f2e02d5e6dcbe91b1efa8a0a1a1515944d740d7de6ce621069c8137",
+  "expected_protected_main_sha": "e83fedb82ee97bfe8c4a71ca4270b391c5501113",
+  "creation_provenance": {
+    "origin": "Fresh independently verified Charlotte Gate 2 checkpoint 1226 ec8b1ecae26fcbeac20373233540386cc4732e55 and exact-head two-parent merge of PR 878; merged PR and protected main reauthenticated.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, including independent merge-parent and generated JSON checks; no new owner or mutation authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
+  "pr_number": 878,
+  "merge_sha": "e83fedb82ee97bfe8c4a71ca4270b391c5501113",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "bee3f80a09275c9559f56d8b581f160502b55ed690b07a15efc9d3efb9b26d38"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "a133f413190a8a2edfd412ebd799198d77e61f2055fb79e001149e6f0a265f74"
+  }
+}
