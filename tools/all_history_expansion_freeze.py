@@ -1623,6 +1623,12 @@ def validate_delta_payload(
         baseline["research_base_sha"],
         researched_inception_season,
     )
+    from home_arena_presentation import read_card_authority
+    try:
+        read_card_authority(payload["expansion-source-notes.md"].decode("utf-8"), school_key,
+                            notes=payload["expansion-notes.md"].decode("utf-8"))
+    except (ValueError, KeyError, TypeError, AttributeError) as exc:
+        raise ExpansionFreezeError(f"approved arena presentation authority: {exc}") from exc
 
     return {
         "schema_version": SCHEMA_VERSION_V2 if v2 else SCHEMA_VERSION,

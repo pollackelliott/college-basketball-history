@@ -350,6 +350,7 @@ class PermanentProductionReplayTests(unittest.TestCase):
             patch.object(prod.release_school, "git", side_effect=command),
             patch.object(prod.release_school, "repository_slug", return_value="example/repo"),
             patch.object(prod.release_school, "create_production_proof_repository") as checkout,
+            patch("home_arena_presentation.verify_approved_card", return_value=None) as card,
             patch.object(prod.release_school, "run_gates") as gates,
             patch.object(prod.release_school, "wait_for_deployment", return_value=deployment) as get_deploy,
             patch.object(prod.release_school, "production_data_check", return_value=[
@@ -366,7 +367,11 @@ class PermanentProductionReplayTests(unittest.TestCase):
             gates.assert_called_once()
             get_deploy.assert_called_once()
             self.assertEqual(compare.call_count, 1)
+            card.assert_called_once()
             self.assertFalse(any("merge" in str(arg) for arg in checkout.call_args.args))
+            card.return_value = {"status": "PASS"}
+            with self.assertRaisesRegex(prod.Stop, "PRODUCTION_APPROVED_ARENA_AUTHORITY_MISSING"):
+                prod.run_permanent_production_proof(request, authority, repo=ROOT)
 
     def test_wrong_or_failed_production_deployment_is_refused(self):
         request = req(OP_RELEASE_PRODUCTION_PROOF)

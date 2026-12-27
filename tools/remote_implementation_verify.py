@@ -2585,6 +2585,11 @@ def verify_release_preview(
         raise Stop("PREVIEW_FRESH_CONTROL_MOVED")
     local_last["fresh_runner_verification"] = "PASS"
     local_last["remote_release_preview_equivalence"] = "PASS"
+    if "approved_home_arena_presentation" in fresh:
+        status = fresh["approved_home_arena_presentation"]["status"]
+        if manifest.get("approved_home_arena_presentation") != status:
+            raise Stop("PREVIEW_FRESH_APPROVED_ARENA_STATUS_MISMATCH")
+        local_last["approved_home_arena_presentation"] = status
     local_state["last_operation"] = local_last
     write_json(STATE_PATH, local_state)
     commit = commit_control(

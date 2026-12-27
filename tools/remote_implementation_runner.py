@@ -3407,6 +3407,8 @@ def run_read_only_release_preview(
         "preview_deployment_id": result["preview_deployment_id"],
         "preview_deployment_sha": result["preview_deployment_sha"],
         "preview_proof_sha256": sha256_file(directory / "preview-proof.json"),
+        **({"approved_home_arena_presentation": result["approved_home_arena_presentation"]["status"]}
+           if "approved_home_arena_presentation" in result else {}),
         "gate2_status": "OWNER_GATE_2_READY",
         "owner_gate_2_approved": False,
         "merged": False,
@@ -3439,6 +3441,8 @@ def run_read_only_release_preview(
             "owner_gate_2_approved": False,
             "fresh_runner_verification": "PENDING",
             "remote_release_preview_equivalence": "PENDING",
+            **({"approved_home_arena_presentation": result["approved_home_arena_presentation"]["status"]}
+               if "approved_home_arena_presentation" in result else {}),
         },
     )
     write_json(STATE_PATH, final_state)
@@ -3447,7 +3451,10 @@ def run_read_only_release_preview(
         "checkpoint exact PR-head Preview %s" % request["request_id"],
         [STATE_PATH, directory],
     )
-    print("REMOTE PR/PREVIEW: OWNER_GATE_2_READY checkpoint_commit=%s" % commit)
+    if result.get("approved_home_arena_presentation", {}).get("status") == "CORRECTION_REQUIRED":
+        print("REMOTE PR/PREVIEW: APPROVED CARD CORRECTION REQUIRED (technical refresh predecessor only) checkpoint_commit=%s" % commit)
+    else:
+        print("REMOTE PR/PREVIEW: OWNER_GATE_2_READY checkpoint_commit=%s" % commit)
 
 
 def run_owner_gate2_approval(

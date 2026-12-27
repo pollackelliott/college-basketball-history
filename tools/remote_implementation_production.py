@@ -198,6 +198,15 @@ def verify_gate2_ready_chain(
             cwd=repo, check=False).returncode == 0,
         "GATE2_CURRENT_MAIN_NOT_DESCENDANT",
     )
+    from home_arena_presentation import verify_approved_card
+    card = verify_approved_card(repo, request["target_sha"], school)
+    if card is not None:
+        proof_path = (Path(checkpoint_path).parent / "preview-proof.json").as_posix()
+        proof_raw = git_show_bytes(control_head, proof_path, cwd=repo)
+        require(sha256_bytes(proof_raw) == manifest["preview_proof_sha256"]
+                and manifest.get("approved_home_arena_presentation") == "PASS"
+                and json.loads(proof_raw).get("approved_home_arena_presentation") == card,
+                "GATE2_APPROVED_ARENA_PREVIEW_PROOF_MISSING_OR_STALE")
     if check_live_preview:
         # Reuse the same permanent exact-PR/CI/Preview verification path.
         checked = verify_pr_checks_and_preview(
@@ -226,6 +235,7 @@ def verify_gate2_ready_chain(
         "preview_verification_sha256": verify_ref["sha256"],
         "preview_request_id": previous_id,
         "preview_main_sha": prev_main,
+        **({"approved_home_arena_presentation": card} if card is not None else {}),
     }
 
 
@@ -474,13 +484,22 @@ def run_permanent_production_proof(
             and "production" in str(deployment.get("environment", "")).casefold(),
             "PRODUCTION_EXACT_DEPLOYMENT_MISMATCH",
         )
+        from home_arena_presentation import verify_approved_card
+        card = verify_approved_card(proof_repo, merge_sha, school)
+        previous = authority.get("approved_home_arena_presentation")
+        require((card is None) == (previous is None), "PRODUCTION_APPROVED_ARENA_AUTHORITY_MISSING")
+        if card is not None:
+            require(all(previous.get(k) == card[k] for k in ("approved_model_sha256", "model_sha256", "preview_sha256")),
+                    "PRODUCTION_APPROVED_ARENA_AUTHORITY_DRIFT")
         checked = release_school.production_data_check(
-            proof_repo, school, merge_sha, changed_paths
+            proof_repo, school, merge_sha,
+            changed_paths + (["site/data/venue-name-periods.json"] if card is not None else [])
         )
-        if direct_card is not None:
-            expected_asset = git_show_bytes(request["target_sha"], "site/index.html", cwd=repo)
-            require((proof_repo / "site/index.html").read_bytes() == expected_asset,
-                    "PRODUCTION_DIRECT_CARD_MERGE_ASSET_MISMATCH")
+        if direct_card is not None or card is not None:
+            expected_asset = (proof_repo / "site/index.html").read_bytes()
+            if direct_card is not None:
+                require(git_show_bytes(request["target_sha"], "site/index.html", cwd=repo) == expected_asset,
+                        "PRODUCTION_DIRECT_CARD_MERGE_ASSET_MISMATCH")
             from urllib.request import Request, urlopen
             check = Request(release_school.PRODUCTION_BASE + "/?release=" + merge_sha,
                             headers={"Cache-Control": "no-cache",
@@ -518,5 +537,6 @@ def run_permanent_production_proof(
         "owner_gate_2_verification_sha256": authority["owner_gate_2_verification_sha256"],
         "permanent_merged_main_gates": "PASS",
         "exact_production_json": "PASS",
-        **({"exact_production_card_asset": "PASS"} if direct_card is not None else {}),
+        **({"exact_production_card_asset": "PASS"} if direct_card is not None or card is not None else {}),
+        **({"approved_home_arena_presentation": card} if card is not None else {}),
     }

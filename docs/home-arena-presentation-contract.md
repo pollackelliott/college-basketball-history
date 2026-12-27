@@ -80,6 +80,8 @@ approval and Freeze evidence (no six-file schema change). For already approved
 pre-contract cards, preserve the exact original approval; do not reopen or
 retrofit an immutable Freeze solely for this standard.
 
+The existing Stage 4 author and closeout automatically carry the exact manifested final owner-card approval, model bytes and deterministic preview into the existing `source-notes.md` evidence block, with a matching digest marker in `notes.md`. Stage 6/Freeze acceptance checks these bytes; the existing sealed Phase 0 chronology identity proof supplies the only permitted physical ID rebase. Keep the final approval record with the model and preview hashes in the existing manifested checkpoint. Expansion authoring preserves the same block in its existing notes members. Do not request another owner decision. Previously approved legacy cards without a structured model remain unchanged.
+
 The machine model for the public comparison is JSON with exactly `rows` (list)
 and `note` (string, empty if none), optionally `precision_exceptions` (mapping
 of venue ID to exact owner-approved finer-precision range). Each row has `venue_id`, `name`, `years`,
@@ -106,6 +108,8 @@ adjudicator. Include its PASS/model hash and exact ref in release evidence.
 Require the same comparison at independent Production proof against merged
 main, alongside existing exact deployed HTML/JSON and deployment checks.
 The helper does not itself authenticate a deployment or replace either gate.
+
+Release readiness and the initial exact technical Preview record `approved_home_arena_presentation` automatically. A `CORRECTION_REQUIRED` result is only a technical predecessor for the existing direct-card refresh; it is not permission to present Gate 2 to the owner. Reuse the original Research approval and exact rebased model in that proof, without asking the owner again. The existing Gate 2 approval and independent Production paths require exact PASS and matching model hashes; Production also verifies the live HTML asset and the public renderer inputs. No additional owner gate or research stage is introduced.
 
 Use the existing chronology accounting, archived projection, guarded
 annotation and exact card-configuration machinery. If the default rendering

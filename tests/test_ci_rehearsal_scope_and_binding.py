@@ -831,5 +831,53 @@ class ResearchInstallationScopeTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
 
 
+    def test_exact_approved_card_scope_repeats_renderer_and_release_proof(self):
+        import ci_stage2_rehearsal_scope as guard
+        base, witness, head = guard.APPROVED_CARD_BASE, guard.APPROVED_CARD_WITNESS, "a" * 40
+        paths = guard.APPROVED_CARD_PATHS | guard.APPROVED_CARD_ROUTING
+        def read_git(repo, *args):
+            if args[0] == "ls-remote":
+                return (guard.APPROVED_CARD_CONTROL + " " + guard.APPROVED_CARD_CONTROL_REF).encode()
+            if args[0] == "rev-list":
+                values = ([head, witness] if args[-1] == head else
+                          [witness, guard.APPROVED_CARD_ORIGINAL, base])
+                return " ".join(values).encode()
+            if args[0] == "rev-parse":
+                if args[-1] == witness + "^{tree}":
+                    return guard.APPROVED_CARD_TREE.encode()
+                return args[-1].split(":", 1)[1].encode()
+            if args[0] == "diff":
+                selected = guard.APPROVED_CARD_PATHS if args[-1] == base + ".." + witness else guard.APPROVED_CARD_ROUTING
+                return b"\0".join(p.encode() for p in selected) + b"\0"
+            raise AssertionError(args)
+        with patch.object(guard, "git", side_effect=read_git), \
+                patch.object(guard.shutil, "which", return_value="/usr/bin/node"), \
+                patch.object(guard.subprocess, "run") as run:
+            self.assertTrue(guard.exact_approved_card_scope(ROOT, base, head, paths))
+            self.assertEqual(run.call_count, 4)
+            run.reset_mock()
+            self.assertFalse(guard.exact_approved_card_scope(ROOT, "b"*40, head, paths))
+            self.assertFalse(guard.exact_approved_card_scope(ROOT, base, head, paths | {"site/index.html"}))
+            run.assert_not_called()
+        for defect in ("ls-remote", "rev-list", "tree", "blob", "diff"):
+            def drift(repo, *args):
+                if (args[0] == defect or
+                        (defect == "tree" and args[-1] == witness + "^{tree}") or
+                        (defect == "blob" and args[0] == "rev-parse" and args[-1].startswith(head + ":"))):
+                    return b"wrong"
+                return read_git(repo, *args)
+            with self.subTest(defect=defect), patch.object(guard, "git", side_effect=drift), \
+                    patch.object(guard.subprocess, "run") as run:
+                self.assertFalse(guard.exact_approved_card_scope(ROOT, base, head, paths))
+                run.assert_not_called()
+        with patch.object(guard, "git", side_effect=read_git), \
+                patch.object(guard.shutil, "which", return_value="/usr/bin/node"), \
+                patch.object(guard.subprocess, "run", side_effect=subprocess.CalledProcessError(1, "regression")):
+            with self.assertRaises(subprocess.CalledProcessError):
+                guard.exact_approved_card_scope(ROOT, base, head, paths)
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
+
+
+
 if __name__ == "__main__":
     unittest.main()

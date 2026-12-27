@@ -141,6 +141,9 @@ def verify_pr_checks_and_preview(
     )
     chronology = (release_school.preview_chronology_check(repo, school_key, target_sha, url)
                   if school_key is not None else None)
+    from home_arena_presentation import verify_approved_card
+    card = (verify_approved_card(repo, target_sha, school_key, allow_mismatch=True)
+            if school_key is not None else None)
     # Refuse any exact PR-head or body change during CI/Preview monitoring.
     _require(
         check_pr_identity(
@@ -153,6 +156,7 @@ def verify_pr_checks_and_preview(
     )
     return {
         **({"principal_chronology_preview": chronology} if chronology is not None else {}),
+        **({"approved_home_arena_presentation": card} if card is not None else {}),
         "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
         "status": "OWNER_GATE_2_READY",
         **identity,

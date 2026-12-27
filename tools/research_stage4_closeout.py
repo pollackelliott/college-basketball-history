@@ -2069,6 +2069,12 @@ def closeout(
                 and parent_status["research_base_sha"] != parent_manifest["research_base_sha"]):
             raise ValueError("Stage 3B chronology Research base conflict")
         verify_package_accounting((package_dir / "source-notes.md").read_text(encoding="utf-8"), chronology)
+        from home_arena_presentation import checkpoint_card_authority, read_card_authority
+        expected_card = checkpoint_card_authority(parent_zip, parent_layout["prefix"], parent_manifest, school_key)
+        actual_card = read_card_authority((package_dir / "source-notes.md").read_text(encoding="utf-8"),
+                                          school_key, notes=(package_dir / "notes.md").read_text(encoding="utf-8"))
+        if actual_card != expected_card:
+            raise ValueError("Stage 4 changed or omitted the exact approved arena presentation authority")
         _, parent_rows = read_csv_bytes(
             parent_zip.read(parent_layout["ledger_path"])
         )

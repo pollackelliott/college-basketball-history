@@ -1076,6 +1076,85 @@ def prove_tulane_widening_successor(repo, head, output):
     print("EXACT_POSTSEAL_WIDENING_REPLAY_PASS")
 
 
+
+# Exact one-use approved arena-card authority repair after independently
+# verified Production. PR #881's original candidate passed the full suite
+# (run 52152612464) and six other workflows; live Stage 2 rehearsal stopped
+# because no Stage 2 lane exists (run 52152612529). The refreshed witness
+# includes only the disjoint Temple registry advance. Repeat the actual
+# renderer/authority and release regressions on the exact routing successor.
+# This is not a general exemption for idle controllers or tooling branches.
+APPROVED_CARD_BASE = "f9a68f1d94cde8bda4aee3e340b005d1b4eb35f2"
+APPROVED_CARD_ORIGINAL = "0c2636e9f7ff293b8bba560482fdddc14fec891c"
+APPROVED_CARD_WITNESS = "79dcd54d0a2c0f4cde74c54f072ba4f566213b9e"
+APPROVED_CARD_TREE = "5e2f59cc63cd29739a217a15a2805521096bd33e"
+APPROVED_CARD_CONTROL = "baf1dedc5f396060163f126f9ac6bec3d89feb8e"
+APPROVED_CARD_CONTROL_REF = "refs/heads/control/remote-implementation"
+APPROVED_CARD_PATHS = frozenset({
+    "docs/home-arena-presentation-contract.md",
+    "tests/test_home_arena_presentation_contract.py",
+    "tests/test_remote_implementation_production.py",
+    "tests/test_remote_implementation_release_readiness.py",
+    "tools/all_history_expansion_freeze.py",
+    "tools/home_arena_presentation.py",
+    "tools/home_chronology_publication_authority.py",
+    "tools/onboarding_hardening.py",
+    "tools/release_school.py",
+    "tools/remote_implementation_production.py",
+    "tools/remote_implementation_release_preview.py",
+    "tools/remote_implementation_release_readiness.py",
+    "tools/remote_implementation_runner.py",
+    "tools/remote_implementation_verify.py",
+    "tools/research_stage4.py",
+    "tools/research_stage4_closeout.py",
+})
+APPROVED_CARD_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_approved_card_scope(repo, base, head, paths):
+    witness = APPROVED_CARD_WITNESS
+    if base != APPROVED_CARD_BASE or set(paths) != APPROVED_CARD_PATHS | APPROVED_CARD_ROUTING:
+        return False
+
+    def control_fixed():
+        return git(repo, "ls-remote", "origin", APPROVED_CARD_CONTROL_REF).decode().split() == [
+            APPROVED_CARD_CONTROL, APPROVED_CARD_CONTROL_REF]
+
+    try:
+        if not control_fixed():
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [head, witness]:
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", witness).decode().split() != [
+                witness, APPROVED_CARD_ORIGINAL, base]:
+            return False
+        if git(repo, "rev-parse", witness + "^{tree}").decode().strip() != APPROVED_CARD_TREE:
+            return False
+        for older, newer, expected in (
+                (base, witness, APPROVED_CARD_PATHS),
+                (witness, head, APPROVED_CARD_ROUTING)):
+            raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+            if {p.decode("utf-8") for p in raw.split(b"\0") if p} != expected:
+                return False
+        if not all(git(repo, "rev-parse", head + ":" + path) ==
+                   git(repo, "rev-parse", witness + ":" + path) for path in APPROVED_CARD_PATHS):
+            return False
+    except (subprocess.CalledProcessError, ValueError, KeyError):
+        return False
+    require(shutil.which("node"), "actual desktop/mobile renderer proof requires Node")
+    for pattern in ("test_home_arena_presentation_contract.py",
+                    "test_remote_implementation_release_readiness.py",
+                    "test_remote_implementation_production.py",
+                    "test_home_chronology_publication_authority.py"):
+        subprocess.run(["python", "-m", "unittest", "discover", "-s", "tests", "-p", pattern, "-v"],
+                       cwd=repo, check=True)
+    require(control_fixed(), "approved card maintenance control moved during proof")
+    return True
+
+
 def exact_scope(repo, base, head, ref, event, *, widening_proof_dir=None):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -1132,7 +1211,8 @@ def exact_scope(repo, base, head, ref, event, *, widening_proof_dir=None):
             require(exact_tulane_widening_scope(repo, base, head, paths, ref),
                     "widening authority moved during independent proof")
     if (exact_research_delivery_scope(repo, base, head, paths) or
-            exact_research_installation_scope(repo, base, head, paths)):
+            exact_research_installation_scope(repo, base, head, paths) or
+            exact_approved_card_scope(repo, base, head, paths)):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",

@@ -269,10 +269,11 @@ class RemoteReleaseReadinessTests(unittest.TestCase):
         self.assertFalse(packet["pr_created_by_runner"])
         self.assertFalse(packet["owner_gate_2"])
 
+    @patch("home_arena_presentation.verify_approved_card", return_value={"status": "CORRECTION_REQUIRED"})
     @patch.object(ready.release_school, "run_gates")
     @patch.object(ready.release_school, "verify_committed_change_boundary", return_value=["data/canonical/games.csv"])
     @patch.object(ready, "git")
-    def test_readiness_runs_permanent_gates_without_pr_or_merge(self, mock_git, mock_boundary, mock_gates):
+    def test_readiness_runs_permanent_gates_without_pr_or_merge(self, mock_git, mock_boundary, mock_gates, card):
         from tempfile import TemporaryDirectory
         mock_git.return_value.stdout = TARGET + "\n"
         request, storage = sample()
@@ -287,6 +288,8 @@ class RemoteReleaseReadinessTests(unittest.TestCase):
             self.assertEqual(report["status"], "RELEASE_READINESS_PASS")
             self.assertFalse(report["pr_created"])
             self.assertFalse(report["owner_gate_2"])
+            self.assertEqual(report["approved_home_arena_presentation"]["status"], "CORRECTION_REQUIRED")
+            card.assert_called_once_with(root, TARGET, SCHOOL, allow_mismatch=True)
             self.assertEqual(mock_boundary.call_count, 2)
             mock_gates.assert_called_once()
 
