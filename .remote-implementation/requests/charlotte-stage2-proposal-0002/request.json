@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-stage2-proposal-0002",
+  "school_key": "charlotte",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "f04c145804efda59ca0551d42417a9673ad4ad45",
+  "previous_control_state_sha256": "501d27f70bf450ee30bf5ecb2d72f20b7e04865e8b4cb140e9264a5044bda460",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "creation_provenance": {
+    "origin": "Independently verified blocked proposal checkpoint 1218; exact two-game owner corrections and supplied contemporary newspaper screenshot evidence. Both existing global/local venue identities reused. No other recommendation changed.",
+    "authorization": "Existing Stage 2 authority plus exact owner correction for USC December 7 1996 and VCU March 7 1992. Read-only proposal rehearsal only. Consolidated Gate 1 approval not granted."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "5af0c00ac1e8650f22155084f832feb2fb8246f73b567a7f7b80015f89b27b52"
+  },
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/charlotte-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "4ddbaa0ec9698648a969a3d3fd3f762e9c9d4cf4876ebdfa2f177b2060ccb918"
+  }
+}
