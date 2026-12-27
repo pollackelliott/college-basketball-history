@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "temple",
+  "checkpoint": "0011",
+  "stage": "3A-0",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "owner_authorization_verbatim": "Authorized. Proceed",
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "current_main_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "parent_registration_commit": "2ae335d27be8bd0fab25774ff3048a3062ab4a66",
+  "parent_artifact_sha256": "f7f84caaf0ad61cfa237b9be8e8c54ac747bbe04bc14f3b4a48554b37ddff484",
+  "artifact_filename": "temple-stage3a0-complete-0011.zip",
+  "artifact_bytes": 4938189,
+  "artifact_sha256": "3c7337145ca118185467d70873ebd187f14d0296010a81749a279bc3f57356f6",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 102,
+  "parent_members_preserved_byte_identical": 90,
+  "identified_games": 3213,
+  "wins": 2024,
+  "losses": 1189,
+  "partition": {
+    "regular_season": 2983,
+    "postseason": 230,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 0,
+    "OPPONENT_HOME": 0,
+    "NEUTRAL": 0,
+    "UNKNOWN": 2983
+  },
+  "date_blank_count": 418,
+  "stage3a0_status_sha256": "59b1e0d8426934f632750416391ead58bca4d7ace960523533a2b7a757a63f35",
+  "input_ledger_sha256": "720fbe96c169ba60141211a268cc0d1fe4f976b6aa290e9cc7e21c0bd7637097",
+  "unknown_queue_sha256": "284bd553e85f141ba1aba694d000908415d432974bacaab55982948cb8661749",
+  "postseason_queue_sha256": "4b72f9b51849d82cb6b46e0c65cf1df488a8d328bb8c120a7c7a1ba64541f196",
+  "independent_verification": {
+    "status": "PASS",
+    "report_sha256": "dba9465cbe9983f8cb4cfb0c4e2e228462ca75f837d6f8560bb70527c906b710",
+    "permanent_replay_byte_identical": true,
+    "permanent_manifest_entries_verified": 13,
+    "tool_artifact_id": 17995990366,
+    "tool_bundle_files_verified": 3
+  },
+  "external_historical_research_used": false,
+  "next_action": "STAGE_3A_1_AFTER_OWNER_AUTHORIZATION"
+}
