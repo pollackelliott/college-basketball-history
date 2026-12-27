@@ -1270,18 +1270,19 @@
     "charlotte-stage2-gate1-fill-0001",
     "charlotte-stage2-preseal-0001",
     "charlotte-stage2-seal-0001",
-    "charlotte-stage2-apply-0001"
+    "charlotte-stage2-apply-0001",
+    "charlotte-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "charlotte-release-readiness-0001",
+  "active_request_sha256": "bd61650cf15db70d3bbad284acede1c4f4e9edd01e8efa0cda65fa4ffbb8d493",
+  "active_school_key": "charlotte",
+  "active_target_branch": "data/charlotte-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2534,8 +2535,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/charlotte/charlotte-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "e4372b0b5f519ab3204de0df786187b13b73c690b07255bfd4868f0a59cd9edd"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52083182640",
+  "lock_acquisition_request_commit": "e71d33e12a017a2a06423d0da851bf4a4d14b37c",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }

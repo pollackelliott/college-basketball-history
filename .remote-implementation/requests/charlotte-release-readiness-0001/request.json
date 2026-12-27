@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "charlotte-release-readiness-0001",
+  "school_key": "charlotte",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "9f8498a0ada2f5ac90526f7799cc5a511c0ef851",
+  "previous_control_state_sha256": "a717ea93a9aaa096b03b1d71c7b2556bb3e025e909195d576e94978ab24566e5",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "creation_provenance": {
+    "origin": "Owner Continue following independently verified Charlotte sealed apply checkpoint 1223 9f8498a0ada2f5ac90526f7799cc5a511c0ef851.",
+    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/charlotte/charlotte-stage2-apply-0001/successor-manifest.json",
+    "sha256": "3d7f2fbb7c4a4794419e8f2b9b84f2e50a457427d2ce5851e53e756a2bca99e7"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "2268b9f9ef90f54b480416d1424d18af74795e4b84f6974e5317a8fb4a7a9731"
+  },
+  "approved_plan_hash": "3cfb508043e4ecc034ed5051a9243c66ea7efc9168f03eadb51299a3155ff8de",
+  "release_manifest_sha256": "7b3f9278e64007d406d971aa3bc71f73bb8416f68fc1f709b14f07ed86adf95f",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "charlotte-release-preview-0001"
+  }
+}
