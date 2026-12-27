@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0032",
+  "stage": "STAGE_3A1",
+  "status": "PAIRED_NOTATION_AND_ANCIENT_POPULATION_CONVERGENCE_EXACT_PARTITION_REPAIR_PENDING",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "parent_registration_commit": "d8965b60bf2e6b34a35df7859641c83a77813236",
+  "protected_main_sha": "e83fedb82ee97bfe8c4a71ca4270b391c5501113",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_checkpoint_sha256": "cbe8c299464b22168ff45d842f7b39a9f4da712be8d393a2f1ec99c7bed656a2",
+  "artifact_filename": "east-carolina-stage3a1-convergence-0032.zip",
+  "artifact_bytes": 9269728,
+  "artifact_sha256": "ac887cd18b1d8f5a84d3b512a0dbffedb32dc42341d23c643062b5888bf0da9f",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "f7821b200acd491e0545f7514f1336440069ac8910d0a3ee36acf070a59bbb96",
+  "manifest_members_verified": 31,
+  "structured_stage3a1_ledger_sha256": "c2f8ca859eed0f5949886e7549cc7dc56c51f0aa450a1ecbbfb7fdffb958ce55",
+  "parent_ledger_sha256": "263e80e71e469dbc2aed03ba1e3f6bf7f07f92614969db109ccdecbd26574529",
+  "site_delta_sha256": "da6adc3704908d3f27daf4f6513919fae9c2e9cadc0fdd5d9e6546ff11e000a0",
+  "residual_queue_sha256": "7bd3b8d0f5dc9e4832fa3897e2446d222073173b836d5b2e70c324efb165a223",
+  "researched_unresolved_sha256": "990b8acf6bbb992d15707909639f513b76742309f447571e27bdb36e040c33aa",
+  "game_type_conflict_sha256": "cfad47abaf33ce9a020e54c690e3ef8bfb60d833c4c2b73289403ef200b876fd",
+  "status_sha256": "f450850e4b0134e31fbecf2bc916ceab2c920fa598df2658c8956ed298444901",
+  "evidence_sha256": "3e4a932e3d0c49539afc62646230f61531fd52e41dda253907099a739ed10061",
+  "source_family_review_sha256": "cb41cf1b8420782fdb4250db79027496bd9630968e9189bfd69cb30355efd7b3",
+  "identified_games": 2441,
+  "wins": 1177,
+  "losses": 1264,
+  "regular_season": 2322,
+  "postseason": 119,
+  "regular_site_census": {
+    "HOME": 998,
+    "AWAY": 935,
+    "NEUTRAL": 107,
+    "UNKNOWN": 282
+  },
+  "newly_resolved": 46,
+  "site_delta_counts": {
+    "HOME": 45,
+    "AWAY": 1
+  },
+  "methods": {
+    "SYSTEMATIC_PAIRED_COLLEGE_NOTATION_CONVENTION": 43,
+    "SYSTEMATIC_EXACT_RECIPROCAL_SITE_NOTATION": 2,
+    "SYSTEMATIC_CONTEMPORARY_INSTITUTIONAL_NARRATIVE": 1
+  },
+  "researched_unresolved_ancient_population": 251,
+  "remaining_queue_rows": 31,
+  "remaining_queue_classes": {
+    "TRANSITION_ERA_NEUTRAL_CONVENTION_NOT_ESTABLISHED": 28,
+    "EVENT_CODE_EXCEPTION": 3
+  },
+  "material_partition_conflict": {
+    "game_id": "ECU-1952-53-019",
+    "opponent": "Guilford College",
+    "accepted_score": "85-57",
+    "competing_conference_score": "65-57",
+    "current_type": "REGULAR_SEASON",
+    "proposed_type": "POSTSEASON",
+    "proposed_subtype": "CONFERENCE_TOURNAMENT",
+    "status": "PROPOSED_NOT_APPLIED",
+    "evidence": [
+      "https://ecupirates.com/sports/2016/7/7/sports-m-baskbl-spec-rel-m-baskbl-postseason-html",
+      "https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=31"
+    ]
+  },
+  "verification": "PASS_PERSISTED_MANIFEST_AND_EXACT_PARENT_FIELD_PRESERVATION",
+  "preservation": "All 2441 game IDs, scores, results, dates, raw fields, existing known site values, game types, 119 postseason rows, inherited opponent/scope/coverage and approved accounting authority preserved. Exact parent embedded. No shared or canonical mutation.",
+  "limitations": "251 pre-1947 unknowns research-accounted under bounded population-level convergence, not a publication waiver. Transition paired notation limited to corroborated ordinary distinct college series; excludes specific contradictions, repeated scores, suspected postseason and service-team/special-event rows. Angelo State original preseason schedule image inaccessible; competing site claims retained. Tampa event hosting not directly established. No Stage 3A-1 completion.",
+  "next_action": "Resolve exact Guilford type correction under appropriate owner authority without changing score or game population; finish bounded remaining transition/event residuals, independently verify Stage 3A-1, stop at Stage 3A-2 authorization."
+}
