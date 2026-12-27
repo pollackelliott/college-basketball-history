@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0036",
+  "proposal_registration_commit": "9dc6fd6058a9f74404cb8b7ff15bbf60a78e0b31",
+  "proposal_artifact_sha256": "05e1ca550d585aa85be051bb9f4eb46f9baaab57f313c34f1b19a6298cae192c",
+  "proposal_model_sha256": "cb7c9f975d8a213b64e69a435c1647971b207f9fcf53d992b1370a2b43e62511",
+  "owner_verbatim": "Please remove “formerly memorial gymnasium” and “formerly mines coliseum”. Then I approve. Proceed",
+  "display_only_changes": [
+    {
+      "venue_key": "christenbury-memorial-gymnasium-ecu",
+      "remove_former_name": "Memorial Gymnasium"
+    },
+    {
+      "venue_key": "minges-coliseum",
+      "remove_former_name": "Minges Coliseum"
+    }
+  ],
+  "approved_card_display": [
+    [
+      "Wright Gymnasium",
+      "Unknown–1952",
+      "Formerly Campus Building"
+    ],
+    [
+      "Christenbury Memorial Gymnasium",
+      "1952–1967",
+      ""
+    ],
+    [
+      "Williams Arena at Minges Coliseum",
+      "1967–Present",
+      ""
+    ]
+  ],
+  "approved_game_dispositions": [
+    {
+      "id": "ECU-1964-65-011",
+      "site": "HOME",
+      "city": "Wilmington",
+      "state": "NC",
+      "venue_status": "RESEARCHED_UNRESOLVED_HOME_VENUE"
+    },
+    {
+      "id": "ECU-2007-08-007",
+      "site": "NEUTRAL",
+      "venue": "Verizon Center",
+      "city": "Washington",
+      "state": "DC"
+    }
+  ],
+  "preservation": "Historical aliases, tenures, physical identities and all 2441 games retained. Approval applies to exact revised display only; model and preview regeneration, site correction and independent verification remain required.",
+  "protected_main_sha": "80263468078903a88aa73e246ac0f6ff47bf6bf6"
+}
