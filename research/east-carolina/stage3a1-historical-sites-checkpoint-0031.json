@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0031",
+  "stage": "STAGE_3A1",
+  "status": "HISTORICAL_RECIPROCAL_EVENT_AND_YEARBOOK_PASS_RESIDUAL_PENDING",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "parent_registration_commit": "0d97ab47686568b7ea149cb24850b2ef990ae551",
+  "protected_main_sha": "e83fedb82ee97bfe8c4a71ca4270b391c5501113",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_checkpoint_sha256": "e8e54c920384ff6a3b203194f7bdaa119737bef26a086e724ba09254ca129630",
+  "artifact_filename": "east-carolina-stage3a1-historical-sites-0031.zip",
+  "artifact_bytes": 8950550,
+  "artifact_sha256": "cbe8c299464b22168ff45d842f7b39a9f4da712be8d393a2f1ec99c7bed656a2",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "099c58c34cc1f7666d8b849a0a34c0ffaaa5054f2a6336e4d40fb5a71a347bd0",
+  "manifest_members_verified": 26,
+  "structured_stage3a1_ledger_sha256": "263e80e71e469dbc2aed03ba1e3f6bf7f07f92614969db109ccdecbd26574529",
+  "parent_ledger_sha256": "909ac13ec8b2dd86523de029741ec32569fe741c7e2a96a72cd245c2c16003b2",
+  "site_delta_sha256": "b5dc6336be02d75da7f990d96b7d97005a8ab92cf057c91db4c14517a4c6014f",
+  "residual_queue_sha256": "2c796670f479c4d92cf3072cd90be1c065570cbcc5037c791320a770c54795cc",
+  "status_sha256": "f107357161459a2dd8ceb69ba5e6e92af2caddbf35f47326fc67faf631390e4c",
+  "evidence_sha256": "4b1989baa60a930cda1ebda0ead4c2f1073dabd1aeb539c20c7da0e3b8be63e3",
+  "source_family_review_sha256": "05985816083b608f66b647f76a647c072f273c3addeadd1f8eb18e37d5f6d424",
+  "identified_games": 2441,
+  "wins": 1177,
+  "losses": 1264,
+  "regular_season": 2322,
+  "postseason": 119,
+  "regular_site_census": {
+    "HOME": 953,
+    "AWAY": 934,
+    "NEUTRAL": 107,
+    "UNKNOWN": 328
+  },
+  "newly_resolved": 15,
+  "site_delta_counts": {
+    "HOME": 7,
+    "AWAY": 2,
+    "NEUTRAL": 6
+  },
+  "methods": {
+    "SYSTEMATIC_EXACT_RECIPROCAL_SITE_NOTATION": 6,
+    "SYSTEMATIC_EVENT_HOST_CLASSIFICATION": 6,
+    "SYSTEMATIC_CONTEMPORARY_INSTITUTIONAL_NARRATIVE": 3
+  },
+  "remaining_queue_rows": 328,
+  "remaining_queue_classes": {
+    "EARLY_UNMARKED_ERA": 242,
+    "SUPPLEMENT_OR_LITERAL_MISMATCH": 10,
+    "TRANSITION_ERA_NEUTRAL_CONVENTION_NOT_ESTABLISHED": 72,
+    "EVENT_CODE_EXCEPTION": 4
+  },
+  "verification": "PASS_PERSISTED_MANIFEST_AND_EXACT_PARENT_FIELD_PRESERVATION",
+  "preservation": "All 2441 game IDs, accepted site values, original source fields, scores, dates, all 119 postseason rows and inherited authoring authority preserved. Exact parent embedded. No shared or canonical mutation.",
+  "limitations": "Original Camp Lejeune, EIU and yearbook images inaccessible; extracted institutional text and corroborating event evidence explicitly recorded. WCU conflicting reciprocal scores retained. No H/A/N assignment from geography alone. No terminalization or Stage 3A-1 completion claimed.",
+  "next_action": "Finish four event exceptions; consolidate remaining historical systematic source opportunities and proportionately converge exhausted populations with explicit dispositions. No Stage 3A-2."
+}
