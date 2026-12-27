@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "charlotte-release-readiness-0001",
+  "request_id": "charlotte-release-preview-0001",
   "school_key": "charlotte",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "9f8498a0ada2f5ac90526f7799cc5a511c0ef851",
-  "previous_control_state_sha256": "a717ea93a9aaa096b03b1d71c7b2556bb3e025e909195d576e94978ab24566e5",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "4f81501bd186e24d36fa252d84c6cb03577e0bd3",
+  "previous_control_state_sha256": "18ddde61ca2d5bd77934a8e432eb604b993bc002b90b02e87c68b01c81ef9eaa",
   "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
   "creation_provenance": {
-    "origin": "Owner Continue following independently verified Charlotte sealed apply checkpoint 1223 9f8498a0ada2f5ac90526f7799cc5a511c0ef851.",
-    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+    "origin": "Independent Charlotte release readiness checkpoint 1224 4f81501bd186e24d36fa252d84c6cb03577e0bd3 and exact packet-created PR #878.",
+    "authorization": "Existing owner-authorized release preparation through Owner Gate 2 readiness only; no merge or Production authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/charlotte-onboarding",
   "target_sha": "20c33a7b17daa4e45144d10d1031712b9136d650",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/charlotte/charlotte-stage2-apply-0001/successor-manifest.json",
-    "sha256": "3d7f2fbb7c4a4794419e8f2b9b84f2e50a457427d2ce5851e53e756a2bca99e7"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/charlotte/charlotte-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "4221b7887289a376aff0fafa62b31b85c329a8acec6cf956539da839ef3e13fc"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/charlotte/charlotte-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "2268b9f9ef90f54b480416d1424d18af74795e4b84f6974e5317a8fb4a7a9731"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/charlotte/charlotte-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "4cd2f01b0bb3c16fc212f22becf66c0a84695b1ec7ee1fc98abb55942ccdc1f8"
   },
   "approved_plan_hash": "3cfb508043e4ecc034ed5051a9243c66ea7efc9168f03eadb51299a3155ff8de",
   "release_manifest_sha256": "7b3f9278e64007d406d971aa3bc71f73bb8416f68fc1f709b14f07ed86adf95f",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "charlotte-release-preview-0001"
-  }
+  "pr_number": 878
 }
