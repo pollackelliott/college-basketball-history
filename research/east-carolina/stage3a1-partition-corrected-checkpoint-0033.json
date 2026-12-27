@@ -1,0 +1,32 @@
+{
+  "checkpoint": "0033",
+  "school_key": "east-carolina",
+  "stage": "STAGE_3A1",
+  "status": "OWNER_APPROVED_PARTITION_CORRECTION_APPLIED_RESIDUAL_PENDING",
+  "parent_registration_commit": "26ec38575a1128363e54fab3dde85cd708263b97",
+  "protected_main_sha": "80263468078903a88aa73e246ac0f6ff47bf6bf6",
+  "artifact_filename": "east-carolina-stage3a1-partition-corrected-0033.zip",
+  "artifact_sha256": "d6c21b275bb40b4cc9ca802db1c6640483df32d56ba8303115286dd4fd972def",
+  "artifact_bytes": 9588967,
+  "manifest_sha256": "2af5f72a0ca666699cb69edeeb5f1e7be66359c0b84671e9b7b6f27f19c2eef2",
+  "manifest_members_verified": 32,
+  "ledger_sha256": "9b6a47b1d40e10f30d132b98aa932a0e52448fc17c58ddb0cf45c25974fb7e06",
+  "handoff_sha256": "007c223a81e43ee44084ca1d7d44b6afa2c259e40a4cd68f14c8129f9f1032eb",
+  "queue_sha256": "d961e6c1a76a4586f57a85b3f6d94b315aa3e253bb0ea99962160e598796cdca",
+  "games": 2441,
+  "regular_season": 2321,
+  "postseason": 120,
+  "site_census": {
+    "HOME": 998,
+    "AWAY": 935,
+    "NEUTRAL": 107,
+    "UNKNOWN": 281
+  },
+  "researched_unresolved": 251,
+  "active_residuals": 30,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "correction": "ECU-1952-53-019 only; owner-approved partition overlay; score and other historical fields preserved",
+  "next_action": "Finish 27 transition and 3 event residuals; permanent closeout and independent verification outstanding"
+}
