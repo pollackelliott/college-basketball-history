@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0026",
+  "stage": "STAGE_3A0",
+  "status": "COMPLETE_INDEPENDENT_REPLAY_PASS",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "owner_authorization": "Authorized. Continue",
+  "parent_registration_commit": "e1bf5d9b32433251d9ea522b2012569b5ec8cd5b",
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "artifact_filename": "east-carolina-stage3a0-complete-0026.zip",
+  "artifact_bytes": 7519421,
+  "artifact_sha256": "fab2051f3108740f7de89a710270361743987a73e4c9b7c5b3123cb2289a55f3",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "checkpoint_manifest_sha256": "4be6b17915b5f2b0f52f3faaec13a49b5993f06dab6086236eee2b765682451b",
+  "checkpoint_members_verified": 16,
+  "permanent_manifest_sha256": "ced7641e10ba35574fa5e9c2807e0a7ae8c633e8aec80393fb88048511bd52c2",
+  "permanent_manifest_entries_verified": 13,
+  "status_sha256": "3de99c2fe058265bfda3dd6e6f41ce7b145db70e0e336cc9655697a529146acb",
+  "independent_replay_sha256": "388d2679ff1fb71e37aa6fe281e4370c96f59f28075f8384f650f70fa097fc2d",
+  "independent_replay": "PASS_BYTE_IDENTICAL_OUTPUT_TREE",
+  "runtime_artifact_id": 17943108803,
+  "runtime_workflow_id": 52030058956,
+  "runtime_artifact_sha256": "129aa52ab3bf5f26726f969470b3d690515a02df4becf2db84c35e553ecb71b6",
+  "portable_verification": "COMPLETE_3_FILES_ZERO_DEFECTS",
+  "input_checkpoint_sha256": "e1ac30f0d04eafe705a56c03db85b93b8092d1f3c8bba1ab91b61c231dbbecc9",
+  "source_ledger_sha256": "9f77a2347c7a2a36f1685d9af4c51a31f48ad9a4debc6a19ed2b7e03b2bf588a",
+  "input_ledger_sha256": "65172025e04e6ff189318ec30db35bbe655582ede32e8b26ebc66b914f25e988",
+  "ledger_rows": 2441,
+  "partition": {
+    "regular_season": 2322,
+    "postseason": 119,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 2,
+    "OPPONENT_HOME": 915,
+    "NEUTRAL": 0,
+    "UNKNOWN": 1405
+  },
+  "readiness": {
+    "ready": true,
+    "blocking_defects": {},
+    "date_blank_count": 2438
+  },
+  "external_historical_research_used": false,
+  "project_evidence_reuse_performed": false,
+  "stage4_authoring_carried": {
+    "opponents_sha256": "c17a10ed6bddcf2f8e30ef825f083ce7f32d3bf3d73f68d9e814288b071c0cda",
+    "institutional_scope_sha256": "6641e5404034851926ca692aa2b675b4a914c5eb44e0fb34edc1689bd9cccc3f",
+    "season_coverage_sha256": "3f977c6125fb6573628f0ba2862e12d107f31498b5b35916d8ba7fad19587df3"
+  },
+  "limitations": "UNKNOWN and zero currently assigned NEUTRAL rows are mechanical pre-research classifications, not historical conclusions. Permanent readiness reports 2438 blank standardized dates, with literal source dates preserved in parent; no date reconstruction performed in Stage 3A-0. All Stage 2 bytes embedded unchanged.",
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY; Stage 3A-1 H/A/N completion upon ordinary owner authorization."
+}
