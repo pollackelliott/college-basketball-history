@@ -1064,6 +1064,11 @@ def research_portfolio_report(
             principal_accounting = {"status": "BLOCKED", "errors": [str(exc)],
                                     "historical_source_exhaustion_verified": False}
         errors.extend(principal_accounting["errors"])
+        from home_arena_presentation import read_card_authority
+        try:
+            read_card_authority(source_notes, school_key, notes=(root / "notes.md").read_text(encoding="utf-8"))
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            errors.append(f"approved arena presentation authority: {exc}")
         coverage = _research_coverage_report(source_notes, games)
         errors.extend(coverage["errors"])
         warnings.extend(coverage["warnings"])

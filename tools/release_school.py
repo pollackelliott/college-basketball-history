@@ -590,7 +590,10 @@ def prepare(
         timeout,
     )
     chronology = preview_chronology_check(repo, school_key, head_sha, deployment.get("environment_url"))
+    from home_arena_presentation import verify_approved_card
+    card = verify_approved_card(repo, head_sha, school_key, allow_mismatch=True)
     release_state = {
+        **({"approved_home_arena_presentation": card} if card is not None else {}),
         **({"principal_chronology_preview": chronology} if chronology is not None else {}),
         "schema_version": 1,
         "school_key": school_key,
@@ -616,6 +619,9 @@ def prepare(
         json.dumps(release_state, indent=2) + "\n",
         encoding="utf-8",
     )
+    if card is not None and card["status"] != "PASS":
+        print("APPROVED ARENA CARD CORRECTION REQUIRED — reuse existing approval; do not request Owner Gate 2.")
+        return 0
     print("\nOWNER GATE 2 — PREVIEW VISUAL QA")
     print(f"PR:      {state['url']}")
     print(f"Preview: {deployment.get('environment_url') or '[open Vercel from the PR check]'}")
@@ -795,6 +801,10 @@ def merge(repo: Path, school_key: str, artifacts: Path, timeout: int, approved: 
                 "runtime Integration Freeze authority changed after Preview approval"
             )
 
+    from home_arena_presentation import verify_approved_card
+    card = verify_approved_card(repo, head_sha, school_key)
+    if card is not None and state.get("approved_home_arena_presentation") != card:
+        raise WorkflowError("approved arena Preview equivalence missing or stale")
     display = program_display_name(repo, school_key)
     gh(
         repo,
@@ -850,11 +860,23 @@ def merge(repo: Path, school_key: str, artifacts: Path, timeout: int, approved: 
             "Production",
             timeout,
         )
+        production_card = verify_approved_card(proof_repo, merge_sha, school_key)
+        if (production_card is None) != (card is None):
+            raise WorkflowError("approved arena Production authority missing")
+        if production_card is not None:
+            if any(production_card[k] != card[k] for k in ("approved_model_sha256", "model_sha256", "preview_sha256")):
+                raise WorkflowError("approved arena Production authority differs")
+            request = Request(PRODUCTION_BASE + "/?release=" + merge_sha,
+                              headers={"Cache-Control": "no-cache", "User-Agent": "college-basketball-history-release-check"})
+            expected = (proof_repo / "site/index.html").read_bytes()
+            with urlopen(request, timeout=30) as response:
+                if response.read() != expected:
+                    raise WorkflowError("approved arena Production HTML differs")
         checked = production_data_check(
             proof_repo,
             school_key,
             merge_sha,
-            state.get("changed_paths", []),
+            state.get("changed_paths", []) + (["site/data/venue-name-periods.json"] if production_card is not None else []),
         )
 
     git(repo, "fetch", "origin", echo=True)
@@ -872,6 +894,7 @@ def merge(repo: Path, school_key: str, artifacts: Path, timeout: int, approved: 
         "merge_sha": merge_sha,
         "production_deployment": deployment,
         "production_json_checked": checked,
+        **({"approved_home_arena_production": production_card} if production_card is not None else {}),
         "status": "COMPLETE",
     }
     (artifacts / "release-state.json").write_text(

@@ -2788,6 +2788,8 @@ def author(
         _write_csv(package / "opponents.csv", opp_fields, package_opponents)
         _write_csv(package / "venues.csv", venue_fields, refreshed_venues)
         (package / "conferences.csv").write_bytes(archive.read(members["conferences.csv"]))
+        from home_arena_presentation import checkpoint_card_authority, card_authority_marker, card_authority_block
+        card_authority = checkpoint_card_authority(archive, layout["prefix"], manifest, school_key)
         (package / "notes.md").write_text(
             _notes(
                 school_key,
@@ -2796,7 +2798,7 @@ def author(
                 games,
                 preflight["coverage"],
                 institutional_scope,
-            ),
+            ) + card_authority_marker(card_authority),
             encoding="utf-8",
         )
         (package / "source-notes.md").write_text(
@@ -2811,7 +2813,7 @@ def author(
                 institutional_scope,
             ) + (coverage_block(archive.read(layout["prefix"] + AUTHORING_DIR + "/" + COVERAGE_BASENAME))
                  if preflight.get("uncertain_inception_coverage", {}).get("present") else "")
-              + accounting_block(chronology) + locator_evidence,
+              + accounting_block(chronology) + card_authority_block(card_authority) + locator_evidence,
             encoding="utf-8",
         )
 

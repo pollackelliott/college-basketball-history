@@ -45,6 +45,128 @@ ILLINOIS = model(
 )
 
 
+
+# Charlotte regression uses the six display entries in approved correction #879,
+# not a claim to have recovered the unavailable original local-ID ZIP.
+CHARLOTTE = model(
+    row("VEN-001283", "Garinger High School Gymnasium", "1965–1968", 1965),
+    row("VEN-001284", "Harrisburg Gym", "1968–1970", 1968),
+    row("VEN-001280", "Belk Gymnasium", "1970–1976", 1970),
+    row("VEN-000040", "Independence Arena", "1976–1988; 1993–1996", 1976,
+        former=("Charlotte Coliseum I",)),
+    row("VEN-000041", "Charlotte Coliseum II", "1988–1993", 1988),
+    row("VEN-000480", "Halton Arena", "1996–Present", 1996, True),
+)
+
+
+class ApprovedCardAuthorityTest(unittest.TestCase):
+    def test_exact_final_approval_survives_package_and_rebase(self):
+        import hashlib
+        import io
+        import zipfile
+        from home_arena_presentation import (checkpoint_card_authority, card_authority_block,
+            card_authority_marker, read_card_authority, rebase_approved_model)
+        original = copy.deepcopy(CHARLOTTE)
+        bindings = []
+        for index, item in enumerate(original["rows"]):
+            local = "physical-" + str(index)
+            bindings.append({"research_venue_key": local, "research_venue_id": "",
+                             "final_venue_id": item["venue_id"], "final_venue_key": local})
+            item["venue_id"] = local
+        raw = json.dumps(original, ensure_ascii=False, indent=2).encode()
+        digest = lambda b: hashlib.sha256(b).hexdigest()
+        approval = json.dumps({"owner_card_approval": {"exact_text": "Approve. Proceed",
+            "approved_checkpoint": "0025", "model_sha256": digest(raw),
+            "preview_sha256": digest(preview_text(original).encode())}}).encode()
+        outdated = copy.deepcopy(original)
+        outdated["rows"][2]["name"] += " (Mine Shaft)"
+        members = {"card-model-0024.json": json.dumps(outdated).encode(),
+                   "card-model-0025.json": raw, "owner-final-card-approval-0026.json": approval}
+        manifest = {"files": {name: {"sha256": digest(data)} for name, data in members.items()}}
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            for name, data in members.items():
+                archive.writestr(name, data)
+        with zipfile.ZipFile(buffer) as archive:
+            authority = checkpoint_card_authority(archive, "", manifest, "charlotte")
+            broken = copy.deepcopy(manifest)
+            del broken["files"]["card-model-0025.json"]
+            with self.assertRaisesRegex(ValueError, "absent or ambiguous"):
+                checkpoint_card_authority(archive, "", broken, "charlotte")
+        notes = "Accepted history\n" + card_authority_marker(authority)
+        source = "Accepted chronology\n" + card_authority_block(authority)
+        restored = read_card_authority(source, "charlotte", notes=notes)
+        self.assertEqual(restored, authority)
+        self.assertEqual(rebase_approved_model(json.loads(restored["model_json"]), bindings), CHARLOTTE)
+        with self.assertRaisesRegex(ValueError, "missing"):
+            read_card_authority("Accepted chronology", "charlotte", notes=notes)
+        with self.assertRaises(ValueError):
+            read_card_authority(source.replace("Independence Arena", "Wrong Arena"),
+                                "charlotte", notes=notes)
+        with self.assertRaises(ValueError):
+            rebase_approved_model(original, bindings[:-1])
+        self.assertIsNone(read_card_authority("legacy", "charlotte", notes="legacy"))
+
+    def test_exact_committed_seal_renderer_proof_and_correction_boundary(self):
+        import hashlib
+        import tempfile
+        from unittest.mock import patch
+        from home_arena_presentation import (make_card_authority, card_authority_block,
+            card_authority_marker, verify_approved_card, model_digest)
+        from home_chronology_publication_authority import SEALED_FIELD
+        from onboarding_plan import canonical_json, sha256_text
+        original = model(row("local-gym", "Gym", "1996–Present", 1996, True))
+        raw = json.dumps(original, ensure_ascii=False).encode()
+        digest = lambda b: hashlib.sha256(b).hexdigest()
+        approval = json.dumps({"exact_text": "Approved. Proceed", "approved_checkpoint": "0025",
+            "model_sha256": digest(raw), "preview_sha256": digest(preview_text(original).encode())}).encode()
+        authority = make_card_authority("fixture", raw, approval)
+        source = card_authority_block(authority).encode()
+        plan = {"school_key": "fixture", "input_fingerprint": {"files":
+                {"schools/fixture/source-notes.md": digest(source)}}, SEALED_FIELD: {"identity_proof":
+                {"school_key": "fixture", "source_notes_sha256": digest(source),
+                 "physical_bindings": [{"research_venue_key": "local-gym", "research_venue_id": "",
+                     "final_venue_key": "local-gym", "final_venue_id": "VEN-000001"}]}}}
+        plan["approved_plan_hash"] = sha256_text(canonical_json(plan))
+        rebased = model(row("VEN-000001", "Gym", "1996–Present", 1996, True))
+        markup = '<div><div class="panel-title">Home Arena History</div>'
+        for mode in ("conference-era", "conference-era-mobile"):
+            markup += '<div class="' + mode + ' current"><div>Gym</div><div>1996–Present</div></div>'
+        markup += '</div>'
+        actual = {"homeRows": [["VEN-000001", "Gym", "1996–Present", 1996, True]],
+                  "home": markup, "unchanged": True}
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", tmp, *args], stderr=subprocess.STDOUT)
+            git("init", "-q")
+            git("config", "user.name", "Test")
+            git("config", "user.email", "test@example.invalid")
+            paths = {"schools/fixture/source-notes.md": source,
+                     "schools/fixture/notes.md": card_authority_marker(authority).encode(),
+                     "site/index.html": b"fixture",
+                     "data/reconciliation/onboarding-decisions/fixture-" +
+                     plan["approved_plan_hash"][:12] + ".json": json.dumps(plan).encode()}
+            for name, content in paths.items():
+                path = repo / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(content)
+            git("add", ".")
+            git("commit", "-qm", "fixture")
+            ref = git("rev-parse", "HEAD").decode().strip()
+            with patch("card_presentation.render_card_state", return_value=actual):
+                proof = verify_approved_card(repo, ref, "fixture")
+                self.assertEqual(proof["status"], "PASS")
+                self.assertEqual(proof["ref"], ref)
+                self.assertEqual(proof["model_sha256"], model_digest(rebased))
+            wrong = dict(actual, homeRows=[])
+            with patch("card_presentation.render_card_state", return_value=wrong):
+                self.assertEqual(verify_approved_card(repo, ref, "fixture", allow_mismatch=True)["status"],
+                                 "CORRECTION_REQUIRED")
+                with self.assertRaises(ValueError):
+                    verify_approved_card(repo, ref, "fixture")
+
+
 @unittest.skipUnless(shutil.which("node"), "Node required for actual renderer proof")
 class HomeArenaContractTest(unittest.TestCase):
     def actual(self, school):
@@ -62,6 +184,19 @@ class HomeArenaContractTest(unittest.TestCase):
                 self.assertNotIn("Evanston, IL", actual["home"])
                 self.assertIn('class="conference-era current"', actual["home"])
                 self.assertIn('class="conference-era-mobile current"', actual["home"])
+
+    def test_charlotte_approved_card_rejects_original_default_projection(self):
+        ref = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
+        raw = subprocess.check_output(["git", "-C", str(ROOT), "show", ref + ":site/index.html"])
+        _, _, config = split_config(raw)
+        correct = render_card_state(ROOT, ref, "charlotte", raw, {})
+        verify_rendered(CHARLOTTE, correct)
+        del config["programs"]["charlotte"]
+        original = render_card_state(ROOT, ref, "charlotte", with_config(raw, config), {})
+        self.assertEqual(len(original["homeRows"]), 7)
+        self.assertEqual(original["games"], correct["games"])
+        with self.assertRaises(ValueError):
+            verify_rendered(CHARLOTTE, original)
 
     def test_drift_rejected_including_gaps_roles_and_naming(self):
         actual = self.actual("northwestern")

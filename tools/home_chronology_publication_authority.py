@@ -117,6 +117,10 @@ def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
         record["identity"] = list(target_identity)
     if used != set(after):
         raise ValueError("unaccounted staged principal relationship")
+    from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model
+    card = read_card_authority(source_notes_bytes.decode("utf-8-sig"), school_key)
+    if card is not None:
+        rebase_approved_model(validate_card_authority(card, school_key), list(bindings.values()))
     final = accounting_report(resolved, staged, school_key=school_key,
                               research_base_sha=research_base_sha, required=True, require_registered=True)
     if final["status"] != "MECHANICALLY_READY":

@@ -597,7 +597,10 @@ def run_permanent_release_readiness(
             second_proof == dual_boundary,
             "RELEASE_PRESENTATION_GATE_REPLAY_DRIFT",
         )
+    from home_arena_presentation import verify_approved_card
+    card = verify_approved_card(worktree, target, school, allow_mismatch=True)
     return {
+        **({"approved_home_arena_presentation": card} if card is not None else {}),
         "kind": "REMOTE_IMPLEMENTATION_RELEASE_READINESS",
         "status": "RELEASE_READINESS_PASS",
         "school_key": school,
