@@ -1,0 +1,279 @@
+{
+  "action_counts": {},
+  "approved_plan_hash_preview": "ee5a9a5db99e525ae01d64382176ae7a1e93322a2142e6e8ad947759d8f21c36",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "b1e98be202302e119ef54fbd9c7670eb829449c6ff71ec60800e82a486da5148",
+    "implementation-stage2-status.json": "6b187171882fb8d761102a56875ce84504efb37f8e3e10bdb2e22313920bf02f",
+    "last-rehearsal-site-gate.json": "d0bef1417699fc127be0290d8b0cb08982efe557f02c0cbf4f2bc10cf126d6f1",
+    "plan.json": "f12880f3c5040120e3bcf12e42724db3fdda3b7a53bcff8e907dbe70777308fc",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "c2da7ccccbaba846a72436c28d8998979a1c68d6e54100dd72fe4f7a559813a3"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "b1e98be202302e119ef54fbd9c7670eb829449c6ff71ec60800e82a486da5148",
+    "implementation-stage2-status.json": "1f7353f78be605bcd3a1888edd84184d1585214cf9edc83b5005e2c8f7f2576c",
+    "last-rehearsal-site-gate.json": "d0bef1417699fc127be0290d8b0cb08982efe557f02c0cbf4f2bc10cf126d6f1",
+    "plan.json": "11f3db83134b842b1b3e9535bcfaf232e45fe2863de07fad5947a7b690d11a59",
+    "review.csv": "c356cc74472a83aca62860472a6d9a4a290447e5a71e89877479d0cc7e19a8ed",
+    "review.md": "98d78c5d8c37c1a996f226c4c46a7db7ce2aaf190064aad4954f516ddec23440"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 32,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0136727",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136743",
+          "fixed_confident_source_game_ids": [
+            "CHA-1991-029"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1991-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136766",
+          "fixed_confident_source_game_ids": [
+            "CHA-1992-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-1992-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0205302",
+          "fixed_confident_source_game_ids": [
+            "CHA-2005-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "CHA-2005-029"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 2,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    }
+  ],
+  "changed_path_count": null,
+  "command_exit_code": 1,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "runtime_decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "charlotte",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 24,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 24,
+      "discrepancy": 36,
+      "identity": 9,
+      "publication": 1
+    },
+    "decision_count": 73,
+    "decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+    "discrepancies_to_add": 36,
+    "existing_game_matches": 862,
+    "identity_cardinality_constraints": 4,
+    "new_canonical_games": 920,
+    "plan_path": ".onboarding/charlotte/plan.json",
+    "review_path": ".onboarding/charlotte/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {},
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 5,
+      "LEAVE_UNRESOLVED": 22,
+      "MATCH_CANONICAL:CBBG-0134817": 1,
+      "MATCH_CANONICAL:CBBG-0136680": 1,
+      "MATCH_CANONICAL:CBBG-0136740": 1,
+      "MATCH_CANONICAL:CBBG-0136750": 1,
+      "MATCH_CANONICAL:CBBG-0136824": 1,
+      "MATCH_CANONICAL:CBBG-0196228": 1,
+      "MATCH_CANONICAL:CBBG-0205269": 1,
+      "MATCH_CANONICAL:CBBG-0205306": 1,
+      "MATCH_CANONICAL:CBBG-0233099": 1,
+      "NOT_APPLICABLE": 15,
+      "USE_SOURCE": 20
+    },
+    "approved_plan_hash_preview": "ee5a9a5db99e525ae01d64382176ae7a1e93322a2142e6e8ad947759d8f21c36",
+    "decision_count": 73,
+    "path": "/tmp/remote-stage2-proposal-map-4umfnvf1/recommendation-map.json",
+    "sha256": "77a8c83d5c2edbfdb00158b0cd53025f44fffba95161fbd3aa7e74461841cb97"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/charlotte-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "77a8c83d5c2edbfdb00158b0cd53025f44fffba95161fbd3aa7e74461841cb97",
+  "request_id": "charlotte-stage2-proposal-0001",
+  "request_sha256": "fdb1671577c1a7134cb82263a80e4ea6a2f39b92e9e01385d48a23b195770c0d",
+  "runtime_commit_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "runtime_decision_universe_sha256": "a46d660da84144681869bb872b02d9d0bf16623185a7800d909b015e01d7a686",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "9a866e7d3998403399b2eac045fb711a70c6d725b9bc21017d9dd74ff67519c1",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "charlotte",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 2,
+      "home_missing_location": 2,
+      "home_missing_venue": 2,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 1,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 51,
+      "postseason_missing_venue": 1,
+      "public_gap_rows": 53,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "strict_home_gap": 2,
+      "strict_home_gap_rows": 2,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1791,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [
+      "2 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+    ],
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0069562",
+        "CBBG-0203570"
+      ],
+      "home_missing_location": [
+        "CBBG-0069562",
+        "CBBG-0203570"
+      ],
+      "home_missing_venue": [
+        "CBBG-0069562",
+        "CBBG-0203570"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0242010"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0242444"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0019122",
+        "CBBG-0019178",
+        "CBBG-0029013",
+        "CBBG-0039224",
+        "CBBG-0060143",
+        "CBBG-0072143",
+        "CBBG-0084146",
+        "CBBG-0107973",
+        "CBBG-0127852",
+        "CBBG-0127968",
+        "CBBG-0129603",
+        "CBBG-0130956"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0242010"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0072143",
+        "CBBG-0127852"
+      ],
+      "strict_home_gap": [
+        "CBBG-0069562",
+        "CBBG-0203570"
+      ]
+    },
+    "history_start_season": "1972-1973",
+    "school_key": "charlotte",
+    "source_site_counts": {
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 51,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 51,
+      "postseason_missing_venue": 1,
+      "researched_gap_rows": 51,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 1791
+    },
+    "status": "FAIL",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/charlotte/charlotte-stage2-census-0003/checkpoint-manifest.json",
+  "stage2_authority_sha256": "5af0c00ac1e8650f22155084f832feb2fb8246f73b567a7f7b80015f89b27b52",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+  "target_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+  "tracked_mutation_proof": {
+    "after_head_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+    "after_status": "",
+    "after_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+    "before_head_sha": "dfb3d51295872d359618c713653ebd0a6784fefc",
+    "before_status": "",
+    "before_tree_sha": "e9c06e302fc7079390d2279eaeaca0ffdf2944c9",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
