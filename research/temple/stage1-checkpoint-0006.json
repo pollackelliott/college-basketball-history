@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "school_key": "temple",
+  "checkpoint": "0006",
+  "stage": "1",
+  "status": "COMPOSED_CANDIDATE_REHEARSAL_PASS_PENDING_PROTECTED_REGISTRY",
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "current_main_sha": "80263468078903a88aa73e246ac0f6ff47bf6bf6",
+  "parent_registration_commit": "81659306ef620a644ce4060fa47c2f54fc684c38",
+  "parent_artifact_sha256": "450e52f8522816b2083d3f4881907a5328836cd06bc228cab32068dd84ea3900",
+  "artifact_filename": "temple-stage1-composed-candidate-0006.zip",
+  "artifact_bytes": 2045010,
+  "artifact_sha256": "d64c2d02d7ab36aaa4bd3c8b70bad3affb531e01a7e64bec29f0836b7c742c31",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 62,
+  "proposed_authority_case_sha256": "3f67e3d7508705424187c575feb81fb735878e16e27a8a1b45ed3c7426dd0ce1",
+  "proposed_authority_case": {
+    "accounting_contradiction_seasons": [
+      {
+        "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+        "blocker_ids": [
+          "TEMPLE-ACCOUNTING-1894-95"
+        ],
+        "competing_assertions": [
+          {
+            "authority": "target institutional",
+            "literal_excerpt": "1894-95\t\n8\t\n3\t",
+            "member_sha256": "272f6f4f0aa2a0223ca80d5b3128ca465e74328cf457bd8e4c5c9f8748c44005",
+            "record": {
+              "games": 11,
+              "losses": 3,
+              "wins": 8
+            },
+            "source_citation": "Temple 2026-27 record book p.3",
+            "source_member": "source-extracts/page-03.txt"
+          },
+          {
+            "accounting_conflict": "Drexel corroborates admitted L1–26, contrary to Temple annual loss total. Game inclusion settled; source accounting remains unresolved.",
+            "asserted_result": "L",
+            "assertion_id": "TEMPLE-CLAIM-1894-DREXEL-01",
+            "assertion_kind": "INDIVIDUAL_GAME",
+            "authority": "reciprocal institutional result (preserved evidence summary, not verbatim)",
+            "blocker_id": "TEMPLE-ACCOUNTING-1894-95",
+            "literal_excerpt": "Newly found omitted 1894–95 Drexel 1–26",
+            "member_sha256": "73e395d187d012e776197ebf989309f30a03fb084c98d5022a341226dd719b74",
+            "opponent_literal": "Drexel",
+            "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+            "season": "1894-95",
+            "source_citation": "https://drexeldragons.com/documents/download/2022/11/26/at_temple_notes.pdf#page=4",
+            "source_member": "checkpoint-0004-evidence.md"
+          }
+        ],
+        "evidence_members": [
+          "source-extracts/page-03.txt",
+          "checkpoint-0004-evidence.md",
+          "owner-approval-0005.json",
+          "stage1-residuals.csv"
+        ],
+        "identified_record": {
+          "games": 12,
+          "losses": 4,
+          "wins": 8
+        },
+        "inferred_game_rows_or_result_allocations": false,
+        "institutional_record": {
+          "games": 11,
+          "losses": 3,
+          "wins": 8
+        },
+        "limits": "Bounded accessible institutional, reciprocal, indexed archival searches in checkpoints 0003–0004; original newspaper images inaccessible. Owner accepts accounting contradiction, not a finding of completeness or an inferred missing-game count. Reopen only on materially new evidence.",
+        "mechanical_delta": {
+          "games": -1,
+          "losses": -1,
+          "wins": 0
+        },
+        "remaining_actionable_leads": [],
+        "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+        "season": "1894-95",
+        "source_note": "Official 8–3 versus documented 8–4; separate second Drexel claim not admitted."
+      },
+      {
+        "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+        "blocker_ids": [
+          "TEMPLE-ACCOUNTING-1897-98"
+        ],
+        "competing_assertions": [
+          {
+            "authority": "target institutional",
+            "literal_excerpt": "1897-98\t\n22\t\n5\t",
+            "member_sha256": "272f6f4f0aa2a0223ca80d5b3128ca465e74328cf457bd8e4c5c9f8748c44005",
+            "record": {
+              "games": 27,
+              "losses": 5,
+              "wins": 22
+            },
+            "source_citation": "Temple 2026-27 record book p.3",
+            "source_member": "source-extracts/page-03.txt"
+          },
+          {
+            "authority": "derivative published results compilation; not independent",
+            "literal_excerpt": "OVERALL RECORD:  20 -   5",
+            "member_sha256": "751c5e781fd52f3f8df96e9b49f118da6c3a8107e522e0a3444c58190c81d0f7",
+            "record": {
+              "games": 25,
+              "losses": 5,
+              "wins": 20
+            },
+            "source_citation": "https://mcubed.net/ncaab/yearly/temple/1898.shtml",
+            "source_member": "evidence/1897-98-competing-record.txt"
+          }
+        ],
+        "evidence_members": [
+          "source-extracts/page-03.txt",
+          "evidence/1897-98-competing-record.txt",
+          "checkpoint-0004-evidence.md",
+          "owner-approval-0005.json",
+          "stage1-residuals.csv"
+        ],
+        "identified_record": {
+          "games": 25,
+          "losses": 5,
+          "wins": 20
+        },
+        "inferred_game_rows_or_result_allocations": false,
+        "institutional_record": {
+          "games": 27,
+          "losses": 5,
+          "wins": 22
+        },
+        "limits": "Bounded accessible institutional, reciprocal, indexed archival searches in checkpoints 0003–0004; original newspaper images inaccessible. Owner accepts accounting contradiction, not a finding of completeness or an inferred missing-game count. Reopen only on materially new evidence.",
+        "mechanical_delta": {
+          "games": 2,
+          "losses": 0,
+          "wins": 2
+        },
+        "remaining_actionable_leads": [],
+        "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+        "season": "1897-98",
+        "source_note": "Official 22–5 versus 20–5 documented and competing derivative record; earlier official 401–167 point totals match listed games."
+      }
+    ],
+    "active_unquantified_seasons": [],
+    "aggregate_only_seasons": [],
+    "blocker_partition": {
+      "accounting": [
+        "TEMPLE-ACCOUNTING-1894-95",
+        "TEMPLE-ACCOUNTING-1897-98"
+      ],
+      "aggregate": [],
+      "eligibility_exclusion": [
+        "TEMPLE-NONADMISSION-1894-95-DREXEL"
+      ],
+      "unknown_result": [],
+      "unquantified": []
+    },
+    "blocking_residuals_sha256": "8e6fcf827c6aa75a12b7ff2b1c3db3af27747856ea7d22ffea89f0d59ce22278",
+    "component_evidence_sha256": "27b674dc4b796f8824e802cf10529b68bd58b528946b9c255ebd7e5a64af609f",
+    "eligibility_exclusions": [
+      {
+        "authority": "derivative candidate assertion, original inaccessible",
+        "blocker_id": "TEMPLE-NONADMISSION-1894-95-DREXEL",
+        "candidate_id": "TEMPLE-CLAIM-1894-DREXEL-02",
+        "claims_game_never_played": false,
+        "competitive_eligibility_established": false,
+        "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+        "historical_basis": "No independent corroboration of second claimed game or varsity eligibility. Exact owner approval recorded in owner-approval-0005.json and GitHub checkpoint 0005.",
+        "literal_excerpt": "Second possible 1894–95 Drexel 0–13 Dec 1",
+        "member_sha256": "73e395d187d012e776197ebf989309f30a03fb084c98d5022a341226dd719b74",
+        "remaining_actionable_leads": [],
+        "season": "1894-95",
+        "source_citation": "https://en.wikipedia.org/wiki/1894%E2%80%9395_Drexel_Blue_and_Gold_men%27s_basketball_team; cited original https://www.newspapers.com/newspage/168054404/ inaccessible",
+        "source_member": "checkpoint-0004-evidence.md"
+      }
+    ],
+    "identified_ledger_sha256": "2bcc83539e336ba6a7e6e8978d230087c673e4b4e411a77f03e956ccc2839c0f",
+    "identified_rows": 3213,
+    "input_schema": "COMPOSED_COVERAGE_V2",
+    "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/commit/81659306ef620a644ce4060fa47c2f54fc684c38",
+    "parent_checkpoint_sha256": "d64c2d02d7ab36aaa4bd3c8b70bad3affb531e01a7e64bec29f0836b7c742c31",
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "schema_version": 1,
+    "school_key": "temple",
+    "season_census_sha256": "03581b0430d10c09ace5dec663c2683928b6a2bab7ee8c99ee2f427aceba5eb8"
+  },
+  "permanent_runtime_rehearsal": {
+    "status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "defects": [],
+    "registry": "disposable Temple-only proposed authority, not protected-main acceptance",
+    "tool_artifact_id": 17980822458
+  },
+  "stage1_complete": false,
+  "next_action": "Exact additive authority registry PR, guarded validation and merge, current-main permanent audit/closeout/independent verify."
+}
