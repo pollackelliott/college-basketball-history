@@ -1,48 +1,42 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "charlotte-stage2-census-0002",
+  "request_id": "charlotte-stage2-current-main-refresh-0001",
   "school_key": "charlotte",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "d40d3d5e2626e1ca976faa0abe4a83af4244a2af",
-  "previous_control_state_sha256": "4496f952ceefafd5ad0fda21ccd422446e07bfea2958e960cb9db4f71e586164",
-  "expected_protected_main_sha": "6c6020a9a7f4a5134bb036cd29ea3b22f42af072",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "99c84497484636abe1a23efc826cb24ae028cc81",
+  "previous_control_state_sha256": "44aa2adc6c44327f9f777d33b377cde3756e6039d60d6c084124a5bd6a9ebd46",
+  "expected_protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
   "creation_provenance": {
-    "origin": "Charlotte independently verified display successor checkpoint 1214; automatic recensus scheduling stopped DISPLAY_CHAIN_INITIAL_AUTHORITY_MISMATCH because original census did not opt into chain; no mutation replay.",
-    "authorization": "Existing owner Stage 2 Proceed and Continue; submit unconsumed read-only recensus only, preserving exact verified Phase 0 and display successor. No tracked repair, owner gates or release."
+    "origin": "Charlotte independently verified Stage 2 census checkpoint 1215; intervening East Carolina PR 877, only two early-history authority registry paths changed, disjoint from ten Charlotte-only paths. No Charlotte historical or shared meaning changed.",
+    "authorization": "Existing Owner Stage 2 Proceed and Continue; permanent school-lane delegated disjoint-path refresh. Preserve immutable Research and Integration Freezes. No historical mutation, Gate 1, or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
-    "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": true,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_proposal_rehearsal": false
   },
-  "target_branch": "data/charlotte-onboarding",
-  "target_sha": "69cec01bb4c11bfe4081bb5eb215232123456964",
   "phase0_successor": {
     "path": ".remote-implementation/successors/charlotte/charlotte-phase0-0001/successor-manifest.json",
     "sha256": "4f43a4ad10f9b56a1b9821a515a53fa1933e55c4e1eb62dc1e736c83b2edc3c4"
   },
-  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
-  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
   "stage2_opponent_display_successor": {
     "path": ".remote-implementation/successors/charlotte/charlotte-stage2-opponent-display-0001/successor-manifest.json",
     "sha256": "b105bc0755fd79dae7390d4747b3dc571e8b35703106b5665ec47db8a3c7d68b"
+  },
+  "integration_freeze_sha256": "6f5d34fe8b1ced6b26b2f5c0dd692463ce66eef54e822e8a8ac074f756c6cddd",
+  "semantic_snapshot_sha256": "f75fcd5ce3bd76abed4d1c8586c02b4c8ecb4f62dae32ec049a4014001ccf153",
+  "target_branch": "data/charlotte-onboarding",
+  "target_sha": "69cec01bb4c11bfe4081bb5eb215232123456964",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Owner Proceed authorizes Stage 2 through Gate 1 readiness, and Continue after current-main advancement. AGENTS.md delegates disjoint Stage 2 refresh to school lane. Exact old main 6c6020a9a7f4a5134bb036cd29ea3b22f42af072, live main e30379216ccf60af2f304195c118cd4e5d5c372f, target 69cec01bb4c11bfe4081bb5eb215232123456964; ten target-only paths and two main-only East Carolina authority paths, intersection empty. Permanent proof and fresh verification required."
   }
 }
