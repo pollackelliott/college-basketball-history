@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0024",
+  "stage": "STAGE_2",
+  "status": "IDENTITY_REVIEW_BOUNDED_SUCCESSOR",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "parent_registration_commit": "530eb8da7b02ecea969e736f783054de74c8c6be",
+  "protected_main_sha": "e30379216ccf60af2f304195c118cd4e5d5c372f",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_artifact_sha256": "fb7c4d06c38810deb36a6ea77ed41aa99b63160a5f499ed5681b28a45158b911",
+  "artifact_filename": "east-carolina-stage2-identity-review-0024.zip",
+  "artifact_bytes": 6858861,
+  "artifact_sha256": "3f56ded95e1c492c6c1c51e9042dfc7e7a751fb1aa19064f3914854b6c128d36",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "f9c958265f15872cf80c2e4003c47c4cf544b4888a51b8bcf62570f45432a482",
+  "manifest_members_verified": 8,
+  "review_sha256": "f74850d4101f2c1c2974d5bbe623db83884707c491a842fffba42b31604d3af9",
+  "remaining_queue_sha256": "d1f5bdd206d514e8d832174aaaefc53b5236ce1b228ab904985e83feb50d91a7",
+  "evidence_sha256": "ef302ed9c12ace9ae53856dc1e35951ee953d0c1cbc1248ceb360825b05fa395",
+  "unchanged_stage1_ledger_sha256": "46e5adf218325ef41c903661f739ae8a0ab5bcf69ebaa943fba4f9a12aeda3de",
+  "identified_games": 2441,
+  "literal_labels": 710,
+  "identity_accepted": {
+    "labels": 682,
+    "games": 2400
+  },
+  "identity_established_key_review": {
+    "labels": 6,
+    "games": 9
+  },
+  "identity_research_pending": {
+    "labels": 22,
+    "games": 32,
+    "comparison_labels": 20
+  },
+  "key_check": {
+    "base_program_registry_blob": "963493b06212ca1d7529545c86a90a22d32b360f",
+    "proposed_keys_checked": 94,
+    "collisions": 0,
+    "published_packages_checked": 7,
+    "scope": "Bounded relevant packages, not complete global historical registry census."
+  },
+  "material_findings": [
+    "Loyola of La. 1971 resolves Loyola Marymount via contemporary extracted report and reciprocal schedules; conflicting Louisiana attribution retained.",
+    "1949-50 Apprentice resolves Newport News Apprentice; one game directly named, second contextual same-season attribution.",
+    "Bethel 1961 Tennessee; Presbyterian JC Maxton distinct from Presbyterian College; Lee University official game recap; WCC Teachers Western Carolina; Washington & Lee existing historical key reuse."
+  ],
+  "preservation": "All Stage 1 ledger/coverage/scope bytes and all prior accepted mappings unchanged. 108 additional labels accepted, including provisional historical keys pending controlled registration. Exact original page images unavailable for specified contemporary sources; evidence limitations retained. No shared registry or Implementation mutation.",
+  "next_action": "Resolve 20 remaining comparison labels and six related key-review labels collectively; apply convergence stopping rule, preserve genuine uncertainty and use existing authority. Serialize package-ready opponents and full ledger, complete permanent Stage 2 acceptance. No Stage 3."
+}
