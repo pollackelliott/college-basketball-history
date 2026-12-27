@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "temple",
+  "checkpoint": "0005",
+  "stage": "1",
+  "status": "OWNER_APPROVED_LEDGER_PENDING_PERMANENT_ACCEPTANCE",
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "current_main_sha": "e83fedb82ee97bfe8c4a71ca4270b391c5501113",
+  "parent_registration_commit": "2b8a25e57713bc92bbb9ec7ecfe7efde3817ad02",
+  "parent_artifact_sha256": "b66e73eb030540db30b02d0e6766229969a6129a08cc7755a20a2e7ebe5c6af0",
+  "artifact_filename": "temple-stage1-owner-approved-0005.zip",
+  "artifact_bytes": 425779,
+  "artifact_sha256": "450e52f8522816b2083d3f4881907a5328836cd06bc228cab32068dd84ea3900",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 46,
+  "ledger_sha256": "395ee29c6bf1ae4fd94b8c8c895fcd5c7f7a36c096ebcc4b15cde252fa922947",
+  "season_census_sha256": "22369d71b8205f87ea3af68efda5e0a004a0eb83fa977125abf4a7e8116e56ed",
+  "owner_approval_sha256": "905a6618e1320253e136322019c7c05b20a77385f23376da6acfc07f1c6e377e",
+  "owner_statement_verbatim": "Approve. Proceed",
+  "approved_recommendations": [
+    "Retain all 23 recognized alumni/JV/freshmen/Guards games",
+    "Retain both 1899-00 Tioga wins",
+    "Preserve 1897-98 20-5 documented versus 22-5 reported without manufacturing wins",
+    "Include Drexel L1-26 in 1894-95 with unknown date",
+    "Preserve possible separate Drexel L0-13 unverified claim without counting it"
+  ],
+  "candidate_games": 3213,
+  "candidate_wins": 2024,
+  "candidate_losses": 1189,
+  "remaining_accounting": [
+    {
+      "season": "1894-95",
+      "reported": "8-3",
+      "identified": "8-4"
+    },
+    {
+      "season": "1897-98",
+      "reported": "22-5",
+      "identified": "20-5"
+    }
+  ],
+  "unverified_nonadmitted_claims": 1,
+  "stage1_complete": false,
+  "next_action": "Normalize current-schema exact composed accounting/nonadmission candidate; confirm structured game types; permanent target-only authority registration and audit/closeout/independent verification. No renewed historical approval or Stage 2."
+}
