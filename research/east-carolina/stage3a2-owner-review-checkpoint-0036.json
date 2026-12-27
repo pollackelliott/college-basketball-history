@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0036",
+  "stage": "STAGE_3A2",
+  "status": "OWNER_REVIEW_READY_PENDING_CARD_AND_SITE_CORRECTION",
+  "stage3a2_complete": false,
+  "owner_card_approved": false,
+  "stage3a3_authorized": false,
+  "parent_registration_commit": "9d099141e334cef4ba6c1ad3a6249782a0c2823d",
+  "protected_main_sha": "80263468078903a88aa73e246ac0f6ff47bf6bf6",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_checkpoint_sha256": "3c4718e96d7863b6d98d5dec403f0787c77f0bf841dfd47d1533b08a9e60a445",
+  "artifact_filename": "east-carolina-stage3a2-owner-review-0036.zip",
+  "artifact_bytes": 11433354,
+  "artifact_sha256": "05e1ca550d585aa85be051bb9f4eb46f9baaab57f313c34f1b19a6298cae192c",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "1bc1c21607bb112ae643a12657aaf59d1d8e68cd93399822754d92b7220ea2a6",
+  "manifest_members_verified": 57,
+  "structured_stage3a2_ledger_sha256": "285ff2ad59562fc385d423d7e8bc7a4d89287ae6c6b70312c0835715ab1c5d8e",
+  "venues_sha256": "fbca55aba45d36990550a340554693a4caeb95cbc6b6e4be34ba58f04ab60e05",
+  "evidence_sha256": "123839b6ffa7015a2e4f7ae99c8206d77505cf6995ce291e9770e87be4ee8e56",
+  "card_model_sha256": "cb7c9f975d8a213b64e69a435c1647971b207f9fcf53d992b1370a2b43e62511",
+  "card_preview_sha256": "4f6cd4185178e0087f9a02a8a6837a288f258a8d5c578c556ae3e9831bef59e8",
+  "card_preview_tool_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+  "owner_review_sha256": "8ce011d530cde029c03210265f3d72fa2c3ba32ffb2281e7ebc2e1e4b46f8d20",
+  "validation_sha256": "62f96e3b167f8ef8a1b9636fd1e5eae2082b185dbe055f15bc6032fc6728e247",
+  "status_sha256": "0e0e09f2b53ca5d5053f7722883ef7461e41edd957cec371a7128f17122f29a1",
+  "identified_games": 2441,
+  "wins": 1177,
+  "losses": 1264,
+  "regular_home": 1001,
+  "venue_assigned": 999,
+  "assignments": {
+    "wright-gymnasium-ecu": 43,
+    "christenbury-memorial-gymnasium-ecu": 134,
+    "minges-coliseum": 822
+  },
+  "home_researched_unresolved": 1,
+  "pending_site_correction": 1,
+  "card_preview": [
+    [
+      "Wright Gymnasium",
+      "Unknown–1952",
+      "Formerly Campus Building"
+    ],
+    [
+      "Christenbury Memorial Gymnasium",
+      "1952–1967",
+      "Formerly Memorial Gymnasium"
+    ],
+    [
+      "Williams Arena at Minges Coliseum",
+      "1967–Present",
+      "Formerly Minges Coliseum"
+    ]
+  ],
+  "proposed_site_correction": {
+    "id": "ECU-2007-08-007",
+    "old": "HOME",
+    "new": "NEUTRAL",
+    "venue": "Verizon Center",
+    "city": "Washington",
+    "state": "DC",
+    "basis": "ECU explicit neutral schedule and exact contemporary box score; prior project claims preserved",
+    "status": "PROPOSED_NOT_APPLIED"
+  },
+  "citadel_exception": {
+    "id": "ECU-1964-65-011",
+    "site": "HOME",
+    "city": "Wilmington",
+    "state": "NC",
+    "physical_venue": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+    "card_entry": false
+  },
+  "permanent_readiness": "PASS",
+  "permanent_parent_child_authoring_continuity": "PASS",
+  "preview_replay": "BYTE_IDENTICAL",
+  "preservation": "All 2441 games and prior non-venue fields preserved, 2384 other rows unchanged, 57 exact exceptions reviewed. Existing 120 postseason rows and all inherited non-venue authoring members preserved. No shared or canonical mutation.",
+  "limitations": "Wright initial varsity tenure not exactly established; early ordinary game assignments rely on institutional facility chronology and later retrospective evidence, original archival images unavailable. Exact home arena start remains Unknown. Citadel building remains unsupported; George Mason correction not applied. No stage completion or approval claimed.",
+  "next_action": "Obtain existing Stage 3A-2 consolidated owner review of exact card model and George Mason correction; apply, verify, close Stage 3A-2 and stop at Stage 3A-3 authorization."
+}
