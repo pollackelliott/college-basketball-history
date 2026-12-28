@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "checkpoint": "0004",
+  "stage": 1,
+  "status": "INCOMPLETE_SOURCE_EXTRACTION",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "parent_registration_commit": "bc9a71479719635476c711b42136595f2b0dadf3",
+  "source_capture_commit": "f9e7495f7a71097d6ca093c294ed4ef32e4a9389",
+  "source_capture_path": "research/princeton/stage1/official-results-1929-30-through-1938-39.csv",
+  "source_capture_git_blob": "0933e353d75feb730b0419648a82b721afdfe388",
+  "source_capture_readback_exact": true,
+  "source_pages_completed": [
+    "1901-09",
+    "1910-19",
+    "1920-29",
+    "1930-39"
+  ],
+  "source_pages_remaining": 9,
+  "counts": {
+    "games": 741,
+    "wins": 424,
+    "losses": 317,
+    "seasons": 39
+  },
+  "tranche_counts": {
+    "games": 214,
+    "wins": 113,
+    "losses": 101,
+    "seasons": 10
+  },
+  "source_captures": [
+    {
+      "path": "research/princeton/stage1/official-results-1900-01-through-1918-19.csv",
+      "git_blob": "6ea6c377f806666f054495de06065bf08b58f812",
+      "commit": "a8a6a9e6bea31868412e91e3801aa5a431947ff7"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1919-20-through-1928-29.csv",
+      "git_blob": "81e5bc61d67d924951e2f8ec2dac576788e0f154",
+      "commit": "da2f4c1785673c05b20568418af151e6c4b903a9"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1929-30-through-1938-39.csv",
+      "git_blob": "0933e353d75feb730b0419648a82b721afdfe388",
+      "commit": "f9e7495f7a71097d6ca093c294ed4ef32e4a9389"
+    }
+  ],
+  "season_census": [
+    {
+      "season": "1900-01",
+      "source_overall": "7-5",
+      "source_eibl": "",
+      "identified_games": 12,
+      "wins": 7,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1901-02",
+      "source_overall": "10-10",
+      "source_eibl": "4-4",
+      "identified_games": 20,
+      "wins": 10,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1902-03",
+      "source_overall": "8-7",
+      "source_eibl": "4-4",
+      "identified_games": 15,
+      "wins": 8,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1903-04",
+      "source_overall": "10-5",
+      "source_eibl": "5-5",
+      "identified_games": 15,
+      "wins": 10,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1904-05",
+      "source_overall": "8-5",
+      "source_eibl": "4-4",
+      "identified_games": 13,
+      "wins": 8,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1905-06",
+      "source_overall": "5-10",
+      "source_eibl": "3-7",
+      "identified_games": 15,
+      "wins": 5,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1906-07",
+      "source_overall": "4-10",
+      "source_eibl": "2-8",
+      "identified_games": 14,
+      "wins": 4,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1907-08",
+      "source_overall": "7-10",
+      "source_eibl": "1-7",
+      "identified_games": 17,
+      "wins": 7,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1908-09",
+      "source_overall": "8-13",
+      "source_eibl": "",
+      "identified_games": 21,
+      "wins": 8,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1909-10",
+      "source_overall": "7-6",
+      "source_eibl": "",
+      "identified_games": 13,
+      "wins": 7,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1910-11",
+      "source_overall": "4-9",
+      "source_eibl": "1-7",
+      "identified_games": 13,
+      "wins": 4,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1911-12",
+      "source_overall": "8-8",
+      "source_eibl": "3-7",
+      "identified_games": 16,
+      "wins": 8,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1912-13",
+      "source_overall": "11-9",
+      "source_eibl": "4-4",
+      "identified_games": 20,
+      "wins": 11,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1913-14",
+      "source_overall": "12-6",
+      "source_eibl": "5-5",
+      "identified_games": 18,
+      "wins": 12,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1914-15",
+      "source_overall": "13-5",
+      "source_eibl": "6-4",
+      "identified_games": 18,
+      "wins": 13,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1915-16",
+      "source_overall": "16-4",
+      "source_eibl": "8-3",
+      "identified_games": 20,
+      "wins": 16,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1916-17",
+      "source_overall": "15-5",
+      "source_eibl": "8-2",
+      "identified_games": 20,
+      "wins": 15,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1917-18",
+      "source_overall": "12-3",
+      "source_eibl": "8-2",
+      "identified_games": 15,
+      "wins": 12,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1918-19",
+      "source_overall": "5-5",
+      "source_eibl": "",
+      "identified_games": 10,
+      "wins": 5,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1919-20",
+      "source_overall": "16-6",
+      "source_eibl": "6-4",
+      "identified_games": 22,
+      "wins": 16,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1920-21",
+      "source_overall": "14-9",
+      "source_eibl": "4-6",
+      "identified_games": 23,
+      "wins": 14,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1921-22",
+      "source_overall": "20-5",
+      "source_eibl": "9-2 (champion)",
+      "identified_games": 25,
+      "wins": 20,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1922-23",
+      "source_overall": "16-4",
+      "source_eibl": "6-4",
+      "identified_games": 20,
+      "wins": 16,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1923-24",
+      "source_overall": "11-6",
+      "source_eibl": "6-4",
+      "identified_games": 17,
+      "wins": 11,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1924-25",
+      "source_overall": "21-2",
+      "source_eibl": "9-1 (champion)",
+      "identified_games": 23,
+      "wins": 21,
+      "losses": 2,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1925-26",
+      "source_overall": "9-13",
+      "source_eibl": "5-5",
+      "identified_games": 22,
+      "wins": 9,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1926-27",
+      "source_overall": "11-11",
+      "source_eibl": "7-4",
+      "identified_games": 22,
+      "wins": 11,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1927-28",
+      "source_overall": "14-10",
+      "source_eibl": "7-4",
+      "identified_games": 24,
+      "wins": 14,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1928-29",
+      "source_overall": "9-15",
+      "source_eibl": "1-9",
+      "identified_games": 24,
+      "wins": 9,
+      "losses": 15,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1929-30",
+      "source_overall": "13-12",
+      "source_eibl": "3-7",
+      "identified_games": 25,
+      "wins": 13,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1930-31",
+      "source_overall": "9-13",
+      "source_eibl": "1-9",
+      "identified_games": 22,
+      "wins": 9,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1931-32",
+      "source_overall": "18-4",
+      "source_eibl": "9-2 (champion)",
+      "identified_games": 22,
+      "wins": 18,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1932-33",
+      "source_overall": "19-3",
+      "source_eibl": "7-3",
+      "identified_games": 22,
+      "wins": 19,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1933-34",
+      "source_overall": "13-8",
+      "source_eibl": "7-5",
+      "identified_games": 21,
+      "wins": 13,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1934-35",
+      "source_overall": "6-14",
+      "source_eibl": "4-8",
+      "identified_games": 20,
+      "wins": 6,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1935-36",
+      "source_overall": "9-14",
+      "source_eibl": "5-7",
+      "identified_games": 23,
+      "wins": 9,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1936-37",
+      "source_overall": "6-14",
+      "source_eibl": "2-10",
+      "identified_games": 20,
+      "wins": 6,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1937-38",
+      "source_overall": "10-10",
+      "source_eibl": "5-7",
+      "identified_games": 20,
+      "wins": 10,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1938-39",
+      "source_overall": "10-9",
+      "source_eibl": "6-6",
+      "identified_games": 19,
+      "wins": 10,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    }
+  ],
+  "residual_queue": [
+    {
+      "id": "PRIN-1915-16-020",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Source explicitly identifies EIBL playoff; confirm permanent taxonomy before closeout."
+    },
+    {
+      "id": "PRIN-1916-17-009",
+      "class": "COMPETITIVE_INCLUSION_REVIEW",
+      "note": "Institution counts this listed alumni contest; preserve pending Stage 1 eligibility adjudication."
+    },
+    {
+      "id": "PRIN-1921-22-006",
+      "class": "SCORE_RESULT_CONTRADICTION",
+      "source_result": "L",
+      "source_score": "24-16"
+    },
+    {
+      "id": "PRIN-1921-22-025",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Source explicitly identifies EIBL playoff; confirm permanent taxonomy."
+    },
+    {
+      "id": "PRIN-1923-24-017",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Additional Dartmouth contest; source gives neutral locality, not playoff label."
+    },
+    {
+      "id": "PRIN-1926-27-022",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Source explicitly identifies EIBL playoff; confirm permanent taxonomy."
+    },
+    {
+      "id": "PRIN-1927-28-024",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Source explicitly identifies EIBL playoff; confirm permanent taxonomy."
+    },
+    {
+      "id": "PRIN-1931-32-022",
+      "class": "GAME_TYPE_REVIEW",
+      "note": "Source explicitly identifies EIBL playoff; confirm permanent taxonomy."
+    },
+    {
+      "season": "1932-33",
+      "class": "DATE_COLLISION",
+      "date": "1932-12-19",
+      "ids": [
+        "PRIN-1932-33-002",
+        "PRIN-1932-33-005"
+      ],
+      "note": "Distinct listed opponents; preserve both games and review date claims, not automatic duplicate."
+    },
+    {
+      "season": "1932-33",
+      "class": "SOURCE_SEQUENCE_DATE_REVERSAL",
+      "ids": [
+        "PRIN-1932-33-002",
+        "PRIN-1932-33-003"
+      ],
+      "note": "Preserve source order and dates; review alongside date collision."
+    }
+  ],
+  "exclusions": [],
+  "accepted_corrections": [],
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "source_capture_method": "Official browser rows manually transcribed, mechanically parsed and counted; HTML whitespace not retained. Candidate source result preserved even when contradicted by score.",
+  "overtime_note": "Asterisk(s) preserved verbatim, count not adjudicated.",
+  "game_type_note": "Candidate game_type assignments pending full Stage 1 review; EIBL playoffs flagged.",
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "next_action": "Extract 1940-49 onward, preserve full baseline before discrepancy adjudication."
+}
