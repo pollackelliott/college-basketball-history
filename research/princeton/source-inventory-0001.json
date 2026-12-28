@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": 1,
+  "checkpoint": "source-inventory-0001",
+  "status": "SOURCE_INVENTORY_COMPLETE_LEDGER_NOT_EXTRACTED",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "scope_path": "research/princeton/stage4-authoring/institutional-scope.json",
+  "scope_commit": "275ddaf09c092669e9c340c75f1f57361bd50f93",
+  "ordinary_research_eligible": true,
+  "public_page_enabled": false,
+  "primary_source_index": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results",
+  "primary_source_pages": [
+    {
+      "label": "1901-09",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1910-19",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1910-19",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1920-29",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1930-39",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1940-49",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1950-59",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1950-59",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1960-69",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1970-79",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1970-79",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1980-89",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1980-89",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "1990-99",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1990-99",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "2000-09",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-2000-09",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "2010-19",
+      "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-2010-19",
+      "browser_access": "PASS"
+    },
+    {
+      "label": "2020-29",
+      "url": "https://goprincetontigers.com/sports/2020/3/17/mens-basketball-all-time-results-2020-29",
+      "browser_access": "PASS"
+    }
+  ],
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "supplemental_pdf": {
+    "filename": "Princeton facts.pdf",
+    "sha256": "44637a809ca641dacc11d731b48cd94b930ed4ff7f16f5d03e88929b56143a",
+    "bytes": 1315868,
+    "source_reported_wins": 1843,
+    "source_reported_losses": 1152,
+    "source_reported_seasons": 124,
+    "first_game": "1901-01-26",
+    "eibl_and_ivy_history": "Preserve institutional EIBL 1902–55 and formal Ivy play beginning 1955–56; later conference research retains literal authority.",
+    "transport": "OWNER_ATTACHMENT_NOT_STORED_ON_GITHUB"
+  },
+  "observations": [
+    "Browser opened all thirteen decade pages; full row extraction remains pending.",
+    "2020s page begins 2019-20 and skips from 2019-20 to 2021-22; verify inactive season with official source.",
+    "Score link markup can split digits; preserve literal claims and use official box scores when ambiguous.",
+    "PDF institutional totals are assertions, not forced ledger targets.",
+    "Direct execution-container HTTPS failed DNS for institutional site; browser access works."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED; preserve exact approval once supplied",
+  "next_action": "Capture decade source rows, extract complete candidate ledger with stable research IDs, game types and literal provenance; reconcile census and preserve baseline before discrepancy research. No Stage 2."
+}
