@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "kind": "BOUNDED_STAGE3B_PREFLIGHT_DIAGNOSIS",
+  "controlling_checkpoint": "0051",
+  "controlling_registration_commit": "9a4415d40a815e53b0709ac014635a914d4dbcd7",
+  "checkpoint_sha256": "e7f9d6bd887d743c1f0bd57ad057c75f924cab584a56b3cd31ee464b5d508ed3",
+  "protected_main_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "diagnosis": "Authenticated shared selector rejects UNKNOWN accepted game site for repeated physical venue keys. Missing Groves identity is separately caused by lack of documented relationship type for known physical venue with unresolved H/A/N. No supported existing representation identified in examined policy, selector, closeout, summary and portfolio code, or targeted repository search. Single-row legacy selection does not establish authority for an invented relationship; removing existing distinct relationships is not an acceptable workaround.",
+  "runtime_blob_verification": {
+    "home_chronology_contract": "3957942b9f2b2638e2312edf949c0d3295602445",
+    "research_stage4": "1ce6b67bb0b711fd1e7938317bce0d10cb735d80",
+    "research_stage4_closeout": "055ac51814448ac9c7f669f8fa8e88cb45c06b7f",
+    "onboarding_hardening": "c1e5bb903f9410ce0c0740a783e278f87dccc1a3",
+    "stage_research_portfolio": "ea2a33162a15e43bcb93bbeaf655c6dcb60b44d6"
+  },
+  "exact_selector_reproduction": [
+    {
+      "key": "gilvin-roth-gym-elkin",
+      "season": "1947-48",
+      "site": "NEUTRAL",
+      "result": "PASS"
+    },
+    {
+      "key": "gilvin-roth-gym-elkin",
+      "season": "1948-49",
+      "site": "NEUTRAL",
+      "result": "PASS"
+    },
+    {
+      "game_id": "ECU-1948-49-019",
+      "key": "gilvin-roth-gym-elkin",
+      "season": "1948-49",
+      "site": "UNKNOWN",
+      "result": "REJECTED: repeated venue key requires accepted game site"
+    },
+    {
+      "game_id": "ECU-1961-62-027",
+      "key": "groves-gymnasium-gastonia",
+      "season": "1961-62",
+      "site": "UNKNOWN",
+      "result": "REJECTED: accepted physical venue key absent"
+    }
+  ],
+  "recommendation": "Control Center authorization for narrowly scoped permanent support of explicitly evidenced physical venue assignment with unresolved H/A/N, without inferring a classified or principal relationship. Inspect all selector consumers and existing summary paths; preserve strict known-site coverage, identity consistency, distinct relationship and ambiguity rejection. Require positive exact cases and negative missing/conflicting identity, unsupported UNKNOWN, duplicate/ambiguous relationship and known-site mismatch tests; exact checkpoint 0051 rehearsal, exact-head CI and guarded merge before resuming preflight. No new historical approvals or research stage.",
+  "preservation": "Read-only diagnosis of historical checkpoint and executable code; this registration records diagnostic evidence only, not a successor checkpoint or new status authority. No data, historical fact, tool, shared registry or protected-main change. All 2441 games and approved card authority preserved.",
+  "next_action": "Request Control Center bounded repair authorization; retain checkpoint 0051 as controlling recovery point."
+}
