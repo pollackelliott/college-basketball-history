@@ -722,14 +722,33 @@ def refresh_local_venue_assignment_summaries(
                 and max(declared_last) != exact_dates[-1]
             )
 
-        if declared == expected and not bounds_stale:
+        from home_chronology_contract import is_physical_only_assignment
+        physical_only = any(is_physical_only_assignment(row) for row in rows)
+        if declared == expected and not bounds_stale and not physical_only:
             continue
 
         assignments: dict[int, list[dict[str, str]]] = {
             index: [] for index in range(len(rows))
         }
 
-        if len(rows) == 1:
+        if physical_only:
+            from home_chronology_contract import select_physical_venue_relationship
+            keys = {row.get("venue_key", "").strip() for row in rows}
+            if len(keys) != 1 or "" in keys:
+                raise WorkflowError("physical-only assignment requires unambiguous physical venue key")
+            for game in games:
+                try:
+                    chosen = select_physical_venue_relationship(
+                        rows, game_date=game.get("game_date", "").strip(),
+                        site_type=game.get("curated_site_type", "").strip(),
+                        season_label=game.get("season_label", "").strip(),
+                    )
+                except ValueError as exc:
+                    raise WorkflowError(
+                        "physical-only venue assignment " + game.get("source_game_id", "[unknown]") + ": " + str(exc)
+                    ) from exc
+                assignments[next(i for i, row in enumerate(rows) if row is chosen)].append(game)
+        elif len(rows) == 1:
             assignments[0] = list(games)
         else:
             row_by_key: dict[str, list[int]] = {}

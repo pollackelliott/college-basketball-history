@@ -409,16 +409,26 @@ def _tenure_bounds(row):
     return start, end
 
 
+PHYSICAL_ONLY_ASSIGNMENT = "PER_GAME_PHYSICAL_VENUE_ASSIGNMENT"
+
+
+def is_physical_only_assignment(row):
+    """An evidenced building assignment, not a classified home/away/neutral tenure."""
+    return _field(row, "relationship_type").upper() == PHYSICAL_ONLY_ASSIGNMENT
+
+
 def select_physical_venue_relationship(rows, *, game_date, site_type, season_label=""):
     """Resolve a repeated physical key without collapsing institutional relationships.
 
     Single-row legacy keys keep their existing semantics. Repeated keys require
     identical physical identity fields, distinct documented relationship identities,
     and exactly one relationship covering the accepted date (or entire accepted
-    season if undated) and site. No
-    chronology, geography, or H/A/N is inferred from the venue.
+    season if undated) and site. A physical-only assignment explicitly documents
+    a known building with UNKNOWN H/A/N, and is subject to the same strict checks
+    even for a single-row key. It cannot establish a classified relationship.
     """
-    if len(rows) == 1:
+    physical_only = any(is_physical_only_assignment(row) for row in rows)
+    if len(rows) == 1 and not physical_only:
         return rows[0]
     if not rows:
         raise ValueError("accepted physical venue key absent")
@@ -442,7 +452,7 @@ def select_physical_venue_relationship(rows, *, game_date, site_type, season_lab
         return site_aliases.get(value, value)
     site = normalized_site(site_type)
     valid_sites = {"SOURCE_PROGRAM_HOME", "OPPONENT_HOME", "NEUTRAL"}
-    if site not in valid_sites:
+    if site not in valid_sites and not (site == "UNKNOWN" and physical_only):
         raise ValueError("repeated venue key requires accepted game site")
     if game_date:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", game_date):
@@ -458,7 +468,13 @@ def select_physical_venue_relationship(rows, *, game_date, site_type, season_lab
     for row in rows:
         rule = normalized_site(_field(row, "site_rule"))
         start, end = _tenure_bounds(row)
-        if rule not in valid_sites or not start or not end or not _field(row, "source_basis"):
+        if is_physical_only_assignment(row):
+            precision = _field(row, "relationship_date_precision").upper()
+            if (rule != "UNKNOWN" or precision not in {"DAY", "SEASON"}
+                    or not start or not end or start != end
+                    or not _field(row, "source_basis")):
+                raise ValueError("physical-only venue assignment requires UNKNOWN site and documented exact day or season")
+        elif rule not in valid_sites or not start or not end or not _field(row, "source_basis"):
             raise ValueError("repeated venue key requires documented, bounded site relationships")
         if rule == site and start[0] <= last_day and first_day <= end[1]:
             applicable.append(row)

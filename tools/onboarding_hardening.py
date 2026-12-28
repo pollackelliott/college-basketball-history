@@ -36,7 +36,7 @@ from typing import Any
 
 import onboard_school
 from home_chronology_accounting import accounting_report, read_accounting_block
-from home_chronology_contract import select_physical_venue_relationship
+from home_chronology_contract import is_physical_only_assignment, select_physical_venue_relationship
 from home_chronology_applicability import ORDINARY, chronology_applicability
 from administrative_status import administrative_status_errors
 from integration_freeze_guard import (
@@ -269,19 +269,23 @@ def refresh_venue_assignment_summaries(
     # the same physical building rather than crediting all games to one row.
     relationship_assignments: dict[int, list[dict[str, str]]] = defaultdict(list)
     relationship_indexes: set[int] = set()
-    if accepted_venue_keys_by_game is not None:
+    if accepted_venue_keys_by_game is not None or any(is_physical_only_assignment(row) for row in venues):
         for group, indexes in groups.items():
             by_key: dict[str, list[int]] = defaultdict(list)
             for index in indexes:
                 by_key[venues[index].get("venue_key", "").strip()].append(index)
             for key, repeated in by_key.items():
-                if not key or len(repeated) < 2:
-                    continue
-                relationship_indexes.update(repeated)
                 candidates = [venues[index] for index in repeated]
+                physical_only = any(is_physical_only_assignment(row) for row in candidates)
+                if not physical_only and (not key or len(repeated) < 2 or accepted_venue_keys_by_game is None):
+                    continue
+                if not key:
+                    raise WorkflowError("physical-only assignment requires accepted venue key")
+                relationship_indexes.update(repeated)
                 for game in assignments.get(group, []):
                     game_id = game.get("source_game_id", "").strip()
-                    game_key = accepted_venue_keys_by_game.get(game_id, "").strip()
+                    game_key = (accepted_venue_keys_by_game.get(game_id, "").strip()
+                                if accepted_venue_keys_by_game is not None else key)
                     if not game_key:
                         raise WorkflowError("repeated venue relationship requires accepted game key: " + game_id)
                     if game_key != key:
