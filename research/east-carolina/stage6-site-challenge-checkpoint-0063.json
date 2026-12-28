@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "checkpoint": "0063",
+  "stage": "STAGE_6",
+  "status": "MODERN_NEUTRAL_NCAA_CHALLENGE_PENDING_OTHER_CLASSES",
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "parent_registration_commit": "346dcc7236b50ef52a7a698977cd17ec54b61fcb",
+  "protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_checkpoint_sha256": "eff14fe1472416e14f0ffe429c765d7478949734708c559495a791322da12d42",
+  "artifact_filename": "east-carolina-stage6-site-challenge-0063.zip",
+  "artifact_bytes": 35070590,
+  "artifact_sha256": "18e6322d347c547a2d0609665cae1f3b768c0ee7aa50d91b775cc8d551256492",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_sha256": "79a1e3f259857e5a96efc7fc9c01997371a2da4f6e1785ec38260002fee042de",
+  "manifest_members_verified": 18,
+  "status_sha256": "060f2d2ba449e1c2662bb63d70408a282a3ea854e1334bd1a0b73a1943add724",
+  "site_audit_sha256": "4e2494b2649f3010a3be063aa483260203f9fd554c99aaa432004c0d47524c0f",
+  "research_check_sha256": "0123861d6913aa9384086bdf29f6186c76119c20d0c07c77ed8e5b1a4444566b",
+  "independent_report_sha256": "0123861d6913aa9384086bdf29f6186c76119c20d0c07c77ed8e5b1a4444566b",
+  "working_package_sha256": "4b946289582c408cde2c5e2349557b23a83760b617a5a4ad38feb58226618654",
+  "source_games_sha256": "e9e4cae29b93af30d2b1102d6dedb7ae36a4f83c8ec3ed79ef45b55f2c8b4dcc",
+  "venues_sha256": "7f60b79bfb6a4b6fd972836244d4a5a8c529eeb79a2e3c4be21ef82b600cf0e1",
+  "source_notes_sha256": "a68ef26b51caef888a9c6d4cde37c35713a39a7f48f3d8571888f4486e1077f5",
+  "effective_stage3a_ledger_sha256": "a8cf81fe835ff41ca54bbc68be8e49fdf24b1320ed088713ec5de55992b090cb",
+  "effective_stage3b_ledger_sha256": "e950d7f4cdc8daf99649b948fb9e99706f489810adad15cb1544c0a0454131e2",
+  "venue_summary_refresh_sha256": "16f8a76cad57fbbae64fdeb6e9e9d82535565cce855c51acbb69f8f25607c096",
+  "owner_scan_sha256": "f201aa0cd4deca86cfa88b02844f318bb289b5ebc682ad2ae3588e51d66ee6af",
+  "owner_scan_approval_commit": "ed96857e935875ac5b03d6248b79bc17cc95b122",
+  "approved_card_model_sha256": "89ef11df78cd52164fe860d0ea48d44488ebcf5ab88bbe2db749b7b93aa5435d",
+  "approved_card_preview_sha256": "8c8055b2783d8fccc4ec1bfa5e8dbf026dac9a68261a086ad308d02cb2f0b483",
+  "games": 2443,
+  "wins": 1178,
+  "losses": 1265,
+  "established_exact_dates": 1948,
+  "remaining_blank_dates": 495,
+  "remaining_blank_decades": {
+    "1930": 164,
+    "1940": 152,
+    "1950": 179
+  },
+  "site_delta": {
+    "id": "ECU-2000-01-001",
+    "venue": "McCann Center",
+    "venue_key": "mccann-center-poughkeepsie",
+    "venue_id": "VEN-000924",
+    "evidence": [
+      "https://goredfoxes.com/news/2001/1/13/205279512.aspx",
+      "https://goredfoxes.com/sports/mens-basketball/schedule/2000-01?grid=true",
+      "https://www.sports-reference.com/cbb/schools/east-carolina/men/2001-schedule.html",
+      "https://www.sports-reference.com/cbb/schools/arkansas-state/men/2001-schedule.html"
+    ],
+    "basis": "Contemporary host confirms championship at McCann and official schedule establishes two-day event; exact secondary game-site schedules corroborate. Existing exact physical identity at both research base and current main."
+  },
+  "ncaa_review": {
+    "rows": 2,
+    "blank_rounds": 0,
+    "changes": 0
+  },
+  "site_counts": {
+    "material_gap_rows": 352,
+    "unaccounted_gap_rows": 0,
+    "home_publication_blocker_rows": 0,
+    "unknown_site_type": 287
+  },
+  "permanent_research_check": "PASS_ZERO_ERRORS_ZERO_WARNINGS",
+  "independent_recheck": "PASS_BYTE_IDENTICAL_SERIALIZED_REPORT_SEPARATE_AUTHENTICATED_RUNTIME_EXTRACTION",
+  "preservation": "One existing game venue field and resolved gap metadata updated; exact parent embedded; 95 previous venue rows unchanged, one existing global venue reuse appended; Stage 1 ledger and season census unchanged; no changes to prior owner card, dates, results or H/A/N.",
+  "limitations": "First candidate used resolved site metadata in package gap-only fields; corrected to empty with provenance retained in source notes and ledger, rerun clean. No independent primary-source exact semifinal venue assertion for McCann; combined event and exact secondary game evidence accepted. Both 1951 district building blanks remain. Remaining HOME, H/A/N, opponent/venue identity and date convergence obligations not certified complete.",
+  "next_action": "Complete remaining mandatory self-challenge classes and concentrated date convergence, then permanent acceptance and independent verification before Stage 7."
+}
