@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "stage": "STAGE_6",
+  "kind": "BOUNDED_GAME_UNIVERSE_SELF_CHALLENGE",
+  "status": "OWNER_HISTORICAL_DISPOSITION_REQUIRED",
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "parent_registration_commit": "34ed0ddd2a1566a66ec790bdd9af4ff599d31700",
+  "controlling_checkpoint": "0061",
+  "controlling_checkpoint_sha256": "2631634b795d89ae00fc0dff9ee8a9d4799c568f6c90359a0e80e1d46200d1b2",
+  "stage1_complete_registration": "research/east-carolina/stage1-complete-checkpoint-0021.json",
+  "stage1_owner_accounting_authority": "09f1e41cb26c7178b71c4012ff496fb94e42ecc7",
+  "stage1_ledger_sha256": "46e5adf218325ef41c903661f739ae8a0ab5bcf69ebaa943fba4f9a12aeda3de",
+  "finding": "Stage 1 structured ledger, season census and terminal residual dispositions reviewed from embedded parent chain. 1950-51 counted 24 identified games, 13-11 matching institutional total. No prior disposition covers these two distinct games. Both absent from current ledger and institutional postseason listing. They are not existing conference tournament games or regular season meetings. Conference official district bracket and separate reciprocal opponent records establish their existence, results and dates.",
+  "proposed_games": [
+    {
+      "date": "1951-02-27",
+      "opponent": "Appalachian State",
+      "opponent_key": "app-state",
+      "result": "W",
+      "team_score": 77,
+      "opponent_score": 69,
+      "city": "Hickory",
+      "state": "NC",
+      "country": "USA",
+      "site": "NEUTRAL",
+      "venue": null,
+      "event": "NAIB District 26 playoffs",
+      "evidence": [
+        "https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=36",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/appstate.sidearmsports.com/documents/2017/5/24/1516_App_State_MBB_Media_Guide_Reduced.pdf#page=111"
+      ]
+    },
+    {
+      "date": "1951-03-05",
+      "opponent": "High Point",
+      "opponent_key": "high-point",
+      "result": "L",
+      "team_score": 70,
+      "opponent_score": 83,
+      "city": "Elon",
+      "state": "NC",
+      "country": "USA",
+      "site": "NEUTRAL",
+      "venue": null,
+      "event": "NAIB District 26 playoffs",
+      "round": "Final",
+      "evidence": [
+        "https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=36",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/highpointpanthers.com/documents/2025/10/12/High_Point_MBB-All-Time_Results_Only.pdf#page=15"
+      ]
+    }
+  ],
+  "institutional_postseason_source": "https://ecupirates.com/sports/2016/7/7/sports-m-baskbl-spec-rel-m-baskbl-postseason-html",
+  "current": {
+    "season_games": 24,
+    "season_wins": 13,
+    "season_losses": 11,
+    "all_games": 2441,
+    "all_wins": 1177,
+    "all_losses": 1264,
+    "established_dates": 1946
+  },
+  "proposed": {
+    "season_games": 26,
+    "season_wins": 14,
+    "season_losses": 12,
+    "all_games": 2443,
+    "all_wins": 1178,
+    "all_losses": 1265,
+    "established_dates": 1948
+  },
+  "recommendation": "Include both as recognized institutional varsity postseason games. Preserve ECU official 13-11 as competing accounting assertion. If authorized, use existing bounded Stage 1 historical supersession and directly affected downstream acceptance, preserve all prior accepted rows, card and unrelated authority. Exact building and round details beyond evidence remain unresolved. No historical changes executed. No new engineering.",
+  "next_action": "Owner disposition on two newly established games; no repeat of prior accepted stages."
+}
