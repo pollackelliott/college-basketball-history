@@ -1,0 +1,63 @@
+{
+  "checkpoint": "0060",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_POSTSEASON_COMPLETE_MEMBERSHIP_AND_AUTHORING_PENDING",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "3370304987575fe6053aba914ece9b31e96cc029",
+  "parent_artifact_sha256": "8cf05af8345ffc4c5858c2506cd939c01b128c50ff10b4e101398504efbbe8cd",
+  "artifact_filename": "temple-stage3b-olympic-owner-0060.zip",
+  "artifact_sha256": "a6a32415586336de3d41d6cc42d7e5544e411dabb65bf31fc4f39c4a6ce9126d",
+  "artifact_bytes": 29530603,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 645,
+  "parent_members_preserved": 636,
+  "authoritative_ledger": "structured-stage3b-ledger-0060.csv",
+  "ledger_sha256": "f93591b7be4595de99c0f0cf45330c9254e63734ab90631c0bcb52342e49d1f9",
+  "status_sha256": "d7f143afc5fee7aed6b03382dbf719a2114618ce96aa72430965a29f2ac4bd09",
+  "deltas_sha256": "1ccb165ae14e1346524e151d4642d5e60c66376a04c136ef7a36ecc750b805bc",
+  "owner_adjudication_sha256": "f43d56373ec04b626713344dcb13bdb145f836edadabce3b422ef2a32863b702",
+  "membership_evidence_sha256": "04ac022150d2d22ccb6c1709df3c0fa5f9c5928e567a2668a05783ee1b67b5cd",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 121,
+      "site_known": 121,
+      "controlled_round": 27,
+      "source_round": 121
+    },
+    "POSTSEASON": {
+      "games": 5,
+      "exact_venue": 5,
+      "site_known": 5,
+      "controlled_round": 0,
+      "source_round": 5
+    }
+  },
+  "active_conference_rows": 0,
+  "other_postseason_han_unresolved": 0,
+  "review_records": 55,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "Owner five Olympic Trials H/A/N decisions written through; all 232 postseason physical venues and H/A/N established. All other fields and parent members preserved. MAC official championship table visually verified 1955-56 and 1957-58 Temple titles; exact basketball membership start unresolved against institutional at-least-1946-47 membership and secondary 1958-59 classification. Provisional membership evidence serialized. No protected-main mutation.",
+  "next_action": "Resolve sport-specific MAC start and finalize conference and venue authoring tables. Permanent Stage 4 preflight required before Stage 3B COMPLETE."
+}
