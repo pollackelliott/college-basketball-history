@@ -1,0 +1,160 @@
+{
+  "actual_published_target_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "changed_file_sha256": {
+    "schools/east-carolina/opponents.csv": "df1c9e31572c034df6f276ecb86a811b08eb540e6f58d0263711ba926c4a4914",
+    "schools/east-carolina/source-games.csv": "332f01c9931f8d51552b7d44f95dc7696c147912dc2082b8e96ee7bc0d809ddd"
+  },
+  "changed_paths": [
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "benedictine-kansas",
+    "coker",
+    "limestone",
+    "norfolk-naval-base",
+    "savannah-state",
+    "st-andrews"
+  ],
+  "expected_target_predecessor_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "field_level_proof_sha256": "2ee98892d173b4bf3b668657328c3d58d2c47c3cfb3884efa996973ccbabd261",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "843168f569b9dfe46a7f1b035c261a1ae53c8be3",
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "78abd54affdfef56db02f32bfa3c7e63862477dff3ef414e06515a83f8c5a4e8",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "45b0c35bea24818a9b650b1d190b1b8a499ef8050577a60794f87d4d2f52ddbf",
+      "implementation-stage2-status.json": "f2553cd01d1eb936ea4febc992945dd346064d7144c4b57a70cc49ddfcffda36",
+      "plan.json": "5887935ba650f3eb76d6698a9bd61e3fc9bf3b462bcd57db49d005b37f7ec401",
+      "review.csv": "a39cbcb028789023098ea56c9c3339a289a56c673f2efdf82eea66d3b25f23f3",
+      "review.md": "9d954d60fdfe255b75f83b9a8e5256cb26b4137cdc779ce144e9a6d2a88224e7"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "45b0c35bea24818a9b650b1d190b1b8a499ef8050577a60794f87d4d2f52ddbf",
+      "implementation-stage2-status.json": "17496a72b924242055713a9c909be66f01b12ae6a6f4348d2199f39d25e9b07d",
+      "plan.json": "ef96b413ae3a3d4fa32bc9d211385f627841f54084648d6c34f843027855d377",
+      "review.csv": "a39cbcb028789023098ea56c9c3339a289a56c673f2efdf82eea66d3b25f23f3",
+      "review.md": "61fc47db8b03fb1548267eed8070ddce64bee1130b23817ff12e33080079f9ae"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 13,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0136731",
+            "fixed_confident_source_game_ids": [
+              "ECU-1991-92-015"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "ECU-1991-92-027"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136762",
+            "fixed_confident_source_game_ids": [
+              "ECU-1992-93-023"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "ECU-1992-93-008"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0206376",
+            "fixed_confident_source_game_ids": [
+              "ECU-1973-74-023"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "ECU-1973-74-010"
+            ]
+          }
+        ],
+        "count": 3,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 50,
+    "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+      "after_status": "",
+      "after_tree_sha": "1e2325aabce169a90a046fc87f2cca5d2ab73e2c",
+      "before_head_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+      "before_status": "",
+      "before_tree_sha": "1e2325aabce169a90a046fc87f2cca5d2ab73e2c",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "prepared_parent_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "prepared_tree_sha": "1e2325aabce169a90a046fc87f2cca5d2ab73e2c",
+  "protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "publication_cas": "RECOVERY_ADOPTION_EXACT_MATCH",
+  "recovery_classification": "PUBLISHED_NOT_FINALIZED",
+  "recovery_request_id": "east-carolina-recover-stage2-display-0002",
+  "recovery_tooling_advance": {
+    "changed_paths": [
+      "tests/test_unknown_home_chronology_recovery.py",
+      "tools/onboard_school.py",
+      "tools/onboarding_plan.py",
+      "tools/plan_home_chronology_remediation.py",
+      "tools/remote_implementation_io.py",
+      "tools/remote_implementation_runner.py",
+      "tools/remote_implementation_stage2_census.py",
+      "tools/remote_implementation_verify.py"
+    ],
+    "original_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+    "repair_head_sha": "de552910cb7b4639c284fdf9afcccdaef513e670",
+    "runtime_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8"
+  },
+  "repository_validation": "PASS",
+  "request_id": "east-carolina-stage2-display-0001",
+  "request_sha256": "21f736e00bfa43d33d69ceb191d0ea64d46ed43a2392babb2e578d8a00780d42",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_drift_after": {
+    "baseline_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+    "school_key": "east-carolina",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+    "school_key": "east-carolina",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "source_game_normalized_name_row_count": 26,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "24e01d82bb09523f6a0893536d8dcde9889b1dcca72324dcd6287912b299ba1a",
+  "target_branch": "data/east-carolina-onboarding",
+  "transaction_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "writeahead_commit": "485984439ebcc052e2079624fc945be37d829310",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/east-carolina/east-carolina-stage2-display-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "41ba591fb895fcc1c9f15b68303e275e41d8a65e09c80c51cb18ee4585b9f01a"
+}
