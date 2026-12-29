@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0002",
+  "status": "INCOMPLETE_SERIES_RECONCILIATION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "eafa8183276021b39242746aa437850af5e6d9dd",
+  "parent_checkpoint_sha256": "de4cef816ae9f11051d7e9a925125faa3bf2ce54cabec6e303c35215b57ebd20",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2839,
+    "series_rows_parsed": 2772,
+    "series_parse_exceptions": 2,
+    "unique_matches": 2629,
+    "unmatched_year_by_year": 210,
+    "unmatched_series": 143,
+    "exact_dates_added": 1,
+    "exact_dates_present": 1981,
+    "date_conflicts": 50,
+    "site_conflicts": 4,
+    "score_result_conflicts_remaining": 1,
+    "season_heading_mismatches": 13,
+    "competitive_inclusion_review": 20
+  },
+  "accepted_changes": [
+    "1989-02-18 Harvard opponent score 8 to 80 and played result L, series p11 confirms 76-80 (2OT).",
+    "1948-12-03 Halloran Hospital exact date, same season/opponent/result/score series p17."
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-series-0002.zip",
+    "sha256": "201fb3c63fa67e2afeb6b276b711d2836b468c90c4993ba2383c65bc31af0c25",
+    "bytes": 326606,
+    "manifest_sha256": "58ac05357bf4a63c02b015645856f9d070c82a0336d93f75438c0e5e7fa37109",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 16
+  },
+  "limitations": [
+    "No game added or excluded; same-source matches are not independent evidence.",
+    "Unmatched rows are not proven omissions. 1980-81 year-by-year block ends after 18 games versus 26 reported. Series source covers 19 candidate representations; further institutional evidence needed."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve unmatched same-source representations, prioritize incomplete season blocks especially 1980-81 via institutional/reciprocal evidence, then inclusion and score/result discrepancies. No Stage 2."
+}
