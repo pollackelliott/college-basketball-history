@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-stage1-0003",
+  "request_id": "east-carolina-phase0-0001",
   "school_key": "east-carolina",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "4f74e5936eb8e1f0b8a43e6cf0906efb1148fd82",
-  "previous_control_state_sha256": "4d6d547c3a89803ba2829396643268a747436d19370547fabead28d7c9b7ec00",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "431dafd6fae0a5face603e33696f2b205908ebd1",
+  "previous_control_state_sha256": "00dc306cd840a66741e935b89b250c7fbb241bece1212569a2aff4b6b1abcd96",
   "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
   "creation_provenance": {
-    "origin": "Stage 1 checkpoint 1229; generic repair PR 883 merged 2cb6898d6aee66d07a56f7d1de0ffe4563a65691. Exact Freeze candidate replay 52447774373 PASS with zero blockers; exact conference sidecar digest reproduced.",
-    "authorization": "Owner approved North State and CIAC labels and bounded repair; same Stage 1 authority persists. Read-only permanent inventory on current main; no live Phase 0 or later authority."
+    "origin": "Authenticated Stage 1 checkpoint 1230 PASS, exact Freeze 0068, approved conference reconciliation sidecar, repair PR 883 and exact candidate Phase 0 dry-run PASS.",
+    "authorization": "Owner Proceed after Stage 1 PASS explicitly authorizes guarded Phase 0 Integration Freeze and independent verification only. No Stage 2, owner gates, or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -44,5 +44,16 @@
   "conference_reconciliation": {
     "path": ".remote-implementation/payloads/east-carolina/conference-reconciliation-0001.json",
     "sha256": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae"
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage1-0003/checkpoint-manifest.json",
+    "sha256": "d178e5fb4de35eda8b07dcaa7bc38e28c32c17febd10f61bc6ddc4bf7579586a"
+  },
+  "history_scope": {
+    "start_season": "1965-1966",
+    "basis": "FIRST_TOP_LEVEL_SEASON",
+    "intervals": "",
+    "notes": "Owner-confirmed Division I scope 1965-66+ supersedes prior unverified 1964-65+ baseline; preserve complete institutional history from 1931-32 through 2025-26, all 2443 games (1178-1265), accepted 133 non-D1 identities, historical uncertainty and exact approved arena-card authority."
   }
 }
