@@ -1276,17 +1276,18 @@
     "charlotte-release-preview-0001",
     "charlotte-release-gate2-0001",
     "charlotte-release-production-0001",
-    "east-carolina-stage1-0001"
+    "east-carolina-stage1-0001",
+    "east-carolina-stage1-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "east-carolina-stage1-0002",
+  "active_request_sha256": "fd19f22208a4eba86cc173250183bc7eb51c1a5d828e666022fb259be9152436",
+  "active_school_key": "east-carolina",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2540,8 +2541,11 @@
       "target_branch": null
     }
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52438876798",
+  "lock_acquisition_request_commit": "2817b14d78c1ed9a4e732c8bf799857b2c6400d2",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
+  "transaction_state": "STAGE1_RUNNING"
 }
