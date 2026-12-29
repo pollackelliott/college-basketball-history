@@ -1,0 +1,66 @@
+{
+  "checkpoint": "0059",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_CONFERENCE_SITE_ACCOUNTING_COMPLETE_MEMBERSHIP_PENDING",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "eb5e44c0fd65e8560f45936089ba25c6fac54f10",
+  "parent_artifact_sha256": "c56a3199fef8909d08f03504e581a964a77454f826bcb85c85460f4e48931b50",
+  "artifact_filename": "temple-stage3b-owner-adjudication-0059.zip",
+  "artifact_sha256": "8cf05af8345ffc4c5858c2506cd939c01b128c50ff10b4e101398504efbbe8cd",
+  "artifact_bytes": 28998591,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 635,
+  "parent_members_preserved": 627,
+  "authoritative_ledger": "structured-stage3b-ledger-0059.csv",
+  "ledger_sha256": "d7f5f6ba69764d32b291c49e07bb5c9c64db60ac248acb8a136fce8bf066bdd2",
+  "status_sha256": "eccf58d2ce79d8557bb703b79022ab916e25f5171b37229a3e6c4c49aeb12112",
+  "deltas_sha256": "e8c27a50223604eb7b62fc4e70f6bdcfa4b90ea58efbeaf2e0d8b3a2c65cb0c2",
+  "residual_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "other_residual_sha256": "78e766619afc4cc0ddcef54913d1ec277bf50d1ccc1067c7a0257a8e2e0b4125",
+  "owner_adjudication_sha256": "255853c58c056c67d9478ef75ffd8566caa7ed7dfee2f3f8feaa96b1516d5a7c",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 121,
+      "site_known": 121,
+      "controlled_round": 27,
+      "source_round": 121
+    },
+    "POSTSEASON": {
+      "games": 5,
+      "exact_venue": 5,
+      "site_known": 1,
+      "controlled_round": 0,
+      "source_round": 5
+    }
+  },
+  "active_conference_rows": 0,
+  "conference_venue_gaps": 0,
+  "conference_han_gaps": 0,
+  "other_postseason_han_unresolved": 4,
+  "review_records": 50,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "Five owner site dispositions written through on unique game IDs. Second 79 Lafayette interpreted as 1978 Kirby game based on venue and five-row question; exact owner message and interpretation retained. Delaware Field House research-local key; owner reports clipping, not independently inspected. All parent bytes, dates, scores, non-target rows and exact card authority verified. No protected-main mutation.",
+  "next_action": "Conference membership research and Stage 3B closeout; four researched 1936 Olympic Trials H/A/N gaps remain. Preserve owner dispositions; no repeat conference site research."
+}
