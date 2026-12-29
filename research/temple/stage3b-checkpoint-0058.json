@@ -1,0 +1,66 @@
+{
+  "checkpoint": "0058",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_POSTSEASON_MANUAL_REVIEW_AND_MEMBERSHIP_PENDING",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "08a35096facc054618c4a24949d81643b100208c",
+  "parent_artifact_sha256": "341a7c6eb315d97a4d57cf90d20610a3fc96e6bdb66b658d4e3dd51637423b98",
+  "artifact_filename": "temple-stage3b-postseason-adjudication-0058.zip",
+  "artifact_sha256": "c56a3199fef8909d08f03504e581a964a77454f826bcb85c85460f4e48931b50",
+  "artifact_bytes": 28466844,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 626,
+  "parent_members_preserved": 618,
+  "authoritative_ledger": "structured-stage3b-ledger-0058.csv",
+  "ledger_sha256": "f1b46dea2fcb6e11690c98a2fb3b8dfcd70d63016179c4f17843acb4c5238ee0",
+  "status_sha256": "3f4c63cfb7275e1c1416564264447e77321b62368c64c12e14efe4ab4a926346",
+  "deltas_sha256": "dc71436f1c5579632bb8e255e5b2ebc4a0f1bd68f25ac5530a7f474b3da427d8",
+  "residual_sha256": "5b5e06fe74ab544605f9e4615832dafd12a9b141cc1fff3515377e9060312e36",
+  "other_residual_sha256": "78e766619afc4cc0ddcef54913d1ec277bf50d1ccc1067c7a0257a8e2e0b4125",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 120,
+      "site_known": 117,
+      "controlled_round": 27,
+      "source_round": 121
+    },
+    "POSTSEASON": {
+      "games": 5,
+      "exact_venue": 5,
+      "site_known": 1,
+      "controlled_round": 0,
+      "source_round": 5
+    }
+  },
+  "active_conference_rows": 5,
+  "conference_venue_gaps": 1,
+  "conference_han_gaps": 4,
+  "other_postseason_han_unresolved": 4,
+  "unworked_other_postseason": 0,
+  "review_records": 45,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "Rutgers 1985 OPPONENT_HOME and Drexel 1979 HOME accepted on institutional exact-game evidence, competing prior assertions preserved. Five 1936 Olympic trials games researched; five exact venues, one NEUTRAL, four unresolved H/A/N. Five conference rows targeted for optional owner manual research, including two conflicting existing venue values and one missing building; no dates/scores/non-target changes. PDF screenshots unavailable; extracted institutional and contemporary text retained. Exact card and all parent members verified.",
+  "next_action": "Owner-assisted five conference cases and optional four 1936 H/A/N cases; conference membership research can proceed independently. Preserve uncertainty; no repeat broad research."
+}
