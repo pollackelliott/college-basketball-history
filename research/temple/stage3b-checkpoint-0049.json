@@ -1,0 +1,54 @@
+{
+  "checkpoint": "0049",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_NCAA_NIT_ACCEPTED_EVIDENCE_PASS",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "01745a2b56cd182f31f063911b8c8acbddd7e0e6",
+  "parent_artifact_sha256": "a83e00198ecde4aa047def45cecf63babfe91e0c75e40f8f94399a7dc6978842",
+  "artifact_filename": "temple-stage3b-ncaa-nit-evidence-0049.zip",
+  "artifact_sha256": "03fbe537d5c7c53d49b488b2dea77a7de861323a12d1a52554f35408090bc086",
+  "artifact_bytes": 23885352,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 554,
+  "parent_members_preserved": 545,
+  "authoritative_ledger": "structured-stage3b-ledger-0049.csv",
+  "ledger_sha256": "10fa8d36631e255b36c7c4f50f199cd4ae3008c416cbb86c697a49c8dcbeec4b",
+  "status_sha256": "ee2168668c1ec1bda8dc57be9748cba89e83410bed8986921b804d6e2f1d9be0",
+  "stage3b_authorized": true,
+  "owner_authorization_exact_text": "authorized. Proceed",
+  "games": 3213,
+  "postseason": 232,
+  "postseason_census": {
+    "NCAA_TOURNAMENT": 66,
+    "NIT": 40,
+    "CONFERENCE_TOURNAMENT": 121,
+    "POSTSEASON": 5
+  },
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 54,
+      "site_known": 55,
+      "controlled_round": 42,
+      "source_round": 45
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 32,
+      "site_known": 28,
+      "controlled_round": 1,
+      "source_round": 1
+    }
+  },
+  "active_ncaa_nit_rows": 61,
+  "unworked_conference": 121,
+  "unworked_other_postseason": 5,
+  "review_records": 6,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "Systematic NCAA/NIT guide locality and exact accepted project evidence pass. All 106 locality rows populated, 86 physical identities, 83 H/A/N, 42 NCAA controlled rounds and one NIT championship. Three material historical venue errors corrected in school research, not in canonical. 1972 historical round still under review. PDF screenshots attempted; UNC screenshot unavailable, institutional text and corroboration retained. All prior bytes preserved. No conference/other postseason historical assignments.",
+  "next_action": "Complete NCAA/NIT residuals (61 rows have active field gaps). Then apply owner conference-tournament site reference and conference membership research. Preserve all 3213 games, exact card and regular-season decisions."
+}
