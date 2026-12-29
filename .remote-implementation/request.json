@@ -1,55 +1,59 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-stage2-gate1-fill-0001",
-  "school_key": "east-carolina",
-  "operation": "STAGE2_GATE1_FILL",
-  "previous_control_state_commit": "2ac0f086862c8b634653124156fdb8a0c2a01d91",
-  "previous_control_state_sha256": "f3b744be656e59cdb8ed687a40b1ab3e780110a2d751c6a36ee0407ff72dec4a",
-  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
-  "creation_provenance": {
-    "origin": "Explicit owner response Approved. Proceed to independently verified ECU OWNER_GATE_1_READY checkpoint 1236, exact proposal 0001.",
-    "authorization": "Exact owner approval bound below; permanent fill-to-apply continuation. No release or Gate 2 authority."
-  },
+  "approved_plan_hash_preview": "db5ea1d0c655b7181b574b4ea0ecacf0f54ea8f68d248508eb31a1c9b87f5458",
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": true
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "target_branch": "data/east-carolina-onboarding",
-  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-proposal-0001/checkpoint-manifest.json",
-    "sha256": "2ec7029505b1578c37335b934d754859e9c94bd17358715d34ad17eb2afe0c00"
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from east-carolina-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-proposal-0001/stage2-proposal-rehearsal-verification.json",
-    "sha256": "be1b5f255324ebda92fb8c616253e223391ce5800af86ff7fa2c556a5296d6dc"
-  },
-  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
-  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "decision_id_set_sha256": "48e5695d8020f790efd596529300bb706760721b991037d263aa07b664b9a0a2",
   "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
-  "recommendation_map_sha256": "4329f7aa51badbc0ee4519f665d5b485adda0aacde8e8b70fb5e3014826fb3de",
-  "approved_plan_hash_preview": "db5ea1d0c655b7181b574b4ea0ecacf0f54ea8f68d248508eb31a1c9b87f5458",
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to the consolidated ECU 50-decision packet and independently verified OWNER_GATE_1_READY checkpoint 1236. Exact map includes five identity matches, 18 USE_SOURCE, three KEEP_CANONICAL, 12 LEAVE_UNRESOLVED, ten NOT_APPLICABLE, NCAA Round of 32 (1972) accomplishment correction, and enable public page subject to all remaining gates. Preserve 2443 institutional games, immutable Research and Integration Freezes, accepted uncertainty and approved Home Arena History card. No Gate 2 or release approval.",
-    "proposal_checkpoint_sha256": "2ec7029505b1578c37335b934d754859e9c94bd17358715d34ad17eb2afe0c00",
-    "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
-    "recommendation_map_sha256": "4329f7aa51badbc0ee4519f665d5b485adda0aacde8e8b70fb5e3014826fb3de",
-    "approved_plan_hash_preview": "db5ea1d0c655b7181b574b4ea0ecacf0f54ea8f68d248508eb31a1c9b87f5458"
-  },
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "filled_review_sha256": "3533f762efd48734213b66cea65339867616aa3b19bc04b38142901c3b0768b9",
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "east-carolina-stage2-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "east-carolina-stage2-preseal-0001",
-    "seal_request_id": "east-carolina-stage2-seal-0001",
-    "apply_request_id": "east-carolina-stage2-apply-0001"
-  }
+    "seal_request_id": "east-carolina-stage2-seal-0001"
+  },
+  "previous_control_state_commit": "d39e7cb46fe8111c4aa83a12097a72b28f1875ec",
+  "previous_control_state_sha256": "2c1cd921393743bee2df68b545cafd696c66fe2dd585bad06e2bb5926d68966f",
+  "recommendation_map_sha256": "4329f7aa51badbc0ee4519f665d5b485adda0aacde8e8b70fb5e3014826fb3de",
+  "request_id": "east-carolina-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "3ba1e4dbda11a7e90e5b205fe8eef3a1aa03a28c445cbeacd671fda01d3e6798"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "db3b3fa06815ad09e22ed6acab6ec6acaafe79923aecb98f279aeeea19b044f3"
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1"
 }
