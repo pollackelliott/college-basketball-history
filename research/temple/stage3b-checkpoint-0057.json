@@ -1,0 +1,57 @@
+{
+  "checkpoint": "0057",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_CONFERENCE_SITE_REVIEW_CONFLICTS_PENDING",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "0c6d11331567816e504d6e20038e14a3fe12c98f",
+  "parent_artifact_sha256": "14e17ee121245475738fecb433e7d03c6857c6baaa3546ca2221e3a0969806bc",
+  "artifact_filename": "temple-stage3b-conference-site-review-0057.zip",
+  "artifact_sha256": "341a7c6eb315d97a4d57cf90d20610a3fc96e6bdb66b658d4e3dd51637423b98",
+  "artifact_bytes": 27934336,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 617,
+  "parent_members_preserved": 610,
+  "authoritative_ledger": "structured-stage3b-ledger-0057.csv",
+  "ledger_sha256": "b74eeeeb0b24cb1f9a11da569e732d2600bb0fec990b18788a72ad42c218cd54",
+  "status_sha256": "c956e34e5bd298114c6b9c4c1932e101f3fdc5d6797d4608efa39ae0f9b09d94",
+  "deltas_sha256": "1c5f0cd2ed390cd37dae2ff0c49d8626292e919e3ea1ccb844682060351131a8",
+  "residual_sha256": "89d601c204f14a64ad8880d27cf70ae968007939ed16b97355854ec89f95ce74",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 120,
+      "site_known": 115,
+      "controlled_round": 27,
+      "source_round": 121
+    }
+  },
+  "active_conference_rows": 6,
+  "conference_venue_gaps": 1,
+  "conference_han_gaps": 6,
+  "unworked_other_postseason": 5,
+  "review_records": 41,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "16 residual rows examined; ten site classifications and four building values added, including one research-local Hofstra Physical Fitness Center identity distinct from 2000 Mack Sports Complex. Two direct venue conflicts (1969 Gettysburg, 1973 Lafayette) remain open; 1979 Drexel building unaccepted lead. Six H/A/N residuals preserved. American tournament and Rutgers 2021–22 screenshots visually checked; other PDF screenshot retrieval failed; institutional extracted text retained. Nine additional review records. All earlier member bytes, game IDs, scores, dates and exact card authority verified. No protected-main mutation.",
+  "next_action": "Narrow six remaining conflict/unknown dispositions and then five other postseason games and membership. No broad repeated research."
+}
