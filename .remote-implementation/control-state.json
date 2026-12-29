@@ -1279,15 +1279,15 @@
     "east-carolina-stage1-0001",
     "east-carolina-stage1-0002"
   ],
-  "active_expected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "east-carolina-stage1-0002",
-  "active_request_sha256": "fd19f22208a4eba86cc173250183bc7eb51c1a5d828e666022fb259be9152436",
-  "active_school_key": "east-carolina",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2521,31 +2521,23 @@
     "charlotte-release-preview-0001",
     "charlotte-release-gate2-0001",
     "charlotte-release-production-0001",
-    "east-carolina-recover-stage1-0001"
+    "east-carolina-recover-stage1-0001",
+    "east-carolina-stage1-0002"
   ],
-  "current_sequence": 1228,
+  "current_sequence": 1229,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "disposition": "ABANDONED_NOT_ATTEMPTED",
-    "operation": "RECOVER",
-    "recovered_request_id": "east-carolina-stage1-0001",
-    "recovery_manifest": {
-      "actual_target_sha": null,
-      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
-      "lock_commit": null,
-      "mutation_classification": "NOT_ATTEMPTED",
-      "protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
-      "recovered_request_id": "east-carolina-stage1-0001",
-      "request_id": "east-carolina-recover-stage1-0001",
-      "schema_version": 1,
-      "target_branch": null
-    }
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage1-0002/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "4ae00f8053871337a6330f24117feca85bf86c1a92672e796ea66cd4b5bbb81d",
+    "operation": "STAGE1_INVENTORY",
+    "protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+    "request_id": "east-carolina-stage1-0002",
+    "school_key": "east-carolina",
+    "stage1_reconciliation_sha256": "3a3b5878192f93a1f1dec81b5f9ba3bf8304102fc83019cf4d57c22abf44430c",
+    "stage1_status": "MAINTENANCE_REQUIRED"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "52438876798",
-  "lock_acquisition_request_commit": "2817b14d78c1ed9a4e732c8bf799857b2c6400d2",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
