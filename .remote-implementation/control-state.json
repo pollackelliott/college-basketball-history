@@ -1287,18 +1287,19 @@
     "east-carolina-stage2-proposal-0001",
     "east-carolina-stage2-gate1-fill-0001",
     "east-carolina-stage2-preseal-0001",
-    "east-carolina-stage2-seal-0001"
+    "east-carolina-stage2-seal-0001",
+    "east-carolina-stage2-apply-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:52600198354:1",
+  "active_operation": "STAGE2_SEALED_APPLY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "east-carolina-stage2-apply-0001",
+  "active_request_sha256": "ffcadd6bd4af73c58faa654823dbf3916ca5c8df767d3bfe510fc863da6bd832",
+  "active_school_key": "east-carolina",
+  "active_target_branch": "data/east-carolina-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2573,8 +2574,11 @@
     "target_branch": "data/east-carolina-onboarding",
     "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52600198354",
+  "lock_acquisition_request_commit": "0e0fce70f06e1936486bd07138714dffabec46a5",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
