@@ -1,26 +1,44 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-recover-stage1-0001",
+  "request_id": "east-carolina-stage1-0002",
   "school_key": "east-carolina",
-  "operation": "RECOVER",
-  "previous_control_state_commit": "5ddb47ecc3f29b33937ca43527123e91ec2b7227",
-  "previous_control_state_sha256": "5aace38fd5c14d3cb94620f52e734cd3e99e93dfa0abbe1a1e65dc18e45fe299",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "3d75acfddf346d3645da80854b75a97874a7d1e1",
+  "previous_control_state_sha256": "6524655f4df5d969baa6fbca24378e764d300e284164d61473cf07f05613cc9e",
   "expected_protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
   "creation_provenance": {
-    "origin": "East Carolina Stage 1 transport-only failure, run 52401828094. No tracked mutation or writeahead. Corrected transport commit 2fd9009d80c204818b36973edd154eb6bd916b9d; strict decoding locally confirms immutable Freeze SHA.",
-    "authorization": "Owner explicitly authorized recovery: authorized. proceed. Abandon failed read-only request only; retain exclusive East Carolina Implementation and resume Stage 1 thereafter."
+    "origin": "Recovered Stage 1 after transport-only failure. Recovery run 52404429396 PASS, control checkpoint 1228; corrected transport strict Base64 decode exact Freeze SHA256 verified. Original exclusive Implementation authorization persists.",
+    "authorization": "Owner explicitly authorized recovery and resumption; Continue. Read-only Stage 1 inventory only; no Phase 0 or later authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
     "phase0": false,
-    "recovery": true
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
   },
-  "recovery": {
-    "abandoned_request_id": "east-carolina-stage1-0001",
-    "lock_commit": null,
-    "target_branch": null
+  "research_checkpoint": {
+    "sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7",
+    "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "2fd9009d80c204818b36973edd154eb6bd916b9d",
+      "path_prefix": "east-carolina-freeze-0068.part-",
+      "part_count": 1,
+      "sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7"
+    }
   }
 }
