@@ -1,59 +1,50 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-phase0-0001",
+  "request_id": "east-carolina-stage2-census-0001",
   "school_key": "east-carolina",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "431dafd6fae0a5face603e33696f2b205908ebd1",
-  "previous_control_state_sha256": "00dc306cd840a66741e935b89b250c7fbb241bece1212569a2aff4b6b1abcd96",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "fc080f99f928a34a632c3c4193193439e029373e",
+  "previous_control_state_sha256": "ecc2a7baa498e629922343f53dca1106256dd23f0742c56dd9e52cb15cae1068",
   "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
   "creation_provenance": {
-    "origin": "Authenticated Stage 1 checkpoint 1230 PASS, exact Freeze 0068, approved conference reconciliation sidecar, repair PR 883 and exact candidate Phase 0 dry-run PASS.",
-    "authorization": "Owner Proceed after Stage 1 PASS explicitly authorizes guarded Phase 0 Integration Freeze and independent verification only. No Stage 2, owner gates, or release."
+    "origin": "East Carolina independently verified Phase 0 checkpoint 1231; immutable Research Freeze 0068 and exact approved arena card authority preserved.",
+    "authorization": "Owner Authorized. Procddd authorizes Stage 2 through OWNER_GATE_1_READY. Initial read-only census and repository-owned permitted deterministic display normalization and recensus continuation only; no Owner Gate 1 approval or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
-    "stage2_census": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false
-  },
-  "research_checkpoint": {
-    "sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7",
-    "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "2fd9009d80c204818b36973edd154eb6bd916b9d",
-      "path_prefix": "east-carolina-freeze-0068.part-",
-      "part_count": 1,
-      "sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7"
-    }
-  },
-  "conference_reconciliation": {
-    "path": ".remote-implementation/payloads/east-carolina/conference-reconciliation-0001.json",
-    "sha256": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae"
+    "venue_identity_maintenance": false
   },
   "target_branch": "data/east-carolina-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage1-0003/checkpoint-manifest.json",
-    "sha256": "d178e5fb4de35eda8b07dcaa7bc38e28c32c17febd10f61bc6ddc4bf7579586a"
+  "target_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-phase0-0001/successor-manifest.json",
+    "sha256": "eeaef9d45e529a6f4c096494569690a92725a0ce53219b77cf396cf01fe51977"
   },
-  "history_scope": {
-    "start_season": "1965-1966",
-    "basis": "FIRST_TOP_LEVEL_SEASON",
-    "intervals": "",
-    "notes": "Owner-confirmed Division I scope 1965-66+ supersedes prior unverified 1964-65+ baseline; preserve complete institutional history from 1931-32 through 2025-26, all 2443 games (1178-1265), accepted 133 non-D1 identities, historical uncertainty and exact approved arena-card authority."
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "east-carolina-stage2-census-0001",
+    "display_request_id": "east-carolina-stage2-display-0001",
+    "recensus_request_id": "east-carolina-stage2-census-0002"
   }
 }
