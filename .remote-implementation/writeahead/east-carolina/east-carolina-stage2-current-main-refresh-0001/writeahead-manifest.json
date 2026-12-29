@@ -1,0 +1,83 @@
+{
+  "changed_file_sha256": {
+    "tests/test_unknown_home_chronology_recovery.py": "a03a34f37adf60c4124ddc1a1e50577f0634fee8ea5e33133a399776a8464b26",
+    "tools/onboard_school.py": "d0f6058043e5e140743d0b4e14d7111e5b304b68dae019a5ebe04149fdc11168",
+    "tools/onboarding_plan.py": "d11b0b6fc4b31aef0530f72d73a11db74acf615aed12674f7ef972e047280d0b",
+    "tools/plan_home_chronology_remediation.py": "fcd61694a4bbb7f23572c3cda8693b7526495cf85d61ae6d67cb5d70e75d863f",
+    "tools/remote_implementation_io.py": "d7ec3efb62c49c9de528fb38077d92c2a26be9c50b88ce38753e1cf2e26c0d23",
+    "tools/remote_implementation_runner.py": "d05d24f50e0b8acc3172bebd6a9bf5494d6879b32e8f6464060f3e7d458dc5ac",
+    "tools/remote_implementation_stage2_census.py": "eb112f444759c380eb5ab748dda5b3d4f1624f52a2dec8be45a57e81351e80e6",
+    "tools/remote_implementation_verify.py": "8d4036b2c3ddbc3f9c7f11db5bdae6e8f267d24cf6ad806c174ba8438568498d"
+  },
+  "changed_paths": [
+    "tests/test_unknown_home_chronology_recovery.py",
+    "tools/onboard_school.py",
+    "tools/onboarding_plan.py",
+    "tools/plan_home_chronology_remediation.py",
+    "tools/remote_implementation_io.py",
+    "tools/remote_implementation_runner.py",
+    "tools/remote_implementation_stage2_census.py",
+    "tools/remote_implementation_verify.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "global_lock_commit": "0a544a80f4aff8b1169a7be6a2e84dd30723e7c1",
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    "tests/test_unknown_home_chronology_recovery.py",
+    "tools/onboard_school.py",
+    "tools/onboarding_plan.py",
+    "tools/plan_home_chronology_remediation.py",
+    "tools/remote_implementation_io.py",
+    "tools/remote_implementation_runner.py",
+    "tools/remote_implementation_stage2_census.py",
+    "tools/remote_implementation_verify.py"
+  ],
+  "merge_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+    "notes.md": "a1899153f05e9c10563914efe8f55478f2ba5c936befeb6d0bb711882b6ab5cc",
+    "opponents.csv": "df1c9e31572c034df6f276ecb86a811b08eb540e6f58d0263711ba926c4a4914",
+    "source-games.csv": "332f01c9931f8d51552b7d44f95dc7696c147912dc2082b8e96ee7bc0d809ddd",
+    "source-notes.md": "672e460a9d692dfaa1ae7915946ca6adb954fcbd3cbf6296c5778d4ab7410f63",
+    "venues.csv": "9251140a676753b3eea4b1a271fce14827a1b619f46f962e5b23ca6be9d66ad6"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
+  "prepared_main_parent_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "prepared_parent_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "prepared_parents": [
+    "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+    "f2f259952d3934372de65a2ccb37eac45b4e5af8"
+  ],
+  "prepared_tree_sha": "f093b0bdac681914cb98b5c94306ef4aabf8d029",
+  "protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "refresh_proof_sha256": "5dcb70a9757258b64491fc7da63384141eeeb414879fa0e86357830138d5a231",
+  "repository_validation": "PASS",
+  "request_id": "east-carolina-stage2-current-main-refresh-0001",
+  "request_sha256": "e21a6011ad2a20966efe2cc242d558525469d5ef8683803a7861ad13bce9bd45",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "sidecars": {
+    "integration-freeze.json": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+    "refresh-proof.json": "5dcb70a9757258b64491fc7da63384141eeeb414879fa0e86357830138d5a231"
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/east-carolina/conferences.csv",
+    "schools/east-carolina/notes.md",
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv",
+    "schools/east-carolina/source-notes.md",
+    "schools/east-carolina/venues.csv"
+  ]
+}
