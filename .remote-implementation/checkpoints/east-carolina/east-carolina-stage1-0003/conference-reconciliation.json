@@ -1,0 +1,134 @@
+{
+  "expected_conferences_sha256": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+  "owner_approval_basis": "Owner Approved. Proceed: North State and CIAC tournament labels; preserve every frozen conference history row and membership interval.",
+  "registrations": [
+    {
+      "conference_key": "north-state-conference",
+      "conference_name": "North State Conference",
+      "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as Carolinas Intercollegiate Athletic Conference. Registration does not establish tournament occurrence.",
+      "status": "historical",
+      "tournament_label": "North State"
+    },
+    {
+      "conference_key": "carolinas-intercollegiate-athletic-conference",
+      "conference_name": "Carolinas Intercollegiate Athletic Conference",
+      "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as North State Conference. Registration does not establish tournament occurrence.",
+      "status": "historical",
+      "tournament_label": "CIAC"
+    }
+  ],
+  "replacement_history": [
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "end_season": "1946-1947",
+      "membership_type": "independent",
+      "notes": "First affiliation explicitly 1947-48; dormant 1943-44 included as membership interval only, no games invented.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1931-1932"
+    },
+    {
+      "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "north-state-conference",
+      "conference_name": "North State Conference",
+      "end_season": "1960-1961",
+      "membership_type": "primary",
+      "notes": "Research-local historical naming-era key; absent both research-base and current-main conference registries. Same league lineage as the 1961-62 Carolinas Intercollegiate Athletic Conference. No global registration yet.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1947-1948"
+    },
+    {
+      "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=3",
+      "conference_key": "carolinas-intercollegiate-athletic-conference",
+      "conference_name": "Carolinas Intercollegiate Athletic Conference",
+      "end_season": "1961-1962",
+      "membership_type": "primary",
+      "notes": "Research-local historical naming-era key; official league rename effective 1961-62; ECU final membership season. Same league lineage as North State, no new league affiliation inferred. No global registration yet.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1961-1962"
+    },
+    {
+      "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "end_season": "1964-1965",
+      "membership_type": "independent",
+      "notes": "1964 admission to Southern did not allow basketball competition until 1965-66; separate owner-approved D1 scope 1965-66+ unchanged.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1962-1963"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "southern",
+      "conference_name": "Southern Conference",
+      "end_season": "1976-1977",
+      "membership_type": "primary",
+      "notes": "",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1965-1966"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "end_season": "1980-1981",
+      "membership_type": "independent",
+      "notes": "June 1977 withdrawal; next league membership starts 1981-82. Four-season interval, including 1980-81.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1977-1978"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "ecac-south",
+      "conference_name": "ECAC South",
+      "end_season": "1984-1985",
+      "membership_type": "primary",
+      "notes": "Registered historical identity; distinct naming era preceding CAA.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1981-1982"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+      "conference_key": "caa",
+      "conference_name": "CAA",
+      "end_season": "2000-2001",
+      "membership_type": "primary",
+      "notes": "Colonial Athletic Association during ECU membership.",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "1985-1986"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5",
+      "conference_key": "cusa",
+      "conference_name": "Conference USA",
+      "end_season": "2013-2014",
+      "membership_type": "primary",
+      "notes": "",
+      "ongoing": "No",
+      "source_program_key": "east-carolina",
+      "start_season": "2001-2002"
+    },
+    {
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://ecupirates.com/documents/download/2025/10/8/2025-26_MBB_Roster_Card.pdf#page=1",
+      "conference_key": "american",
+      "conference_name": "American",
+      "end_season": "2025-2026",
+      "membership_type": "primary",
+      "notes": "American Athletic Conference; ongoing as of completed 2025-26 season.",
+      "ongoing": "Yes",
+      "source_program_key": "east-carolina",
+      "start_season": "2014-2015"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "east-carolina"
+}

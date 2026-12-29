@@ -1,0 +1,3268 @@
+{
+  "ambiguous_stop_count": 0,
+  "blocker_count": 0,
+  "conference": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 2,
+      "REUSE_CURRENT_IDENTITY": 6
+    },
+    "row_count": 8,
+    "rows": [
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "issues": []
+      },
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "north-state-conference",
+        "conference_name": "North State Conference",
+        "issues": []
+      },
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "carolinas-intercollegiate-athletic-conference",
+        "conference_name": "Carolinas Intercollegiate Athletic Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "southern",
+        "conference_name": "Southern Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "ecac-south",
+        "conference_name": "ECAC South",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "caa",
+        "conference_name": "CAA",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "cusa",
+        "conference_name": "Conference USA",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "american",
+        "conference_name": "American",
+        "issues": []
+      }
+    ],
+    "schema_version": 1
+  },
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+    "owner_approval_basis": "Owner Approved. Proceed: North State and CIAC tournament labels; preserve every frozen conference history row and membership interval.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "north-state-conference",
+        "conference_name": "North State Conference",
+        "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as Carolinas Intercollegiate Athletic Conference. Registration does not establish tournament occurrence.",
+        "status": "historical",
+        "tournament_label": "North State"
+      },
+      {
+        "conference_key": "carolinas-intercollegiate-athletic-conference",
+        "conference_name": "Carolinas Intercollegiate Athletic Conference",
+        "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as North State Conference. Registration does not establish tournament occurrence.",
+        "status": "historical",
+        "tournament_label": "CIAC"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1946-1947",
+        "membership_type": "independent",
+        "notes": "First affiliation explicitly 1947-48; dormant 1943-44 included as membership interval only, no games invented.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1931-1932"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "north-state-conference",
+        "conference_name": "North State Conference",
+        "end_season": "1960-1961",
+        "membership_type": "primary",
+        "notes": "Research-local historical naming-era key; absent both research-base and current-main conference registries. Same league lineage as the 1961-62 Carolinas Intercollegiate Athletic Conference. No global registration yet.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1947-1948"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=3",
+        "conference_key": "carolinas-intercollegiate-athletic-conference",
+        "conference_name": "Carolinas Intercollegiate Athletic Conference",
+        "end_season": "1961-1962",
+        "membership_type": "primary",
+        "notes": "Research-local historical naming-era key; official league rename effective 1961-62; ECU final membership season. Same league lineage as North State, no new league affiliation inferred. No global registration yet.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1961-1962"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1964-1965",
+        "membership_type": "independent",
+        "notes": "1964 admission to Southern did not allow basketball competition until 1965-66; separate owner-approved D1 scope 1965-66+ unchanged.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1962-1963"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "southern",
+        "conference_name": "Southern Conference",
+        "end_season": "1976-1977",
+        "membership_type": "primary",
+        "notes": "",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1965-1966"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1980-1981",
+        "membership_type": "independent",
+        "notes": "June 1977 withdrawal; next league membership starts 1981-82. Four-season interval, including 1980-81.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1977-1978"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "ecac-south",
+        "conference_name": "ECAC South",
+        "end_season": "1984-1985",
+        "membership_type": "primary",
+        "notes": "Registered historical identity; distinct naming era preceding CAA.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1981-1982"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "caa",
+        "conference_name": "CAA",
+        "end_season": "2000-2001",
+        "membership_type": "primary",
+        "notes": "Colonial Athletic Association during ECU membership.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1985-1986"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5",
+        "conference_key": "cusa",
+        "conference_name": "Conference USA",
+        "end_season": "2013-2014",
+        "membership_type": "primary",
+        "notes": "",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "2001-2002"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://ecupirates.com/documents/download/2025/10/8/2025-26_MBB_Roster_Card.pdf#page=1",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "2025-2026",
+        "membership_type": "primary",
+        "notes": "American Athletic Conference; ongoing as of completed 2025-26 season.",
+        "ongoing": "Yes",
+        "source_program_key": "east-carolina",
+        "start_season": "2014-2015"
+      }
+    ],
+    "replacement_row_count": 10,
+    "spec_path": "/tmp/remote-stage1-inputs-tcgusm22/conference-reconciliation.json",
+    "spec_sha256": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae"
+  },
+  "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "maintenance_required_count": 0,
+  "origin_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "program_alias": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NO_CURRENT_VERIFIED_ALIAS": 197
+    },
+    "row_count": 197,
+    "rows": [
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lejeune",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lejeune",
+        "source_opponent_label": "12/ 27 at Camp Lejeune (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "13th Airborne, Ft. Bragg",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "13th-airborne-ft-bragg",
+        "source_opponent_label": "13th Airborne, Ft. Bragg"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alderson Broaddus",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alderson-broaddus",
+        "source_opponent_label": "Alderson-Broaddus"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Angelo State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "angelo-state",
+        "source_opponent_label": "Angelo State (38)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newport News Apprentice",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newport-news-apprentice",
+        "source_opponent_label": "Apprentice"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Arkansas Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "arkansas-tech",
+        "source_opponent_label": "Arkansas Tech (NAIA)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Armstrong State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "armstrong-state",
+        "source_opponent_label": "Armstrong State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Barton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "barton",
+        "source_opponent_label": "Atlantic Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Barton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "barton",
+        "source_opponent_label": "Atlantic Christian (31)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Barton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "barton",
+        "source_opponent_label": "Atlantic Christian (NS)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Ayden All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ayden-all-stars",
+        "source_opponent_label": "Ayden All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of Baltimore",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "university-of-baltimore",
+        "source_opponent_label": "Baltimore"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Belmont Abbey College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "belmont-abbey",
+        "source_opponent_label": "Belmont Abbey"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Belmont Abbey College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "belmont-abbey",
+        "source_opponent_label": "Belmont Abbey (D)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Benedict’s (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "benedictine-kansas",
+        "source_opponent_label": "Benedictine (NAIA)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Berea College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "berea-college",
+        "source_opponent_label": "Berea (27)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Berry College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "berry-college",
+        "source_opponent_label": "Berry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bethel (Tennessee)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bethel-tennessee",
+        "source_opponent_label": "Bethel (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bethel All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bethel-all-stars",
+        "source_opponent_label": "Bethel All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bethel Raiders",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bethel-raiders",
+        "source_opponent_label": "Bethel Raiders"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Birmingham-Southern",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "birmingham-southern",
+        "source_opponent_label": "Birmingham Southern"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bogue Field Air Raiders",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bogue-field-air-raiders",
+        "source_opponent_label": "Bogue Field Air Raiders"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Buffalo State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "buffalo-state",
+        "source_opponent_label": "Buffalo State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Davis",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-davis",
+        "source_opponent_label": "Camp Davis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lee",
+        "source_opponent_label": "Camp Lee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lejeune",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lejeune",
+        "source_opponent_label": "Camp Lejeune"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Carson-Newman",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "carson-newman",
+        "source_opponent_label": "Carson-Newman"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Catawba",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "catawba",
+        "source_opponent_label": "Catawba"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Catawba",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "catawba",
+        "source_opponent_label": "Catawba (CC)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Catawba",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "catawba",
+        "source_opponent_label": "Catawba (NS)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cherry Point Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cherry-point-marines",
+        "source_opponent_label": "Cherry Point"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cherry Point Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cherry-point-marines",
+        "source_opponent_label": "Cherry Point Marines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chowan University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chowan",
+        "source_opponent_label": "Chowan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chowan University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chowan",
+        "source_opponent_label": "Chowan JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Christopher Newport University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "christopher-newport",
+        "source_opponent_label": "Christopher Newport"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Co. A. 649th Engineers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "co-a-649th-engineers",
+        "source_opponent_label": "Co. A. 649th Engineers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Coker University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "coker",
+        "source_opponent_label": "Coker"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Colerain Red Devils",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "colerain-red-devils",
+        "source_opponent_label": "Colerain Red Devils (32)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cumberland (1963 Hickory tournament)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cumberland-1963-hickory",
+        "source_opponent_label": "Cumberland (27)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Davidson Freshmen",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "davidson-freshmen",
+        "source_opponent_label": "Davidson Freshmen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Duke Junior Varsity / B Team",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "duke-jv",
+        "source_opponent_label": "Duke B Team"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Duke Freshmen",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "duke-freshmen",
+        "source_opponent_label": "Duke Freshmen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Edenton NAS",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "edenton-nas",
+        "source_opponent_label": "Edenton NAS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Edinboro",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "edinboro",
+        "source_opponent_label": "Edinboro"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Edwards Military Institute",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "edwards-military-institute",
+        "source_opponent_label": "Edwards Military Institute"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Elizabeth City Cardinals",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "elizabeth-city-cardinals",
+        "source_opponent_label": "Elizabeth City Cardinals"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Elizabeth City State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "elizabeth-city-state",
+        "source_opponent_label": "Elizabeth City State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Enka Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "enka-stars",
+        "source_opponent_label": "Enka Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erskine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erskine",
+        "source_opponent_label": "Erksine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erskine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erskine",
+        "source_opponent_label": "Erskine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erskine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erskine",
+        "source_opponent_label": "Erskine (D)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erwin Red Birds",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erwin-red-birds",
+        "source_opponent_label": "Erwin Red Birds"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Farmville All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "farmville-all-stars",
+        "source_opponent_label": "Farmville All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fayetteville American Legion",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fayetteville-american-legion",
+        "source_opponent_label": "Fayetteville American Legion"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fayetteville State University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fayetteville-state",
+        "source_opponent_label": "Fayetteville State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Ferrum",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ferrum",
+        "source_opponent_label": "Ferrum"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Bragg",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bragg",
+        "source_opponent_label": "Fort Bragg"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Francis Marion",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "francis-marion",
+        "source_opponent_label": "Francis Marion"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Frederick College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "frederick-college",
+        "source_opponent_label": "Frederick"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Frederick College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "frederick-college",
+        "source_opponent_label": "Frederick (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fuquay All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fuquay-all-stars",
+        "source_opponent_label": "Fuquay All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Goldsboro All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "goldsboro-all-stars",
+        "source_opponent_label": "Goldsboro All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Goldsboro Red Shields",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "goldsboro-red-shields",
+        "source_opponent_label": "Goldsboro Red Shields"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Goldsboro Y",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "goldsboro-y",
+        "source_opponent_label": "Goldsboro Y"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Greensboro Ord",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "greensboro-ord",
+        "source_opponent_label": "Greensboro Ord"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Greensboro Red Shields",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "greensboro-red-shields",
+        "source_opponent_label": "Greensboro Red Shields"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Greenville All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "greenville-all-stars",
+        "source_opponent_label": "Greenville All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Greenville Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "greenville-marines",
+        "source_opponent_label": "Greenville Mariens"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Greenville Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "greenville-marines",
+        "source_opponent_label": "Greenville Marines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Guilford College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "guilford",
+        "source_opponent_label": "Guilford"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Guilford College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "guilford",
+        "source_opponent_label": "Guilford (NS)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Guilford College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "guilford",
+        "source_opponent_label": "Guilford College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "House of David",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "house-of-david",
+        "source_opponent_label": "House of David"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Huntington (1959–60 historical opponent)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "huntington-1959-60",
+        "source_opponent_label": "Huntington (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Jamesville All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "jamesville-all-stars",
+        "source_opponent_label": "Jamesville All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kinston All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kinston-all-stars",
+        "source_opponent_label": "Kinston All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kinston Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kinston-marines",
+        "source_opponent_label": "Kinston Marines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Langley Field Aces",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "langley-field-aces",
+        "source_opponent_label": "Langley Field Aces"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lee University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lee-university",
+        "source_opponent_label": "Lee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lees-McRae",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lees-mcrae",
+        "source_opponent_label": "Lees-McRae"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "Lenior-Rhyne"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "Lenoir Rhyne"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "Lenoir-Rhyne"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "Lenoir-Rhyne (D)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "Lenoir-Rhyne (NS)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Limestone University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "limestone",
+        "source_opponent_label": "Limestone"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Little Creek Navy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "little-creek-navy",
+        "source_opponent_label": "Little Creek Navy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Louisburg College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "louisburg-college",
+        "source_opponent_label": "Louisburg"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Louisburg College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "louisburg-college",
+        "source_opponent_label": "Louisburg JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lynchburg",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lynchburg",
+        "source_opponent_label": "Lynchburg"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lynchburg",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lynchburg",
+        "source_opponent_label": "Lynchburg College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mars Hill",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mars-hill",
+        "source_opponent_label": "Mars Hill"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McCrary Eagles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mccrary-eagles",
+        "source_opponent_label": "McCrary Eagles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Methodist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "methodist",
+        "source_opponent_label": "Methodist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Milligan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "milligan",
+        "source_opponent_label": "Milligan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Morehead City All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "morehead-city-all-stars",
+        "source_opponent_label": "Morehead City All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mount Olive",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mount-olive",
+        "source_opponent_label": "Mount Olive"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "N.C. State Freshmen",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "n-c-state-freshmen",
+        "source_opponent_label": "N.C. State Freshmen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "North Carolina Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "north-carolina-wesleyan",
+        "source_opponent_label": "N.C. Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "North Carolina Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "north-carolina-wesleyan",
+        "source_opponent_label": "NC Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Naval Air Station (1951–52)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "naval-air-station-1951-52",
+        "source_opponent_label": "Naval Air Station"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Naval Apprentice School",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "naval-apprentice-school",
+        "source_opponent_label": "Naval Apprentice School"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "Naval Base"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Naval Training School",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "naval-training-school",
+        "source_opponent_label": "Naval Training School"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newberry",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newberry",
+        "source_opponent_label": "Newberry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newberry",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newberry",
+        "source_opponent_label": "Newberry (NAIA)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newport News Apprentice",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newport-news-apprentice",
+        "source_opponent_label": "Newport News Apprentice"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newport News Business",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newport-news-business",
+        "source_opponent_label": "Newport News Business"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "Norfolk Naval Base"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Hospital",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-hospital",
+        "source_opponent_label": "Norfolk Naval Hospital"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "Norfolk Naval Station"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "Norfolk Navy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "Norfolk Navy Base"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oak Ridge Military Institute",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oak-ridge-military-institute",
+        "source_opponent_label": "Oak Ridge Cadets"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oak Ridge Military Institute",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oak-ridge-military-institute",
+        "source_opponent_label": "Oak Ridge Cagers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oglethorpe",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oglethorpe",
+        "source_opponent_label": "Oglethorpe"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oglethorpe",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oglethorpe",
+        "source_opponent_label": "Oglethorpe (27)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Penn State Behrend",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "penn-state-behrend",
+        "source_opponent_label": "Penn State-Behrend"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pfeiffer",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pfeiffer",
+        "source_opponent_label": "Pfeiffer"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pfeiffer",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pfeiffer",
+        "source_opponent_label": "Pfeiffer (31)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Piedmont (1956–57 historical opponent)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "piedmont-1956-57",
+        "source_opponent_label": "Piedmont (31)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pikeville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pikeville",
+        "source_opponent_label": "Pikeville"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pikeville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pikeville",
+        "source_opponent_label": "Pikeville (27)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Portsmouth Grid Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "portsmouth-grid-club",
+        "source_opponent_label": "Portsmouth Grid Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Portsmouth YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "portsmouth-ymca",
+        "source_opponent_label": "Portsmouth Y"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Presbyterian Junior College (Maxton, NC)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "presbyterian-junior-college",
+        "source_opponent_label": "Presbyterian JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Raleigh White Flash",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "raleigh-white-flash",
+        "source_opponent_label": "Raleigh White Flash"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Rio Grande",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "rio-grande",
+        "source_opponent_label": "Rio Grande"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Roanoke (Va.)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "roanoke-college",
+        "source_opponent_label": "Roanoke College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Roanoke Rapids Red Devils",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "roanoke-rapids-red-devils",
+        "source_opponent_label": "Roanoke Rapids Red Devils"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Rocky Mount YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "rocky-mount-ymca",
+        "source_opponent_label": "Rocky Mount Y"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Savannah State University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "savannah-state",
+        "source_opponent_label": "Savannah State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Smithfield Blue Streaks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "smithfield-blue-streaks",
+        "source_opponent_label": "Smithfield Blue Streaks"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Andrews University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-andrews",
+        "source_opponent_label": "St. Andrews"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Francis (PA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-francis-pa",
+        "source_opponent_label": "St. Francis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Francis (PA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-francis-pa",
+        "source_opponent_label": "St. Francis (Pa.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Helena",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-helena",
+        "source_opponent_label": "St. Helena"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Leo",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-leo",
+        "source_opponent_label": "St. Leo’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Paul's College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-pauls-college",
+        "source_opponent_label": "St. Paul’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Tampa",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "tampa",
+        "source_opponent_label": "Tampa (25)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-wesleyan",
+        "source_opponent_label": "Texas Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Thomasville Lions",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "thomasville-lions",
+        "source_opponent_label": "Thomasville Lions"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "U.S. Marines (1941–42)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "us-marines-1941-42",
+        "source_opponent_label": "U.S. Marines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Norfolk Naval Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "norfolk-naval-base",
+        "source_opponent_label": "U.S. Naval Base"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UNC Pembroke",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "unc-pembroke",
+        "source_opponent_label": "UNC Pembroke"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "USC Aiken",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "usc-aiken",
+        "source_opponent_label": "USC Aiken"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Virginia-Wise",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "virginia-wise",
+        "source_opponent_label": "UVa.-Wise"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Unique Furniture Co.",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "unique-furniture-co",
+        "source_opponent_label": "Unique Furniture Co."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Virginia University of Lynchburg",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "virginia-university-of-lynchburg",
+        "source_opponent_label": "Virginia-Lynchburg"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Virginia-Wise",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "virginia-wise",
+        "source_opponent_label": "Virginia-Wise"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wake Forest Rebels",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wake-forest-rebels",
+        "source_opponent_label": "Wake Forest (Rebels)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wake Forest Freshmen",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wake-forest-freshmen",
+        "source_opponent_label": "Wake Forest Freshmen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Walstonburg All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "walstonburg-all-stars",
+        "source_opponent_label": "Walstonburg All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Walstonburg All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "walstonburg-all-stars",
+        "source_opponent_label": "Waltsonburg All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington & Lee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-and-lee",
+        "source_opponent_label": "Washington & Lee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington & Lee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-and-lee",
+        "source_opponent_label": "Washington & Lee*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-all-stars",
+        "source_opponent_label": "Washington All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Virginia Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-virginia-tech",
+        "source_opponent_label": "West Virginia Tech (14)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Virginia Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-virginia-tech",
+        "source_opponent_label": "West Virginia Tech (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Westinghouse Apprentice",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "westinghouse-apprentice",
+        "source_opponent_label": "Westinghouse Apprentice"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Williamston All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "williamston-all-stars",
+        "source_opponent_label": "Williamston All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Williamston Martins",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "williamston-martins",
+        "source_opponent_label": "Williamston Martins"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Williamston Town Team",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "williamston-town-team",
+        "source_opponent_label": "Williamston Town Team"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wilmington HS",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wilmington-hs",
+        "source_opponent_label": "Wilmington HS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wilmington Y",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wilmington-y",
+        "source_opponent_label": "Wilmington Y"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wilson Teachers College (DC)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wilson-teachers",
+        "source_opponent_label": "Wilson Teachers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wingate",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wingate",
+        "source_opponent_label": "Wingate JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Newport News Apprentice",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "newport-news-apprentice",
+        "source_opponent_label": "at Apprentice"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Barton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "barton",
+        "source_opponent_label": "at Atlantic Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Barton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "barton",
+        "source_opponent_label": "at Atlantic Christian (D)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Belmont Abbey College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "belmont-abbey",
+        "source_opponent_label": "at Belmont Abbey"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Birmingham-Southern",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "birmingham-southern",
+        "source_opponent_label": "at Birm. Southern"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lee",
+        "source_opponent_label": "at Camp Lee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lejeune",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lejeune",
+        "source_opponent_label": "at Camp Lejeune"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Lejeune",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-lejeune",
+        "source_opponent_label": "at Camp Lejeune (29)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Catawba",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "catawba",
+        "source_opponent_label": "at Catawba"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cherry Point Marines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cherry-point-marines",
+        "source_opponent_label": "at Cherry Point"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Duke Junior Varsity / B Team",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "duke-jv",
+        "source_opponent_label": "at Duke J.V."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erskine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erskine",
+        "source_opponent_label": "at Erksine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Erskine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "erskine",
+        "source_opponent_label": "at Erskine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Frederick College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "frederick-college",
+        "source_opponent_label": "at Frederick"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Goldsboro All-Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "goldsboro-all-stars",
+        "source_opponent_label": "at Goldsboro All-Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Guilford College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "guilford",
+        "source_opponent_label": "at Guilford"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Guilford College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "guilford",
+        "source_opponent_label": "at Guilford (NS)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "at Lenior-Rhyne"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lenoir-Rhyne",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lenoir-rhyne",
+        "source_opponent_label": "at Lenoir-Rhyne"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Little Creek Navy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "little-creek-navy",
+        "source_opponent_label": "at Little Creek Navy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McCrary Eagles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mccrary-eagles",
+        "source_opponent_label": "at McCrary Eagles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Naval Air Station (1951–52)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "naval-air-station-1951-52",
+        "source_opponent_label": "at Naval Air Station"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oglethorpe",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oglethorpe",
+        "source_opponent_label": "at Oglethorpe"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pfeiffer",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pfeiffer",
+        "source_opponent_label": "at Pfeiffer"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips 66 Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-66-oilers",
+        "source_opponent_label": "at Phillips 66 Oilers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Portsmouth (1958–59 historical opponent)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "portsmouth-1958-59",
+        "source_opponent_label": "at Portsmouth"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Rollins",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "rollins",
+        "source_opponent_label": "at Rollins (20)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Francis (PA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-francis-pa",
+        "source_opponent_label": "at St. Francis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Francis (PA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-francis-pa",
+        "source_opponent_label": "at St. Francis (Pa.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wilson Teachers College (DC)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wilson-teachers",
+        "source_opponent_label": "at Wilson Teachers"
+      }
+    ],
+    "schema_version": 1
+  },
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "research_zip_sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7",
+  "schema_version": 2,
+  "school_key": "east-carolina",
+  "status": "PASS",
+  "venue": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 20,
+      "SAFE_REPRESENTATION_REUSE": 77
+    },
+    "rows": [
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Wright Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "wright-gymnasium-ecu",
+        "venue_key": "wright-gymnasium-ecu"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Christenbury Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "christenbury-memorial-gymnasium-ecu",
+        "venue_key": "christenbury-memorial-gymnasium-ecu"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000742"
+        ],
+        "canonical_name": "Minges Coliseum",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000742",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000742",
+        "target_venue_key": "minges-coliseum",
+        "venue_key": "minges-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000036"
+        ],
+        "canonical_name": "Capital One Arena",
+        "chronology_conflicts": [],
+        "city": "Washington",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000036",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "DC",
+        "target_venue_id": "VEN-000036",
+        "target_venue_key": "capital-one-arena",
+        "venue_key": "capital-one-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000110"
+        ],
+        "canonical_name": "Lenovo Center",
+        "chronology_conflicts": [],
+        "city": "Raleigh",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000110",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000110",
+        "target_venue_key": "lenovo-center",
+        "venue_key": "lenovo-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000191"
+        ],
+        "canonical_name": "Sports and Fitness Center",
+        "chronology_conflicts": [],
+        "city": "St. Thomas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000191",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VI",
+        "target_venue_id": "VEN-000191",
+        "target_venue_key": "sports-and-fitness-center",
+        "venue_key": "sports-and-fitness-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000280"
+        ],
+        "canonical_name": "TD Arena",
+        "chronology_conflicts": [],
+        "city": "Charleston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000280",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000280",
+        "target_venue_key": "td-arena",
+        "venue_key": "td-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000035"
+        ],
+        "canonical_name": "Cameron Indoor Stadium",
+        "chronology_conflicts": [],
+        "city": "Durham",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000035",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000035",
+        "target_venue_key": "cameron-indoor-stadium",
+        "venue_key": "cameron-indoor-stadium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000885"
+        ],
+        "canonical_name": "Ryan Center",
+        "chronology_conflicts": [],
+        "city": "Kingston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Thomas M. Ryan Center"
+        ],
+        "research_venue_id": "VEN-000885",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "RI",
+        "target_venue_id": "VEN-000885",
+        "target_venue_key": "ryan-center-kingston-ri",
+        "venue_key": "ryan-center-kingston-ri"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000578"
+        ],
+        "canonical_name": "Hertz Arena",
+        "chronology_conflicts": [],
+        "city": "Estero",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000578",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000578",
+        "target_venue_key": "hertz-arena",
+        "venue_key": "hertz-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000356"
+        ],
+        "canonical_name": "Orleans Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000356",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000356",
+        "target_venue_key": "orleans-arena",
+        "venue_key": "orleans-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001035"
+        ],
+        "canonical_name": "Savannah Civic Center",
+        "chronology_conflicts": [],
+        "city": "Savannah",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001035",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "GA",
+        "target_venue_id": "VEN-001035",
+        "target_venue_key": "savannah-civic-center",
+        "venue_key": "savannah-civic-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000267"
+        ],
+        "canonical_name": "Baha Mar Convention Center",
+        "chronology_conflicts": [],
+        "city": "Nassau",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "CANONICAL_GEOGRAPHY_NORMALIZATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000267",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "",
+        "target_venue_id": "VEN-000267",
+        "target_venue_key": "baha-mar-convention-center",
+        "venue_key": "baha-mar-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000354"
+        ],
+        "canonical_name": "HTC Center",
+        "chronology_conflicts": [],
+        "city": "Conway",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000354",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000354",
+        "target_venue_key": "htc-center",
+        "venue_key": "htc-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000482"
+        ],
+        "canonical_name": "Ocean Center",
+        "chronology_conflicts": [],
+        "city": "Daytona Beach",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000482",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000482",
+        "target_venue_key": "ocean-center",
+        "venue_key": "ocean-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000294"
+        ],
+        "canonical_name": "Suncoast Credit Union Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Myers",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000294",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000294",
+        "target_venue_key": "suncoast-credit-union-arena",
+        "venue_key": "suncoast-credit-union-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000359"
+        ],
+        "canonical_name": "Roanoke Civic Center",
+        "chronology_conflicts": [],
+        "city": "Roanoke",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000359",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000359",
+        "target_venue_key": "roanoke-civic-center",
+        "venue_key": "roanoke-civic-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000359"
+        ],
+        "canonical_name": "Roanoke Civic Center",
+        "chronology_conflicts": [],
+        "city": "Roanoke",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000359",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000359",
+        "target_venue_key": "roanoke-civic-center",
+        "venue_key": "roanoke-civic-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000717"
+        ],
+        "canonical_name": "Ted Constant Convocation Center",
+        "chronology_conflicts": [],
+        "city": "Norfolk",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Constant Center"
+        ],
+        "research_venue_id": "VEN-000717",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000717",
+        "target_venue_key": "ted-constant-convocation-center",
+        "venue_key": "ted-constant-convocation-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000076"
+        ],
+        "canonical_name": "Greensboro Coliseum",
+        "chronology_conflicts": [],
+        "city": "Greensboro",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000076",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000076",
+        "target_venue_key": "greensboro-coliseum",
+        "venue_key": "greensboro-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000190"
+        ],
+        "canonical_name": "Spectrum Center",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000190",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000190",
+        "target_venue_key": "spectrum-center",
+        "venue_key": "spectrum-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000025"
+        ],
+        "canonical_name": "Bon Secours Wellness Arena",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000025",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000025",
+        "target_venue_key": "bon-secours-wellness-arena",
+        "venue_key": "bon-secours-wellness-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000905"
+        ],
+        "canonical_name": "Lakeland Civic Center",
+        "chronology_conflicts": [],
+        "city": "Lakeland",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "RP Funding Center"
+        ],
+        "research_venue_id": "VEN-000905",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000905",
+        "target_venue_key": "lakeland-civic-center",
+        "venue_key": "lakeland-civic-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Crown Coliseum",
+        "chronology_conflicts": [],
+        "city": "Fayetteville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "crown-coliseum-fayetteville",
+        "venue_key": "crown-coliseum-fayetteville"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Goettge Field House",
+        "chronology_conflicts": [],
+        "city": "Camp Lejeune",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "goettge-memorial-field-house-camp-lejeune",
+        "venue_key": "goettge-memorial-field-house-camp-lejeune"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000324"
+        ],
+        "canonical_name": "Robins Center",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000324",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000324",
+        "target_venue_key": "robins-center",
+        "venue_key": "robins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000324"
+        ],
+        "canonical_name": "Robins Center",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000324",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000324",
+        "target_venue_key": "robins-center",
+        "venue_key": "robins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000176"
+        ],
+        "canonical_name": "Riverfront Coliseum",
+        "chronology_conflicts": [],
+        "city": "Cincinnati",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000176",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000176",
+        "target_venue_key": "riverfront-coliseum",
+        "venue_key": "riverfront-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000176"
+        ],
+        "canonical_name": "Riverfront Coliseum",
+        "chronology_conflicts": [],
+        "city": "Cincinnati",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000176",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000176",
+        "target_venue_key": "riverfront-coliseum",
+        "venue_key": "riverfront-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000057"
+        ],
+        "canonical_name": "Dickies Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Worth",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000057",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000057",
+        "target_venue_key": "dickies-arena",
+        "venue_key": "dickies-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001046"
+        ],
+        "canonical_name": "Greenville Memorial Auditorium",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001046",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-001046",
+        "target_venue_key": "greenville-memorial-auditorium",
+        "venue_key": "greenville-memorial-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001046"
+        ],
+        "canonical_name": "Greenville Memorial Auditorium",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001046",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-001046",
+        "target_venue_key": "greenville-memorial-auditorium",
+        "venue_key": "greenville-memorial-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001046"
+        ],
+        "canonical_name": "Greenville Memorial Auditorium",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001046",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-001046",
+        "target_venue_key": "greenville-memorial-auditorium",
+        "venue_key": "greenville-memorial-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000257"
+        ],
+        "canonical_name": "XL Center",
+        "chronology_conflicts": [],
+        "city": "Hartford",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000257",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CT",
+        "target_venue_id": "VEN-000257",
+        "target_venue_key": "xl-center",
+        "venue_key": "xl-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000012"
+        ],
+        "canonical_name": "Amway Center",
+        "chronology_conflicts": [],
+        "city": "Orlando",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000012",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000012",
+        "target_venue_key": "amway-center",
+        "venue_key": "amway-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000040",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000054"
+        ],
+        "canonical_name": "Dee Events Center",
+        "chronology_conflicts": [],
+        "city": "Ogden",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000054",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000054",
+        "target_venue_key": "dee-events-center",
+        "venue_key": "dee-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000069"
+        ],
+        "canonical_name": "Freedom Hall",
+        "chronology_conflicts": [],
+        "city": "Louisville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000069",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "KY",
+        "target_venue_id": "VEN-000069",
+        "target_venue_key": "freedom-hall",
+        "venue_key": "freedom-hall"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000702"
+        ],
+        "canonical_name": "Hampton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Hampton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000702",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000702",
+        "target_venue_key": "hampton-coliseum",
+        "venue_key": "hampton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000702"
+        ],
+        "canonical_name": "Hampton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Hampton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000702",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000702",
+        "target_venue_key": "hampton-coliseum",
+        "venue_key": "hampton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000702"
+        ],
+        "canonical_name": "Hampton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Hampton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000702",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000702",
+        "target_venue_key": "hampton-coliseum",
+        "venue_key": "hampton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000440"
+        ],
+        "canonical_name": "Jadwin Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Princeton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000440",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NJ",
+        "target_venue_id": "VEN-000440",
+        "target_venue_key": "jadwin-gymnasium",
+        "venue_key": "jadwin-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000115"
+        ],
+        "canonical_name": "LJVM Coliseum",
+        "chronology_conflicts": [],
+        "city": "Winston-Salem",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000115",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000115",
+        "target_venue_key": "ljvm-coliseum",
+        "venue_key": "ljvm-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000634"
+        ],
+        "canonical_name": "Norfolk Scope",
+        "chronology_conflicts": [],
+        "city": "Norfolk",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000634",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000634",
+        "target_venue_key": "norfolk-scope",
+        "venue_key": "norfolk-scope"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "YMCA Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "lexington-ymca-gymnasium",
+        "venue_key": "lexington-ymca-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000143"
+        ],
+        "canonical_name": "Municipal Auditorium",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000143",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000143",
+        "target_venue_key": "municipal-auditorium-kc",
+        "venue_key": "municipal-auditorium-kc"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Gilvin Roth Gym",
+        "chronology_conflicts": [],
+        "city": "Elkin",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "gilvin-roth-gym-elkin",
+        "venue_key": "gilvin-roth-gym-elkin"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Gilvin Roth Gym",
+        "chronology_conflicts": [],
+        "city": "Elkin",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "gilvin-roth-gym-elkin",
+        "venue_key": "gilvin-roth-gym-elkin"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001101"
+        ],
+        "canonical_name": "JMU Convocation Center",
+        "chronology_conflicts": [],
+        "city": "Harrisonburg",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-001101",
+        "target_venue_key": "jmu-convocation-center",
+        "venue_key": "jmu-convocation-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000363"
+        ],
+        "canonical_name": "William and Mary Hall",
+        "chronology_conflicts": [],
+        "city": "Williamsburg",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000363",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000363",
+        "target_venue_key": "william-and-mary-hall",
+        "venue_key": "william-and-mary-hall"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000363"
+        ],
+        "canonical_name": "William and Mary Hall",
+        "chronology_conflicts": [],
+        "city": "Williamsburg",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000363",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000363",
+        "target_venue_key": "william-and-mary-hall",
+        "venue_key": "william-and-mary-hall"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Shuford Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Hickory",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "shuford-memorial-gymnasium",
+        "venue_key": "shuford-memorial-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Shuford Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Hickory",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "shuford-memorial-gymnasium",
+        "venue_key": "shuford-memorial-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "MacLean Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Newberry",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "SC",
+        "target_venue_id": "",
+        "target_venue_key": "maclean-gymnasium-newberry",
+        "venue_key": "maclean-gymnasium-newberry"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Alumni Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Elon",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Alumni Memorial Gymnasium"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-001271",
+        "target_venue_key": "elon-alumni-gym",
+        "venue_key": "elon-alumni-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Statesville High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Statesville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "statesville-high-school-gymnasium",
+        "venue_key": "statesville-high-school-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001042"
+        ],
+        "canonical_name": "Trask Coliseum",
+        "chronology_conflicts": [],
+        "city": "Wilmington",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001042",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-001042",
+        "target_venue_key": "trask-coliseum",
+        "venue_key": "trask-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Gilvin Roth Gym",
+        "chronology_conflicts": [],
+        "city": "Elkin",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [
+          "SETTLED_PENDING_REGISTRATION_READY_FOR_PHASE0"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "gilvin-roth-gym-elkin",
+        "venue_key": "gilvin-roth-gym-elkin"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Groves Gym",
+        "chronology_conflicts": [],
+        "city": "Gastonia",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [
+          "SETTLED_PENDING_REGISTRATION_READY_FOR_PHASE0"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "groves-gymnasium-gastonia",
+        "venue_key": "groves-gymnasium-gastonia"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000924"
+        ],
+        "canonical_name": "McCann Center",
+        "chronology_conflicts": [],
+        "city": "Poughkeepsie",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "James J. McCann Center"
+        ],
+        "research_venue_id": "VEN-000924",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000924",
+        "target_venue_key": "mccann-center-poughkeepsie",
+        "venue_key": "mccann-center-poughkeepsie"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "J.H. Rose High School Gym",
+        "chronology_conflicts": [],
+        "city": "Greenville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "NC",
+        "target_venue_id": "",
+        "target_venue_key": "jh-rose-high-school-gym-greenville",
+        "venue_key": "jh-rose-high-school-gym-greenville"
+      }
+    ],
+    "schema_version": 1,
+    "venue_count": 97
+  },
+  "venue_reconciliation": null
+}
