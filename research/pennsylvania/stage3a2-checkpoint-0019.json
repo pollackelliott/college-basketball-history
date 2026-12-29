@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "checkpoint": "0019",
+  "stage": "3A-2",
+  "status": "INCOMPLETE_BOUNDED_HAN_CORRECTION_AND_HOME_REVIEW",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "56099dec848dec91de86fef5075b23d5dcd7610e",
+  "parent_artifact_sha256": "cf1e5252d11dd2cf088424e53e2fcaa1f771d8531d36d18cdbd6005a60bec34c",
+  "artifact_filename": "pennsylvania-stage3a2-notation-challenge-0019.zip",
+  "artifact_bytes": 3982784,
+  "artifact_sha256": "defb6c96d246d622bbff6a47313a285fd2ba601401bb072bb483563a3e86cc45",
+  "manifest_sha256": "10279d5b0d15e407f045f521e1070ba46419ecd8a1c5a2dd244c13a069168009",
+  "manifest_members_verified": 169,
+  "ledger_sha256": "2462023c9a9649d2e74ba7f62edf9a29a5b14995885899962690fc713e425f87",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "games": 3075,
+  "wins": 1871,
+  "losses": 1202,
+  "ties": 2,
+  "regular_season": 3010,
+  "postseason": 65,
+  "regular_season_site_counts": {
+    "HOME": 1636,
+    "AWAY": 1244,
+    "NEUTRAL": 128,
+    "UNKNOWN": 2
+  },
+  "home_venue_counts": {
+    "weightman-hall": 296,
+    "palestra": 1302,
+    "philadelphia-convention-hall": 22,
+    "the-spectrum": 7,
+    "RESEARCHED_UNRESOLVED": 8,
+    "PENDING": 1
+  },
+  "home_venue_assigned": 1627,
+  "home_venue_terminal_unresolved": 8,
+  "home_venue_pending": 1,
+  "pending_ids": [
+    "PENN-00223"
+  ],
+  "site_corrections": 7,
+  "site_correction_ids": [
+    "PENN-00051",
+    "PENN-00446",
+    "PENN-00451",
+    "PENN-00458",
+    "PENN-00459",
+    "PENN-00460",
+    "PENN-00461"
+  ],
+  "neutral_modern": 46,
+  "neutral_historical": 82,
+  "changed_game_rows": 16,
+  "parent_members_preserved": 159,
+  "archive_readback": "PASS",
+  "owner_card_approved": false,
+  "stage3a2_complete": false,
+  "source_limitation": "Penn 1913 yearbook inaccessible; competing 1912 Pitt/Penn home claims unresolved. Contemporary yearbooks expose specific omitted site markers in later Penn fact book; bounded systematic early-era notation challenge still warranted.",
+  "next_action": "Resolve or explicitly disposition 1912 Pitt conflict; complete bounded early-era notation audit of identified classes, finalize authoring capsule and exact card preview. No Stage 3A-3."
+}
