@@ -1,16 +1,4 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-stage2-census-0001",
-  "school_key": "east-carolina",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "fc080f99f928a34a632c3c4193193439e029373e",
-  "previous_control_state_sha256": "ecc2a7baa498e629922343f53dca1106256dd23f0742c56dd9e52cb15cae1068",
-  "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
-  "creation_provenance": {
-    "origin": "East Carolina independently verified Phase 0 checkpoint 1231; immutable Research Freeze 0068 and exact approved arena card authority preserved.",
-    "authorization": "Owner Authorized. Procddd authorizes Stage 2 through OWNER_GATE_1_READY. Initial read-only census and repository-owned permitted deterministic display normalization and recensus continuation only; no Owner Gate 1 approval or release."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -22,29 +10,41 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
-  "target_branch": "data/east-carolina-onboarding",
-  "target_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/east-carolina/east-carolina-phase0-0001/successor-manifest.json",
-    "sha256": "eeaef9d45e529a6f4c096494569690a92725a0ce53219b77cf396cf01fe51977"
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from east-carolina-stage2-census-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
+  "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
   "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
-  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "phase_continuation": {
-    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
-    "initial_census_request_id": "east-carolina-stage2-census-0001",
     "display_request_id": "east-carolina-stage2-display-0001",
+    "initial_census_request_id": "east-carolina-stage2-census-0001",
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
     "recensus_request_id": "east-carolina-stage2-census-0002"
-  }
+  },
+  "previous_control_state_commit": "bd712f6ed6bb5e894de31b95167d38420405c968",
+  "previous_control_state_sha256": "6744c8bcf4df5db4d4413155de0d1e6c2ae60981502775b5e61724e47779447f",
+  "request_id": "east-carolina-stage2-display-0001",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "24e01d82bb09523f6a0893536d8dcde9889b1dcca72324dcd6287912b299ba1a"
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3"
 }
