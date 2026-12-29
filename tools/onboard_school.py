@@ -84,6 +84,7 @@ from plan_home_chronology_remediation import (
     _dedupe_relationships,
     _home_relationships,
     _registry_identity,
+    covered_home_relationships,
     clean as chronology_clean,
     parse_boundary,
     parse_game_date,
@@ -945,23 +946,6 @@ def backfill_reciprocal_only_home_chronology(
             return chronology_clean(row.get("team_b_key"))
         return ""
 
-    def full_season_covered(rel: dict[str, str], season_label: str) -> bool:
-        if not season_label:
-            return False
-        season_start = parse_boundary(season_label, end=False)
-        season_end = parse_boundary(season_label, end=True)
-        rel_start = parse_boundary(rel.get("relationship_start", ""), end=False)
-        rel_end = parse_boundary(rel.get("relationship_end", ""), end=True)
-        if season_start is None or season_end is None:
-            return False
-        if rel_start is None and rel_end is None:
-            return False
-        if rel_start is not None and rel_start > season_start:
-            return False
-        if rel_end is not None and rel_end < season_end:
-            return False
-        return True
-
     for game in canonical_rows:
         if canonical_home(game) != school_key:
             continue
@@ -1008,18 +992,15 @@ def backfill_reciprocal_only_home_chronology(
 
         game_day = parse_game_date(game.get("game_date", ""))
         if game_day is not None:
-            matches = _dedupe_relationships(
-                [rel for rel in relationships if relationship_covers(rel, game_day)]
-            )
+            matches = covered_home_relationships(relationships, game_day, game_day)
             match_kind = "exact_date"
         else:
             season_label = chronology_clean(game.get("season_label"))
-            matches = _dedupe_relationships(
-                [
-                    rel
-                    for rel in relationships
-                    if full_season_covered(rel, season_label)
-                ]
+            season_start = parse_boundary(season_label, end=False)
+            season_end = parse_boundary(season_label, end=True)
+            matches = (
+                covered_home_relationships(relationships, season_start, season_end)
+                if season_start is not None and season_end is not None else []
             )
             match_kind = "season_only"
 
@@ -1257,23 +1238,6 @@ def backfill_resolved_target_home_chronology(
             return chronology_clean(row.get("team_b_key"))
         return ""
 
-    def full_season_covered(rel: dict[str, str], season_label: str) -> bool:
-        if not season_label:
-            return False
-        season_start = parse_boundary(season_label, end=False)
-        season_end = parse_boundary(season_label, end=True)
-        rel_start = parse_boundary(rel.get("relationship_start", ""), end=False)
-        rel_end = parse_boundary(rel.get("relationship_end", ""), end=True)
-        if season_start is None or season_end is None:
-            return False
-        if rel_start is None and rel_end is None:
-            return False
-        if rel_start is not None and rel_start > season_start:
-            return False
-        if rel_end is not None and rel_end < season_end:
-            return False
-        return True
-
     for game in canonical_rows:
         if canonical_home(game) != school_key:
             continue
@@ -1342,18 +1306,15 @@ def backfill_resolved_target_home_chronology(
 
         game_day = parse_game_date(game.get("game_date", ""))
         if game_day is not None:
-            matches = _dedupe_relationships(
-                [rel for rel in relationships if relationship_covers(rel, game_day)]
-            )
+            matches = covered_home_relationships(relationships, game_day, game_day)
             match_kind = "exact_date"
         else:
             season_label = chronology_clean(game.get("season_label"))
-            matches = _dedupe_relationships(
-                [
-                    rel
-                    for rel in relationships
-                    if full_season_covered(rel, season_label)
-                ]
+            season_start = parse_boundary(season_label, end=False)
+            season_end = parse_boundary(season_label, end=True)
+            matches = (
+                covered_home_relationships(relationships, season_start, season_end)
+                if season_start is not None and season_end is not None else []
             )
             match_kind = "season_only"
 
