@@ -1,0 +1,62 @@
+{
+  "checkpoint": "0053",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_CONFERENCE_REFERENCE_PASS_COMPLETE",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "b81549afba66a2402be08dd2da41343de42397fe",
+  "parent_artifact_sha256": "cd94ea7904f80c13d31cc44181cb44a65210bd6dbd7435156031125c6127cca2",
+  "artifact_filename": "temple-stage3b-conference-reference-0053.zip",
+  "artifact_sha256": "f9ba5c986bbe059af3a14d3e6908f3bd616a37f3a94932ea4e446d44262432bf",
+  "artifact_bytes": 25849491,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 585,
+  "parent_members_preserved": 578,
+  "authoritative_ledger": "structured-stage3b-ledger-0053.csv",
+  "ledger_sha256": "af39a6ea822b8a88e695e29370e760b24f894189d1a7832bd7c89dbc8d75950c",
+  "status_sha256": "a2bc80b120238ae7c641bce52c4bfb433a59fb8e3e14248d58fd8fe6a2ecd514",
+  "deltas_sha256": "23a5b97572204ed3101c0bca96e7857a54fa31cece2bff4a240cdb0f7f69be93",
+  "residual_sha256": "b0d4d583bfc15a06c4518c654edb491d5f147c52a43408c1da3c9234c7600074",
+  "reference_sha256": "edbd3cc80f09d4f542ac7f2fe4bfde6a75ebf7de3742b17711fa7812040b2a44",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 108,
+      "site_known": 94,
+      "controlled_round": 2,
+      "source_round": 2
+    }
+  },
+  "active_ncaa_nit_rows": 0,
+  "active_conference_rows": 120,
+  "unworked_conference": 0,
+  "unworked_other_postseason": 5,
+  "review_records": 15,
+  "conference_reference_applied": 81,
+  "conference_venue_gaps": 13,
+  "conference_han_gaps": 27,
+  "conference_conflicts": 1,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "All 121 conference tournament rows examined; 81 matched COMPLETE workbook rows and date boundaries. Exact accepted project evidence and literal institutional markers supplemented. Earlier ECC/MAC not conflated with Eastern Eight. One H/A/N conflict 2003 Dayton preserved, venue independently established. Direct raw transport failed; authenticated compressed GitHub blob decoded in memory and selected row fields persisted. All earlier bytes and non-target rows preserved; exact card authority passed.",
+  "next_action": "Systematic league tournament history round pass and targeted campus/early tournament venue and H/A/N residuals; other postseason and conference membership after conference research."
+}
