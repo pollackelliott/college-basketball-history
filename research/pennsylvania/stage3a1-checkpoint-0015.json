@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "checkpoint": "0015",
+  "stage": "3A-1",
+  "status": "INCOMPLETE_OWNER_IDENTITY_DISPOSITION_PENDING",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "6fb0ce20f7abc8a6da122a22fec22f7c6d261764",
+  "parent_artifact_sha256": "ad9b80f6559e1280aade3681ac4373afa28ddc23dbaf9318d901e0ecb81559bc",
+  "artifact_filename": "pennsylvania-stage3a1-final-site-review-0015.zip",
+  "artifact_bytes": 2533423,
+  "artifact_sha256": "4d238e7643f508a41b2e39c991a8d1665302876e65dc74106b944b9c8c3ff222",
+  "manifest_sha256": "3da64c05b83eafa2cd23b59fd973511f98baf8009c580c86678569361a3806cf",
+  "manifest_members_verified": 127,
+  "ledger_sha256": "2796c5a0d5ad725754342f1e7ad0c89dd14cb940ad42e8344694e89b717ba8f4",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "games": 3075,
+  "wins": 1871,
+  "losses": 1202,
+  "ties": 2,
+  "regular_season": 3010,
+  "postseason": 65,
+  "regular_season_site_counts": {
+    "HOME": 1643,
+    "AWAY": 1238,
+    "NEUTRAL": 127,
+    "UNKNOWN": 2
+  },
+  "reciprocal_dispositions": 81,
+  "pending_reciprocal": 0,
+  "site_reclassifications": 4,
+  "han_research_complete": true,
+  "terminal_unknown_ids": [
+    "PENN-01228",
+    "PENN-01229"
+  ],
+  "pending_opponent_identity": {
+    "research_game_id": "PENN-01228",
+    "existing_key": "catholic-university",
+    "proposed_key": "catholic-ponce-puerto-rico",
+    "proposed_display": "Catholic (Ponce, Puerto Rico)",
+    "status": "OWNER_IDENTITY_DISPOSITION_PENDING"
+  },
+  "owner_ruling_game_id": "PENN-01678",
+  "owner_ruling_exact": "The 1976 game should be PITT HOME and PENN AWAY. continue",
+  "owner_approved_card_subtitle_exact": "SINCE 1896-97 • D1 SINCE INCEPTION",
+  "owner_conference_guidance_preserved": true,
+  "independent_readback": "PASS",
+  "stage3a1_complete": false,
+  "next_action": "Obtain exact owner identity disposition, apply only approved delta and independently verify, stop at Stage 3A-2 authorization."
+}
