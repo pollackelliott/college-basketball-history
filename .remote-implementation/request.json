@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-recover-stage2-display-0001",
+  "request_id": "east-carolina-recover-stage2-display-0002",
   "school_key": "east-carolina",
   "operation": "RECOVER",
-  "previous_control_state_commit": "25e4bf494734496f823f22a398efae5abcf6bcb6",
+  "previous_control_state_commit": "cbf052c6411d90f9bee322f4b86e695159569ab5",
   "previous_control_state_sha256": "034bfd56ab26f7ce61597df3edbefde00901d67077bd6d2e6408b88484594e4f",
-  "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "creation_provenance": {
-    "origin": "Stage 2 display normalization run 52535021184 stopped after exact prepared target publication. Writeahead, original request, prepared parent/tree and changed-file hashes authenticated; semantic drift PASS. Objective PUBLISHED_NOT_FINALIZED recovery.",
-    "authorization": "Owner Authorized. Proceed explicitly authorizes exact published-commit recovery and independent verification only. No replay, reset, new historical authority, Owner Gate 1 or release."
+    "origin": "Control Center bounded repair PR #884 exact-head CI PASS, exact ECU isolated adoption and independent verification PASS (run 52543497150), guarded two-parent merge authenticated. Original state blob unchanged from previous recovery request.",
+    "authorization": "Explicit Control Center bounded recovery repair authorization; adopt exact published transaction with original write-ahead and semantic proofs, independent verification under repaired runtime. No replay, reset, new historical authority or owner gates."
   },
   "authority": {
     "owner_gate_1": false,
@@ -21,6 +21,21 @@
   "recovery": {
     "abandoned_request_id": "east-carolina-stage2-display-0001",
     "lock_commit": "843168f569b9dfe46a7f1b035c261a1ae53c8be3",
-    "target_branch": "data/east-carolina-onboarding"
+    "target_branch": "data/east-carolina-onboarding",
+    "tooling_advance": {
+      "original_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+      "runtime_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+      "repair_head_sha": "de552910cb7b4639c284fdf9afcccdaef513e670",
+      "changed_paths": [
+        "tests/test_unknown_home_chronology_recovery.py",
+        "tools/onboard_school.py",
+        "tools/onboarding_plan.py",
+        "tools/plan_home_chronology_remediation.py",
+        "tools/remote_implementation_io.py",
+        "tools/remote_implementation_runner.py",
+        "tools/remote_implementation_stage2_census.py",
+        "tools/remote_implementation_verify.py"
+      ]
+    }
   }
 }
