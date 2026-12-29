@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-stage2-proposal-0001",
+  "school_key": "east-carolina",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "3b5a5fcf72d06d54b4aacb919e47e411dc2baa9b",
+  "previous_control_state_sha256": "4736a54b7c0bff733158d25b0de5192ee89c5cd02934bfb596f768603fb990ef",
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "creation_provenance": {
+    "origin": "Independently verified ECU recensus checkpoint 1235, exact 50-decision universe. Consolidated evidence-backed map preserves accepted Freeze and explicitly unresolved conflicts; five exact reciprocal identity choices satisfy all cardinality constraints.",
+    "authorization": "Existing Stage 2 authority through OWNER_GATE_1_READY. Read-only permanent proposal rehearsal only; no owner gate or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "bc3154569e6198c224501144f2b5406c12ac0dba918ab6591f83ef7840447aaf"
+  },
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/east-carolina-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "4329f7aa51badbc0ee4519f665d5b485adda0aacde8e8b70fb5e3014826fb3de"
+  }
+}
