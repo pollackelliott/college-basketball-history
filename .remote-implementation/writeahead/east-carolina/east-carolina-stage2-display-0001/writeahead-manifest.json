@@ -1,0 +1,71 @@
+{
+  "allowed_paths": [
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/east-carolina/opponents.csv": "df1c9e31572c034df6f276ecb86a811b08eb540e6f58d0263711ba926c4a4914",
+    "schools/east-carolina/source-games.csv": "332f01c9931f8d51552b7d44f95dc7696c147912dc2082b8e96ee7bc0d809ddd"
+  },
+  "changed_paths": [
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv"
+  ],
+  "commit_message": "Normalize east-carolina historical opponent display representation",
+  "expected_blocker_keys": [
+    "benedictine-kansas",
+    "coker",
+    "limestone",
+    "norfolk-naval-base",
+    "savannah-state",
+    "st-andrews"
+  ],
+  "expected_target_predecessor_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "field_level_proof_sha256": "2ee98892d173b4bf3b668657328c3d58d2c47c3cfb3884efa996973ccbabd261",
+  "global_lock_commit": "843168f569b9dfe46a7f1b035c261a1ae53c8be3",
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "78abd54affdfef56db02f32bfa3c7e63862477dff3ef414e06515a83f8c5a4e8",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "prepared_parent_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "prepared_tree_sha": "1e2325aabce169a90a046fc87f2cca5d2ab73e2c",
+  "protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "repository_validation": "PASS",
+  "request_id": "east-carolina-stage2-display-0001",
+  "request_sha256": "21f736e00bfa43d33d69ceb191d0ea64d46ed43a2392babb2e578d8a00780d42",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_drift_after": {
+    "baseline_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+    "school_key": "east-carolina",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+    "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+    "school_key": "east-carolina",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "24e01d82bb09523f6a0893536d8dcde9889b1dcca72324dcd6287912b299ba1a",
+    "field-level-proof.json": "2ee98892d173b4bf3b668657328c3d58d2c47c3cfb3884efa996973ccbabd261",
+    "integration-freeze.json": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+    "normalization-report.json": "78abd54affdfef56db02f32bfa3c7e63862477dff3ef414e06515a83f8c5a4e8",
+    "semantic-drift-proof.json": "4d050a2049955e7483f8e1d8725344f1aa136ad9f9bfb0c1f577136c8277b4f8"
+  },
+  "source_game_normalized_name_row_count": 26,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "24e01d82bb09523f6a0893536d8dcde9889b1dcca72324dcd6287912b299ba1a",
+  "sync_current_d1": false,
+  "target_branch": "data/east-carolina-onboarding"
+}
