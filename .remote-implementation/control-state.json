@@ -1281,18 +1281,19 @@
     "east-carolina-stage1-0003",
     "east-carolina-phase0-0001",
     "east-carolina-stage2-census-0001",
-    "east-carolina-stage2-display-0001"
+    "east-carolina-stage2-display-0001",
+    "east-carolina-stage2-current-main-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:52548507893:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "east-carolina-stage2-current-main-refresh-0001",
+  "active_request_sha256": "e21a6011ad2a20966efe2cc242d558525469d5ef8683803a7861ad13bce9bd45",
+  "active_school_key": "east-carolina",
+  "active_target_branch": "data/east-carolina-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2557,8 +2558,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/east-carolina/east-carolina-stage2-display-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "41ba591fb895fcc1c9f15b68303e275e41d8a65e09c80c51cb18ee4585b9f01a"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52548507893",
+  "lock_acquisition_request_commit": "c465025785b2daaed80157472205a932fa9a69ec",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
