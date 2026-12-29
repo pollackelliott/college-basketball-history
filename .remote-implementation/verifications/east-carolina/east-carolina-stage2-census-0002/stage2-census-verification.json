@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "45b0c35bea24818a9b650b1d190b1b8a499ef8050577a60794f87d4d2f52ddbf",
+    "implementation-stage2-status.json": "35975fa4f763b409496911eb1eccf29f037114a70e15732b0f7929e2e6a5f279",
+    "plan.json": "60d285aef551071c6b76f33660e0e56296f1c328050de81615a1f72b8ab41105",
+    "review.csv": "a39cbcb028789023098ea56c9c3339a289a56c673f2efdf82eea66d3b25f23f3",
+    "review.md": "71f365f5c76d40e4e34603b5ff25e58876449581ca2a7d60260f50746ce249f0"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "45b0c35bea24818a9b650b1d190b1b8a499ef8050577a60794f87d4d2f52ddbf",
+    "implementation-stage2-status.json": "6bda7d3bef29c16e65550da1c50ef1795ff0f02eb0376a2c3f514924d6296e4f",
+    "plan.json": "d74eb8a7151bed39d9093f5906478ef29bd2bef12ef48d92ee94f45db3a04118",
+    "review.csv": "a39cbcb028789023098ea56c9c3339a289a56c673f2efdf82eea66d3b25f23f3",
+    "review.md": "54659ffae851077b32cbf6869de84d5d115d2c40328fa96f09a5436d1abc8719"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "east-carolina-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
+  "target_tree_sha": "f093b0bdac681914cb98b5c94306ef4aabf8d029",
+  "tracked_stage2_mutation": "NONE"
+}
