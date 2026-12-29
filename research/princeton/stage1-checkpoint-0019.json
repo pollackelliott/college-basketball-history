@@ -1,0 +1,2396 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "checkpoint": "0019",
+  "stage": 1,
+  "status": "INCOMPLETE_SOURCE_EXTRACTION",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "parent_registration_commit": "892211bab874035d1aa65ea00b0a264559c3596f",
+  "source_capture_commit": "43143b680f960065d011134a5045211dd695beea",
+  "source_capture_path": "research/princeton/stage1/official-results-2019-20-through-2025-26.csv",
+  "source_capture_git_blob": "74d85fb4d8cac56b3be5b782e292f0079b001cb6",
+  "source_capture_readback_exact": true,
+  "source_pages_completed": [
+    "1901-09",
+    "1910-19",
+    "1920-29",
+    "1930-39",
+    "1940-49",
+    "1950-59",
+    "1960-69",
+    "1970-79",
+    "1980-89",
+    "1990-99",
+    "2000-09",
+    "2010-19",
+    "2020-29"
+  ],
+  "source_pages_remaining": 0,
+  "counts": {
+    "games": 3014,
+    "wins": 1859,
+    "losses": 1155,
+    "seasons": 125
+  },
+  "tranche_counts": {
+    "games": 177,
+    "wins": 113,
+    "losses": 64,
+    "seasons": 6
+  },
+  "source_captures": [
+    {
+      "path": "research/princeton/stage1/official-results-1900-01-through-1918-19.csv",
+      "git_blob": "6ea6c377f806666f054495de06065bf08b58f812",
+      "commit": "a8a6a9e6bea31868412e91e3801aa5a431947ff7"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1919-20-through-1928-29.csv",
+      "git_blob": "81e5bc61d67d924951e2f8ec2dac576788e0f154",
+      "commit": "da2f4c1785673c05b20568418af151e6c4b903a9"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1929-30-through-1938-39.csv",
+      "git_blob": "0933e353d75feb730b0419648a82b721afdfe388",
+      "commit": "f9e7495f7a71097d6ca093c294ed4ef32e4a9389"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1939-40-through-1948-49.csv",
+      "git_blob": "36f1b956038fd508194898dad8fbc150b35f8946",
+      "commit": "9fd5673846982148a8d18418c9c38acb812b5bc9"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1949-50-through-1958-59.csv",
+      "git_blob": "70b72259087ba519ade819cb889241d6a2d9c787",
+      "commit": "665442c66932f80f74d8849f3e20f46f3dbe1fc5"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1959-60-through-1968-69.csv",
+      "git_blob": "e530457b3407ced5e676528e0e12614356d056e6",
+      "commit": "96255496b38b7c5a60f514b8f1743276b140b711"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1969-70-through-1978-79.csv",
+      "git_blob": "5aa5fcf0c664c461fce163ee9ad56fea153f1df6",
+      "commit": "f9828c7594905bd6b623a5027c3478f99ad6c88c"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1979-80-through-1988-89.csv",
+      "git_blob": "cf59bc0d3b68b7f1f9b0b28f360f8f78167e960d",
+      "commit": "57e5ea24241619e950222ebcc7c9edaa36c9c40f"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1989-90-through-1998-99.csv",
+      "git_blob": "7afe25b36e8863932e57404285c1b1e048764a37",
+      "commit": "c2fc1b8c472bae8c6a14ce657ccddbd5fcb783c9"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-1999-00-through-2008-09.csv",
+      "git_blob": "c81eb4a364330ca469d6fbd3dcecb699b829bbd5",
+      "commit": "93f2f694e314ebc5fe98dc177823afacb238ef55"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-2009-10-through-2018-19.csv",
+      "git_blob": "83294a2312fc8cc7bec101eb2d9632ba76743af2",
+      "commit": "610082ea2484f5d3d3e11f624cf00d3b0aefddb2"
+    },
+    {
+      "path": "research/princeton/stage1/official-results-2019-20-through-2025-26.csv",
+      "git_blob": "74d85fb4d8cac56b3be5b782e292f0079b001cb6",
+      "commit": "43143b680f960065d011134a5045211dd695beea"
+    }
+  ],
+  "season_census": [
+    {
+      "season": "1900-01",
+      "source_overall": "7-5",
+      "source_eibl": "",
+      "identified_games": 12,
+      "wins": 7,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1901-02",
+      "source_overall": "10-10",
+      "source_eibl": "4-4",
+      "identified_games": 20,
+      "wins": 10,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1902-03",
+      "source_overall": "8-7",
+      "source_eibl": "4-4",
+      "identified_games": 15,
+      "wins": 8,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1903-04",
+      "source_overall": "10-5",
+      "source_eibl": "5-5",
+      "identified_games": 15,
+      "wins": 10,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1904-05",
+      "source_overall": "8-5",
+      "source_eibl": "4-4",
+      "identified_games": 13,
+      "wins": 8,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1905-06",
+      "source_overall": "5-10",
+      "source_eibl": "3-7",
+      "identified_games": 15,
+      "wins": 5,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1906-07",
+      "source_overall": "4-10",
+      "source_eibl": "2-8",
+      "identified_games": 14,
+      "wins": 4,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1907-08",
+      "source_overall": "7-10",
+      "source_eibl": "1-7",
+      "identified_games": 17,
+      "wins": 7,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1908-09",
+      "source_overall": "8-13",
+      "source_eibl": "",
+      "identified_games": 21,
+      "wins": 8,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1909-10",
+      "source_overall": "7-6",
+      "source_eibl": "",
+      "identified_games": 13,
+      "wins": 7,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1910-11",
+      "source_overall": "4-9",
+      "source_eibl": "1-7",
+      "identified_games": 13,
+      "wins": 4,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1911-12",
+      "source_overall": "8-8",
+      "source_eibl": "3-7",
+      "identified_games": 16,
+      "wins": 8,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1912-13",
+      "source_overall": "11-9",
+      "source_eibl": "4-4",
+      "identified_games": 20,
+      "wins": 11,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1913-14",
+      "source_overall": "12-6",
+      "source_eibl": "5-5",
+      "identified_games": 18,
+      "wins": 12,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1914-15",
+      "source_overall": "13-5",
+      "source_eibl": "6-4",
+      "identified_games": 18,
+      "wins": 13,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1915-16",
+      "source_overall": "16-4",
+      "source_eibl": "8-3",
+      "identified_games": 20,
+      "wins": 16,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1916-17",
+      "source_overall": "15-5",
+      "source_eibl": "8-2",
+      "identified_games": 20,
+      "wins": 15,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1917-18",
+      "source_overall": "12-3",
+      "source_eibl": "8-2",
+      "identified_games": 15,
+      "wins": 12,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1918-19",
+      "source_overall": "5-5",
+      "source_eibl": "",
+      "identified_games": 10,
+      "wins": 5,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1919-20",
+      "source_overall": "16-6",
+      "source_eibl": "6-4",
+      "identified_games": 22,
+      "wins": 16,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1920-21",
+      "source_overall": "14-9",
+      "source_eibl": "4-6",
+      "identified_games": 23,
+      "wins": 14,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1921-22",
+      "source_overall": "20-5",
+      "source_eibl": "9-2 (champion)",
+      "identified_games": 25,
+      "wins": 20,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1922-23",
+      "source_overall": "16-4",
+      "source_eibl": "6-4",
+      "identified_games": 20,
+      "wins": 16,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1923-24",
+      "source_overall": "11-6",
+      "source_eibl": "6-4",
+      "identified_games": 17,
+      "wins": 11,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1924-25",
+      "source_overall": "21-2",
+      "source_eibl": "9-1 (champion)",
+      "identified_games": 23,
+      "wins": 21,
+      "losses": 2,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1925-26",
+      "source_overall": "9-13",
+      "source_eibl": "5-5",
+      "identified_games": 22,
+      "wins": 9,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1926-27",
+      "source_overall": "11-11",
+      "source_eibl": "7-4",
+      "identified_games": 22,
+      "wins": 11,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1927-28",
+      "source_overall": "14-10",
+      "source_eibl": "7-4",
+      "identified_games": 24,
+      "wins": 14,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1928-29",
+      "source_overall": "9-15",
+      "source_eibl": "1-9",
+      "identified_games": 24,
+      "wins": 9,
+      "losses": 15,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1929-30",
+      "source_overall": "13-12",
+      "source_eibl": "3-7",
+      "identified_games": 25,
+      "wins": 13,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1930-31",
+      "source_overall": "9-13",
+      "source_eibl": "1-9",
+      "identified_games": 22,
+      "wins": 9,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1931-32",
+      "source_overall": "18-4",
+      "source_eibl": "9-2 (champion)",
+      "identified_games": 22,
+      "wins": 18,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1932-33",
+      "source_overall": "19-3",
+      "source_eibl": "7-3",
+      "identified_games": 22,
+      "wins": 19,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1933-34",
+      "source_overall": "13-8",
+      "source_eibl": "7-5",
+      "identified_games": 21,
+      "wins": 13,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1934-35",
+      "source_overall": "6-14",
+      "source_eibl": "4-8",
+      "identified_games": 20,
+      "wins": 6,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1935-36",
+      "source_overall": "9-14",
+      "source_eibl": "5-7",
+      "identified_games": 23,
+      "wins": 9,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1936-37",
+      "source_overall": "6-14",
+      "source_eibl": "2-10",
+      "identified_games": 20,
+      "wins": 6,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1937-38",
+      "source_overall": "10-10",
+      "source_eibl": "5-7",
+      "identified_games": 20,
+      "wins": 10,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1938-39",
+      "source_overall": "10-9",
+      "source_eibl": "6-6",
+      "identified_games": 19,
+      "wins": 10,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1939-40",
+      "source_overall": "14-8",
+      "source_eibl": "8-4",
+      "identified_games": 22,
+      "wins": 14,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1940-41",
+      "source_overall": "10-13",
+      "source_eibl": "4-8",
+      "identified_games": 23,
+      "wins": 10,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1941-42",
+      "source_overall": "16-5",
+      "source_eibl": "10-3",
+      "identified_games": 21,
+      "wins": 16,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1942-43",
+      "source_overall": "14-6",
+      "source_eibl": "9-3",
+      "identified_games": 20,
+      "wins": 14,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1943-44",
+      "source_overall": "6-12",
+      "source_eibl": "2-6",
+      "identified_games": 18,
+      "wins": 6,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1944-45",
+      "source_overall": "7-12",
+      "source_eibl": "",
+      "identified_games": 19,
+      "wins": 7,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1945-46",
+      "source_overall": "7-12",
+      "source_eibl": "0-8",
+      "identified_games": 19,
+      "wins": 7,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1946-47",
+      "source_overall": "7-16",
+      "source_eibl": "2-10",
+      "identified_games": 23,
+      "wins": 7,
+      "losses": 16,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1947-48",
+      "source_overall": "12-11",
+      "source_eibl": "6-6",
+      "identified_games": 23,
+      "wins": 12,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1948-49",
+      "source_overall": "13-9",
+      "source_eibl": "8-4",
+      "identified_games": 22,
+      "wins": 13,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1949-50",
+      "source_overall": "14-9",
+      "source_eibl": "11-1 (champion)",
+      "source_ivy": "",
+      "identified_games": 23,
+      "wins": 14,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1950-51",
+      "source_overall": "15-7",
+      "source_eibl": "5-7",
+      "source_ivy": "",
+      "identified_games": 22,
+      "wins": 15,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1951-52",
+      "source_overall": "16-11",
+      "source_eibl": "10-2 (champion)",
+      "source_ivy": "",
+      "identified_games": 27,
+      "wins": 16,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1952-53",
+      "source_overall": "9-14",
+      "source_eibl": "5-7",
+      "source_ivy": "",
+      "identified_games": 23,
+      "wins": 9,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1953-54",
+      "source_overall": "16-9",
+      "source_eibl": "11-4",
+      "source_ivy": "",
+      "identified_games": 25,
+      "wins": 16,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1954-55",
+      "source_overall": "13-12",
+      "source_eibl": "11-4 (champion)",
+      "source_ivy": "",
+      "identified_games": 25,
+      "wins": 13,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1955-56",
+      "source_overall": "11-13",
+      "source_eibl": "",
+      "source_ivy": "7-7",
+      "identified_games": 24,
+      "wins": 11,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1956-57",
+      "source_overall": "14-9",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 23,
+      "wins": 14,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1957-58",
+      "source_overall": "15-8",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 23,
+      "wins": 15,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1958-59",
+      "source_overall": "19-5",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 24,
+      "wins": 19,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1959-60",
+      "source_overall": "15-9",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 24,
+      "wins": 15,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1960-61",
+      "source_overall": "18-8",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 26,
+      "wins": 18,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1961-62",
+      "source_overall": "13-10",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 23,
+      "wins": 13,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1962-63",
+      "source_overall": "19-6",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 25,
+      "wins": 19,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1963-64",
+      "source_overall": "20-9",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 29,
+      "wins": 20,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1964-65",
+      "source_overall": "23-6",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 29,
+      "wins": 23,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1965-66",
+      "source_overall": "16-7",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 23,
+      "wins": 16,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1966-67",
+      "source_overall": "25-3",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 28,
+      "wins": 25,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1967-68",
+      "source_overall": "20-6",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 26,
+      "wins": 20,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1968-69",
+      "source_overall": "19-7",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 26,
+      "wins": 19,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1969-70",
+      "source_overall": "16-9",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 25,
+      "wins": 16,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1970-71",
+      "source_overall": "14-11",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 25,
+      "wins": 14,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1971-72",
+      "source_overall": "20-7",
+      "source_eibl": "",
+      "source_ivy": "12-2",
+      "identified_games": 27,
+      "wins": 20,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1972-73",
+      "source_overall": "16-9",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 25,
+      "wins": 16,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1973-74",
+      "source_overall": "16-10",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 26,
+      "wins": 16,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1974-75",
+      "source_overall": "22-8",
+      "source_eibl": "",
+      "source_ivy": "12-2",
+      "identified_games": 30,
+      "wins": 22,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1975-76",
+      "source_overall": "22-5",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 27,
+      "wins": 22,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1976-77",
+      "source_overall": "21-5",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 26,
+      "wins": 21,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1977-78",
+      "source_overall": "17-9",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 26,
+      "wins": 17,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1978-79",
+      "source_overall": "14-12",
+      "source_eibl": "",
+      "source_ivy": "7-7",
+      "identified_games": 26,
+      "wins": 14,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1979-80",
+      "source_overall": "15-15",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 30,
+      "wins": 15,
+      "losses": 15,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1980-81",
+      "source_overall": "18-10",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 28,
+      "wins": 18,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1981-82",
+      "source_overall": "13-13",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 26,
+      "wins": 13,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1982-83",
+      "source_overall": "20-9",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 29,
+      "wins": 20,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1983-84",
+      "source_overall": "18-10",
+      "source_eibl": "",
+      "source_ivy": "10-4 (champion)",
+      "identified_games": 28,
+      "wins": 18,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1984-85",
+      "source_overall": "11-15",
+      "source_eibl": "",
+      "source_ivy": "7-7",
+      "identified_games": 26,
+      "wins": 11,
+      "losses": 15,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1985-86",
+      "source_overall": "13-13",
+      "source_eibl": "",
+      "source_ivy": "7-7",
+      "identified_games": 26,
+      "wins": 13,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1986-87",
+      "source_overall": "16-9",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 25,
+      "wins": 16,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1987-88",
+      "source_overall": "17-9",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 26,
+      "wins": 17,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1988-89",
+      "source_overall": "19-8",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 27,
+      "wins": 19,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1989-90",
+      "source_overall": "20-7",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 27,
+      "wins": 20,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1990-91",
+      "source_overall": "24-3",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 27,
+      "wins": 24,
+      "losses": 3,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1991-92",
+      "source_overall": "22-6",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 28,
+      "wins": 22,
+      "losses": 6,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1992-93",
+      "source_overall": "15-11",
+      "source_eibl": "",
+      "source_ivy": "7-7",
+      "identified_games": 26,
+      "wins": 15,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1993-94",
+      "source_overall": "18-8",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 26,
+      "wins": 18,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1994-95",
+      "source_overall": "16-10",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 26,
+      "wins": 16,
+      "losses": 10,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1995-96",
+      "source_overall": "22-7",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 29,
+      "wins": 22,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1996-97",
+      "source_overall": "24-4",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 28,
+      "wins": 24,
+      "losses": 4,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1997-98",
+      "source_overall": "27-2",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 29,
+      "wins": 27,
+      "losses": 2,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1998-99",
+      "source_overall": "22-8",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 30,
+      "wins": 22,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "1999-00",
+      "source_overall": "19-11",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 30,
+      "wins": 19,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2000-01",
+      "source_overall": "16-11",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 27,
+      "wins": 16,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2001-02",
+      "source_overall": "16-12",
+      "source_eibl": "",
+      "source_ivy": "11-3 (champion)",
+      "identified_games": 28,
+      "wins": 16,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2002-03",
+      "source_overall": "16-11",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 27,
+      "wins": 16,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2003-04",
+      "source_overall": "20-8",
+      "source_eibl": "",
+      "source_ivy": "13-1 (champion)",
+      "identified_games": 28,
+      "wins": 20,
+      "losses": 8,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2004-05",
+      "source_overall": "15-13",
+      "source_eibl": "",
+      "source_ivy": "6-8",
+      "identified_games": 28,
+      "wins": 15,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2005-06",
+      "source_overall": "12-15",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 27,
+      "wins": 12,
+      "losses": 15,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2006-07",
+      "source_overall": "11-17",
+      "source_eibl": "",
+      "source_ivy": "2-12",
+      "identified_games": 28,
+      "wins": 11,
+      "losses": 17,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2007-08",
+      "source_overall": "6-23",
+      "source_eibl": "",
+      "source_ivy": "3-11",
+      "identified_games": 29,
+      "wins": 6,
+      "losses": 23,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2008-09",
+      "source_overall": "13-14",
+      "source_eibl": "",
+      "source_ivy": "8-6",
+      "identified_games": 27,
+      "wins": 13,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2009-10",
+      "source_overall": "22-9",
+      "source_eibl": "",
+      "source_ivy": "11-3",
+      "identified_games": 31,
+      "wins": 22,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2010-11",
+      "source_overall": "25-7",
+      "source_eibl": "",
+      "source_ivy": "12-2 (champion)",
+      "identified_games": 32,
+      "wins": 25,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2011-12",
+      "source_overall": "20-12",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 32,
+      "wins": 20,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2012-13",
+      "source_overall": "17-11",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 28,
+      "wins": 17,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2013-14",
+      "source_overall": "21-9",
+      "source_eibl": "",
+      "source_ivy": "8-6",
+      "identified_games": 30,
+      "wins": 21,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2014-15",
+      "source_overall": "16-14",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 30,
+      "wins": 16,
+      "losses": 14,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2015-16",
+      "source_overall": "22-7",
+      "source_eibl": "",
+      "source_ivy": "12-2",
+      "identified_games": 29,
+      "wins": 22,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2016-17",
+      "source_overall": "23-7",
+      "source_eibl": "",
+      "source_ivy": "14-0 (champion)",
+      "identified_games": 30,
+      "wins": 23,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2017-18",
+      "source_overall": "13-16",
+      "source_eibl": "",
+      "source_ivy": "5-9",
+      "identified_games": 29,
+      "wins": 13,
+      "losses": 16,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2018-19",
+      "source_overall": "16-12",
+      "source_eibl": "",
+      "source_ivy": "8-6",
+      "identified_games": 28,
+      "wins": 16,
+      "losses": 12,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2019-20",
+      "source_overall": "14-13",
+      "source_eibl": "",
+      "source_ivy": "9-5",
+      "identified_games": 27,
+      "wins": 14,
+      "losses": 13,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2021-22",
+      "source_overall": "23-7",
+      "source_eibl": "",
+      "source_ivy": "12-2",
+      "identified_games": 30,
+      "wins": 23,
+      "losses": 7,
+      "delta_w": 0,
+      "delta_l": 0,
+      "raw_identified_record": "24-6",
+      "correction_id": "PRIN-2021-22-006"
+    },
+    {
+      "season": "2022-23",
+      "source_overall": "23-9",
+      "source_eibl": "",
+      "source_ivy": "10-4",
+      "identified_games": 32,
+      "wins": 23,
+      "losses": 9,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2023-24",
+      "source_overall": "24-5",
+      "source_eibl": "",
+      "source_ivy": "12-2",
+      "identified_games": 29,
+      "wins": 24,
+      "losses": 5,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2024-25",
+      "source_overall": "19-11",
+      "source_eibl": "",
+      "source_ivy": "8-6",
+      "identified_games": 30,
+      "wins": 19,
+      "losses": 11,
+      "delta_w": 0,
+      "delta_l": 0
+    },
+    {
+      "season": "2025-26",
+      "source_overall": "9-20",
+      "source_eibl": "",
+      "source_ivy": "5-9",
+      "identified_games": 29,
+      "wins": 9,
+      "losses": 20,
+      "delta_w": 0,
+      "delta_l": 0
+    }
+  ],
+  "residual_queue": [
+    {
+      "id": "PRIN-1916-17-009",
+      "class": "COMPETITIVE_INCLUSION_REVIEW",
+      "note": "Institution counts this listed alumni contest; preserve pending Stage 1 eligibility adjudication."
+    },
+    {
+      "id": "PRIN-1921-22-006",
+      "class": "SCORE_RESULT_CONTRADICTION",
+      "source_result": "L",
+      "source_score": "24-16"
+    },
+    {
+      "id": "PRIN-1900-01-001",
+      "class": "NONBLOCKING_SCORE_COMPETING_ASSERTION",
+      "source_score": "21-5",
+      "competing_score": "23-5",
+      "evidence": "https://universityarchives.princeton.edu/2017/01/this-week-in-princeton-history-for-january-23-29/",
+      "note": "Athletics detailed result and PAW review agree 21-5; Archives summary gives 23-5. Both establish win. Preserve competing score and prefer detailed athletic source pending later concrete evidence; no count/result impact."
+    }
+  ],
+  "exclusions": [],
+  "accepted_corrections": [
+    {
+      "id": "PRIN-2025-26-011",
+      "field": "score",
+      "source": "68-53 (winner-first archived view)",
+      "accepted": "58-63 (Princeton-first)",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/stats/2025/monmouth/boxscore/20824",
+      "corroboration": "https://goprincetontigers.com/news/2025/12/3/cj-happy-records-second-straight-20-point-game-mens-basketball-drops-close-one-at-monmouth-63-58"
+    },
+    {
+      "id": "PRIN-2021-22-006",
+      "field": "result_and_score_orientation",
+      "source": "W 76-64 (historical index)",
+      "accepted": "L 64-76 (Princeton-first)",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2021-22",
+      "evidence_lines": "158-170",
+      "reason": "Contemporaneous official schedule identifies loss; other 29 results and scores agree with historical index after normalizing winner-first orientation."
+    },
+    {
+      "id": "PRIN-2021-22-003",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 2,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2021-22",
+      "evidence_lines": "106-119"
+    },
+    {
+      "id": "PRIN-2021-22-009",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 1,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2021-22",
+      "evidence_lines": "209-223"
+    },
+    {
+      "id": "PRIN-2019-20-024",
+      "field": "score",
+      "source": "73-54 (winner-first index)",
+      "accepted": "71-49",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2019-20",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2023-24-017",
+      "field": "score",
+      "source": "68-63 (winner-first index)",
+      "accepted": "68-83",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2023-24",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2025-26-002",
+      "field": "score",
+      "source": "78-63 (winner-first index)",
+      "accepted": "73-63",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2025-26",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2025-26-013",
+      "field": "score",
+      "source": "69-56 (winner-first index)",
+      "accepted": "56-59",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2025-26",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2025-26-018",
+      "field": "score",
+      "source": "87-70 (winner-first index)",
+      "accepted": "80-87",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2025-26",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2019-20-010",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 1,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2019-20",
+      "evidence_lines": "223-235"
+    },
+    {
+      "id": "PRIN-2023-24-001",
+      "field": "event",
+      "source": "row ! vs footnote *",
+      "accepted": "Jersey Jam, neutral, CURE Insurance Arena, Trenton, N.J.",
+      "evidence": "https://goprincetontigers.com/news/2023/11/6/mens-basketball-opens-season-with-68-61-victory-over-rutgers",
+      "corroboration": "https://goprincetontigers.com/sports/mbball/opponent-history/rutgers/178"
+    },
+    {
+      "id": "PRIN-2024-25-004",
+      "field": "score",
+      "source": "78-63 (winner-first index)",
+      "accepted": "68-73",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2024-25",
+      "reason": "Official season schedule, Princeton-first result/score; source row preserved."
+    },
+    {
+      "id": "PRIN-2022-23-019",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 1,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2022-23",
+      "evidence_lines": "368-379"
+    },
+    {
+      "id": "PRIN-2022-23-025",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 1,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2022-23",
+      "evidence_lines": "473-485"
+    },
+    {
+      "id": "PRIN-2022-23-027",
+      "field": "overtime",
+      "source": "unmarked",
+      "accepted": 1,
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2022-23",
+      "evidence_lines": "508-520"
+    },
+    {
+      "id": "PRIN-2022-23-032",
+      "field": "game_type_confirmation",
+      "source": "Unmarked Creighton game in historical index",
+      "accepted": "NCAA_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/mens-basketball/schedule/2022-23",
+      "evidence_lines": "592-605"
+    },
+    {
+      "id": "PRIN-1915-16-020",
+      "field": "game_type_confirmation",
+      "source": "! = EIBL playoff at Penn",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1910-19",
+      "source_line": "170",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1921-22-025",
+      "field": "game_type_confirmation",
+      "source": "! = EIBL playoff",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29",
+      "source_line": "96",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1926-27-022",
+      "field": "game_type_confirmation",
+      "source": "! = EIBL playoff at Philadelphia",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29",
+      "source_line": "235",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1927-28-024",
+      "field": "game_type_confirmation",
+      "source": "! = EIBL playoff",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29",
+      "source_line": "267",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1931-32-022",
+      "field": "game_type_confirmation",
+      "source": "@ = EIBL playoff at Philadelphia",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39",
+      "source_line": "93",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1941-42-021",
+      "field": "game_type_confirmation",
+      "source": "! = EIBL playoff at Philadelphia",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49",
+      "source_line": "93",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1953-54-025",
+      "field": "game_type_confirmation",
+      "source": "! = Ivy League playoff at Philadelphia",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1950-59",
+      "source_line": "165",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy.",
+      "historical_league_note": "Literal Ivy League wording retained. EIBL historical league classification through 1954-55 is supported by Princeton facts PDF page 1; no premature league registry mutation."
+    },
+    {
+      "id": "PRIN-1954-55-023",
+      "field": "game_type_confirmation",
+      "source": "@ = EIBL playoff at New Brunswick, N.J.",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1950-59",
+      "source_line": "196",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1958-59-024",
+      "field": "game_type_confirmation",
+      "source": "@ = Ivy League playoff at New Haven, Conn.",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1950-59",
+      "source_line": "322",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1962-63-024",
+      "field": "game_type_confirmation",
+      "source": "Ivy League playoff; Fordham",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69",
+      "source_line": "135",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1967-68-026",
+      "field": "game_type_confirmation",
+      "source": "Ivy League playoff; St. John's",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69",
+      "source_line": "326",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1979-80-030",
+      "field": "game_type_confirmation",
+      "source": "# = Ivy League playoff at Lafayette",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1980-89",
+      "source_line": "42",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1980-81-027",
+      "field": "game_type_confirmation",
+      "source": "@ = Ivy League playoff at Lafayette",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1980-89",
+      "source_line": "80",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1995-96-027",
+      "field": "game_type_confirmation",
+      "source": "Ivy League Playoff Game, Lehigh",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1990-99",
+      "source_line": "266",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-2001-02-027",
+      "field": "game_type_confirmation",
+      "source": "Ivy League three-way playoff at the Palestra, Philadelphia, Pa.",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-2000-09",
+      "source_line": "117",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-2010-11-031",
+      "field": "game_type_confirmation",
+      "source": "Ivy League Playoff at Yale",
+      "accepted": "CONFERENCE_TOURNAMENT",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-2010-19",
+      "source_line": "79",
+      "reason": "Explicit conference championship playoff, not a regular-season event. INCEPTION+ scope permits top-level conference tournament taxonomy."
+    },
+    {
+      "id": "PRIN-1998-99-028",
+      "field": "game_date",
+      "source": "1999-03-03",
+      "accepted": "1999-03-10",
+      "evidence": "https://goprincetontigers.com/news/1999/8/18/593531",
+      "corroboration": [
+        "https://guhoyas.com/sports/mens-basketball/opponent-history/princeton-university/279",
+        "https://www.washingtonpost.com/archive/sports/1999/03/11/tigers-bounce-hoyas-from-nit/a3b97a63-1ed7-4dba-9c3c-3936a408eb84/"
+      ],
+      "reason": "Official Princeton schedule, reciprocal Georgetown record and contemporaneous report agree."
+    },
+    {
+      "id": "PRIN-1932-33-002",
+      "field": "game_date",
+      "source": "1932-12-19",
+      "accepted": "1932-12-10",
+      "evidence": "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-individual-team-records",
+      "evidence_lines": "138-150",
+      "corroboration": [
+        "https://goprincetontigers.blogspot.com/2010/01/"
+      ],
+      "reason": "Princeton individual records and athletics department TigerBlog identify Dec 10 Ursinus, with matching score 69-24 in latter. Restores source sequence and resolves collision without changing Harvard or Cathedral rows."
+    },
+    {
+      "id": "PRIN-1923-24-017",
+      "field": "game_type_confirmation",
+      "source": "! = at New Haven, Conn.",
+      "accepted": "REGULAR_SEASON",
+      "evidence": "https://archive.dartmouthalumnimagazine.com/article/1924/4/1/basketball",
+      "corroboration": [
+        "https://dartmouthsports.com/sports/mbball/opponent-history/princeton/76"
+      ],
+      "reason": "Contemporary Dartmouth account describes March 18 replay of protested March 1 league game, not title playoff; both games remain institutionally counted; site New Haven neutral per contemporary account and Princeton source. Carry protest note to later stages."
+    },
+    {
+      "id": "PRIN-1900-01-001",
+      "field": "date_preference",
+      "source": "1901-01-26",
+      "accepted": "1901-01-26",
+      "evidence": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09",
+      "corroboration": [
+        "https://universityarchives.princeton.edu/2017/01/this-week-in-princeton-history-for-january-23-29/",
+        "https://goprincetontigers.com/news/2014/11/20/209754709",
+        "Princeton facts.pdf p. 1"
+      ],
+      "competing": "https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history",
+      "reason": "Athletics history, detailed results and University Archives all explicitly give Jan 26. PAW review gives Jan 20 with same opponent/result and 21-5 score; preserve competing date claim."
+    }
+  ],
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "source_capture_method": "Final official 503-line archived browser view transcribed with source winner-first scores retained and normalized Princeton-first points. Current index version resolves Monmouth correction with contemporary box score. No overtime markers inferred. All six active season counts reconciled. Source evidence discrepancies retained for targeted review; independent verification pending.",
+  "overtime_note": "Asterisk(s) preserved verbatim, count not adjudicated.",
+  "game_type_note": "Candidate game_type assignments pending full Stage 1 review; EIBL playoffs flagged.",
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "next_action": "Resolve or obtain explicit owner adjudication of alumni competitive eligibility and CCNY result/score conflict. Preserve date preference and nonblocking first-game score conflict. No Stage 1 COMPLETE or Stage 2 until blocking residuals addressed and permanent acceptance independently verified.",
+  "later_stage_evidence": [
+    {
+      "class": "HOME_VENUE_CHRONOLOGY",
+      "source": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49",
+      "source_rows": [
+        {
+          "research_id": "PRIN-1943-44-018",
+          "date": "1944-02-14",
+          "note": "x = Last game at University Gym",
+          "source_line": 148
+        },
+        {
+          "research_id": "PRIN-1944-45-001",
+          "date": "1944-11-29",
+          "note": "x = first game at Baker Rink",
+          "source_line": 161
+        },
+        {
+          "research_id": "PRIN-1947-48-001",
+          "date": "1947-12-10",
+          "note": "x = first game at Dillon Gymnasium",
+          "source_line": 249
+        }
+      ],
+      "note": "Preserve conflict with supplemental PDF's mention of Baker Rink for 1945-46 and 1946-47; first game explicitly 1944-11-29 per game results. No Stage 3A ruling yet."
+    },
+    {
+      "class": "CONFERENCE_TRANSITION",
+      "source": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1950-59",
+      "note": "Season headers label 1954-55 EIBL and 1955-56 Ivy; preserve literal 1953-54 playoff footnote using Ivy League terminology despite EIBL season header."
+    },
+    {
+      "class": "HOME_VENUE_CHRONOLOGY",
+      "source": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69",
+      "source_row": "1968-69 1/25 PENNSYLVANIA W 74-62",
+      "note": "Game row corroborates date/opponent of Jadwin opening identified in official coaching records and program facts attachment; arena assertion comes from attachment, not game row."
+    },
+    {
+      "class": "HOME_VENUE_EXCEPTION",
+      "source": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-2010-19",
+      "source_line": 245,
+      "footnote_line": 274,
+      "research_id": "PRIN-2015-16-002",
+      "note": "2015-11-21 Saint Peter's explicitly at Dillon Gym; preserve against Jadwin chronology."
+    }
+  ],
+  "authenticated_current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "main_advancement_note": "AGENTS unchanged; intervening main changes confined to implementation chronology/recovery tooling and tests. Original research base preserved.",
+  "no_competition_seasons": [
+    {
+      "season": "2020-21",
+      "games": 0,
+      "reason": "Ivy League canceled winter intercollegiate competition",
+      "evidence": "https://goprincetontigers.com/news/2020/11/12/general-ivy-league-outlines-intercollegiate-athletics-plans-no-competition-for-winter-sports"
+    }
+  ],
+  "source_capture_checkpoint": "0013",
+  "source_counts": {
+    "games": 3014,
+    "wins": 1860,
+    "losses": 1154,
+    "seasons": 125
+  },
+  "modern_schedule_verification": [
+    {
+      "season": "2021-22",
+      "games": 30,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2021-22",
+      "method": "Displayed schedule compared with historical index by date, opponent, result and score; preserve two explicit overtime markers, one result correction. Raw tranche immutable; accepted overlay to apply when constructing final structured ledger."
+    },
+    {
+      "season": "2019-20",
+      "games": 27,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2019-20",
+      "method": "Manual date/opponent/result/score comparison against official schedule; mechanical score sequence comparison to exact registered capture.",
+      "score_corrections": 1
+    },
+    {
+      "season": "2023-24",
+      "games": 29,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2023-24",
+      "method": "Manual date/opponent/result/score comparison against official schedule; mechanical score sequence comparison to exact registered capture.",
+      "score_corrections": 1
+    },
+    {
+      "season": "2025-26",
+      "games": 29,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2025-26",
+      "method": "Manual date/opponent/result/score comparison against official schedule; mechanical score sequence comparison to exact registered capture.",
+      "score_corrections": 3
+    },
+    {
+      "season": "2022-23",
+      "games": 32,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2022-23",
+      "method": "Manual date/opponent/result/score comparison against official schedule; mechanical score sequence comparison to exact registered capture.",
+      "score_corrections": 0
+    },
+    {
+      "season": "2024-25",
+      "games": 30,
+      "source": "https://goprincetontigers.com/sports/mens-basketball/schedule/2024-25",
+      "method": "Manual date/opponent/result/score comparison against official schedule; mechanical score sequence comparison to exact registered capture.",
+      "score_corrections": 1
+    }
+  ],
+  "institutional_aggregate_reconciliation": {
+    "source": "Princeton facts.pdf",
+    "sha256": "44637a809ca641dacc11d731b48cd94b930ed4ff7f16f5d03e88929b56143a",
+    "page": 1,
+    "cutoff": "2025-26",
+    "headline": {
+      "wins": 1843,
+      "losses": 1152,
+      "games": 2995,
+      "seasons": 124
+    },
+    "coaching_records_sum": {
+      "wins": 1859,
+      "losses": 1155,
+      "games": 3014
+    },
+    "ledger": {
+      "games": 3014,
+      "wins": 1859,
+      "losses": 1155,
+      "seasons": 125
+    },
+    "headline_delta": {
+      "wins": 16,
+      "losses": 3,
+      "games": 19,
+      "active_seasons": 1
+    },
+    "comparison": [
+      {
+        "first": "1900-01",
+        "last": "1900-01",
+        "pdf": {
+          "wins": 7,
+          "losses": 5
+        },
+        "ledger": {
+          "wins": 7,
+          "losses": 5
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1901-02",
+        "last": "1901-02",
+        "pdf": {
+          "wins": 10,
+          "losses": 10
+        },
+        "ledger": {
+          "wins": 10,
+          "losses": 10
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1902-03",
+        "last": "1902-03",
+        "pdf": {
+          "wins": 8,
+          "losses": 7
+        },
+        "ledger": {
+          "wins": 8,
+          "losses": 7
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1903-04",
+        "last": "1903-04",
+        "pdf": {
+          "wins": 10,
+          "losses": 5
+        },
+        "ledger": {
+          "wins": 10,
+          "losses": 5
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1904-05",
+        "last": "1905-06",
+        "pdf": {
+          "wins": 13,
+          "losses": 15
+        },
+        "ledger": {
+          "wins": 13,
+          "losses": 15
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 2
+      },
+      {
+        "first": "1906-07",
+        "last": "1906-07",
+        "pdf": {
+          "wins": 4,
+          "losses": 10
+        },
+        "ledger": {
+          "wins": 4,
+          "losses": 10
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1907-08",
+        "last": "1907-08",
+        "pdf": {
+          "wins": 7,
+          "losses": 10
+        },
+        "ledger": {
+          "wins": 7,
+          "losses": 10
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1908-09",
+        "last": "1910-11",
+        "pdf": {
+          "wins": 19,
+          "losses": 28
+        },
+        "ledger": {
+          "wins": 19,
+          "losses": 28
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 3
+      },
+      {
+        "first": "1911-12",
+        "last": "1911-12",
+        "pdf": {
+          "wins": 8,
+          "losses": 8
+        },
+        "ledger": {
+          "wins": 8,
+          "losses": 8
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1912-13",
+        "last": "1919-20",
+        "pdf": {
+          "wins": 100,
+          "losses": 43
+        },
+        "ledger": {
+          "wins": 100,
+          "losses": 43
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 8
+      },
+      {
+        "first": "1920-21",
+        "last": "1922-23",
+        "pdf": {
+          "wins": 50,
+          "losses": 18
+        },
+        "ledger": {
+          "wins": 50,
+          "losses": 18
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 3
+      },
+      {
+        "first": "1923-24",
+        "last": "1931-32",
+        "pdf": {
+          "wins": 115,
+          "losses": 86
+        },
+        "ledger": {
+          "wins": 115,
+          "losses": 86
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 9
+      },
+      {
+        "first": "1932-33",
+        "last": "1933-34",
+        "pdf": {
+          "wins": 32,
+          "losses": 11
+        },
+        "ledger": {
+          "wins": 32,
+          "losses": 11
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 2
+      },
+      {
+        "first": "1934-35",
+        "last": "1934-35",
+        "pdf": {
+          "wins": 6,
+          "losses": 14
+        },
+        "ledger": {
+          "wins": 6,
+          "losses": 14
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 1
+      },
+      {
+        "first": "1935-36",
+        "last": "1937-38",
+        "pdf": {
+          "wins": 25,
+          "losses": 38
+        },
+        "ledger": {
+          "wins": 25,
+          "losses": 38
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 3
+      },
+      {
+        "first": "1938-39",
+        "last": "1945-46",
+        "pdf": {
+          "wins": 84,
+          "losses": 77
+        },
+        "ledger": {
+          "wins": 84,
+          "losses": 77
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 8
+      },
+      {
+        "first": "1946-47",
+        "last": "1961-62",
+        "pdf": {
+          "wins": 220,
+          "losses": 160
+        },
+        "ledger": {
+          "wins": 220,
+          "losses": 160
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 16
+      },
+      {
+        "first": "1962-63",
+        "last": "1966-67",
+        "pdf": {
+          "wins": 103,
+          "losses": 31
+        },
+        "ledger": {
+          "wins": 103,
+          "losses": 31
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 5
+      },
+      {
+        "first": "1967-68",
+        "last": "1995-96",
+        "pdf": {
+          "wins": 514,
+          "losses": 261
+        },
+        "ledger": {
+          "wins": 514,
+          "losses": 261
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 29
+      },
+      {
+        "first": "1996-97",
+        "last": "1999-00",
+        "pdf": {
+          "wins": 92,
+          "losses": 25
+        },
+        "ledger": {
+          "wins": 92,
+          "losses": 25
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 4
+      },
+      {
+        "first": "2000-01",
+        "last": "2003-04",
+        "pdf": {
+          "wins": 68,
+          "losses": 42
+        },
+        "ledger": {
+          "wins": 68,
+          "losses": 42
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 4
+      },
+      {
+        "first": "2004-05",
+        "last": "2006-07",
+        "pdf": {
+          "wins": 38,
+          "losses": 45
+        },
+        "ledger": {
+          "wins": 38,
+          "losses": 45
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 3
+      },
+      {
+        "first": "2007-08",
+        "last": "2010-11",
+        "pdf": {
+          "wins": 66,
+          "losses": 53
+        },
+        "ledger": {
+          "wins": 66,
+          "losses": 53
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 4
+      },
+      {
+        "first": "2011-12",
+        "last": "2025-26",
+        "pdf": {
+          "wins": 260,
+          "losses": 153
+        },
+        "ledger": {
+          "wins": 260,
+          "losses": 153
+        },
+        "delta": {
+          "wins": 0,
+          "losses": 0
+        },
+        "active_seasons": 14
+      }
+    ],
+    "method": "Sum each distinct coaching tenure row, excluding duplicate consolidated Cappon subtotal; combine partial-season coach transitions and wartime 1938-46 block, avoiding unsupported exact coach-by-game attribution. All 24 period blocks reconcile. The 125 active seasons derive from 126 season labels 1900-01 through 2025-26 inclusive less canceled 2020-21. Headline discrepancy retained as institutional summary conflict, exact cause unknown; no games altered to force agreement.",
+    "status": "ACCOUNTED_INTERNAL_SOURCE_CONFLICT"
+  },
+  "bounded_research_notes": [
+    {
+      "id": "PRIN-1921-22-006",
+      "status": "PENDING",
+      "note": "Historical index and 2009 predecessor repeat L 24-16; individual records confirm Arthur Loeb made 16 free throws Jan 10, not sufficient to independently resolve team score orientation. No score inversion assumed.",
+      "evidence": [
+        "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-individual-team-records",
+        "https://goprincetontigers.com/news/2009/6/12/3749695"
+      ]
+    },
+    {
+      "id": "PRIN-1916-17-009",
+      "status": "PENDING",
+      "note": "Institutional 1910s results and 2009 historical predecessor explicitly list ALUMNI W 48-19, but competitive/exhibition status remains to be adjudicated. No exclusion or inclusion change assumed."
+    },
+    {
+      "id": "PRIN-1921-22-006",
+      "status": "UNRESOLVED_SCORE_RESULT_CONTRADICTION",
+      "evidence": [
+        {
+          "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29",
+          "claim": "1/10 CITY COLLEGE N.Y. L 24-16"
+        },
+        {
+          "url": "https://goprincetontigers.com/news/2009/6/12/3749695",
+          "claim": "Same institutional assertion; not independent"
+        },
+        {
+          "url": "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-individual-team-records",
+          "claim": "Arthur Loeb 16 free throws vs City College, Jan 10 1922; does not independently determine team score or outcome"
+        }
+      ],
+      "limits": "Searches for reciprocal CCNY 1921-22 results and contemporary January 1922 game reports did not return an independently verifiable result. Daily Princetonian archive inaccessible via current web session; do not treat access failure as exhaustion of archive.",
+      "recommendation": "Preserve explicit L as candidate result; do not invert scores or finalize result conflict without historical adjudication. If owner accepts loss with unresolved exact score, carry both score fields unknown unless independent evidence establishes orientation."
+    },
+    {
+      "id": "PRIN-1916-17-009",
+      "status": "UNRESOLVED_COMPETITIVE_ELIGIBILITY",
+      "evidence": [
+        {
+          "url": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1910-19",
+          "claim": "1/9 ALUMNI W 48-19; included in season 15-5"
+        },
+        {
+          "url": "https://goprincetontigers.com/news/2009/6/12/3749695",
+          "claim": "Predecessor lists game; same institutional lineage"
+        }
+      ],
+      "limits": "Targeted public search for January 1917 contemporary report did not return a direct game account. Daily Princetonian archive inaccessible. No evidence that event was expressly an exhibition or that it was a separately organized competitive alumni opponent.",
+      "recommendation": "Preserve original row and candidate inclusion; owner judgment needed if no direct competitive-status evidence can be obtained."
+    }
+  ],
+  "access_blocker": {
+    "url": "https://theprince.princeton.edu/",
+    "locator": "https://faq.library.princeton.edu/faq/11581",
+    "alternate": "https://papersofprinceton.princeton.edu/",
+    "status": "UNAVAILABLE_VIA_CURRENT_WEB_TOOL",
+    "historical_exhaustion": false
+  }
+}
