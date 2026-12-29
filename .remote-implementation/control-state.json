@@ -1278,18 +1278,19 @@
     "charlotte-release-production-0001",
     "east-carolina-stage1-0001",
     "east-carolina-stage1-0002",
-    "east-carolina-stage1-0003"
+    "east-carolina-stage1-0003",
+    "east-carolina-phase0-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:52531031632:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "east-carolina-phase0-0001",
+  "active_request_sha256": "1f383a3b9d106bef0df850c0ab28a4f25616c8dc8ba0e34a47e1337b3c4df0da",
+  "active_school_key": "east-carolina",
+  "active_target_branch": "data/east-carolina-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2538,8 +2539,11 @@
     "stage1_reconciliation_sha256": "519241abb57f1ae9d4a62d118e637091d970a36466e35504b37a455acc4f76ce",
     "stage1_status": "PASS"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52531031632",
+  "lock_acquisition_request_commit": "7de0200e0f5351f311af7ca0591fbe1130d9ab91",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
