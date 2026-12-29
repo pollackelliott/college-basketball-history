@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "3dd974794e46fdf74774008119f5a67eae35f0f485deb8bd47675e0dec0b2b17",
+    "implementation-stage2-status.json": "84f7d614901d3d824ebebf43fa9d5b80d08a9839788474821177e8f3b1086b17",
+    "plan.json": "293cb63668b94a89820c23c9ce54a6c5414d0f62bf6e6709521392fe39707414",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "011460b2e0e66b44eaeb356ab4f018d11f872c9f537d21415c0de76bc02bc2a6"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "3dd974794e46fdf74774008119f5a67eae35f0f485deb8bd47675e0dec0b2b17",
+    "implementation-stage2-status.json": "67b354468628fcaa5cf1cfc55f7baa01400f37a65dfed7e94a4277b821c877c2",
+    "plan.json": "15f4d3fc53c34d720dbcb6841525907f357f1eadad2229ab2274918bf18424c6",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "f7543b134e29e5b7634cd99e94600065b3ebc8be1a491e20c194feb2ab00f821"
+  },
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "east-carolina-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "target_tree_sha": "df33e3516b5f132fc12e1729aa7a9da740dcd643",
+  "tracked_stage2_mutation": "NONE"
+}
