@@ -1,0 +1,90 @@
+name: Bounded East Carolina Stage 1 exact candidate rehearsal
+on:
+  push:
+    branches: [validation/east-carolina-stage1-883]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5041a25066498adcd1e9d25cdd87bd73c530d52c
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 2fd9009d80c204818b36973edd154eb6bd916b9d
+          path: transport
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact immutable Freeze and prepare approved conference sidecar
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, csv, hashlib, io, json, zipfile
+          from pathlib import Path
+          out = Path('/tmp/ecu-stage1')
+          out.mkdir()
+          raw = base64.b64decode(Path('transport/east-carolina-freeze-0068.part-0000.b64').read_bytes(), validate=True)
+          assert hashlib.sha256(raw).hexdigest() == '97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7'
+          package = out / 'freeze.zip'
+          package.write_bytes(raw)
+          with zipfile.ZipFile(package) as z:
+              assert z.testzip() is None
+              conferences = z.read('conferences.csv')
+              games = list(csv.DictReader(io.StringIO(z.read('source-games.csv').decode('utf-8-sig'))))
+              assert len(games) == 2443
+          digest = hashlib.sha256(conferences).hexdigest()
+          assert digest == '41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea'
+          rows = list(csv.DictReader(io.StringIO(conferences.decode('utf-8-sig'))))
+          registrations = [
+              dict(conference_key='north-state-conference', conference_name='North State Conference', tournament_label='North State', status='historical', notes='Owner-approved Stage 1 historical naming-era registration; same league lineage as Carolinas Intercollegiate Athletic Conference. Registration does not establish tournament occurrence.'),
+              dict(conference_key='carolinas-intercollegiate-athletic-conference', conference_name='Carolinas Intercollegiate Athletic Conference', tournament_label='CIAC', status='historical', notes='Owner-approved Stage 1 historical naming-era registration; same league lineage as North State Conference. Registration does not establish tournament occurrence.'),
+          ]
+          spec = dict(schema_version=1, school_key='east-carolina', owner_approval_basis='Owner Approved. Proceed: North State and CIAC tournament labels; preserve every frozen conference history row and membership interval.', expected_conferences_sha256=digest, replacement_history=rows, registrations=registrations)
+          (out/'conference-reconciliation.json').write_text(json.dumps(spec,sort_keys=True,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('CONFERENCE_SPEC_SHA256='+hashlib.sha256((out/'conference-reconciliation.json').read_bytes()).hexdigest())
+          PY
+      - name: Exact candidate Stage 1 and guarded Phase 0 dry-run
+        working-directory: candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "5041a25066498adcd1e9d25cdd87bd73c530d52c"
+          test "$(git rev-parse HEAD^)" = "67fd28ab95f8a569efbf389075fb76131e094929"
+          test "$(git rev-parse origin/main)" = "67fd28ab95f8a569efbf389075fb76131e094929"
+          # Disposable local worktree only: simulate the candidate as protected main.
+          # No remote writes or school branch publication.
+          git update-ref refs/remotes/origin/main "5041a25066498adcd1e9d25cdd87bd73c530d52c"
+          git switch -c data/east-carolina-onboarding
+          python tools/implementation_stage1_inventory.py east-carolina /tmp/ecu-stage1/freeze.zip --expected-sha256 97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7 --research-base 290f6fe11ed27ced2626730547ec455538fe2576 --conference-reconciliation /tmp/ecu-stage1/conference-reconciliation.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('.onboarding/east-carolina/stage1-reconciliation.json')
+          d=json.loads(p.read_text())
+          print('EXACT_CANDIDATE_INVENTORY='+json.dumps({k:d[k] for k in ('status','blocker_count','maintenance_required_count','ambiguous_stop_count')}))
+          assert d['status']=='PASS' and d['blocker_count']==0
+          for key in ('gilvin-roth-gym-elkin','groves-gymnasium-gastonia'):
+              rows=[r for r in d['venue']['rows'] if r['venue_key']==key]
+              assert rows and all(r['classification']=='NEW_GLOBAL_IDENTITY' for r in rows)
+          Path('/tmp/ecu-stage1/stage1-reconciliation.json').write_bytes(p.read_bytes())
+          PY
+          python tools/stage_research_portfolio.py east-carolina /tmp/ecu-stage1/freeze.zip --expected-sha256 97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7 --research-base 290f6fe11ed27ced2626730547ec455538fe2576 --history-start-season 1965-1966 --history-scope-basis FIRST_TOP_LEVEL_SEASON --history-scope-notes 'Owner-confirmed 1965-66+; complete institutional history from 1931-32.' --conference-reconciliation /tmp/ecu-stage1/conference-reconciliation.json
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=all)"
+          echo EXACT_CANDIDATE_REPLAY=PASS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: east-carolina-stage1-candidate-883
+          path: |
+            /tmp/ecu-stage1/conference-reconciliation.json
+            /tmp/ecu-stage1/stage1-reconciliation.json
+          if-no-files-found: warn
