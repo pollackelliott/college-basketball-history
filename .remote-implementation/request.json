@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-stage1-0002",
+  "request_id": "east-carolina-stage1-0003",
   "school_key": "east-carolina",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "3d75acfddf346d3645da80854b75a97874a7d1e1",
-  "previous_control_state_sha256": "6524655f4df5d969baa6fbca24378e764d300e284164d61473cf07f05613cc9e",
-  "expected_protected_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "previous_control_state_commit": "4f74e5936eb8e1f0b8a43e6cf0906efb1148fd82",
+  "previous_control_state_sha256": "4d6d547c3a89803ba2829396643268a747436d19370547fabead28d7c9b7ec00",
+  "expected_protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
   "creation_provenance": {
-    "origin": "Recovered Stage 1 after transport-only failure. Recovery run 52404429396 PASS, control checkpoint 1228; corrected transport strict Base64 decode exact Freeze SHA256 verified. Original exclusive Implementation authorization persists.",
-    "authorization": "Owner explicitly authorized recovery and resumption; Continue. Read-only Stage 1 inventory only; no Phase 0 or later authority."
+    "origin": "Stage 1 checkpoint 1229; generic repair PR 883 merged 2cb6898d6aee66d07a56f7d1de0ffe4563a65691. Exact Freeze candidate replay 52447774373 PASS with zero blockers; exact conference sidecar digest reproduced.",
+    "authorization": "Owner approved North State and CIAC labels and bounded repair; same Stage 1 authority persists. Read-only permanent inventory on current main; no live Phase 0 or later authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -40,5 +40,9 @@
       "part_count": 1,
       "sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7"
     }
+  },
+  "conference_reconciliation": {
+    "path": ".remote-implementation/payloads/east-carolina/conference-reconciliation-0001.json",
+    "sha256": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae"
   }
 }
