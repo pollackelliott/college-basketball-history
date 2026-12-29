@@ -201,17 +201,42 @@ def valid_home_exception_shape(row: dict[str, str]) -> bool:
     )
 
 
-def relationship_covers(rel: dict[str, str], game_day: date) -> bool:
-    start = parse_boundary(rel.get("relationship_start", ""), end=False)
-    end = parse_boundary(rel.get("relationship_end", ""), end=True)
-    if start is None and end is None:
-        return False
-    if start is not None and game_day < start:
-        return False
-    if end is not None and game_day > end:
-        return False
-    return True
+def covered_home_relationships(
+    relationships: list[dict[str, str]], start_day: date, end_day: date,
+) -> list[dict[str, str]]:
+    """Select definite coverage; UNKNOWN is not an open boundary.
 
+    A different venue with a potentially overlapping unknown interval prevents
+    deterministic inference. A known opposite bound can exclude that uncertainty.
+    Non-UNKNOWN malformed bounds still fail closed.
+    """
+    definite, uncertain = [], []
+    for rel in relationships:
+        raw_start = clean(rel.get("relationship_start"))
+        raw_end = clean(rel.get("relationship_end"))
+        unknown_start = raw_start.casefold() == "unknown"
+        unknown_end = raw_end.casefold() == "unknown"
+        start = None if unknown_start else parse_boundary(raw_start, end=False)
+        end = None if unknown_end else parse_boundary(
+            "present" if raw_end.casefold() == "current" else raw_end, end=True,
+        )
+        if unknown_start or unknown_end:
+            if (start is None or start <= end_day) and (end is None or end >= start_day):
+                uncertain.append(rel)
+            continue
+        if start is None and end is None:
+            continue
+        if (start is None or start <= start_day) and (end is None or end >= end_day):
+            definite.append(rel)
+    matches = _dedupe_relationships(definite)
+    identities = {_venue_identity(rel) for rel in matches}
+    if any(_venue_identity(rel) not in identities for rel in uncertain):
+        return []
+    return matches
+
+
+def relationship_covers(rel: dict[str, str], game_day: date) -> bool:
+    return bool(covered_home_relationships([rel], game_day, game_day))
 
 def _home_relationships(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return [
@@ -437,13 +462,7 @@ def build_plan(repo: Path, requested_programs: list[str] | None = None) -> dict[
             summary_by_program[program]["review"] += 1
             continue
 
-        matches = _dedupe_relationships(
-            [
-                rel
-                for rel in school_relationships[program]
-                if relationship_covers(rel, game_day)
-            ]
-        )
+        matches = covered_home_relationships(school_relationships[program], game_day, game_day)
         if not matches:
             _review(
                 reviews,

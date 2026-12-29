@@ -82,6 +82,7 @@ from plan_home_chronology_remediation import (
     _dedupe_relationships,
     _home_relationships,
     _registry_identity,
+    covered_home_relationships,
     clean as chronology_clean,
     parse_boundary,
     parse_game_date,
@@ -3130,15 +3131,7 @@ def _home_relationship_boundary(value: str, *, end: bool):
 
 
 def _home_relationship_covers(rel: dict[str, str], game_day) -> bool:
-    start = _home_relationship_boundary(rel.get("relationship_start", ""), end=False)
-    end = _home_relationship_boundary(rel.get("relationship_end", ""), end=True)
-    if start is None and end is None:
-        return False
-    if start is not None and game_day < start:
-        return False
-    if end is not None and game_day > end:
-        return False
-    return True
+    return bool(covered_home_relationships([rel], game_day, game_day))
 
 
 def _full_season_home_relationship_covered(
@@ -3149,17 +3142,9 @@ def _full_season_home_relationship_covered(
         return False
     season_start = parse_boundary(season_label, end=False)
     season_end = parse_boundary(season_label, end=True)
-    rel_start = _home_relationship_boundary(rel.get("relationship_start", ""), end=False)
-    rel_end = _home_relationship_boundary(rel.get("relationship_end", ""), end=True)
     if season_start is None or season_end is None:
         return False
-    if rel_start is None and rel_end is None:
-        return False
-    if rel_start is not None and rel_start > season_start:
-        return False
-    if rel_end is not None and rel_end < season_end:
-        return False
-    return True
+    return bool(covered_home_relationships([rel], season_start, season_end))
 
 
 def _canonical_home_program(game: dict[str, str]) -> str:
@@ -3177,17 +3162,15 @@ def _home_relationship_candidates(
 ) -> list[dict[str, str]]:
     game_day = parse_game_date(game.get("game_date", ""))
     if game_day is not None:
-        return _dedupe_relationships(
-            [rel for rel in relationships if _home_relationship_covers(rel, game_day)]
-        )
+        return covered_home_relationships(relationships, game_day, game_day)
     season_label = chronology_clean(game.get("season_label"))
-    return _dedupe_relationships(
-        [
-            rel
-            for rel in relationships
-            if _full_season_home_relationship_covered(rel, season_label)
-        ]
-    )
+    if not season_label:
+        return []
+    season_start = parse_boundary(season_label, end=False)
+    season_end = parse_boundary(season_label, end=True)
+    if season_start is None or season_end is None:
+        return []
+    return covered_home_relationships(relationships, season_start, season_end)
 
 
 def _deterministic_reciprocal_home_backfill_available(
