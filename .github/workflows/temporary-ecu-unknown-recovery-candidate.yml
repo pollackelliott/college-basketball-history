@@ -1,0 +1,160 @@
+name: ECU exact published recovery candidate rehearsal
+on:
+  push:
+    branches: [validation/east-carolina-unknown-boundary-884]
+permissions:
+  contents: read
+jobs:
+  exact-recovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cbf052c6411d90f9bee322f4b86e695159569ab5
+          path: control
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: de552910cb7b4639c284fdf9afcccdaef513e670
+          path: runtime
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact focused positive and negative regressions
+        working-directory: runtime
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -p test_unknown_home_chronology_recovery.py -v
+          python -m unittest discover -s tests -p test_plan_home_chronology_remediation.py -v
+          python -m unittest discover -s tests -p test_reciprocal_only_home_chronology.py -v
+          python -m unittest discover -s tests -p test_remote_implementation_stage2_opponent_display_recovery.py -v
+      - name: Bind exact original refs and create disposable local mirror
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C control rev-parse HEAD)" = "cbf052c6411d90f9bee322f4b86e695159569ab5"
+          test "$(git -C runtime rev-parse HEAD)" = "de552910cb7b4639c284fdf9afcccdaef513e670"
+          test "$(git -C runtime rev-parse HEAD^)" = "2cb6898d6aee66d07a56f7d1de0ffe4563a65691"
+          test "$(git -C control ls-remote origin refs/heads/main | cut -f1)" = "2cb6898d6aee66d07a56f7d1de0ffe4563a65691"
+          test "$(git -C control ls-remote origin refs/heads/control/remote-implementation | cut -f1)" = "cbf052c6411d90f9bee322f4b86e695159569ab5"
+          test "$(git -C control ls-remote origin refs/heads/data/east-carolina-onboarding | cut -f1)" = "c4f58407178119cb8f25c1b13a0f80b6ca772e97"
+          git -C control fetch --no-tags origin +refs/heads/data/east-carolina-onboarding:refs/remotes/origin/ecu-exact-target
+          test "$(git -C control rev-parse refs/remotes/origin/ecu-exact-target)" = "c4f58407178119cb8f25c1b13a0f80b6ca772e97"
+          git -C runtime config user.name 'Recovery rehearsal'
+          git -C runtime config user.email rehearsal@example.invalid
+          git -C runtime checkout --detach "2cb6898d6aee66d07a56f7d1de0ffe4563a65691"
+          git -C runtime merge --no-ff -m 'Disposable exact guarded candidate merge' "de552910cb7b4639c284fdf9afcccdaef513e670"
+          merged="$(git -C runtime rev-parse HEAD)"
+          test "$(git -C runtime rev-parse HEAD^1)" = "2cb6898d6aee66d07a56f7d1de0ffe4563a65691"
+          test "$(git -C runtime rev-parse HEAD^2)" = "de552910cb7b4639c284fdf9afcccdaef513e670"
+          mirror="$RUNNER_TEMP/recovery-mirror.git"
+          git init --bare "$mirror"
+          # The only push destinations below are an isolated local directory.
+          git -C control push "$mirror" "cbf052c6411d90f9bee322f4b86e695159569ab5:refs/heads/control/remote-implementation" "c4f58407178119cb8f25c1b13a0f80b6ca772e97:refs/heads/data/east-carolina-onboarding"
+          git -C runtime push "$mirror" "$merged:refs/heads/main"
+          git -C control remote set-url origin "$mirror"
+          git -C runtime remote set-url origin "$mirror"
+          test "$(git -C control remote get-url --push origin)" = "$mirror"
+          test "$(git -C runtime remote get-url --push origin)" = "$mirror"
+          git -C control fetch --no-tags origin
+          git -C runtime fetch --no-tags origin
+          echo "MIRROR=$mirror" >> "$GITHUB_ENV"
+          echo "REPAIRED_MAIN=$merged" >> "$GITHUB_ENV"
+      - name: Execute exact permanent recovery in disposable mirror
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONPATH="$GITHUB_WORKSPACE/runtime/tools"
+          cd control
+          git config user.name 'Recovery rehearsal'
+          git config user.email rehearsal@example.invalid
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          from remote_implementation_io import verify_display_recovery_tooling_advance
+          from remote_implementation_control import validate_request
+          state=Path('.remote-implementation/control-state.json').read_bytes()
+          d=json.loads(state)
+          assert d['active_request_id']=='east-carolina-stage2-display-0001'
+          assert d['active_writeahead_sha256']=='41ba591fb895fcc1c9f15b68303e275e41d8a65e09c80c51cb18ee4585b9f01a'
+          assert d['active_prepared_commit_sha']=='c4f58407178119cb8f25c1b13a0f80b6ca772e97'
+          path=Path('.remote-implementation/request.json')
+          request=json.loads(path.read_bytes())
+          request.update(request_id='east-carolina-recover-stage2-display-rehearsal-884',
+              previous_control_state_commit='cbf052c6411d90f9bee322f4b86e695159569ab5',
+              previous_control_state_sha256=hashlib.sha256(state).hexdigest(),
+              expected_protected_main_sha=os.environ['REPAIRED_MAIN'])
+          request['recovery']['tooling_advance']=verify_display_recovery_tooling_advance(Path.cwd(),'2cb6898d6aee66d07a56f7d1de0ffe4563a65691',os.environ['REPAIRED_MAIN'])
+          validate_request(request)
+          path.write_text(json.dumps(request,indent=2)+'\n')
+          PY
+          git add .remote-implementation/request.json
+          git commit -m 'Disposable exact recovery rehearsal request'
+          git push origin HEAD:refs/heads/control/remote-implementation
+          export GITHUB_SHA="$(git rev-parse HEAD)"
+          export GITHUB_RUN_ATTEMPT=1
+          export REMOTE_IMPLEMENTATION_DIAG="$RUNNER_TEMP/ecu-recovery-diag"
+          python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_runner.py"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path('.remote-implementation/control-state.json').read_bytes())
+          d=s['last_operation']
+          assert s['lifecycle_state']=='IDLE' and s['transaction_state']=='COMPLETE' and not s['recovery_required']
+          assert d['operation']=='STAGE2_OPPONENT_DISPLAY_NORMALIZE'
+          assert d['target_sha']=='c4f58407178119cb8f25c1b13a0f80b6ca772e97'
+          assert d['recovery_classification']=='PUBLISHED_NOT_FINALIZED'
+          assert d['fresh_runner_verification']=='PENDING'
+          assert d['stage2_status'] in ('CAPABILITY_CENSUS_READY','BLOCKED')
+          print('EXACT_RECOVERY_ADOPTION=PASS')
+          print('RECOVERED_STAGE2_STATUS='+d['stage2_status'])
+          PY
+          test "$(git ls-remote origin refs/heads/data/east-carolina-onboarding | cut -f1)" = "c4f58407178119cb8f25c1b13a0f80b6ca772e97"
+      - name: Independent fresh verification and downstream adoption authority
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --no-checkout "$MIRROR" fresh-runtime
+          git -C fresh-runtime checkout --detach "$REPAIRED_MAIN"
+          git clone --no-checkout "$MIRROR" fresh-control
+          git -C fresh-control checkout --detach refs/remotes/origin/control/remote-implementation
+          test "$(git -C fresh-control remote get-url --push origin)" = "$MIRROR"
+          test "$(git -C fresh-runtime remote get-url --push origin)" = "$MIRROR"
+          cd fresh-control
+          export REMOTE_IMPLEMENTATION_DIAG="$RUNNER_TEMP/ecu-recovery-fresh"
+          python "$GITHUB_WORKSPACE/fresh-runtime/tools/remote_implementation_verify.py"
+          export PYTHONPATH="$GITHUB_WORKSPACE/fresh-runtime/tools"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from remote_implementation_stage2_refresh import verify_current_main_refresh_authority
+          s=json.loads(Path('.remote-implementation/control-state.json').read_bytes())
+          d=s['last_operation']
+          assert d['fresh_runner_verification']=='PASS'
+          assert d['remote_stage2_opponent_display_equivalence']=='PASS'
+          assert d['target_sha']=='c4f58407178119cb8f25c1b13a0f80b6ca772e97'
+          m=json.loads(Path(d['successor_manifest_path']).read_bytes())
+          assert m['transaction_protected_main_sha']=='2cb6898d6aee66d07a56f7d1de0ffe4563a65691'
+          assert m['semantic_snapshot_sha256']=='b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222'
+          original=json.loads(Path('.remote-implementation/requests/east-carolina-stage2-census-0001/request.json').read_bytes())
+          req=dict(original,target_sha=d['target_sha'],expected_protected_main_sha=os.environ['REPAIRED_MAIN'],
+              stage2_opponent_display_successor={'path':d['successor_manifest_path'],'sha256':d['successor_manifest_sha256']})
+          import subprocess
+          control=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          auth=verify_current_main_refresh_authority(req,control,os.environ['REPAIRED_MAIN'],source_repo=Path.cwd())
+          assert auth['overlap_paths']==[]
+          print('EXACT_RECOVERY_FRESH_VERIFICATION=PASS')
+          print('DOWNSTREAM_REFRESH_AUTHORITY=PASS')
+          print('STAGE2_STATUS='+d['stage2_status'])
+          PY
+          test "$(git ls-remote origin refs/heads/data/east-carolina-onboarding | cut -f1)" = "c4f58407178119cb8f25c1b13a0f80b6ca772e97"
+          echo REAL_REPOSITORY_MUTATION=NONE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-ecu-recovery-884
+          path: |
+            ${{ runner.temp }}/ecu-recovery-diag
+            ${{ runner.temp }}/ecu-recovery-fresh
+          if-no-files-found: warn
