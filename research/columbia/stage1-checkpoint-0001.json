@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0001",
+  "status": "INCOMPLETE_BASELINE_CANDIDATE_EXTRACTION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "ordinary_research_eligible": true,
+  "scope_commit": "d639ba1bb88c85a1402b1ed8692eb8351280aa20",
+  "primary_source": {
+    "filename": "Columbia.pdf",
+    "sha256": "27809308b8986f9538219b1cc147729061194321ee332f7b5ba858f0bbd92061",
+    "bytes": 9023490,
+    "pages": 59,
+    "year_by_year_pdf_pages": "23-37",
+    "series_pdf_pages": "4-22",
+    "reported_games": 2768,
+    "reported_record": "1351-1417"
+  },
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "candidate_rows": 2839,
+    "literal_wins": 1396,
+    "literal_losses": 1443,
+    "printed_season_headings": 125,
+    "reported_season_heading_sum": 2850,
+    "reported_season_heading_record": "1404-1446",
+    "inactive_seasons": 1,
+    "season_heading_mismatches": 13,
+    "dates_present": 1980,
+    "dates_not_in_year_by_year": 859,
+    "competitive_inclusion_review": 20,
+    "unresolved_score_result_conflicts": 2
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-baseline-0001.zip",
+    "sha256": "de4cef816ae9f11051d7e9a925125faa3bf2ce54cabec6e303c35215b57ebd20",
+    "bytes": 192696,
+    "manifest_sha256": "1e26236fe4bd8552c55f4c4e053ded3e8cbc7751047e994cae76cc2225e4d9a8",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS"
+  },
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Cross-check the year-by-year candidate ledger against the series evidence and reconcile season counts, duplicates, competitive eligibility, and game types. Preserve source claims without forcing aggregate agreement. No Stage 2."
+}
