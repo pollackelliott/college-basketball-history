@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-stage2-census-0002",
+  "school_key": "east-carolina",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "868f19795b113b42a75c0a91d9447e3c0692738b",
+  "previous_control_state_sha256": "cd1e926304ccffa403ca971fe97968a2d6276707b606f8b4cb1c9df791319976",
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "creation_provenance": {
+    "origin": "ECU independently verified disjoint current-main refresh checkpoint 1234; exact immutable Freeze, recovered display successor and refresh successor bound.",
+    "authorization": "Existing Control Center Stage 2 authority through OWNER_GATE_1_READY. Read-only recensus only; no tracked mutation, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-phase0-0001/successor-manifest.json",
+    "sha256": "eeaef9d45e529a6f4c096494569690a92725a0ce53219b77cf396cf01fe51977"
+  },
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-display-0001/successor-manifest.json",
+    "sha256": "786e3c0307cb9cb3f02b8f75fd84b9cb005793c5a64f029710c6a58d69dbb4bd"
+  },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "93393f7d917efb81548dd39054aa99300ddd08785c78f6ca023f38ae1d781f40"
+  }
+}
