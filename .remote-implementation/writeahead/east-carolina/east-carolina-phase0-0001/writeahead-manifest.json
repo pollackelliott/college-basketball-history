@@ -1,0 +1,1013 @@
+{
+  "allowed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/east-carolina/conferences.csv",
+    "schools/east-carolina/notes.md",
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv",
+    "schools/east-carolina/source-notes.md",
+    "schools/east-carolina/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/conferences.csv": "9ad05b317857d1a1805ec2274357bf00299356fb97e6ca269223d478b4ee260e",
+    "data/reference/program-top-level-scope.csv": "c193c29d7cfa54bc9a41a6958d37b0b2f766969496de212102e378e3b41e5fd9",
+    "data/reference/programs.csv": "6d958bb6817b0603d973210518abc122b0320002753c7800c31d5e7740453be1",
+    "data/reference/venue-names.csv": "1593d751ee5095308896a9a338639d6d7839b1683084ed370dcec2c0eee0067b",
+    "data/reference/venues.csv": "0fc3c471342a0bf695fe90934f08d1fd9944a43f9deebc552cf0ce4e7e1c5055",
+    "schools/east-carolina/conferences.csv": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+    "schools/east-carolina/notes.md": "a1899153f05e9c10563914efe8f55478f2ba5c936befeb6d0bb711882b6ab5cc",
+    "schools/east-carolina/opponents.csv": "1219f9b64429c14333d5c4fa94a931313df3b2e38c7f2908b1c09bcdaad11bbc",
+    "schools/east-carolina/source-games.csv": "dbe823881ed4a89f7c1e499912bdc20e27ca98a37872b0810a5558525751fc35",
+    "schools/east-carolina/source-notes.md": "672e460a9d692dfaa1ae7915946ca6adb954fcbd3cbf6296c5778d4ab7410f63",
+    "schools/east-carolina/venues.csv": "9251140a676753b3eea4b1a271fce14827a1b619f46f962e5b23ca6be9d66ad6"
+  },
+  "changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/east-carolina/conferences.csv",
+    "schools/east-carolina/notes.md",
+    "schools/east-carolina/opponents.csv",
+    "schools/east-carolina/source-games.csv",
+    "schools/east-carolina/source-notes.md",
+    "schools/east-carolina/venues.csv"
+  ],
+  "commit_message": "Add East Carolina onboarding source package",
+  "conference_mapping": [
+    {
+      "conference_key": "north-state-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    },
+    {
+      "conference_key": "carolinas-intercollegiate-athletic-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    }
+  ],
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+    "owner_approval_basis": "Owner Approved. Proceed: North State and CIAC tournament labels; preserve every frozen conference history row and membership interval.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "north-state-conference",
+        "conference_name": "North State Conference",
+        "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as Carolinas Intercollegiate Athletic Conference. Registration does not establish tournament occurrence.",
+        "status": "historical",
+        "tournament_label": "North State"
+      },
+      {
+        "conference_key": "carolinas-intercollegiate-athletic-conference",
+        "conference_name": "Carolinas Intercollegiate Athletic Conference",
+        "notes": "Owner-approved Stage 1 historical naming-era registration; same league lineage as North State Conference. Registration does not establish tournament occurrence.",
+        "status": "historical",
+        "tournament_label": "CIAC"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1946-1947",
+        "membership_type": "independent",
+        "notes": "First affiliation explicitly 1947-48; dormant 1943-44 included as membership interval only, no games invented.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1931-1932"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "north-state-conference",
+        "conference_name": "North State Conference",
+        "end_season": "1960-1961",
+        "membership_type": "primary",
+        "notes": "Research-local historical naming-era key; absent both research-base and current-main conference registries. Same league lineage as the 1961-62 Carolinas Intercollegiate Athletic Conference. No global registration yet.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1947-1948"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.amazonaws.com/conferencecarolinas.com/documents/2025/7/7/Comprehensive_Record_Book2024_25.pdf#page=3",
+        "conference_key": "carolinas-intercollegiate-athletic-conference",
+        "conference_name": "Carolinas Intercollegiate Athletic Conference",
+        "end_season": "1961-1962",
+        "membership_type": "primary",
+        "notes": "Research-local historical naming-era key; official league rename effective 1961-62; ECU final membership season. Same league lineage as North State, no new league affiliation inferred. No global registration yet.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1961-1962"
+      },
+      {
+        "basis": "https://conferencecarolinas.com/sports/2020/5/14/information-inside-conference-carolinas-history.aspx?path=wbowl | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1964-1965",
+        "membership_type": "independent",
+        "notes": "1964 admission to Southern did not allow basketball competition until 1965-66; separate owner-approved D1 scope 1965-66+ unchanged.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1962-1963"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "southern",
+        "conference_name": "Southern Conference",
+        "end_season": "1976-1977",
+        "membership_type": "primary",
+        "notes": "",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1965-1966"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1980-1981",
+        "membership_type": "independent",
+        "notes": "June 1977 withdrawal; next league membership starts 1981-82. Four-season interval, including 1980-81.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1977-1978"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "ecac-south",
+        "conference_name": "ECAC South",
+        "end_season": "1984-1985",
+        "membership_type": "primary",
+        "notes": "Registered historical identity; distinct naming era preceding CAA.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1981-1982"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2023/10/18/ECU_MBB_23-24_RECORD_BOOK_FINAL_.pdf#page=86",
+        "conference_key": "caa",
+        "conference_name": "CAA",
+        "end_season": "2000-2001",
+        "membership_type": "primary",
+        "notes": "Colonial Athletic Association during ECU membership.",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "1985-1986"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5",
+        "conference_key": "cusa",
+        "conference_name": "Conference USA",
+        "end_season": "2013-2014",
+        "membership_type": "primary",
+        "notes": "",
+        "ongoing": "No",
+        "source_program_key": "east-carolina",
+        "start_season": "2001-2002"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2016/7/7/11792__m_baskbl_2014_15_release__release_20150131aaa.pdf#page=5 | https://ecupirates.com/documents/download/2025/10/8/2025-26_MBB_Roster_Card.pdf#page=1",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "2025-2026",
+        "membership_type": "primary",
+        "notes": "American Athletic Conference; ongoing as of completed 2025-26 season.",
+        "ongoing": "Yes",
+        "source_program_key": "east-carolina",
+        "start_season": "2014-2015"
+      }
+    ],
+    "replacement_row_count": 10,
+    "spec_path": "/tmp/remote-phase0-inputs-c_nm6hnt/conference-reconciliation.json",
+    "spec_sha256": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae"
+  },
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "021369345d167df510c2a24808d4fc6bec877bf0",
+  "history_scope": {
+    "history_scope_basis": "FIRST_TOP_LEVEL_SEASON",
+    "history_scope_intervals": "",
+    "history_scope_notes": "Owner-confirmed Division I scope 1965-66+ supersedes prior unverified 1964-65+ baseline; preserve complete institutional history from 1931-32 through 2025-26, all 2443 games (1178-1265), accepted 133 non-D1 identities, historical uncertainty and exact approved arena-card authority.",
+    "history_scope_status": "OWNER_CONFIRMED",
+    "history_start_season": "1965-1966",
+    "top_level_scope_reference": {
+      "accepted_top_level_scope": "1965-66+",
+      "action": "UPDATED",
+      "changed": true,
+      "prior_top_level_scope": "1964-65+",
+      "school": "East Carolina"
+    }
+  },
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "package_member_sha256": {
+    "conferences.csv": "41a3165127fb15cbb1f932825608b9f35cf9794c40096bdceead27e65f18a9ea",
+    "notes.md": "a1899153f05e9c10563914efe8f55478f2ba5c936befeb6d0bb711882b6ab5cc",
+    "opponents.csv": "1219f9b64429c14333d5c4fa94a931313df3b2e38c7f2908b1c09bcdaad11bbc",
+    "source-games.csv": "dbe823881ed4a89f7c1e499912bdc20e27ca98a37872b0810a5558525751fc35",
+    "source-notes.md": "672e460a9d692dfaa1ae7915946ca6adb954fcbd3cbf6296c5778d4ab7410f63",
+    "venues.csv": "9251140a676753b3eea4b1a271fce14827a1b619f46f962e5b23ca6be9d66ad6"
+  },
+  "prepared_commit_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "prepared_parent_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "prepared_tree_sha": "df33e3516b5f132fc12e1729aa7a9da740dcd643",
+  "program_alias_mapping": [],
+  "protected_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "repository_validation": "PASS",
+  "request_id": "east-carolina-phase0-0001",
+  "request_sha256": "1f383a3b9d106bef0df850c0ab28a4f25616c8dc8ba0e34a47e1337b3c4df0da",
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "research_checkpoint_sha256": "97b0bcfb440dc48a18103634e5e427e0f8306e4fbc7086f57e4bb9d7a27d49b7",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "sidecars": {
+    "conference-reconciliation.json": "1915e72e612567a2d82f6a8e776c22cf76354e0e6c508c804ddf3c1bda76acae",
+    "integration-freeze.json": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+    "stage1-reconciliation.json": "bc0e10ffd14553bdcea55b4b4b6c5716a5130d8734e234097601ba6a9c456269"
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "venue_mapping": [
+    {
+      "canonical_name": "Wright Gymnasium",
+      "final_venue_id": "VEN-001288",
+      "final_venue_key": "wright-gymnasium-ecu",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "wright-gymnasium-ecu"
+    },
+    {
+      "canonical_name": "Christenbury Memorial Gymnasium",
+      "final_venue_id": "VEN-001289",
+      "final_venue_key": "christenbury-memorial-gymnasium-ecu",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "christenbury-memorial-gymnasium-ecu"
+    },
+    {
+      "canonical_name": "Minges Coliseum",
+      "final_venue_id": "VEN-000742",
+      "final_venue_key": "minges-coliseum",
+      "research_venue_id": "VEN-000742",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "minges-coliseum"
+    },
+    {
+      "canonical_name": "Capital One Arena",
+      "final_venue_id": "VEN-000036",
+      "final_venue_key": "capital-one-arena",
+      "research_venue_id": "VEN-000036",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "capital-one-arena"
+    },
+    {
+      "canonical_name": "Lenovo Center",
+      "final_venue_id": "VEN-000110",
+      "final_venue_key": "lenovo-center",
+      "research_venue_id": "VEN-000110",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lenovo-center"
+    },
+    {
+      "canonical_name": "Sports and Fitness Center",
+      "final_venue_id": "VEN-000191",
+      "final_venue_key": "sports-and-fitness-center",
+      "research_venue_id": "VEN-000191",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "sports-and-fitness-center"
+    },
+    {
+      "canonical_name": "TD Arena",
+      "final_venue_id": "VEN-000280",
+      "final_venue_key": "td-arena",
+      "research_venue_id": "VEN-000280",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "td-arena"
+    },
+    {
+      "canonical_name": "Cameron Indoor Stadium",
+      "final_venue_id": "VEN-000035",
+      "final_venue_key": "cameron-indoor-stadium",
+      "research_venue_id": "VEN-000035",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cameron-indoor-stadium"
+    },
+    {
+      "canonical_name": "Ryan Center",
+      "final_venue_id": "VEN-000885",
+      "final_venue_key": "ryan-center-kingston-ri",
+      "research_venue_id": "VEN-000885",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ryan-center-kingston-ri"
+    },
+    {
+      "canonical_name": "Hertz Arena",
+      "final_venue_id": "VEN-000578",
+      "final_venue_key": "hertz-arena",
+      "research_venue_id": "VEN-000578",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hertz-arena"
+    },
+    {
+      "canonical_name": "Orleans Arena",
+      "final_venue_id": "VEN-000356",
+      "final_venue_key": "orleans-arena",
+      "research_venue_id": "VEN-000356",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "orleans-arena"
+    },
+    {
+      "canonical_name": "Savannah Civic Center",
+      "final_venue_id": "VEN-001035",
+      "final_venue_key": "savannah-civic-center",
+      "research_venue_id": "VEN-001035",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "savannah-civic-center"
+    },
+    {
+      "canonical_name": "Baha Mar Convention Center",
+      "final_venue_id": "VEN-000267",
+      "final_venue_key": "baha-mar-convention-center",
+      "research_venue_id": "VEN-000267",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "baha-mar-convention-center"
+    },
+    {
+      "canonical_name": "HTC Center",
+      "final_venue_id": "VEN-000354",
+      "final_venue_key": "htc-center",
+      "research_venue_id": "VEN-000354",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "htc-center"
+    },
+    {
+      "canonical_name": "Ocean Center",
+      "final_venue_id": "VEN-000482",
+      "final_venue_key": "ocean-center",
+      "research_venue_id": "VEN-000482",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ocean-center"
+    },
+    {
+      "canonical_name": "Suncoast Credit Union Arena",
+      "final_venue_id": "VEN-000294",
+      "final_venue_key": "suncoast-credit-union-arena",
+      "research_venue_id": "VEN-000294",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "suncoast-credit-union-arena"
+    },
+    {
+      "canonical_name": "Roanoke Civic Center",
+      "final_venue_id": "VEN-000359",
+      "final_venue_key": "roanoke-civic-center",
+      "research_venue_id": "VEN-000359",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "roanoke-civic-center"
+    },
+    {
+      "canonical_name": "Roanoke Civic Center",
+      "final_venue_id": "VEN-000359",
+      "final_venue_key": "roanoke-civic-center",
+      "research_venue_id": "VEN-000359",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "roanoke-civic-center"
+    },
+    {
+      "canonical_name": "Ted Constant Convocation Center",
+      "final_venue_id": "VEN-000717",
+      "final_venue_key": "ted-constant-convocation-center",
+      "research_venue_id": "VEN-000717",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ted-constant-convocation-center"
+    },
+    {
+      "canonical_name": "Greensboro Coliseum",
+      "final_venue_id": "VEN-000076",
+      "final_venue_key": "greensboro-coliseum",
+      "research_venue_id": "VEN-000076",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "greensboro-coliseum"
+    },
+    {
+      "canonical_name": "Spectrum Center",
+      "final_venue_id": "VEN-000190",
+      "final_venue_key": "spectrum-center",
+      "research_venue_id": "VEN-000190",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "spectrum-center"
+    },
+    {
+      "canonical_name": "Bon Secours Wellness Arena",
+      "final_venue_id": "VEN-000025",
+      "final_venue_key": "bon-secours-wellness-arena",
+      "research_venue_id": "VEN-000025",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bon-secours-wellness-arena"
+    },
+    {
+      "canonical_name": "Lakeland Civic Center",
+      "final_venue_id": "VEN-000905",
+      "final_venue_key": "lakeland-civic-center",
+      "research_venue_id": "VEN-000905",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lakeland-civic-center"
+    },
+    {
+      "canonical_name": "Crown Coliseum",
+      "final_venue_id": "VEN-001290",
+      "final_venue_key": "crown-coliseum-fayetteville",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "crown-coliseum-fayetteville"
+    },
+    {
+      "canonical_name": "Goettge Field House",
+      "final_venue_id": "VEN-001291",
+      "final_venue_key": "goettge-memorial-field-house-camp-lejeune",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "goettge-memorial-field-house-camp-lejeune"
+    },
+    {
+      "canonical_name": "Robins Center",
+      "final_venue_id": "VEN-000324",
+      "final_venue_key": "robins-center",
+      "research_venue_id": "VEN-000324",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "robins-center"
+    },
+    {
+      "canonical_name": "Robins Center",
+      "final_venue_id": "VEN-000324",
+      "final_venue_key": "robins-center",
+      "research_venue_id": "VEN-000324",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "robins-center"
+    },
+    {
+      "canonical_name": "Riverfront Coliseum",
+      "final_venue_id": "VEN-000176",
+      "final_venue_key": "riverfront-coliseum",
+      "research_venue_id": "VEN-000176",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "riverfront-coliseum"
+    },
+    {
+      "canonical_name": "Riverfront Coliseum",
+      "final_venue_id": "VEN-000176",
+      "final_venue_key": "riverfront-coliseum",
+      "research_venue_id": "VEN-000176",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "riverfront-coliseum"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "Dickies Arena",
+      "final_venue_id": "VEN-000057",
+      "final_venue_key": "dickies-arena",
+      "research_venue_id": "VEN-000057",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dickies-arena"
+    },
+    {
+      "canonical_name": "Greenville Memorial Auditorium",
+      "final_venue_id": "VEN-001046",
+      "final_venue_key": "greenville-memorial-auditorium",
+      "research_venue_id": "VEN-001046",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "greenville-memorial-auditorium"
+    },
+    {
+      "canonical_name": "Greenville Memorial Auditorium",
+      "final_venue_id": "VEN-001046",
+      "final_venue_key": "greenville-memorial-auditorium",
+      "research_venue_id": "VEN-001046",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "greenville-memorial-auditorium"
+    },
+    {
+      "canonical_name": "Greenville Memorial Auditorium",
+      "final_venue_id": "VEN-001046",
+      "final_venue_key": "greenville-memorial-auditorium",
+      "research_venue_id": "VEN-001046",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "greenville-memorial-auditorium"
+    },
+    {
+      "canonical_name": "XL Center",
+      "final_venue_id": "VEN-000257",
+      "final_venue_key": "xl-center",
+      "research_venue_id": "VEN-000257",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "xl-center"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "Amway Center",
+      "final_venue_id": "VEN-000012",
+      "final_venue_key": "amway-center",
+      "research_venue_id": "VEN-000012",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amway-center"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "Richmond Coliseum",
+      "final_venue_id": "VEN-000175",
+      "final_venue_key": "richmond-coliseum",
+      "research_venue_id": "VEN-000175",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "richmond-coliseum"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Dee Events Center",
+      "final_venue_id": "VEN-000054",
+      "final_venue_key": "dee-events-center",
+      "research_venue_id": "VEN-000054",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dee-events-center"
+    },
+    {
+      "canonical_name": "Freedom Hall",
+      "final_venue_id": "VEN-000069",
+      "final_venue_key": "freedom-hall",
+      "research_venue_id": "VEN-000069",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "freedom-hall"
+    },
+    {
+      "canonical_name": "Hampton Coliseum",
+      "final_venue_id": "VEN-000702",
+      "final_venue_key": "hampton-coliseum",
+      "research_venue_id": "VEN-000702",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hampton-coliseum"
+    },
+    {
+      "canonical_name": "Hampton Coliseum",
+      "final_venue_id": "VEN-000702",
+      "final_venue_key": "hampton-coliseum",
+      "research_venue_id": "VEN-000702",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hampton-coliseum"
+    },
+    {
+      "canonical_name": "Hampton Coliseum",
+      "final_venue_id": "VEN-000702",
+      "final_venue_key": "hampton-coliseum",
+      "research_venue_id": "VEN-000702",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hampton-coliseum"
+    },
+    {
+      "canonical_name": "Jadwin Gymnasium",
+      "final_venue_id": "VEN-000440",
+      "final_venue_key": "jadwin-gymnasium",
+      "research_venue_id": "VEN-000440",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jadwin-gymnasium"
+    },
+    {
+      "canonical_name": "LJVM Coliseum",
+      "final_venue_id": "VEN-000115",
+      "final_venue_key": "ljvm-coliseum",
+      "research_venue_id": "VEN-000115",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ljvm-coliseum"
+    },
+    {
+      "canonical_name": "Norfolk Scope",
+      "final_venue_id": "VEN-000634",
+      "final_venue_key": "norfolk-scope",
+      "research_venue_id": "VEN-000634",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "norfolk-scope"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "YMCA Gymnasium",
+      "final_venue_id": "VEN-001292",
+      "final_venue_key": "lexington-ymca-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lexington-ymca-gymnasium"
+    },
+    {
+      "canonical_name": "Municipal Auditorium",
+      "final_venue_id": "VEN-000143",
+      "final_venue_key": "municipal-auditorium-kc",
+      "research_venue_id": "VEN-000143",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "municipal-auditorium-kc"
+    },
+    {
+      "canonical_name": "Gilvin Roth Gym",
+      "final_venue_id": "VEN-001293",
+      "final_venue_key": "gilvin-roth-gym-elkin",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "gilvin-roth-gym-elkin"
+    },
+    {
+      "canonical_name": "Gilvin Roth Gym",
+      "final_venue_id": "VEN-001293",
+      "final_venue_key": "gilvin-roth-gym-elkin",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gilvin-roth-gym-elkin"
+    },
+    {
+      "canonical_name": "JMU Convocation Center",
+      "final_venue_id": "VEN-001101",
+      "final_venue_key": "jmu-convocation-center",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jmu-convocation-center"
+    },
+    {
+      "canonical_name": "William and Mary Hall",
+      "final_venue_id": "VEN-000363",
+      "final_venue_key": "william-and-mary-hall",
+      "research_venue_id": "VEN-000363",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "william-and-mary-hall"
+    },
+    {
+      "canonical_name": "William and Mary Hall",
+      "final_venue_id": "VEN-000363",
+      "final_venue_key": "william-and-mary-hall",
+      "research_venue_id": "VEN-000363",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "william-and-mary-hall"
+    },
+    {
+      "canonical_name": "Shuford Memorial Gymnasium",
+      "final_venue_id": "VEN-001294",
+      "final_venue_key": "shuford-memorial-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "shuford-memorial-gymnasium"
+    },
+    {
+      "canonical_name": "Shuford Memorial Gymnasium",
+      "final_venue_id": "VEN-001294",
+      "final_venue_key": "shuford-memorial-gymnasium",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "shuford-memorial-gymnasium"
+    },
+    {
+      "canonical_name": "MacLean Gymnasium",
+      "final_venue_id": "VEN-001295",
+      "final_venue_key": "maclean-gymnasium-newberry",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "maclean-gymnasium-newberry"
+    },
+    {
+      "canonical_name": "Alumni Memorial Gymnasium",
+      "final_venue_id": "VEN-001271",
+      "final_venue_key": "elon-alumni-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "elon-alumni-gym"
+    },
+    {
+      "canonical_name": "Statesville High School Gymnasium",
+      "final_venue_id": "VEN-001296",
+      "final_venue_key": "statesville-high-school-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "statesville-high-school-gymnasium"
+    },
+    {
+      "canonical_name": "Trask Coliseum",
+      "final_venue_id": "VEN-001042",
+      "final_venue_key": "trask-coliseum",
+      "research_venue_id": "VEN-001042",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "trask-coliseum"
+    },
+    {
+      "canonical_name": "Gilvin Roth Gym",
+      "final_venue_id": "VEN-001293",
+      "final_venue_key": "gilvin-roth-gym-elkin",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gilvin-roth-gym-elkin"
+    },
+    {
+      "canonical_name": "Groves Gym",
+      "final_venue_id": "VEN-001297",
+      "final_venue_key": "groves-gymnasium-gastonia",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "groves-gymnasium-gastonia"
+    },
+    {
+      "canonical_name": "McCann Center",
+      "final_venue_id": "VEN-000924",
+      "final_venue_key": "mccann-center-poughkeepsie",
+      "research_venue_id": "VEN-000924",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mccann-center-poughkeepsie"
+    },
+    {
+      "canonical_name": "J.H. Rose High School Gym",
+      "final_venue_id": "VEN-001298",
+      "final_venue_key": "jh-rose-high-school-gym-greenville",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "jh-rose-high-school-gym-greenville"
+    }
+  ],
+  "venue_reconciliation": null
+}

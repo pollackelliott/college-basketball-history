@@ -1285,15 +1285,15 @@
   "active_lock_commit": "021369345d167df510c2a24808d4fc6bec877bf0",
   "active_lock_owner": "github-actions:52531031632:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "active_prepared_tree_sha": "df33e3516b5f132fc12e1729aa7a9da740dcd643",
   "active_request_id": "east-carolina-phase0-0001",
   "active_request_sha256": "1f383a3b9d106bef0df850c0ab28a4f25616c8dc8ba0e34a47e1337b3c4df0da",
   "active_school_key": "east-carolina",
   "active_target_branch": "data/east-carolina-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/east-carolina/east-carolina-phase0-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "84aea975694a446ec8182c5f0c5d02a02cdb5e12ca8e9e3ddb4910f3597aa6a1",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2545,5 +2545,5 @@
   "lock_acquisition_request_commit": "7de0200e0f5351f311af7ca0591fbe1130d9ab91",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
