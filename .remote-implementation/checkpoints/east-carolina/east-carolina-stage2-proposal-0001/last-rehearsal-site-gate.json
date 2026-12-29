@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "home_missing_venue": 1,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 14,
+    "neutral_missing_venue": 58,
+    "postseason_missing_location": 2,
+    "postseason_missing_venue": 14,
+    "public_gap_rows": 348,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 1,
+    "researched_unresolved_home_venue_rows": 1,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2443,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 286
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0243528"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0243169",
+      "CBBG-0243191",
+      "CBBG-0243217",
+      "CBBG-0243218",
+      "CBBG-0243241",
+      "CBBG-0243242",
+      "CBBG-0243261",
+      "CBBG-0243265",
+      "CBBG-0243314",
+      "CBBG-0243339",
+      "CBBG-0243340",
+      "CBBG-0243341"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0034452",
+      "CBBG-0099847",
+      "CBBG-0145926",
+      "CBBG-0155419",
+      "CBBG-0170905",
+      "CBBG-0185721",
+      "CBBG-0189341",
+      "CBBG-0197328",
+      "CBBG-0202242",
+      "CBBG-0229622",
+      "CBBG-0229646",
+      "CBBG-0243217"
+    ],
+    "postseason_missing_location": [
+      "CBBG-0243242",
+      "CBBG-0243261"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0243169",
+      "CBBG-0243191",
+      "CBBG-0243217",
+      "CBBG-0243218",
+      "CBBG-0243241",
+      "CBBG-0243242",
+      "CBBG-0243261",
+      "CBBG-0243265",
+      "CBBG-0243314",
+      "CBBG-0243339",
+      "CBBG-0243340",
+      "CBBG-0243341"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0243528"
+    ],
+    "unknown_site_type": [
+      "CBBG-0242858",
+      "CBBG-0242859",
+      "CBBG-0242860",
+      "CBBG-0242861",
+      "CBBG-0242862",
+      "CBBG-0242863",
+      "CBBG-0242864",
+      "CBBG-0242865",
+      "CBBG-0242866",
+      "CBBG-0242867",
+      "CBBG-0242868",
+      "CBBG-0242869"
+    ]
+  },
+  "history_start_season": "1965-1966",
+  "school_key": "east-carolina",
+  "source_site_counts": {
+    "home_missing_venue": 1,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 351,
+    "neutral_missing_venue": 61,
+    "postseason_missing_location": 2,
+    "postseason_missing_venue": 12,
+    "researched_gap_rows": 351,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 1,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 286
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2443
+  },
+  "status": "PASS",
+  "warnings": []
+}
