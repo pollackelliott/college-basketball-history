@@ -245,6 +245,70 @@ class Stage1VenueInventoryTests(unittest.TestCase):
                 )
                 self.assertEqual(local["venue_id"], "")
 
+    def test_documented_physical_only_registration_preserves_unknown_site(self):
+        # The exposed topology includes both a repeated venue key with earlier
+        # classified assignments and a single physical-only venue key.
+        def physical(key, name, city, game_id, season, date):
+            row = local_venue(
+                key, name, city=city, state="NC",
+                notes=(f"Accepted exact physical venue for {game_id}; H/A/N remains UNKNOWN. "
+                       "Physical-only assignment, not classified relationship. "
+                       "Global venue registration pending current-main rebase."),
+            )
+            row.update(
+                relationship_type="PER_GAME_PHYSICAL_VENUE_ASSIGNMENT",
+                relationship_start=season, relationship_end=season,
+                relationship_date_precision="SEASON", site_rule="UNKNOWN",
+                first_assigned_game=date, last_assigned_game=date,
+                source_basis=f"Accepted archival evidence ledger.json#{game_id}.",
+            )
+            return row
+
+        repeated = physical("historic-gym", "Historic Gym", "Elkin",
+                            "TEST-1948-49-019", "1948-1949", "1949-02-25")
+        neutral = dict(repeated, relationship_type="PER_GAME_NEUTRAL_ASSIGNMENT",
+                       site_rule="NEUTRAL", notes="Exact accepted neutral assignment.",
+                       first_assigned_game="1949-02-24", last_assigned_game="1949-02-24")
+        single = physical("other-gym", "Other Gym", "Gastonia",
+                          "TEST-1961-62-027", "1961-1962", "1962-03-02")
+        original = [dict(row) for row in (neutral, repeated, single)]
+        report = venue_reconciliation_inventory([neutral, repeated, single], [], [])
+        self.assertEqual(report["blocker_count"], 0)
+        self.assertEqual(report["classification_counts"], {"NEW_GLOBAL_IDENTITY": 3})
+        self.assertEqual([neutral, repeated, single], original)
+        for row in report["rows"][1:]:
+            self.assertIn("SETTLED_PENDING_REGISTRATION_READY_FOR_PHASE0", row["issues"])
+
+        for changes in (
+            {"site_rule": "HOME"},
+            {"source_basis": "Unbound evidence"},
+            {"source_basis": "ledger.json#TEST-1961-62-027-other"},
+            {"games_currently_assigned": "0"},
+            {"last_assigned_game": "1962-03-03"},
+            {"first_assigned_game": "1963-03-02", "last_assigned_game": "1963-03-02"},
+            {"relationship_end": "1962-1963"},
+            {"notes": single["notes"] + " Reuse decision remains."},
+            {"notes": "Global venue registration pending current-main rebase."},
+        ):
+            with self.subTest(changes=changes):
+                invalid = dict(single, **changes)
+                blocked = venue_reconciliation_inventory([invalid], [], [])
+                self.assertEqual(blocked["blocker_count"], 1)
+                self.assertEqual(blocked["blockers"][0]["classification"],
+                                 "SHARED_GLOBAL_MAINTENANCE")
+
+        registered = global_venue("VEN-000101", "other-gym", "Other Gym", "Gastonia", "NC")
+        reused = venue_reconciliation_inventory([single], [registered], [])
+        self.assertEqual(reused["blocker_count"], 0)
+        self.assertEqual(reused["rows"][0]["classification"], "SAFE_REPRESENTATION_REUSE")
+        conflict = global_venue("VEN-000102", "different-gym", "Different Gym", "Gastonia", "NC")
+        blocked = venue_reconciliation_inventory(
+            [dict(single, aliases="Different Gym")], [registered, conflict],
+            [venue_name("VEN-000102", "Different Gym")],
+        )
+        self.assertEqual(blocked["blocker_count"], 1)
+        self.assertIn("CONFLICTING_REGISTERED_NAME_IDENTITIES", blocked["blockers"][0]["issues"])
+
     def test_marquette_settled_registration_handoff_spelling_is_safe(self):
         cases = (
             (
