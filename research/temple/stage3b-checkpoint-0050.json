@@ -1,0 +1,50 @@
+{
+  "checkpoint": "0050",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_NCAA_RESIDUALS_ACCOUNTED_NIT_PENDING",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "418f06d067c4862d900c87fd5564b09dd375d63f",
+  "parent_artifact_sha256": "03fbe537d5c7c53d49b488b2dea77a7de861323a12d1a52554f35408090bc086",
+  "artifact_filename": "temple-stage3b-ncaa-residuals-0050.zip",
+  "artifact_sha256": "78d050e73698d6e5f46a9722eb44e5e8c0fb121fef6cc9d7c7bb19f2af0c0787",
+  "artifact_bytes": 24363610,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 563,
+  "parent_members_preserved": 555,
+  "authoritative_ledger": "structured-stage3b-ledger-0050.csv",
+  "ledger_sha256": "4290a15a561b373c33fe1f5aba4db7022397bf720aedf0549e363084c27c0ddf",
+  "status_sha256": "a905b876d307107ae3ec4950d88749e074c4deace158d4348c639026427bd855",
+  "deltas_sha256": "6f7c1dc20d117eba7b801120e7ccc8678e2a1ab4d130ae14ff4a2e4bb363ddf6",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 32,
+      "site_known": 28,
+      "controlled_round": 1,
+      "source_round": 1
+    }
+  },
+  "ncaa_residuals": 0,
+  "ncaa_historical_consolation_rounds": 3,
+  "active_ncaa_nit_rows": 39,
+  "unworked_conference": 121,
+  "unworked_other_postseason": 5,
+  "review_records": 10,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "22 NCAA residuals researched; 12 exact venues, 11 H/A/N resolutions, 21 controlled rounds and one regional consolation label. All game IDs, scores, dates, non-target rows and card bytes unchanged. Stage 6 date/score variants preserved. NCAA News 1972 screenshot verified, other PDF screenshot attempts unavailable; institutional extracted text and corroboration retained.",
+  "next_action": "NIT residuals: 39 rows; systematic event and exact-game research, then conference tournaments and membership. No repeat NCAA tranche."
+}
