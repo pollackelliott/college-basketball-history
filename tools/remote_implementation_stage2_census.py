@@ -214,7 +214,12 @@ def _verify_opponent_display_target_authority(
         raise Stop("STAGE2_OPPONENT_DISPLAY_SUCCESSOR_TARGET_MISMATCH")
     if successor.get("prepared_commit_sha") != request["target_sha"]:
         raise Stop("STAGE2_OPPONENT_DISPLAY_PREPARED_COMMIT_MISMATCH")
-    if successor.get("publication_cas") != "EXISTING_REF_CAS_PASS":
+    recovered = (
+        successor.get("publication_cas") == "RECOVERY_ADOPTION_EXACT_MATCH"
+        and successor.get("recovery_classification") == "PUBLISHED_NOT_FINALIZED"
+        and bool(successor.get("recovery_request_id"))
+    )
+    if successor.get("publication_cas") != "EXISTING_REF_CAS_PASS" and not recovered:
         raise Stop("STAGE2_OPPONENT_DISPLAY_PUBLICATION_CAS_MISMATCH")
     if successor.get("repository_validation") != "PASS":
         raise Stop("STAGE2_OPPONENT_DISPLAY_SUCCESSOR_NOT_VALIDATED")
@@ -406,6 +411,34 @@ def _verify_opponent_display_target_authority(
         raise Stop("STAGE2_OPPONENT_DISPLAY_VERIFICATION_MUTATION_MISMATCH")
     if verification.get("remote_stage2_opponent_display_equivalence") != "PASS":
         raise Stop("STAGE2_OPPONENT_DISPLAY_VERIFICATION_NOT_PASS")
+    if recovered:
+        recovery_path = (
+            ".remote-implementation/recoveries/%s/%s/recovery-manifest.json"
+            % (request["school_key"], successor["recovery_request_id"])
+        )
+        recovery = json.loads(git_show_bytes(control_commit, recovery_path, cwd=source_repo))
+        for field, expected in {
+            "recovered_request_id": successor["request_id"],
+            "lock_commit": successor["global_lock_commit"],
+            "actual_target_sha": request["target_sha"],
+            "mutation_classification": "PUBLISHED_NOT_FINALIZED",
+            "protected_main_sha": successor["protected_main_sha"],
+        }.items():
+            if recovery.get(field) != expected:
+                raise Stop("STAGE2_OPPONENT_DISPLAY_RECOVERY_BINDING_MISMATCH:" + field)
+        if successor.get("recovery_tooling_advance") is not None:
+            from remote_implementation_io import verify_display_recovery_tooling_advance
+            advance = verify_display_recovery_tooling_advance(
+                source_repo, writeahead["protected_main_sha"], successor["protected_main_sha"],
+            )
+            if (
+                successor["recovery_tooling_advance"] != advance
+                or recovery.get("recovery_tooling_advance") != advance
+                or verification.get("recovery_tooling_advance") != advance
+                or successor.get("transaction_protected_main_sha") != writeahead["protected_main_sha"]
+                or verification.get("transaction_protected_main_sha") != writeahead["protected_main_sha"]
+            ):
+                raise Stop("STAGE2_OPPONENT_DISPLAY_RECOVERY_ADVANCE_MISMATCH")
 
     for path, expected in changed_hashes.items():
         actual = sha256_bytes(

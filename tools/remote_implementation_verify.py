@@ -105,6 +105,7 @@ from remote_implementation_stage2_diagnostic import (
     verify_stage2_diagnostic_authority,
 )
 from remote_implementation_stage2_key_rebase import verify_key_rebase
+from remote_implementation_io import verify_display_recovery_tooling_advance
 from remote_implementation_stage2_opponent_display import (
     run_normalizer_dry_run,
     verify_census_and_freeze_authority,
@@ -1911,6 +1912,36 @@ def verify_stage2_opponent_display_normalization(
     manifest = json.loads(writeahead_bytes)
     if manifest.get("operation") != OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE:
         raise Stop("OPPONENT_DISPLAY_FRESH_WRITEAHEAD_OPERATION_MISMATCH")
+    recovery_tooling_advance = successor.get("recovery_tooling_advance")
+    if manifest.get("protected_main_sha") != live_main:
+        if (
+            successor.get("publication_cas") != "RECOVERY_ADOPTION_EXACT_MATCH"
+            or successor.get("recovery_classification") != "PUBLISHED_NOT_FINALIZED"
+            or not successor.get("recovery_request_id")
+            or successor.get("transaction_protected_main_sha") != manifest.get("protected_main_sha")
+            or request.get("expected_protected_main_sha") != manifest.get("protected_main_sha")
+        ):
+            raise Stop("OPPONENT_DISPLAY_FRESH_RECOVERY_MAIN_BINDING_MISMATCH")
+        expected_advance = verify_display_recovery_tooling_advance(
+            ROOT, manifest["protected_main_sha"], live_main,
+        )
+        if recovery_tooling_advance != expected_advance:
+            raise Stop("OPPONENT_DISPLAY_FRESH_RECOVERY_ADVANCE_MISMATCH")
+        recovery_path = (
+            ".remote-implementation/recoveries/%s/%s/recovery-manifest.json"
+            % (successor["school_key"], successor["recovery_request_id"])
+        )
+        recovery_manifest = json.loads(git_show_bytes(control_head, recovery_path))
+        if (
+            recovery_manifest.get("recovery_tooling_advance") != expected_advance
+            or recovery_manifest.get("recovered_request_id") != successor["request_id"]
+            or recovery_manifest.get("lock_commit") != successor["global_lock_commit"]
+            or recovery_manifest.get("actual_target_sha") != prepared
+            or recovery_manifest.get("mutation_classification") != "PUBLISHED_NOT_FINALIZED"
+        ):
+            raise Stop("OPPONENT_DISPLAY_FRESH_RECOVERY_MANIFEST_MISMATCH")
+    elif recovery_tooling_advance is not None:
+        raise Stop("OPPONENT_DISPLAY_FRESH_UNEXPECTED_RECOVERY_ADVANCE")
     if bool(manifest.get("sync_current_d1")) != bool(authority["sync_current_d1"]):
         raise Stop("OPPONENT_DISPLAY_FRESH_CURRENT_D1_MODE_MISMATCH")
     if manifest.get("expected_target_predecessor_sha") != predecessor:
@@ -2107,6 +2138,9 @@ def verify_stage2_opponent_display_normalization(
         "tracked_stage2_mutation": "NONE",
         "remote_stage2_opponent_display_equivalence": "PASS",
     }
+    if recovery_tooling_advance is not None:
+        verification["transaction_protected_main_sha"] = manifest["protected_main_sha"]
+        verification["recovery_tooling_advance"] = recovery_tooling_advance
     verify_dir = Path(
         ".remote-implementation/verifications/%s/%s"
         % (successor["school_key"], successor["request_id"])

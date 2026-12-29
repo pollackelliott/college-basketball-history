@@ -166,6 +166,53 @@ def fetch_operational_refs(
     )
 
 
+def verify_display_recovery_tooling_advance(
+    repo: Path, original_main: str, runtime_main: str,
+) -> dict[str, Any]:
+    """Authenticate a single direct guarded UNKNOWN-chronology repair merge.
+
+    No intervening commit, basketball data, policy, workflow, or unrelated
+    tooling change can stand in for the immutable transaction base.
+    """
+    if original_main == runtime_main:
+        raise Stop("DISPLAY_RECOVERY_ADVANCE_NOT_NEEDED")
+    parents = git("show", "-s", "--format=%P", runtime_main, cwd=repo).stdout.split()
+    if len(parents) != 2 or parents[0] != original_main:
+        raise Stop("DISPLAY_RECOVERY_ADVANCE_NOT_DIRECT_GUARDED_MERGE")
+    repair_head = parents[1]
+    if git("show", "-s", "--format=%P", repair_head, cwd=repo).stdout.split() != [original_main]:
+        raise Stop("DISPLAY_RECOVERY_ADVANCE_REPAIR_PARENT_MISMATCH")
+    if git("rev-parse", runtime_main + "^{tree}", cwd=repo).stdout.strip() != git(
+        "rev-parse", repair_head + "^{tree}", cwd=repo,
+    ).stdout.strip():
+        raise Stop("DISPLAY_RECOVERY_ADVANCE_MERGE_TREE_MISMATCH")
+    paths = sorted(git("diff", "--name-only", "--no-renames", original_main,
+                       runtime_main, cwd=repo).stdout.splitlines())
+    allowed = {
+        "tests/test_unknown_home_chronology_recovery.py",
+        "tools/onboard_school.py",
+        "tools/onboarding_plan.py",
+        "tools/plan_home_chronology_remediation.py",
+        "tools/remote_implementation_io.py",
+        "tools/remote_implementation_runner.py",
+        "tools/remote_implementation_stage2_census.py",
+        "tools/remote_implementation_verify.py",
+    }
+    required = {
+        "tools/plan_home_chronology_remediation.py",
+        "tools/remote_implementation_runner.py",
+        "tools/remote_implementation_verify.py",
+    }
+    if not required.issubset(paths) or not set(paths).issubset(allowed):
+        raise Stop("DISPLAY_RECOVERY_ADVANCE_OUTSIDE_REPAIR_SCOPE")
+    return {
+        "original_main_sha": original_main,
+        "runtime_main_sha": runtime_main,
+        "repair_head_sha": repair_head,
+        "changed_paths": paths,
+    }
+
+
 def assert_protected_main_unchanged(expected_sha: str) -> None:
     git(
         "fetch",

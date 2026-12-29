@@ -81,6 +81,7 @@ from remote_implementation_io import (
     run,
     run_stage1_tool,
     validate_stage1_pass,
+    verify_display_recovery_tooling_advance,
     write_json,
 )
 from remote_implementation_scope_supersession_transaction import (
@@ -2379,6 +2380,7 @@ def finalize_stage2_opponent_display_successor(
     extra_commit_paths: list[Path | str] | None = None,
     recovery_request_id: str | None = None,
     recovery_classification: str | None = None,
+    recovery_tooling_advance: dict[str, Any] | None = None,
 ) -> str:
     school = original_request["school_key"]
     rid = original_request["request_id"]
@@ -2470,6 +2472,9 @@ def finalize_stage2_opponent_display_successor(
         "recovery_classification": recovery_classification,
         "final_transaction_state": "COMPLETE",
     }
+    if recovery_tooling_advance is not None:
+        successor["transaction_protected_main_sha"] = writeahead["protected_main_sha"]
+        successor["recovery_tooling_advance"] = recovery_tooling_advance
     successor_path = successor_dir / "successor-manifest.json"
     write_json(successor_path, successor)
     successor_sha = sha256_file(successor_path)
@@ -4152,8 +4157,25 @@ def run_recovery(
     elif classification in {MUTATION_PUBLISHED, MUTATION_COMPLETE}:
         if not manifest:
             raise Stop("RECOVERY_PUBLISHED_WITHOUT_WRITEAHEAD")
+        recovery_tooling_advance = None
         if manifest.get("protected_main_sha") != live_main:
-            raise Stop("RECOVERY_PUBLISHED_STALE_PROTECTED_MAIN")
+            if (
+                state.get("active_operation") != OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE
+                or manifest.get("operation") != OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE
+                or classification != MUTATION_PUBLISHED
+                or manifest.get("protected_main_sha") != state.get("active_expected_main_sha")
+            ):
+                raise Stop("RECOVERY_PUBLISHED_STALE_PROTECTED_MAIN")
+            recovery_tooling_advance = verify_display_recovery_tooling_advance(
+                ROOT, manifest["protected_main_sha"], live_main,
+            )
+            if recovery.get("tooling_advance") != recovery_tooling_advance:
+                raise Stop("RECOVERY_DISPLAY_TOOLING_ADVANCE_AUTHORITY_MISMATCH")
+            recovery_manifest["recovery_tooling_advance"] = recovery_tooling_advance
+            recovery_manifest["transaction_protected_main_sha"] = manifest["protected_main_sha"]
+            write_json(directory / "recovery-manifest.json", recovery_manifest)
+        elif recovery.get("tooling_advance") is not None:
+            raise Stop("RECOVERY_DISPLAY_UNEXPECTED_TOOLING_ADVANCE")
         prepared = manifest["prepared_commit_sha"]
         if not target_branch or actual_target != prepared:
             raise Stop("RECOVERY_TARGET_NOT_EXACT_PREPARED_COMMIT")
@@ -4426,6 +4448,8 @@ def run_recovery(
             if sha256_bytes(original_request_bytes) != state["active_request_sha256"]:
                 raise Stop("RECOVERY_OPPONENT_DISPLAY_REQUEST_HASH_MISMATCH")
             original_request = json.loads(original_request_bytes)
+            if recovery_tooling_advance is not None and original_request.get("expected_protected_main_sha") != manifest["protected_main_sha"]:
+                raise Stop("RECOVERY_DISPLAY_ORIGINAL_MAIN_MISMATCH")
             authority = verify_census_and_freeze_authority(original_request, predecessor_commit)
             if authority["freeze_bytes"] != freeze_bytes:
                 raise Stop("RECOVERY_OPPONENT_DISPLAY_FREEZE_AUTHORITY_MISMATCH")
@@ -4461,6 +4485,7 @@ def run_recovery(
                 extra_commit_paths=[directory],
                 recovery_request_id=request["request_id"],
                 recovery_classification=classification,
+                recovery_tooling_advance=recovery_tooling_advance,
             )
             print(
                 "REMOTE IMPLEMENTATION RECOVERY: %s commit=%s"
