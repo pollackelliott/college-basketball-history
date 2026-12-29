@@ -1,0 +1,56 @@
+{
+  "checkpoint": "0054",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_A10_ROUND_PASS_COMPLETE",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "17db9ebeb772a47878056c4a66817f8cf9ddb7c5",
+  "parent_artifact_sha256": "f9ba5c986bbe059af3a14d3e6908f3bd616a37f3a94932ea4e446d44262432bf",
+  "artifact_filename": "temple-stage3b-a10-rounds-0054.zip",
+  "artifact_sha256": "b1dbd6882da689e173341c61a23c742684635c3575f4b9b043239441d5dca0f0",
+  "artifact_bytes": 26363730,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 593,
+  "parent_members_preserved": 586,
+  "authoritative_ledger": "structured-stage3b-ledger-0054.csv",
+  "ledger_sha256": "64699c9d6b5b0aa2d485bcf427264fe7a2a3315e5da1d66a86a2cc5396e33c87",
+  "status_sha256": "8f551e259d57f1b4e337e53cc3736802654bc22985827eceb42315af0c2a99a2",
+  "deltas_sha256": "e917ccc1f00b1d4e037d9d604a6ad9ad6f2171c0d135fd365bfdd3a69a451f61",
+  "residual_sha256": "fa16f06ad7f73ea431f4e0650120717285ac4d55cd2ce4de22313622494713f1",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 113,
+      "site_known": 97,
+      "controlled_round": 17,
+      "source_round": 76
+    }
+  },
+  "active_conference_rows": 49,
+  "a10_remaining": 4,
+  "unworked_other_postseason": 5,
+  "review_records": 18,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "75 Atlantic 10 1983–2013 exact round descriptions verified against official league championship tables, printed pp142–147 visually checked; Temple 2010–11 guide p109 visually checked. Five campus venue gaps resolved, three H/A/N gaps resolved including 2003 Dayton opponent-home adjudication with original conflicting literal retained. 1984 WVU H/A/N challenge and 1988 date range conflict recorded, accepted fields preserved. No other rows changed. Approved card authority recovered with permanent validator.",
+  "next_action": "Complete American tournament round pass, then remaining early MAC/ECC venues and H/A/N including four A10 rows; other postseason and conference membership remain pending."
+}
