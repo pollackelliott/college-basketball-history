@@ -1,0 +1,56 @@
+{
+  "checkpoint": "0055",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_AMERICAN_ROUNDS_COMPLETE_EARLY_RESIDUALS_PENDING",
+  "current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "parent_registration_commit": "4aab5b0dccb07c18f5acfaf33ad763f8c9be4f9b",
+  "parent_artifact_sha256": "b1dbd6882da689e173341c61a23c742684635c3575f4b9b043239441d5dca0f0",
+  "artifact_filename": "temple-stage3b-american-rounds-0055.zip",
+  "artifact_sha256": "6abc6411626d9d778258aa0579b4637a6c72b455f4ac832fc5ff473244442de3",
+  "artifact_bytes": 26879813,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 601,
+  "parent_members_preserved": 594,
+  "authoritative_ledger": "structured-stage3b-ledger-0055.csv",
+  "ledger_sha256": "28dc2176114524cb3e513d7fcb05c6369869677c2a379fa3501436fdb87cfbc9",
+  "status_sha256": "3ffe6195177d182a5af4adf07fb6f098d00adb9c277093b6c7fbd6d23f58b9a7",
+  "deltas_sha256": "bfa99639316712a4e09613fd028fd221a7b2055e732aed36268b8f9545ba7de0",
+  "residual_sha256": "68a76396b5fc8195d33afe33e7efe1989a06f35a0c7b86d4ae450d0ba7d9b240",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 40,
+      "site_known": 40,
+      "controlled_round": 2,
+      "source_round": 40
+    },
+    "CONFERENCE_TOURNAMENT": {
+      "games": 121,
+      "exact_venue": 113,
+      "site_known": 100,
+      "controlled_round": 17,
+      "source_round": 94
+    }
+  },
+  "active_conference_rows": 28,
+  "a10_remaining": 1,
+  "unworked_other_postseason": 5,
+  "review_records": 23,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "All 19 American tournament rounds verified, 18 newly recorded. Three A10 H/A/N gaps resolved from institutional exact-game evidence (1983 Rutgers reciprocal NEUTRAL with date/secondary H/A/N variant retained; 1984 and 1996 UMass NEUTRAL). 1985 Rutgers conflict remains open. Two American score variants corroborate accepted ledger; 1997 Temple round-summary discrepancy retained, official league labels preserved. PDF screenshots attempted but unavailable; institutional extracted text and corroborating league HTML retained. All prior bytes preserved, exact card authority verified. Main advanced; controlling policy and validator blobs unchanged.",
+  "next_action": "Resolve early MAC/ECC/EIBC tournament residuals and 1985 Rutgers H/A/N conflict; other postseason and membership follow. No repeat American pass."
+}
