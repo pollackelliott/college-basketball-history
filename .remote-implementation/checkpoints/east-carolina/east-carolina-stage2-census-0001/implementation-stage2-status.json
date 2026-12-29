@@ -1,0 +1,46 @@
+{
+  "blockers": [
+    "historical opponent display conflict: benedictine-kansas: ['Benedictine', 'St. Benedict’s (Kansas)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: coker: ['Coker', 'Coker University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: limestone: ['Limestone', 'Limestone University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: norfolk-naval-base: ['Norfolk Naval Base', 'Norfolk Naval Base (military team)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: savannah-state: ['Savannah State', 'Savannah State University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: st-andrews: ['St. Andrews', 'St. Andrews University']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/east-carolina-21245cb4a886",
+  "capability_census": {
+    "path": ".onboarding/east-carolina/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "21245cb4a886b0287be4929dd4bada4825f38ad3",
+  "integration_base_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "integration_semantic_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "preflight": {
+    "blocker_count": 6,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/east-carolina/plan.json",
+    "review_path": ".onboarding/east-carolina/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "schema_version": 1,
+  "school_key": "east-carolina",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
