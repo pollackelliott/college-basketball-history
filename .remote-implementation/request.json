@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-stage2-current-main-refresh-0001",
+  "request_id": "east-carolina-stage2-census-0002",
   "school_key": "east-carolina",
-  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "previous_control_state_commit": "48ada5af3d3c174752e3f1f0bcd69a90832c6e3a",
-  "previous_control_state_sha256": "779e9e6de83281a1413b4e6344fc8b1f6a57c829b5e0106e55c56b4e4b76688c",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "868f19795b113b42a75c0a91d9447e3c0692738b",
+  "previous_control_state_sha256": "cd1e926304ccffa403ca971fe97968a2d6276707b606f8b4cb1c9df791319976",
   "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "creation_provenance": {
-    "origin": "ECU live recovery checkpoint 1233 fresh verification PASS. Exact repair PR 884, eight tooling/test paths disjoint from 11 target paths. Exact downstream refresh authority rehearsed.",
-    "authorization": "Existing Control Center bounded recovery repair authorization and persistent Stage 2 authority; delegated disjoint-path refresh only, no historical changes or owner gates."
+    "origin": "ECU independently verified disjoint current-main refresh checkpoint 1234; exact immutable Freeze, recovered display successor and refresh successor bound.",
+    "authorization": "Existing Control Center Stage 2 authority through OWNER_GATE_1_READY. Read-only recensus only; no tracked mutation, owner gates or release."
   },
   "authority": {
     "owner_gate_1": false,
@@ -22,8 +22,8 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": true,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
@@ -34,7 +34,7 @@
     "venue_identity_maintenance": false
   },
   "target_branch": "data/east-carolina-onboarding",
-  "target_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1",
   "phase0_successor": {
     "path": ".remote-implementation/successors/east-carolina/east-carolina-phase0-0001/successor-manifest.json",
     "sha256": "eeaef9d45e529a6f4c096494569690a92725a0ce53219b77cf396cf01fe51977"
@@ -45,9 +45,8 @@
     "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-display-0001/successor-manifest.json",
     "sha256": "786e3c0307cb9cb3f02b8f75fd84b9cb005793c5a64f029710c6a58d69dbb4bd"
   },
-  "current_main_refresh_authorization": {
-    "approved": true,
-    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
-    "authorization_basis": "Owner Stage 2 and bounded recovery repair authority. Authenticated original main 2cb6898d6aee66d07a56f7d1de0ffe4563a65691, live main f2f259952d3934372de65a2ccb37eac45b4e5af8, target c4f58407178119cb8f25c1b13a0f80b6ca772e97; 11 target paths, eight main tooling/test paths, intersection empty. Permanent fresh verification required."
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "93393f7d917efb81548dd39054aa99300ddd08785c78f6ca023f38ae1d781f40"
   }
 }
