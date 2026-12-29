@@ -1,0 +1,48 @@
+{
+  "checkpoint": "0051",
+  "school_key": "temple",
+  "stage": "3B",
+  "status": "INCOMPLETE_NIT_HISTORICAL_TRANCHE_COMPLETE",
+  "current_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
+  "parent_registration_commit": "8a2699b5d9b82b558bfb0ba63b0040826c3332e4",
+  "parent_artifact_sha256": "78d050e73698d6e5f46a9722eb44e5e8c0fb121fef6cc9d7c7bb19f2af0c0787",
+  "artifact_filename": "temple-stage3b-nit-historical-0051.zip",
+  "artifact_sha256": "52bb9c31e8c51e73521cc196677c8683c2eecdbfb0ade58b1ace69ca8b510adc",
+  "artifact_bytes": 24844245,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_verified": 570,
+  "parent_members_preserved": 564,
+  "authoritative_ledger": "structured-stage3b-ledger-0051.csv",
+  "ledger_sha256": "99bdb1f9e4ebd4b7931684bdbeccb9f70007d89bf4566a22369014dc60a59280",
+  "status_sha256": "b5483a605071078816734d36e97a1daa72a144de3a878eb1a2dcd3d0538a4b95",
+  "deltas_sha256": "7fa988a42f61b6b2d0f36ba702839399116a5599c77531ed5ec24562ace1fafa",
+  "stage3b_authorized": true,
+  "games": 3213,
+  "postseason": 232,
+  "population_progress": {
+    "NCAA_TOURNAMENT": {
+      "games": 66,
+      "exact_venue": 66,
+      "site_known": 66,
+      "controlled_round": 63,
+      "source_round": 66
+    },
+    "NIT": {
+      "games": 40,
+      "exact_venue": 35,
+      "site_known": 35,
+      "controlled_round": 2,
+      "source_round": 23
+    }
+  },
+  "active_ncaa_nit_rows": 17,
+  "unworked_conference": 121,
+  "unworked_other_postseason": 5,
+  "review_records": 12,
+  "card_approved": true,
+  "model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+  "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+  "approval_sha256": "6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952",
+  "scope": "22 historical NIT residuals through 1989 addressed: 3 exact venues, 7 H/A/N, 22 historical round descriptions including 1969 championship. Non-NCAA standardized round is Championship or blank per validator. 1957 St Bonaventure score and 1962 Providence date discrepancies preserved; 1960 Dayton score agrees. Official 1957 and 1981 archive screenshots successful, other screenshot transport limited; corroborated institutional evidence retained. All prior bytes, games, NCAA and regular-season rows and card preserved.",
+  "next_action": "Complete 17 modern NIT residuals, 2002–2018, including five remaining buildings, H/A/N and source rounds; then conference tournament reference."
+}
