@@ -1,41 +1,53 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-recover-stage2-display-0002",
+  "request_id": "east-carolina-stage2-current-main-refresh-0001",
   "school_key": "east-carolina",
-  "operation": "RECOVER",
-  "previous_control_state_commit": "cbf052c6411d90f9bee322f4b86e695159569ab5",
-  "previous_control_state_sha256": "034bfd56ab26f7ce61597df3edbefde00901d67077bd6d2e6408b88484594e4f",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "48ada5af3d3c174752e3f1f0bcd69a90832c6e3a",
+  "previous_control_state_sha256": "779e9e6de83281a1413b4e6344fc8b1f6a57c829b5e0106e55c56b4e4b76688c",
   "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "creation_provenance": {
-    "origin": "Control Center bounded repair PR #884 exact-head CI PASS, exact ECU isolated adoption and independent verification PASS (run 52543497150), guarded two-parent merge authenticated. Original state blob unchanged from previous recovery request.",
-    "authorization": "Explicit Control Center bounded recovery repair authorization; adopt exact published transaction with original write-ahead and semantic proofs, independent verification under repaired runtime. No replay, reset, new historical authority or owner gates."
+    "origin": "ECU live recovery checkpoint 1233 fresh verification PASS. Exact repair PR 884, eight tooling/test paths disjoint from 11 target paths. Exact downstream refresh authority rehearsed.",
+    "authorization": "Existing Control Center bounded recovery repair authorization and persistent Stage 2 authority; delegated disjoint-path refresh only, no historical changes or owner gates."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
-    "recovery": true
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "recovery": {
-    "abandoned_request_id": "east-carolina-stage2-display-0001",
-    "lock_commit": "843168f569b9dfe46a7f1b035c261a1ae53c8be3",
-    "target_branch": "data/east-carolina-onboarding",
-    "tooling_advance": {
-      "original_main_sha": "2cb6898d6aee66d07a56f7d1de0ffe4563a65691",
-      "runtime_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
-      "repair_head_sha": "de552910cb7b4639c284fdf9afcccdaef513e670",
-      "changed_paths": [
-        "tests/test_unknown_home_chronology_recovery.py",
-        "tools/onboard_school.py",
-        "tools/onboarding_plan.py",
-        "tools/plan_home_chronology_remediation.py",
-        "tools/remote_implementation_io.py",
-        "tools/remote_implementation_runner.py",
-        "tools/remote_implementation_stage2_census.py",
-        "tools/remote_implementation_verify.py"
-      ]
-    }
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "c4f58407178119cb8f25c1b13a0f80b6ca772e97",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-phase0-0001/successor-manifest.json",
+    "sha256": "eeaef9d45e529a6f4c096494569690a92725a0ce53219b77cf396cf01fe51977"
+  },
+  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
+  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-display-0001/successor-manifest.json",
+    "sha256": "786e3c0307cb9cb3f02b8f75fd84b9cb005793c5a64f029710c6a58d69dbb4bd"
+  },
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Owner Stage 2 and bounded recovery repair authority. Authenticated original main 2cb6898d6aee66d07a56f7d1de0ffe4563a65691, live main f2f259952d3934372de65a2ccb37eac45b4e5af8, target c4f58407178119cb8f25c1b13a0f80b6ca772e97; 11 target paths, eight main tooling/test paths, intersection empty. Permanent fresh verification required."
   }
 }
