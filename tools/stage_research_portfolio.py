@@ -1056,6 +1056,41 @@ def _settled_frozen_venue_registration_evidence(local: dict[str, str]) -> bool:
         )
     ):
         return False
+    # A physical-only per-game relationship is an accepted building identity,
+    # not an accepted HOME/AWAY/NEUTRAL classification.  Research can bind
+    # this relationship to a season and a single documented game rather than
+    # use the older EXACT_GAME_SET vocabulary.  Require the explicit frozen
+    # acceptance, exact game/date scope and documentary reference; leave the
+    # ordinary current-main key/name/locality collision checks in force.
+    if local.get("relationship_type", "").strip() == "PER_GAME_PHYSICAL_VENUE_ASSIGNMENT":
+        notes = local.get("notes", "")
+        basis = local.get("source_basis", "")
+        match = re.search(
+            r"Accepted exact physical venue for ([A-Za-z0-9_-]+); H/A/N remains UNKNOWN\.",
+            notes, re.IGNORECASE,
+        )
+        date = local.get("first_assigned_game", "").strip()
+        season = local.get("relationship_start", "").strip()
+        try:
+            parsed = dt.date.fromisoformat(date)
+            start = int(season[:4])
+        except (ValueError, TypeError):
+            return False
+        return (
+            local.get("site_rule", "").strip() == "UNKNOWN"
+            and local.get("relationship_date_precision", "").strip() == "SEASON"
+            and local.get("games_currently_assigned", "").strip() == "1"
+            and re.fullmatch(r"[0-9]{4}-[0-9]{4}", season) is not None
+            and season == f"{start:04d}-{start + 1:04d}"
+            and season == local.get("relationship_end", "").strip()
+            and date == parsed.isoformat()
+            and date == local.get("last_assigned_game", "").strip()
+            and dt.date(start, 7, 1) <= parsed <= dt.date(start + 1, 6, 30)
+            and match is not None
+            and re.search(r"\.json#" + re.escape(match.group(1)) + r"(?![A-Za-z0-9_-])", basis) is not None
+            and "physical-only assignment, not classified relationship" in notes.casefold()
+            and "global venue registration pending current-main rebase" in notes.casefold()
+        )
     if local.get("relationship_date_precision", "").strip() != "EXACT_GAME_SET":
         return False
     if local.get("relationship_type", "").strip() not in {
