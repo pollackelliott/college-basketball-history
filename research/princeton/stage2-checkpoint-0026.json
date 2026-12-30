@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": 2,
+  "checkpoint": "0026",
+  "status": "OPPONENT_ADJUDICATION_IN_PROGRESS",
+  "parent_stage1_commit": "b3886e29b93f7a6c96ca027c36f813e0699c6927",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "stage1_ledger": {
+    "path": "research/princeton/structured-stage1-ledger.csv",
+    "git_blob": "c0b1a28d09cec65377af3f9977d23bdc09ac5224"
+  },
+  "program_registry": {
+    "path": "data/reference/programs.csv",
+    "base_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+    "current_blob": "cf52ed476aed357b3172c16cb573c53b290948db"
+  },
+  "peer_mapping_inputs": [
+    {
+      "path": "schools/rutgers/opponents.csv",
+      "blob": "afb83a9f86c983be6d5c4a10bfcd7b6c6f95bc51"
+    },
+    {
+      "path": "schools/duke/opponents.csv",
+      "blob": "eddeafd830a4a6663030ddae196a79d1aee550e0"
+    },
+    {
+      "path": "schools/charlotte/opponents.csv",
+      "blob": "784215e59c959508a3dc2acae2b5ff78354e9d55"
+    }
+  ],
+  "candidate_census": {
+    "path": "research/princeton/stage2-opponent-candidate-census.csv",
+    "commit": "5b008199d87bb67c783685711ec83f5204e9e3a7",
+    "git_blob": "2eeb364220ef1d300c1cfdd1e271e2688f5cf03b",
+    "readback_exact": true
+  },
+  "counts": {
+    "games": 3014,
+    "source_labels": 708,
+    "source_label_candidates": {
+      "UNMAPPED": {
+        "labels": 131,
+        "games": 201
+      },
+      "CONTEXT_REVIEW": {
+        "labels": 90,
+        "games": 846
+      },
+      "EXACT_REGISTRY_CANDIDATE": {
+        "labels": 413,
+        "games": 1762
+      },
+      "PEER_MAPPING_CANDIDATE": {
+        "labels": 73,
+        "games": 204
+      },
+      "CONFLICT_REVIEW": {
+        "labels": 1,
+        "games": 1
+      }
+    }
+  },
+  "historical_authority_note": "No final opponent mappings asserted by this mechanical candidate census. Exact registry and previously accepted peer candidates are distinct evidence classes. Ambiguous/conflicting labels and historical identity variants require contextual adjudication. Current-D1 classification anchored to original Research base. No global registry writes.",
+  "next_action": "Resolve founding opponent lineage or preserve distinct historical identity under convergence policy; perform full canonical consistency and game-level join, review supported source site notation, serialize Stage 2 authoring capsule, independent verification, stop at Stage 3A authorization.",
+  "parent_registration_commit": "6e3045b1a85861c8ac1e5a7bd185c23d0a574530",
+  "adjudication": {
+    "path": "research/princeton/stage2-opponent-adjudication-0026.csv",
+    "commit": "c50877a8267ff764d86cd337ce1db393028e3cc1",
+    "git_blob": "6feacba77d461eecc3addad7f7a3460cd02bff2a",
+    "readback_exact": true
+  },
+  "resolution_counts": {
+    "resolved_labels": 707,
+    "resolved_games": 3013,
+    "pending_labels": 1,
+    "pending_games": 1
+  },
+  "identity_evidence": [
+    "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-records-vs-division-i-opponents",
+    "https://cubuffs.com/sports/mbball/opponent-history/princeton/216",
+    "https://goprincetontigers.com/news/2024/11/15/mens-basketball-falls-to-loyola-chicago-73-68",
+    "https://goprincetontigers.com/sports/mbball/opponent-history",
+    "https://goprincetontigers.com/news/2009/6/12/3749695",
+    "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49",
+    "https://findingaids.library.nyu.edu/cbh/arms_1985_055_brooklyn_collegiate_polytechnic/all/",
+    "https://www.cmu.edu/about/history",
+    "https://unionathletics.com/news/1999/1/1/news_1642.aspx",
+    "https://www.widener.edu/about/strategy-mission-history"
+  ],
+  "material_exceptions": [
+    "Colorado and Loyola peer candidates corrected by official evidence. Princeton ALUMNI must never inherit Duke Alumni identity. Hold ambiguous historical institution lineage and war-era x markers for next bounded pass. Institutional series table contains aggregate inconsistencies; use as identity support, not count authority.",
+    "Carnegie Tech/Mellon consolidated locally; multiple peer keys preserved as integration note. Brooklyn Poly college explicitly separate from Poly Prep and NYU during game dates. Pennsylvania Military predecessor of Widener, established historical key retained. Cornell/Rider/Lafayette x markers are arena chronology evidence.",
+    "Maintain source-specific identities for obscure teams where exact genealogy is not established; no current D1 attachment by name similarity. New York Coast Guard and Ellis Island Coast Guard have different source designations in same season. St John's Military not automatically mapped to a similarly named military academy. Final unresolved NJ State Schools potentially linked to TCNJ via normal/model school historical lineage; exact athletic-team continuity not established."
+  ],
+  "historical_identity_evidence": {
+    "peer_registry_pins": [
+      {
+        "path": "schools/st-john-s/opponents.csv",
+        "blob": "0b929d496bed9f967c126fd83fac6b7073fa4c55"
+      },
+      {
+        "path": "schools/virginia/opponents.csv",
+        "blob": "d48a420354ef2150e01c94776b67f40581c4ea8c"
+      },
+      {
+        "path": "schools/syracuse/opponents.csv",
+        "blob": "259c468c34d633a22a4b08e3fb877eaf36f3962f"
+      },
+      {
+        "path": "schools/pittsburgh/opponents.csv",
+        "blob": "1a278ea5755cf1621b67ff2adaf6c7620ac65b22"
+      }
+    ],
+    "remaining_question": {
+      "label": "N.J. State Schools",
+      "candidate": "New Jersey State Normal and Model Schools at Trenton",
+      "possible_successor_key": "trenton-state",
+      "sources": [
+        "https://goprincetontigers.com/news/2000/5/23/593523",
+        "https://atom.tcnj.edu/index.php/TCNJ018-New-Jersey-State-Normal-and-Model-Schools-Collection",
+        "https://atom.tcnj.edu/index.php/Trenton%2C-N-J?onlyDirect=1"
+      ],
+      "note": "Trenton and institutional naming corroborated; normal school and model school are documented together; exact team membership or competitive varsity lineage not shown. Preserve distinct source label pending final bounded review."
+    }
+  }
+}
