@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": 2,
+  "checkpoint": "0028",
+  "status": "COMPLETE",
+  "parent_stage1_commit": "b3886e29b93f7a6c96ca027c36f813e0699c6927",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "stage1_ledger": {
+    "path": "research/princeton/structured-stage1-ledger.csv",
+    "git_blob": "c0b1a28d09cec65377af3f9977d23bdc09ac5224"
+  },
+  "program_registry": {
+    "path": "data/reference/programs.csv",
+    "base_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+    "current_blob": "cf52ed476aed357b3172c16cb573c53b290948db"
+  },
+  "peer_mapping_inputs": [
+    {
+      "path": "schools/rutgers/opponents.csv",
+      "blob": "afb83a9f86c983be6d5c4a10bfcd7b6c6f95bc51"
+    },
+    {
+      "path": "schools/duke/opponents.csv",
+      "blob": "eddeafd830a4a6663030ddae196a79d1aee550e0"
+    },
+    {
+      "path": "schools/charlotte/opponents.csv",
+      "blob": "784215e59c959508a3dc2acae2b5ff78354e9d55"
+    }
+  ],
+  "candidate_census": {
+    "path": "research/princeton/stage2-opponent-candidate-census.csv",
+    "commit": "5b008199d87bb67c783685711ec83f5204e9e3a7",
+    "git_blob": "2eeb364220ef1d300c1cfdd1e271e2688f5cf03b",
+    "readback_exact": true
+  },
+  "counts": {
+    "games": 3014,
+    "source_labels": 708,
+    "distinct_opponents": 306,
+    "current_d1_opponents": 209,
+    "non_d1_opponents": 97,
+    "non_d1_games": 275,
+    "unresolved": 0,
+    "site_types": {
+      "AWAY": 1235,
+      "HOME": 1279,
+      "UNKNOWN": 498,
+      "NEUTRAL": 2
+    }
+  },
+  "historical_authority_note": "No final opponent mappings asserted by this mechanical candidate census. Exact registry and previously accepted peer candidates are distinct evidence classes. Ambiguous/conflicting labels and historical identity variants require contextual adjudication. Current-D1 classification anchored to original Research base. No global registry writes.",
+  "next_action": "STOP at Stage 2 COMPLETE. Await owner authorization for Stage 3A-0. Invoke permanent tools/research_stage3a0.py on exact structured Stage 2 ledger or supported checkpoint with authenticated main SHA; no historical research or manual census substitution. Preserve Stage 1 approvals, opponent authoring table and site evidence.",
+  "parent_registration_commit": "3034e6443bd94906f51ebc0fbb3ad2e280b311fb",
+  "adjudication": {
+    "path": "research/princeton/stage2-opponent-adjudication-0026.csv",
+    "commit": "c50877a8267ff764d86cd337ce1db393028e3cc1",
+    "git_blob": "6feacba77d461eecc3addad7f7a3460cd02bff2a",
+    "readback_exact": true
+  },
+  "resolution_counts": {
+    "resolved_labels": 708,
+    "resolved_games": 3014,
+    "pending_labels": 0,
+    "pending_games": 0
+  },
+  "identity_evidence": [
+    "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-records-vs-division-i-opponents",
+    "https://cubuffs.com/sports/mbball/opponent-history/princeton/216",
+    "https://goprincetontigers.com/news/2024/11/15/mens-basketball-falls-to-loyola-chicago-73-68",
+    "https://goprincetontigers.com/sports/mbball/opponent-history",
+    "https://goprincetontigers.com/news/2009/6/12/3749695",
+    "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49",
+    "https://findingaids.library.nyu.edu/cbh/arms_1985_055_brooklyn_collegiate_polytechnic/all/",
+    "https://www.cmu.edu/about/history",
+    "https://unionathletics.com/news/1999/1/1/news_1642.aspx",
+    "https://www.widener.edu/about/strategy-mission-history"
+  ],
+  "material_exceptions": [
+    "Colorado and Loyola peer candidates corrected by official evidence. Princeton ALUMNI must never inherit Duke Alumni identity. Hold ambiguous historical institution lineage and war-era x markers for next bounded pass. Institutional series table contains aggregate inconsistencies; use as identity support, not count authority.",
+    "Carnegie Tech/Mellon consolidated locally; multiple peer keys preserved as integration note. Brooklyn Poly college explicitly separate from Poly Prep and NYU during game dates. Pennsylvania Military predecessor of Widener, established historical key retained. Cornell/Rider/Lafayette x markers are arena chronology evidence.",
+    "Maintain source-specific identities for obscure teams where exact genealogy is not established; no current D1 attachment by name similarity. New York Coast Guard and Ellis Island Coast Guard have different source designations in same season. St John's Military not automatically mapped to a similarly named military academy. Final unresolved NJ State Schools potentially linked to TCNJ via normal/model school historical lineage; exact athletic-team continuity not established."
+  ],
+  "historical_identity_evidence": {
+    "peer_registry_pins": [
+      {
+        "path": "schools/st-john-s/opponents.csv",
+        "blob": "0b929d496bed9f967c126fd83fac6b7073fa4c55"
+      },
+      {
+        "path": "schools/virginia/opponents.csv",
+        "blob": "d48a420354ef2150e01c94776b67f40581c4ea8c"
+      },
+      {
+        "path": "schools/syracuse/opponents.csv",
+        "blob": "259c468c34d633a22a4b08e3fb877eaf36f3962f"
+      },
+      {
+        "path": "schools/pittsburgh/opponents.csv",
+        "blob": "1a278ea5755cf1621b67ff2adaf6c7620ac65b22"
+      }
+    ],
+    "remaining_question": {
+      "label": "N.J. State Schools",
+      "candidate": "New Jersey State Normal and Model Schools at Trenton",
+      "possible_successor_key": "trenton-state",
+      "sources": [
+        "https://goprincetontigers.com/news/2000/5/23/593523",
+        "https://atom.tcnj.edu/index.php/TCNJ018-New-Jersey-State-Normal-and-Model-Schools-Collection",
+        "https://atom.tcnj.edu/index.php/Trenton%2C-N-J?onlyDirect=1"
+      ],
+      "note": "Trenton and institutional naming corroborated; normal school and model school are documented together; exact team membership or competitive varsity lineage not shown. Preserve distinct source label pending final bounded review."
+    }
+  },
+  "opponent_authoring": {
+    "path": "research/princeton/stage4-authoring/opponents.csv",
+    "commit": "786775473bc902bcabdc83d4616d40fbdb7f6b84",
+    "git_blob": "1bfe6dc46e25489fd7013bad7368e29286ba010e",
+    "readback_exact": true
+  },
+  "structured_stage2_ledger": {
+    "path": "research/princeton/structured-stage2-ledger.csv",
+    "commit": "f4777325e69f4afebe964de480989164dcd0959d",
+    "git_blob": "6bb627a7b70ae9f84ef16e56e291c82083872f97",
+    "readback_exact": true
+  },
+  "founding_opponent_disposition": "Princeton first-game source names New Jersey State Schools at Trenton. TCNJ archives document Normal and Model Schools educational lineage but not athletic-team continuity. Princeton's Jan 25 2013 TCNJ preview explicitly identifies its fifth TCNJ meeting, prior four all at Jadwin, providing positive reason not to merge the 1901 game into that modern series. Preserve separate historical identity; https://goprincetontigers.com/news/2013/1/25/206076061 ; https://atom.tcnj.edu/index.php/TCNJ018-New-Jersey-State-Normal-and-Model-Schools-Collection ; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09",
+  "site_notation": {
+    "source": "https://goprincetontigers.com/news/2009/6/12/3749695",
+    "scope": "Historical unmarked regular-season rows through 2018-19 with preserved casing; home CAPS, mixed-case away, event/footnote exceptions excluded. Explicit accepted Stage 1 site decisions preserved. Modern 2019-20 onward case reliability requires Stage 3A-1 schedule verification; source shows conflicting case e.g. 2025-26 Penn twice uppercase. No geography-based assignment.",
+    "counts": {
+      "AWAY": 1235,
+      "HOME": 1279,
+      "UNKNOWN": 498,
+      "NEUTRAL": 2
+    }
+  },
+  "stage2_complete": true,
+  "ordinary_stage2_contract_acceptance": {
+    "status": "PASS",
+    "method": "Separate exact-blob mechanical replay of ordinary Stage 2 authoring contract; no standalone permanent executable acceptance claimed.",
+    "policy_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+    "verification": {
+      "parent_checkpoint_blob": "5956edcd66ad1183061ce85247cf7842815e6f70",
+      "stage1_ledger_blob": "c0b1a28d09cec65377af3f9977d23bdc09ac5224",
+      "structured_stage2_ledger_blob": "6bb627a7b70ae9f84ef16e56e291c82083872f97",
+      "opponent_authoring_blob": "1bfe6dc46e25489fd7013bad7368e29286ba010e",
+      "registry_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+      "unchanged_stage1_columns": 23,
+      "game_rows": 3014,
+      "source_labels": 708,
+      "distinct_identities": 306,
+      "current_d1": 209,
+      "non_d1": 97,
+      "wins": 1859,
+      "losses": 1155,
+      "unresolved_identity_rows": 0,
+      "error_count": 0,
+      "site_types": {
+        "AWAY": 1235,
+        "HOME": 1279,
+        "UNKNOWN": 498,
+        "NEUTRAL": 2
+      }
+    }
+  }
+}
