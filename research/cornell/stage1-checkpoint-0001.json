@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 1,
+  "checkpoint": "0001",
+  "status": "INCOMPLETE_SOURCE_INVENTORY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "ordinary_research_eligible": true,
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "source_sample_rows": 10,
+    "fully_sampled_season_pages": 2,
+    "other_active_season_pages_pending_full_capture": 125,
+    "season_calendar_slots": 128,
+    "reported_games": 2880
+  },
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "members": [
+    "stage4-authoring/institutional-scope.json",
+    "stage1-source-inventory-0001.json",
+    "stage1-source-sample-0001.json"
+  ],
+  "next_action": "Retrieve official direct season pages in bounded batches or available authorized bulk transport; preserve literal rows and season claims; confirm 2020-21 dormancy. Mechanically reconcile complete ledger before any Stage 1 closeout. No Stage 2."
+}
