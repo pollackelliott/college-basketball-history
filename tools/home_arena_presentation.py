@@ -333,7 +333,8 @@ def rebase_approved_model(model, bindings):
     for row in rebased["rows"]:
         source = row["venue_id"]
         matches = [item["final_venue_id"] for item in bindings
-                   if source in (item["research_venue_key"], item["research_venue_id"])]
+                   if source in (item["research_venue_key"], item["research_venue_id"],
+                                 item.get("approved_card_research_key"))]
         require(len(matches) == 1 and re.fullmatch(r"VEN-\d+", matches[0]),
                 "approved arena physical identity not uniquely rebound: " + source)
         mapping[source] = matches[0]

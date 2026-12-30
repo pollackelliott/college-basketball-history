@@ -44,6 +44,62 @@ def _principal_by_identity(school, rows, *, registered):
     return result
 
 
+def _preserved_ledger_keys(row):
+    """Only the explicit immutable ledger-key declaration, never a name guess."""
+    match = re.match(r"Preserved ledger venue keys: ([a-z0-9-]+(?:; [a-z0-9-]+)*)\. ",
+                     row.get("notes", ""))
+    if not match:
+        return set()
+    keys = match.group(1).split("; ")
+    if len(keys) != len(set(keys)):
+        raise ValueError("duplicate preserved ledger key")
+    return set(keys)
+
+
+def _card_key_bindings(model, bindings, rows, registry_rows, *, staged):
+    """Resolve old approved card keys only via unique preserved ledger declarations.
+
+    Ordinary exact key/ID mappings remain unchanged. The input rows must be
+    authenticated frozen or hash-bound staged ledger bytes. A declaration
+    must include the actual Research ledger key, not merely the proposed alias.
+    """
+    result = [dict(item) for item in bindings]
+    key_field = "final_venue_key" if staged else "research_venue_key"
+    id_field = "final_venue_id" if staged else "research_venue_id"
+    for item in result:
+        item.pop("approved_card_research_key", None)
+    for card_row in model["rows"]:
+        source = card_row["venue_id"]
+        direct = [item for item in result if source in
+                  (item["research_venue_key"], item["research_venue_id"])]
+        if direct:
+            continue
+        if not re.fullmatch(r"[a-z0-9-]+", source):
+            raise ValueError("invalid preserved approved card key: " + source)
+        if any(source == r.get("venue_key", "").strip() for r in registry_rows + rows):
+            raise ValueError("approved card key collides with physical identity: " + source)
+        declared = [r for r in rows if source in _preserved_ledger_keys(r)]
+        candidates = [item for item in result if declared and all(
+            r.get("venue_key", "").strip() == item[key_field]
+            and r.get("venue_id", "").strip() == item[id_field]
+            and item["research_venue_key"] in _preserved_ledger_keys(r)
+            for r in declared)]
+        if len(candidates) != 1:
+            raise ValueError("approved arena physical identity not uniquely rebound: " + source)
+        item = candidates[0]
+        if "approved_card_research_key" in item:
+            raise ValueError("multiple approved card keys for one physical identity")
+        principal = [r for r in rows if r.get("venue_key", "").strip() == item[key_field]
+                     and project_primary_rows(r["source_program_key"], [r],
+                                              strict=True, require_registered=staged)]
+        if not principal or any(source not in _preserved_ledger_keys(r)
+                                or item["research_venue_key"] not in _preserved_ledger_keys(r)
+                                for r in principal):
+            raise ValueError("inconsistent preserved approved card key: " + source)
+        item["approved_card_research_key"] = source
+    return result
+
+
 def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
                          frozen_venues_bytes, staged_venues_bytes, registry_rows,
                          venue_mappings):
@@ -120,7 +176,13 @@ def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
     from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model
     card = read_card_authority(source_notes_bytes.decode("utf-8-sig"), school_key)
     if card is not None:
-        rebase_approved_model(validate_card_authority(card, school_key), list(bindings.values()))
+        model = validate_card_authority(card, school_key)
+        original_bindings = list(bindings.values())
+        with_keys = _card_key_bindings(model, original_bindings, frozen, registry_rows, staged=False)
+        if with_keys != _card_key_bindings(model, original_bindings, staged, registry_rows, staged=True):
+            raise ValueError("preserved approved card key changed during rebase")
+        bindings = {item["research_venue_key"]: item for item in with_keys}
+        rebase_approved_model(model, with_keys)
     final = accounting_report(resolved, staged, school_key=school_key,
                               research_base_sha=research_base_sha, required=True, require_registered=True)
     if final["status"] != "MECHANICALLY_READY":
@@ -166,7 +228,8 @@ def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
     mapping = {}
     used_ids, used_keys = set(), set()
     for item in bindings:
-        if (not isinstance(item, dict) or set(item) != {"research_venue_key", "research_venue_id", "final_venue_key", "final_venue_id"}
+        fields = {"research_venue_key", "research_venue_id", "final_venue_key", "final_venue_id"}
+        if (not isinstance(item, dict) or set(item) not in (fields, fields | {"approved_card_research_key"})
                 or any(not isinstance(v, str) for v in item.values())):
             raise ValueError("invalid chronology physical binding")
         key, target, vid = (item[k] for k in ("research_venue_key", "final_venue_key", "final_venue_id"))
@@ -183,6 +246,15 @@ def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
     resolved = copy.deepcopy(original)
     staged = _rows(staged_venues_bytes)
     actual = _principal_by_identity(school_key, staged, registered=True)
+    from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model
+    card = read_card_authority(source_notes_bytes.decode("utf-8-sig"), school_key)
+    if card is not None:
+        model = validate_card_authority(card, school_key)
+        if bindings != _card_key_bindings(model, bindings, staged, registry_rows, staged=True):
+            raise ValueError("preserved approved card key proof mismatch")
+        rebase_approved_model(model, bindings)
+    elif any("approved_card_research_key" in item for item in bindings):
+        raise ValueError("preserved approved card key lacks card authority")
     for record in resolved["principal_relationships"]:
         identity = record["identity"]
         item = mapping[identity[1]]

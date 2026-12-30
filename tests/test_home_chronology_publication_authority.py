@@ -136,6 +136,68 @@ class PublicationAuthorityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "registry mismatch"):
             self.verify(proof)
 
+    def preserved_card_fixture(self):
+        import hashlib
+        import json
+        from home_arena_presentation import make_card_authority, card_authority_block, preview_text
+        def card_row(vid, name, years, start):
+            return dict(venue_id=vid, name=name, years=years, start_year=start,
+                        current=False, role="primary", former_names=[], alternate_names=[])
+        model = {"rows": [card_row("original-a", "Original A", "1950–1960; 1970–1980", 1950),
+                          card_row("arena-b", "Arena B", "1960–1970", 1960)], "note": ""}
+        model_raw = json.dumps(model, ensure_ascii=False).encode()
+        approval = json.dumps(dict(exact_text="Approved", approved_checkpoint="0025",
+            model_sha256=hashlib.sha256(model_raw).hexdigest(),
+            preview_sha256=hashlib.sha256(preview_text(model).encode()).hexdigest())).encode()
+        authority = make_card_authority(self.school, model_raw, approval)
+        for rows in (self.frozen, self.staged):
+            for index in (0, 2):
+                rows[index]["notes"] = "Preserved ledger venue keys: original-a; provisional-a. Accepted."
+        return model, (accounting_block(self.declaration) + card_authority_block(authority)).encode()
+
+    def test_preserved_approved_card_key_round_trip(self):
+        from home_arena_presentation import preview_text, rebase_approved_model
+        model, source = self.preserved_card_fixture()
+        proof = self.prove(source_notes_bytes=source)
+        binding = next(b for b in proof["physical_bindings"] if b["research_venue_key"] == "provisional-a")
+        self.assertEqual(binding["approved_card_research_key"], "original-a")
+        self.assertEqual(binding["final_venue_id"], "VEN-000001")
+        self.assertEqual(self.verify(proof, source_notes_bytes=source), proof["resolved_accounting"])
+        self.assertEqual(preview_text(rebase_approved_model(model, proof["physical_bindings"])), preview_text(model))
+
+    def test_preserved_approved_card_key_missing_or_wrong_identity_fails(self):
+        _, source = self.preserved_card_fixture()
+        for row in self.frozen:
+            row["notes"] = "Unstructured reference to original-a"
+        with self.assertRaisesRegex(ValueError, "not uniquely rebound"):
+            self.prove(source_notes_bytes=source)
+
+    def test_preserved_approved_card_key_ambiguous_fails(self):
+        _, source = self.preserved_card_fixture()
+        self.frozen[1]["notes"] = "Preserved ledger venue keys: original-a; arena-b. Accepted."
+        with self.assertRaisesRegex(ValueError, "not uniquely rebound"):
+            self.prove(source_notes_bytes=source)
+
+    def test_preserved_approved_card_key_registered_collision_fails(self):
+        _, source = self.preserved_card_fixture()
+        self.registry.append({"venue_key": "original-a", "venue_id": "VEN-000099"})
+        with self.assertRaisesRegex(ValueError, "collides"):
+            self.prove(source_notes_bytes=source)
+
+    def test_preserved_approved_card_key_changed_in_stage_fails(self):
+        _, source = self.preserved_card_fixture()
+        self.staged[2]["notes"] = "Preserved ledger venue keys: provisional-a. Accepted."
+        with self.assertRaisesRegex(ValueError, "inconsistent"):
+            self.prove(source_notes_bytes=source)
+
+    def test_preserved_approved_card_key_forged_binding_fails(self):
+        _, source = self.preserved_card_fixture()
+        proof = self.prove(source_notes_bytes=source)
+        binding = next(b for b in proof["physical_bindings"] if b["research_venue_key"] == "provisional-a")
+        binding["approved_card_research_key"] = "invented"
+        with self.assertRaisesRegex(ValueError, "proof mismatch"):
+            self.verify(proof, source_notes_bytes=source)
+
     def test_empty_accounted_population_explicit(self):
         self.frozen[0]["relationship_type"] = "OCCASIONAL_HOME"
         self.staged[0]["relationship_type"] = "OCCASIONAL_HOME"
