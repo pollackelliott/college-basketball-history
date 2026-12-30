@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-release-readiness-0001",
+  "request_id": "east-carolina-release-preview-0001",
   "school_key": "east-carolina",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "a831bc897b186849400358f1f55d1e5a47ff5dfa",
-  "previous_control_state_sha256": "e02ccbf007fba72e5b39632f41be9895102706bab9294a0fac1c061688148cef",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "29328bd245b038734b7bab9805596fa5ec813a29",
+  "previous_control_state_sha256": "e21a870dbdb570bb9abdf260be1130e3c43f54c94e74a052567fe43f3f6e2080",
   "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
   "creation_provenance": {
-    "origin": "Owner Continue after independently verified ECU sealed apply checkpoint 1240 a831bc897b186849400358f1f55d1e5a47ff5dfa.",
-    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+    "origin": "Independently verified ECU release readiness checkpoint 1241 29328bd245b038734b7bab9805596fa5ec813a29; exact packet-created PR #886.",
+    "authorization": "Existing owner-authorized release preparation through Owner Gate 2 readiness only. No merge or Production authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/east-carolina-onboarding",
   "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-apply-0001/successor-manifest.json",
-    "sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "a48c1e93c790bcda52cc4f69b057fc2bd38e83cca54b2c8fbb534008e6860593"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "a7a206dc35705b7733eab3e9b55a03c34c13c48160d75b05a9d4ce2e73d65d7a"
   },
   "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
   "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "east-carolina-release-preview-0001"
-  }
+  "pr_number": 886
 }
