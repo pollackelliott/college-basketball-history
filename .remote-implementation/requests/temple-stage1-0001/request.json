@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "creation_provenance": {
+    "authorization": "Control Center: TEMPLE IMPLEMENTATION AUTHORIZED. Owner Continue. Read-only permanent Stage 1 inventory; no Phase 0, gate or release authority.",
+    "origin": "Temple immutable Research Freeze 0072, registration 75687edff6a2006d03270d5eb6ec23de07e6c8b7; owner-uploaded exact Git transport SHA-256 authenticated; ECU independently complete at 1248."
+  },
+  "expected_protected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "d825dfdfa6ffc88c9234d44e22b88222b953879a",
+  "previous_control_state_sha256": "41456add1cb2eb258b772dcecd3b52c770d2eb104a8b3b3e0e6d25e1e98a76b2",
+  "request_id": "temple-stage1-0001",
+  "research_checkpoint": {
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+    "transport": {
+      "commit_sha": "57c088fa59119a7d942fd44ee02ea9eb7a7f7fda",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "temple-freeze-0072.part-",
+      "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9"
+    }
+  },
+  "schema_version": 1,
+  "school_key": "temple"
+}
