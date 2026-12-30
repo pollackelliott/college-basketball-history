@@ -1,0 +1,80 @@
+{
+  "approved_home_arena_presentation": {
+    "approved_model_sha256": "89ef11df78cd52164fe860d0ea48d44488ebcf5ab88bbe2db749b7b93aa5435d",
+    "desktop_mobile_equivalence": "FAIL",
+    "detail": "actual rendered arena identities/order/names/ranges differ",
+    "model_sha256": "f201cbb62fb8e93e9b95251398d1358c12b3fba202af556721d732a71026870a",
+    "preview_sha256": "8c8055b2783d8fccc4ec1bfa5e8dbf026dac9a68261a086ad308d02cb2f0b483",
+    "rebased_model": {
+      "note": "",
+      "rows": [
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [
+            "Campus Building"
+          ],
+          "name": "Wright Gymnasium",
+          "role": "primary",
+          "start_year": 0,
+          "venue_id": "VEN-001288",
+          "years": "Unknown–1952"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Christenbury Memorial Gymnasium",
+          "role": "primary",
+          "start_year": 1952,
+          "venue_id": "VEN-001289",
+          "years": "1952–1967"
+        },
+        {
+          "alternate_names": [],
+          "current": true,
+          "former_names": [],
+          "name": "Williams Arena at Minges Coliseum",
+          "role": "primary",
+          "start_year": 1967,
+          "venue_id": "VEN-000742",
+          "years": "1967–Present"
+        }
+      ]
+    },
+    "ref": "728126737be108845dfe47b29d5df50522d426cb",
+    "rows": 3,
+    "school_key": "east-carolina",
+    "status": "CORRECTION_REQUIRED"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "90107d453d0ecf1818291abb6f3e551ac24871cdfcb348f7176b7afc933c7e11",
+  "pr_created_by_runner": false,
+  "pr_number": 886,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/886",
+  "preview_deployment_id": 8940912856,
+  "preview_deployment_sha": "728126737be108845dfe47b29d5df50522d426cb",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-p4awbuoq2-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "78a1f46761f640b5fb949e5b6f1282dc9f54d7b390e282c5630f80cb914a461c",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 3,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "readiness_checkpoint_sha256": "a48c1e93c790bcda52cc4f69b057fc2bd38e83cca54b2c8fbb534008e6860593",
+  "readiness_request_id": "east-carolina-release-readiness-0001",
+  "readiness_verification_sha256": "a7a206dc35705b7733eab3e9b55a03c34c13c48160d75b05a9d4ce2e73d65d7a",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "school_key": "east-carolina",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "728126737be108845dfe47b29d5df50522d426cb"
+}
