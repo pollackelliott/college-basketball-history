@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 1,
+  "checkpoint": "0002",
+  "status": "INCOMPLETE_SOURCE_CAPTURE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_checkpoint_commit": "f6ade232e6d961c67129a9444a63d6b4983f86fd",
+  "parent_checkpoint_blob": "148b6020582bf42894b5d764e9c31df5d515edcc",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "new_source_rows": 70,
+    "total_source_rows": 80,
+    "source_pages_captured": 7,
+    "active_pages_pending": 120,
+    "dormant_seasons_confirmed": 1
+  },
+  "source_page_census": [
+    {
+      "season": "1900-01",
+      "rows": 7,
+      "wins": 2,
+      "losses": 4,
+      "ties": 1
+    },
+    {
+      "season": "1901-02",
+      "rows": 10,
+      "wins": 5,
+      "losses": 5,
+      "ties": 0
+    },
+    {
+      "season": "1902-03",
+      "rows": 12,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0
+    },
+    {
+      "season": "1903-04",
+      "rows": 19,
+      "wins": 6,
+      "losses": 13,
+      "ties": 0
+    },
+    {
+      "season": "1904-05",
+      "rows": 22,
+      "wins": 5,
+      "losses": 17,
+      "ties": 0
+    }
+  ],
+  "dormant": {
+    "season": "2020-21",
+    "classification": "NO_INTERCOLLEGIATE_COMPETITION",
+    "evidence": "https://cornellbigred.com/news/2020/11/12/general-ivy-league-outlines-intercollegiate-athletics-plans-no-competition-for-winter-sports.aspx"
+  },
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "members": [
+    "stage1-source-rows-0002.json",
+    "stage1-source-sample-0001.json",
+    "stage1-source-inventory-0001.json",
+    "stage4-authoring/institutional-scope.json"
+  ],
+  "exceptions": [
+    "1903-04 November 27 Cortland YMCA is marked vs with Cortland location; literal notation not a resolved H/A/N decision.",
+    "1903-04 February 27 Williams 0-5 loss preserved as source claim; competitive inclusion not yet adjudicated.",
+    "Bulk HTTP access unavailable in previous turn; manual web extraction is slow and not complete."
+  ],
+  "next_action": "Continue full source capture beginning 1905-06; prioritize systematic bulk retrieval if available, then reconcile complete universe."
+}
