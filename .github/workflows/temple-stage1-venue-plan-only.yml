@@ -1,51 +1,50 @@
-name: Temple one-time read-only venue plan
+name: Temple Stage 1 venue maintenance Production proof
 on:
   push:
-    branches: [planning/temple-stage1-venue-plan]
-    paths: [.github/workflows/temple-stage1-venue-plan-only.yml]
+    branches:
+      - planning/temple-stage1-venue-plan
 permissions:
   contents: read
 jobs:
-  plan:
+  proof:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c29deec900c2281659e671985c0f8b336ddb464c
+          ref: a20a45a16d81ee02091fd485cc23c930c4744d9c
+          fetch-depth: 0
           persist-credentials: false
-      - name: Authenticate and execute permanent read-only planner
+      - name: Independent exact merged-tree and affected Production JSON proof
         shell: bash
         run: |
           set -euo pipefail
-          main=c29deec900c2281659e671985c0f8b336ddb464c
-          test "$(git rev-parse HEAD)" = "$main"
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$main"
-          test -z "$(git status --porcelain --untracked-files=all)"
-          spec=data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json
-          test ! -e "$spec"
-          mkdir -p "$(dirname "$spec")" "$RUNNER_TEMP/temple-venue-plan"
-          printf '%s' 'ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgIm1lcmdlcyI6IFsKICAgIHsKICAgICAgInN1cnZpdm9yX3ZlbnVlX2lkIjogIlZFTi0wMDAxNDkiLAogICAgICAiYWJzb3JiZWRfdmVudWVfaWQiOiAiVkVOLTAwMTAxNyIsCiAgICAgICJyZXNvbHV0aW9uX2Jhc2lzIjogIkNvbnRyb2wgQ2VudGVyIGV4cGxpY2l0bHkgYXV0aG9yaXplZCBhdCBUZW1wbGUgU3RhZ2UgMSBjaGVja3BvaW50IDEyNDk6IGNvbnNvbGlkYXRlIFZFTi0wMDEwMTcgaW50byBWRU4tMDAwMTQ5LCBzYW1lIHBoeXNpY2FsIEhvbm9sdWx1IEludGVybmF0aW9uYWwgQ2VudGVyIC8gTmVhbCBTLiBCbGFpc2RlbGwgQ2VudGVyLCBIb25vbHVsdSwgSEkuIFByZXNlcnZlIGFsbCBoaXN0b3JpY2FsIG5hbWVzLCBuYW1lIHBlcmlvZHMsIGdhbWVzLCBzb3VyY2UgZXZpZGVuY2UgYW5kIGFyZW5hLWNhcmQgYXV0aG9yaXR5OyBubyBnZW9ncmFwaHkgY29ycmVjdGlvbi4iCiAgICB9CiAgXSwKICAiZ2VvZ3JhcGh5X2NvcnJlY3Rpb25zIjogW10KfQo=' | base64 -d > "$spec"
-          echo "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6  $spec" | sha256sum -c -
-          cp "$spec" "$RUNNER_TEMP/temple-venue-plan/spec.json"
-          sha256sum tools/venue_identity_transaction.py | tee "$RUNNER_TEMP/temple-venue-plan/planner-tool-sha256.txt"
-          set +e
-          python3 tools/venue_identity_transaction.py plan "$spec" --output "$RUNNER_TEMP/temple-venue-plan/plan.json" 2>&1 | tee "$RUNNER_TEMP/temple-venue-plan/planner.log"
-          result=${PIPESTATUS[0]}
-          set -e
-          if test -f "$RUNNER_TEMP/temple-venue-plan/plan.json"; then
-            cat "$RUNNER_TEMP/temple-venue-plan/plan.json"
-            sha256sum "$RUNNER_TEMP/temple-venue-plan/plan.json"
-          fi
-          test "$(git rev-parse HEAD)" = "$main"
-          git diff --exit-code HEAD --
-          test "$(git status --porcelain --untracked-files=all)" = "?? $spec"
-          exit "$result"
-      - name: Preserve read-only plan evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: temple-honolulu-blaisdell-plan-c29deec9
-          path: ${{ runner.temp }}/temple-venue-plan/
-          if-no-files-found: error
-          retention-days: 14
+          test "$(git rev-parse HEAD)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
+          test "$(git rev-parse HEAD^{tree})" = "4766095fa099b2311597a856a07512e4dfd7e2c0"
+          test "$(git rev-parse HEAD^1)" = "c29deec900c2281659e671985c0f8b336ddb464c"
+          test "$(git rev-parse HEAD^2)" = "bb8d6924dc088104fa9d23f038ab36a27b8cff19"
+          python tools/validate_data.py
+          python tools/check_site_data_freshness.py
+          python - <<'PY'
+          import json, hashlib, subprocess, sys
+          from pathlib import Path
+          from urllib.parse import quote
+          sys.path.insert(0, "tools")
+          from release_school import remote_json, PRODUCTION_BASE
+          sha = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
+          expected = {
+              "saint-louis": "87354007852a0ad8595900863332fc3334573a76d9ae6dac5a3f7608a6717a6d",
+              "tennessee": "95e1d196b33faf3347ba7869f0a9e7ca0bd86ae3be6cd20fb698ecc5d0186247",
+              "tulsa": "16f2f4003a68a0b2c5844113b32e89e057d1a56cf537a2f4b3d4cc2ac6fc33f1",
+          }
+          paths = {"site/data/teams/" + k + ".json": v for k,v in expected.items()}
+          changed = set(subprocess.check_output(["git","diff","--name-only","HEAD^1","HEAD"],text=True).splitlines())
+          assert {p for p in changed if p.startswith("site/data/") and p.endswith(".json")} == set(paths)
+          for path, digest in paths.items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest() == digest, path
+          for path in sorted(set(paths) | {"site/data/manifest.json","site/data/programs.json","site/data/primary-home-history.json"}):
+              public = "/" + path.removeprefix("site/")
+              assert remote_json(PRODUCTION_BASE + public + "?release=" + quote(sha)) == json.loads(Path(path).read_bytes()), path
+              print("PRODUCTION_JSON_PASS", public)
+          assert subprocess.check_output(["git","ls-remote","origin","refs/heads/main"],text=True).split()[0] == sha
+          print("EXACT_AFFECTED_PRODUCTION_PROOF=PASS")
+          PY
