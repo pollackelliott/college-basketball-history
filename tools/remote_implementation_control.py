@@ -968,6 +968,18 @@ def validate_request(request: dict[str, Any]) -> None:
             for field in ("owner_gate_2_checkpoint", "owner_gate_2_verification"):
                 _validate_payload_ref(request.get(field), field, required=True)
 
+    if "production_recovery" in request:
+        ref = request["production_recovery"]
+        _require(
+            operation == OP_RELEASE_PRODUCTION_PROOF
+            and isinstance(ref, dict)
+            and set(ref) == {"recovered_request_id", "recovery_request_id"}
+            and all(isinstance(value, str) and REQUEST_ID_RE.fullmatch(value)
+                    for value in ref.values())
+            and len({request_id, *ref.values()}) == 3,
+            "PRODUCTION_RECOVERY_REFERENCE_INVALID",
+        )
+
     if operation == OP_VENUE_IDENTITY_MAINTENANCE:
         for key in (
             "phase0", "recovery", "stage2_census",

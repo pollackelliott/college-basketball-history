@@ -5,6 +5,8 @@ import hashlib
 import json
 import sys
 import unittest
+import os
+import subprocess
 from pathlib import Path
 from unittest.mock import patch
 
@@ -192,6 +194,12 @@ class FinalReleasePacketTests(unittest.TestCase):
         ):
             self.authenticate(request, storage)
 
+    def test_original_packet_cannot_claim_recovery(self):
+        request, storage = fixture()
+        request["production_recovery"] = {"recovered_request_id": "x"}
+        with self.assertRaisesRegex(final_release.Stop, "RECOVERY_ORIGINAL_PACKET_ID"):
+            self.authenticate(request, storage)
+
     def test_wrong_merge_method_is_refused(self):
         request, storage = fixture(packet_method="squash")
         with self.assertRaisesRegex(
@@ -224,6 +232,88 @@ class FinalReleasePacketTests(unittest.TestCase):
             storage[checkpoint_path]
         )
         self.assertIsNone(self.authenticate(request, storage))
+
+
+class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
+    """Immutable real interruption fixture; no live mutation or deployment calls."""
+    RECOVERY = "14dcdccc4d0404198b7f9c694f8d3e3ffce6bafa"
+    MERGE = "335a14571bcb407c6a287615e1f261b9729df8ba"
+    OLD = "east-carolina-release-production-0001"
+    RECOVER = "east-carolina-release-production-recovery-0001"
+
+    def setUp(self):
+        available = subprocess.run(
+            ["git", "cat-file", "-e", self.RECOVERY + "^{commit}"],
+            cwd=ROOT, capture_output=True,
+        ).returncode == 0
+        if not available:
+            self.skipTest("Exact control history not fetched")
+        self.request = json.loads(final_release.git_show_bytes(
+            self.RECOVERY, f".remote-implementation/requests/{self.OLD}/request.json", cwd=ROOT))
+        self.request.update(
+            request_id="east-carolina-release-production-0002",
+            previous_control_state_commit=self.RECOVERY,
+            previous_control_state_sha256=digest(final_release.git_show_bytes(
+                self.RECOVERY, ".remote-implementation/control-state.json", cwd=ROOT)),
+            production_recovery={"recovered_request_id": self.OLD,
+                                 "recovery_request_id": self.RECOVER},
+        )
+
+    def authenticate(self):
+        return final_release.verify_final_release_packet_binding(
+            self.request, self.RECOVERY, repo=ROOT)
+
+    def test_exact_abandoned_proof_can_receive_fresh_id(self):
+        packet = self.authenticate()
+        self.assertTrue(packet["production_recovery_verified"])
+        self.assertEqual(packet["production_request_id"], self.OLD)
+        self.assertEqual(packet["pr_number"], 886)
+        self.assertEqual(self.request["merge_sha"], self.MERGE)
+        runtime = final_release.git("rev-parse", "HEAD", cwd=ROOT).stdout.strip()
+        self.request["expected_protected_main_sha"] = runtime
+        real_git = production.release_school.git
+        def observe(repo, *args):
+            if args[0] == "ls-remote":
+                return runtime + " refs/heads/main"
+            return real_git(repo, *args)
+        pr = {"number": 886, "state": "MERGED", "mergedAt": "recorded",
+              "mergeCommit": {"oid": self.MERGE},
+              "headRefOid": packet["pr_head_sha"],
+              "headRefName": packet["target_branch"], "baseRefName": "main"}
+        names = real_git(ROOT, "diff", "--name-only", "--no-renames", self.MERGE, runtime).splitlines()
+        tooling_only = all(path.startswith(("tools/", "tests/", "docs/"))
+                           and Path(path).suffix in {".py", ".md"} for path in names)
+        with patch.object(production.release_school, "git", side_effect=observe), \
+             patch.object(production.release_school, "gh_json", return_value=pr):
+            auth = {"original_main_sha": packet["approved_main_sha"],
+                    "production_recovery_verified": True}
+            if tooling_only:
+                merge = production.verify_exact_merge(self.request, auth, repo=ROOT)
+                self.assertEqual(merge["merge_sha"], self.MERGE)
+                print("EXACT_ECU_PRODUCTION_RECOVERY=PASS checkpoint=1247 PR=886")
+            else:
+                with self.assertRaisesRegex(production.Stop, "MAIN_ADVANCE_NOT_TOOLING_ONLY"):
+                    production.verify_exact_merge(self.request, auth, repo=ROOT)
+
+    def test_changed_merge_rejected(self):
+        self.request["merge_sha"] = "e" * 40
+        with self.assertRaisesRegex(final_release.Stop, "RECOVERY_AUTHORITY_MISMATCH:merge_sha"):
+            self.authenticate()
+
+    def test_wrong_recovery_id_rejected(self):
+        self.request["production_recovery"]["recovery_request_id"] = "unrelated"
+        with self.assertRaisesRegex(final_release.Stop, "RECOVERY_NOT_EXPLICIT_ABANDONMENT"):
+            self.authenticate()
+
+    def test_reused_id_rejected(self):
+        self.request["request_id"] = self.OLD
+        with self.assertRaisesRegex(final_release.Stop, "RECOVERY_ORIGINAL_PACKET_ID"):
+            self.authenticate()
+
+    def test_state_hash_mismatch_rejected(self):
+        self.request["previous_control_state_sha256"] = "e" * 64
+        with self.assertRaisesRegex(final_release.Stop, "RECOVERY_STATE_HASH_MISMATCH"):
+            self.authenticate()
 
 
 if __name__ == "__main__":

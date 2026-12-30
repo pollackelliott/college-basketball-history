@@ -404,7 +404,20 @@ def verify_exact_merge(
     pr_number = request["pr_number"]
     _target = request["target_sha"]
     live_main = release_school.git(repo, "ls-remote", "--heads", "origin", "main").split()
-    require(bool(live_main) and live_main[0] == merge_sha, "PRODUCTION_MAIN_NOT_EXACT_MERGE")
+    runtime_main = request.get("expected_protected_main_sha", merge_sha)
+    require(bool(live_main) and live_main[0] == runtime_main, "PRODUCTION_MAIN_NOT_EXACT_MERGE")
+    if runtime_main != merge_sha:
+        require(authority.get("production_recovery_verified") is True,
+                "PRODUCTION_MAIN_ADVANCE_WITHOUT_RECOVERY")
+        require(git("merge-base", "--is-ancestor", merge_sha, runtime_main,
+                    cwd=repo, check=False).returncode == 0,
+                "PRODUCTION_MAIN_NOT_DESCENDANT_OF_MERGE")
+        changed = release_school.git(
+            repo, "diff", "--name-only", "--no-renames", merge_sha, runtime_main
+        ).splitlines()
+        require(all(path.startswith(("tools/", "tests/", "docs/"))
+                    and Path(path).suffix in {".py", ".md"} for path in changed),
+                "PRODUCTION_MAIN_ADVANCE_NOT_TOOLING_ONLY")
     merged = release_school.gh_json(
         repo, "pr", "view", str(pr_number), "--json",
         "number,state,mergedAt,mergeCommit,headRefOid,headRefName,baseRefName",
@@ -446,6 +459,7 @@ def run_permanent_production_proof(
 ) -> dict[str, Any]:
     merge = verify_exact_merge(request, authority, repo=repo)
     school, merge_sha = request["school_key"], request["merge_sha"]
+    runtime_main = request.get("expected_protected_main_sha", merge_sha)
     require(0 < timeout <= 1800, "PRODUCTION_TIMEOUT_INVALID")
     readiness = authority["release_readiness_authority"]
     direct_card = (readiness.get("presentation_refresh") or {}).get("direct_card")
@@ -476,10 +490,10 @@ def run_permanent_production_proof(
         )
         deployment = release_school.wait_for_deployment(
             proof_repo, release_school.repository_slug(repo),
-            merge_sha, "Production", timeout,
+            runtime_main, "Production", timeout,
         )
         require(
-            deployment.get("sha") == merge_sha
+            deployment.get("sha") == runtime_main
             and deployment.get("state") == "success"
             and "production" in str(deployment.get("environment", "")).casefold(),
             "PRODUCTION_EXACT_DEPLOYMENT_MISMATCH",
@@ -492,7 +506,7 @@ def run_permanent_production_proof(
             require(all(previous.get(k) == card[k] for k in ("approved_model_sha256", "model_sha256", "preview_sha256")),
                     "PRODUCTION_APPROVED_ARENA_AUTHORITY_DRIFT")
         checked = release_school.production_data_check(
-            proof_repo, school, merge_sha,
+            proof_repo, school, runtime_main,
             changed_paths + (["site/data/venue-name-periods.json"] if card is not None else [])
         )
         if direct_card is not None or card is not None:
@@ -501,7 +515,7 @@ def run_permanent_production_proof(
                 require(git_show_bytes(request["target_sha"], "site/index.html", cwd=repo) == expected_asset,
                         "PRODUCTION_DIRECT_CARD_MERGE_ASSET_MISMATCH")
             from urllib.request import Request, urlopen
-            check = Request(release_school.PRODUCTION_BASE + "/?release=" + merge_sha,
+            check = Request(release_school.PRODUCTION_BASE + "/?release=" + runtime_main,
                             headers={"Cache-Control": "no-cache",
                                      "User-Agent": "college-basketball-history-release-check"})
             with urlopen(check, timeout=30) as response:
@@ -517,7 +531,7 @@ def run_permanent_production_proof(
         )
     require(
         release_school.git(repo, "ls-remote", "--heads", "origin", "main").split()[0]
-        == merge_sha, "PRODUCTION_MAIN_MOVED_DURING_PROOF"
+        == runtime_main, "PRODUCTION_MAIN_MOVED_DURING_PROOF"
     )
     return {
         "kind": "REMOTE_IMPLEMENTATION_EXACT_PRODUCTION_PROOF",
@@ -530,6 +544,7 @@ def run_permanent_production_proof(
         "merge_parent_onboarding": merge["merge_parent_onboarding"],
         "production_deployment_id": deployment["deployment_id"],
         "production_deployment_sha": deployment["sha"],
+        **({"production_runtime_main_sha": runtime_main} if runtime_main != merge_sha else {}),
         "production_environment": deployment["environment"],
         "production_json_checked": checked,
         "production_json_checked_count": len(checked),

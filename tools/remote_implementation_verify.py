@@ -2771,7 +2771,7 @@ def verify_exact_production(live_main: str, control_head: str, state: dict) -> i
     if (
         manifest.get("kind") != "REMOTE_IMPLEMENTATION_EXACT_PRODUCTION_CHECKPOINT"
         or manifest.get("status") != "PRODUCTION_PROOF_PASS"
-        or manifest.get("merge_sha") != live_main
+        or manifest.get("protected_main_sha") != live_main
         or manifest.get("owner_gate_2_approved") is not True
         or manifest.get("merged") is not True
         or manifest.get("production_proof") is not True
@@ -2784,7 +2784,8 @@ def verify_exact_production(live_main: str, control_head: str, state: dict) -> i
     request = json.loads(request_bytes)
     if (
         request.get("operation") != OP_RELEASE_PRODUCTION_PROOF
-        or request.get("merge_sha") != live_main
+        or request.get("expected_protected_main_sha") != live_main
+        or request.get("merge_sha") != manifest.get("merge_sha")
         or request.get("request_id") != manifest["request_id"]
     ):
         raise Stop("PRODUCTION_FRESH_REQUEST_INVALID")
@@ -2794,12 +2795,14 @@ def verify_exact_production(live_main: str, control_head: str, state: dict) -> i
     if sha256_bytes(proof_bytes) != manifest["production_proof_sha256"]:
         raise Stop("PRODUCTION_FRESH_PROOF_HASH_MISMATCH")
     recorded = json.loads(proof_bytes)
-    verify_final_release_packet_binding(
+    packet = verify_final_release_packet_binding(
         request,
         control_head,
         repo=ROOT,
     )
     authority = verify_gate2_approved_chain(request, control_head, repo=ROOT)
+    if packet and packet.get("production_recovery_verified") is True:
+        authority["production_recovery_verified"] = True
     fresh = run_permanent_production_proof(request, authority, repo=ROOT)
     if fresh != recorded:
         raise Stop("PRODUCTION_FRESH_STRUCTURED_EQUIVALENCE_MISMATCH")
@@ -2825,7 +2828,9 @@ def verify_exact_production(live_main: str, control_head: str, state: dict) -> i
         "checkpoint_sha256": last["checkpoint_manifest_sha256"],
         "pr_number": request["pr_number"],
         "pr_head_sha": request["target_sha"],
-        "merge_sha": live_main,
+        "merge_sha": request["merge_sha"],
+        "protected_main_sha": live_main,
+        "production_deployment_sha": fresh["production_deployment_sha"],
         "production_deployment_id": fresh["production_deployment_id"],
         "production_json_checked_count": fresh["production_json_checked_count"],
         "exact_production_equivalence": "PASS",
