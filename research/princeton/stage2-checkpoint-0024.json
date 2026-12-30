@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": 2,
+  "checkpoint": "0024",
+  "status": "OPPONENT_ADJUDICATION_IN_PROGRESS",
+  "parent_stage1_commit": "b3886e29b93f7a6c96ca027c36f813e0699c6927",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "stage1_ledger": {
+    "path": "research/princeton/structured-stage1-ledger.csv",
+    "git_blob": "c0b1a28d09cec65377af3f9977d23bdc09ac5224"
+  },
+  "program_registry": {
+    "path": "data/reference/programs.csv",
+    "base_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+    "current_blob": "cf52ed476aed357b3172c16cb573c53b290948db"
+  },
+  "peer_mapping_inputs": [
+    {
+      "path": "schools/rutgers/opponents.csv",
+      "blob": "afb83a9f86c983be6d5c4a10bfcd7b6c6f95bc51"
+    },
+    {
+      "path": "schools/duke/opponents.csv",
+      "blob": "eddeafd830a4a6663030ddae196a79d1aee550e0"
+    },
+    {
+      "path": "schools/charlotte/opponents.csv",
+      "blob": "784215e59c959508a3dc2acae2b5ff78354e9d55"
+    }
+  ],
+  "candidate_census": {
+    "path": "research/princeton/stage2-opponent-candidate-census.csv",
+    "commit": "5b008199d87bb67c783685711ec83f5204e9e3a7",
+    "git_blob": "2eeb364220ef1d300c1cfdd1e271e2688f5cf03b",
+    "readback_exact": true
+  },
+  "counts": {
+    "games": 3014,
+    "source_labels": 708,
+    "source_label_candidates": {
+      "UNMAPPED": {
+        "labels": 131,
+        "games": 201
+      },
+      "CONTEXT_REVIEW": {
+        "labels": 90,
+        "games": 846
+      },
+      "EXACT_REGISTRY_CANDIDATE": {
+        "labels": 413,
+        "games": 1762
+      },
+      "PEER_MAPPING_CANDIDATE": {
+        "labels": 73,
+        "games": 204
+      },
+      "CONFLICT_REVIEW": {
+        "labels": 1,
+        "games": 1
+      }
+    }
+  },
+  "historical_authority_note": "No final opponent mappings asserted by this mechanical candidate census. Exact registry and previously accepted peer candidates are distinct evidence classes. Ambiguous/conflicting labels and historical identity variants require contextual adjudication. Current-D1 classification anchored to original Research base. No global registry writes.",
+  "next_action": "Adjudicate remaining historical/NON_D1 label families and wartime markers; cross-check current-program aliases and series count exceptions without reopening Stage 1 on aggregate differences alone.",
+  "parent_registration_commit": "fd1ce157291603f64b2feeedd5bfd5d82b5c197f",
+  "adjudication": {
+    "path": "research/princeton/stage2-opponent-adjudication-0024.csv",
+    "commit": "1c4edd874b29ebe023308f94c364e82170f918a6",
+    "git_blob": "9290bb7d3107c6f04fafe8a13a82d0dbfdb553d7",
+    "readback_exact": true
+  },
+  "resolution_counts": {
+    "resolved_labels": 607,
+    "resolved_games": 2836,
+    "pending_labels": 101,
+    "pending_games": 178
+  },
+  "identity_evidence": [
+    "https://goprincetontigers.com/sports/2016/6/16/mens-basketball-records-vs-division-i-opponents",
+    "https://cubuffs.com/sports/mbball/opponent-history/princeton/216",
+    "https://goprincetontigers.com/news/2024/11/15/mens-basketball-falls-to-loyola-chicago-73-68"
+  ],
+  "material_exceptions": [
+    "Colorado and Loyola peer candidates corrected by official evidence. Princeton ALUMNI must never inherit Duke Alumni identity. Hold ambiguous historical institution lineage and war-era x markers for next bounded pass. Institutional series table contains aggregate inconsistencies; use as identity support, not count authority."
+  ]
+}
