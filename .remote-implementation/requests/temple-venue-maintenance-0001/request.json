@@ -1,0 +1,50 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": true
+  },
+  "creation_provenance": {
+    "authorization": "Control Center explicit shared venue consolidation authorization. Independent exact-tree verification required; no Phase 0, Stage 2, release or gate authority in this request.",
+    "origin": "Temple checkpoint 1249; permanent exact-main planner run 52825318314 PASS, zero blockers."
+  },
+  "expected_plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+  "expected_protected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "Control Center explicit authorization following checkpoint 1249: consolidate VEN-001017 into VEN-000149; preserve historical names, name periods, games, source evidence and arena-card authority.",
+    "spec_sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6"
+  },
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "4bc2d59346907603eb403242af129544952d599a",
+  "previous_control_state_sha256": "6b13b1f001309c13c15c4573d7416ffa5bffc8364fad80a6ad8adf1f636baeda",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json",
+  "request_id": "temple-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "temple",
+  "target_branch": "maintenance/temple-honolulu-blaisdell",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/temple-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6"
+  }
+}

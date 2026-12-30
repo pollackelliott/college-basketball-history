@@ -1298,18 +1298,19 @@
     "east-carolina-release-gate2-0001",
     "east-carolina-release-production-0001",
     "east-carolina-release-production-0003",
-    "temple-stage1-0001"
+    "temple-stage1-0001",
+    "temple-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:52827495183:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "temple-venue-maintenance-0001",
+  "active_request_sha256": "7c6a6910d33742214620ddc524ecfad327d17352b6c75885931b7845ac30c8c9",
+  "active_school_key": "temple",
+  "active_target_branch": "maintenance/temple-honolulu-blaisdell",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2578,8 +2579,11 @@
     "stage1_reconciliation_sha256": "df9bfc72b6e83f683de2d570b7974497a4ea1c32cdd2a16089447d72d4444327",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52827495183",
+  "lock_acquisition_request_commit": "898f120f355a92066d28944eb772dd308a131f56",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
