@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0009",
+  "status": "INCOMPLETE_SEASON_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "080780ea1c339a9d7f17348f2addbd4aae8be922",
+  "parent_checkpoint_sha256": "7a2556b79f42c413db58435fe6c5088a3c8931d5bd8ff9730d7deba1e675f2d6",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2830,
+    "all_candidate_identities": 2852,
+    "prior_rows_unchanged": 2827,
+    "added": 1,
+    "field_corrections": 2,
+    "owner_approved_alumni_exclusions": 19,
+    "excluded_total": 22,
+    "provisional_played_wins": 1387,
+    "provisional_played_losses": 1443,
+    "exact_dates_present": 1995,
+    "unresolved_season_heading_discrepancies": 3,
+    "additional_secondary_accounting_reviews": 3,
+    "aggregate_residual": 1
+  },
+  "accepted_addition": {
+    "id": "COLU-1908-09-017",
+    "date": "1909-02-23",
+    "opponent": "Yale",
+    "result": "W 19-11",
+    "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/yalebulldogs.com/documents/2020/8/26/mbb_game_by_game.pdf#page=2",
+    "season_record": "16-1"
+  },
+  "field_corrections": [
+    {
+      "id": "COLU-1908-09-014",
+      "date": "1909-02-18"
+    },
+    {
+      "id": "COLU-1949-50-014",
+      "score": "58-51",
+      "source": "https://fordhamsports.com/sports/mens-basketball/schedule/1949-50"
+    }
+  ],
+  "remaining_season_reviews": [
+    "1921-22",
+    "1929-30",
+    "1932-33",
+    "1948-49",
+    "1949-50",
+    "1952-53"
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-season-review-0009.zip",
+    "sha256": "3b562e14a2352851a6657823f72b1e1280a363f89c43bc66066b5c7a8a00ef82",
+    "bytes": 341515,
+    "manifest_sha256": "be5b60679fc0c809eea3db4a9d01160557221076cbb1e1ca616c3d6e6ca69c50",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 24
+  },
+  "limitations": [
+    "Halloran Hospital and NYAC competitive status remain unresolved; no exclusions based on arithmetic.",
+    "1952-53 older and newer institutional counts conflict. Aggregate residual retained; series metrics remain checkpoint 0002 snapshot. Permanent acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded remaining season-accounting and inclusion disposition; preserve owner-approved exclusions. No Stage 2."
+}
