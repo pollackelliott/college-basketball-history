@@ -1,0 +1,29 @@
+{
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json",
+    "data/reconciliation/venue-maintenance-chronology-proofs/temple-honolulu-blaisdell.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/saint-louis/venues.csv",
+    "schools/tulsa/venues.csv",
+    "site/data/teams/saint-louis.json",
+    "site/data/teams/tennessee.json",
+    "site/data/teams/tulsa.json"
+  ],
+  "exact_replay_tree": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_VERIFICATION",
+  "plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+  "protected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "remote_venue_maintenance_equivalence": "PASS",
+  "repository_spec_sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6",
+  "repository_validation": "PASS",
+  "request_id": "temple-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "temple",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/temple-honolulu-blaisdell",
+  "target_predecessor_sha": null,
+  "target_sha": "bb8d6924dc088104fa9d23f038ab36a27b8cff19",
+  "target_tree_sha": "4766095fa099b2311597a856a07512e4dfd7e2c0"
+}
