@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-recovery-0001",
+  "school_key": "temple",
+  "operation": "RECOVER",
+  "expected_protected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
+  "creation_provenance": {
+    "origin": "Checkpoint 1251; failed Phase 0 run 52846991740 stopped at approved arena identity proof before write-ahead or publication. Onboarding target absent.",
+    "authorization": "Explicit Control Center bounded Phase 0 recovery and repair authorization; abandon failed request if objectively NOT_ATTEMPTED. No mutation replay."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": true,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "recovery": {
+    "abandoned_request_id": "temple-phase0-0001",
+    "lock_commit": "b87029711cdab42538d0d3af00b92ec29d1fc2ac",
+    "target_branch": "data/temple-onboarding"
+  }
+}
