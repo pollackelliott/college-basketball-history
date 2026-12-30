@@ -1,0 +1,69 @@
+{
+  "apply_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "apply_request_id": "east-carolina-stage2-apply-0001",
+  "approved_home_arena_presentation": {
+    "approved_model_sha256": "89ef11df78cd52164fe860d0ea48d44488ebcf5ab88bbe2db749b7b93aa5435d",
+    "desktop_mobile_equivalence": "FAIL",
+    "detail": "actual rendered arena identities/order/names/ranges differ",
+    "model_sha256": "f201cbb62fb8e93e9b95251398d1358c12b3fba202af556721d732a71026870a",
+    "preview_sha256": "8c8055b2783d8fccc4ec1bfa5e8dbf026dac9a68261a086ad308d02cb2f0b483",
+    "rebased_model": {
+      "note": "",
+      "rows": [
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [
+            "Campus Building"
+          ],
+          "name": "Wright Gymnasium",
+          "role": "primary",
+          "start_year": 0,
+          "venue_id": "VEN-001288",
+          "years": "Unknown–1952"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Christenbury Memorial Gymnasium",
+          "role": "primary",
+          "start_year": 1952,
+          "venue_id": "VEN-001289",
+          "years": "1952–1967"
+        },
+        {
+          "alternate_names": [],
+          "current": true,
+          "former_names": [],
+          "name": "Williams Arena at Minges Coliseum",
+          "role": "primary",
+          "start_year": 1967,
+          "venue_id": "VEN-000742",
+          "years": "1967–Present"
+        }
+      ]
+    },
+    "ref": "728126737be108845dfe47b29d5df50522d426cb",
+    "rows": 3,
+    "school_key": "east-carolina",
+    "status": "CORRECTION_REQUIRED"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "changed_path_count": 90,
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_READINESS",
+  "owner_gate_2": false,
+  "permanent_release_gates": "PASS",
+  "pr_created": false,
+  "preview_verified": false,
+  "protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "school_key": "east-carolina",
+  "status": "RELEASE_READINESS_PASS",
+  "successor_sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
+  "tracked_mutation": "NONE",
+  "verification_sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52",
+  "writeahead_sha256": "d26352125d07d20df6d6aeff6292caeb64a5bf92fdb526560ba3c9aad7253278"
+}

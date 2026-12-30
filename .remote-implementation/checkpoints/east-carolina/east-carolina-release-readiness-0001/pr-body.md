@@ -1,0 +1,114 @@
+## Summary
+
+- onboards `east-carolina` through the permanent sealed-plan workflow
+- preserves 2,443 source rows (0 pre-cutoff)
+- matches 780 existing games and creates 1,658
+- applies 5 owner-approved identity decisions
+- records 33 dated discrepancy decisions
+- approved plan `3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476`
+- discrepancy dispositions: KEEP_CANONICAL=3, LEAVE_UNRESOLVED=12, USE_SOURCE=18
+
+## Validation
+
+- repository validation — PASS
+- target package no-op — PASS
+- implementation site completeness — PASS
+- accomplishment cross-check — PASS
+- deterministic site build — PASS
+- unit tests — PASS
+- changed-file whitespace check — PASS
+
+## Sealed apply boundary
+
+The paths below are the transactional sealed-plan mutation boundary. The full PR diff also includes committed Phase 0 package/reference changes already present on the onboarding branch.
+
+- `data/canonical/games.csv`
+- `data/evidence/game-assertions-0002.csv`
+- `data/reconciliation/discrepancies.csv`
+- `data/reconciliation/onboarding-decisions/east-carolina-3b0ebf8a0139.json`
+- `data/reference/historical-season-accounting.csv`
+- `data/reference/historical-season-coverage.csv`
+- `data/reference/program-accomplishments.csv`
+- `data/reference/programs.csv`
+- `site/data/manifest.json`
+- `site/data/primary-home-history.json`
+- `site/data/programs.json`
+- `site/data/teams/air-force.json`
+- `site/data/teams/alabama.json`
+- `site/data/teams/arizona.json`
+- `site/data/teams/baylor.json`
+- `site/data/teams/boston-college.json`
+- `site/data/teams/california.json`
+- `site/data/teams/central-connecticut.json`
+- `site/data/teams/charlotte.json`
+- `site/data/teams/cincinnati.json`
+- `site/data/teams/clemson.json`
+- `site/data/teams/colorado-state.json`
+- `site/data/teams/davidson.json`
+- `site/data/teams/dayton.json`
+- `site/data/teams/depaul.json`
+- `site/data/teams/duke.json`
+- `site/data/teams/east-carolina.json`
+- `site/data/teams/fairleigh-dickinson.json`
+- `site/data/teams/florida-atlantic.json`
+- `site/data/teams/florida-state.json`
+- `site/data/teams/florida.json`
+- `site/data/teams/fresno-state.json`
+- `site/data/teams/george-mason.json`
+- `site/data/teams/george-washington.json`
+- `site/data/teams/georgetown.json`
+- `site/data/teams/georgia-tech.json`
+- `site/data/teams/georgia.json`
+- `site/data/teams/hawai-i.json`
+- `site/data/teams/houston.json`
+- `site/data/teams/indiana.json`
+- `site/data/teams/iowa-state.json`
+- `site/data/teams/kentucky.json`
+- `site/data/teams/la-salle.json`
+- `site/data/teams/long-island-university.json`
+- `site/data/teams/louisville.json`
+- `site/data/teams/loyola-chicago.json`
+- `site/data/teams/marquette.json`
+- `site/data/teams/maryland.json`
+- `site/data/teams/memphis.json`
+- `site/data/teams/michigan-state.json`
+- `site/data/teams/mississippi-state.json`
+- `site/data/teams/missouri.json`
+- `site/data/teams/nc-state.json`
+- `site/data/teams/new-mexico.json`
+- `site/data/teams/north-carolina.json`
+- `site/data/teams/north-texas.json`
+- `site/data/teams/northwestern.json`
+- `site/data/teams/notre-dame.json`
+- `site/data/teams/oklahoma.json`
+- `site/data/teams/ole-miss.json`
+- `site/data/teams/oregon-state.json`
+- `site/data/teams/penn-state.json`
+- `site/data/teams/purdue.json`
+- `site/data/teams/rice.json`
+- `site/data/teams/richmond.json`
+- `site/data/teams/rutgers.json`
+- `site/data/teams/saint-joseph-s.json`
+- `site/data/teams/saint-louis.json`
+- `site/data/teams/san-diego-state.json`
+- `site/data/teams/smu.json`
+- `site/data/teams/south-carolina.json`
+- `site/data/teams/south-florida.json`
+- `site/data/teams/st-bonaventure.json`
+- `site/data/teams/tcu.json`
+- `site/data/teams/tennessee.json`
+- `site/data/teams/tulane.json`
+- `site/data/teams/tulsa.json`
+- `site/data/teams/uab.json`
+- `site/data/teams/ucf.json`
+- `site/data/teams/uconn.json`
+- `site/data/teams/utep.json`
+- `site/data/teams/utsa.json`
+- `site/data/teams/vanderbilt.json`
+- `site/data/teams/vcu.json`
+- `site/data/teams/villanova.json`
+- `site/data/teams/virginia-tech.json`
+- `site/data/teams/virginia.json`
+- `site/data/teams/wake-forest.json`
+- `site/data/teams/west-virginia.json`
+- `site/data/teams/wichita-state.json`
