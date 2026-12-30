@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 1,
+  "checkpoint": "0003",
+  "status": "INCOMPLETE_SOURCE_CAPTURE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_checkpoint_commit": "645e74aaac7ac0fd8790eeb0f8517fc34b790a66",
+  "parent_checkpoint_blob": "55a168a341cf6ff6a6cb273ddd3ab452828f49b7",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "new_source_rows": 61,
+    "total_source_rows": 141,
+    "source_pages_captured": 11,
+    "active_pages_pending": 116,
+    "dormant_seasons_confirmed": 1
+  },
+  "source_page_census": [
+    {
+      "season": "1905-06",
+      "rows": 13,
+      "wins": 2,
+      "losses": 10,
+      "ties": 1
+    },
+    {
+      "season": "1906-07",
+      "rows": 12,
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    },
+    {
+      "season": "1907-08",
+      "rows": 13,
+      "wins": 5,
+      "losses": 8,
+      "ties": 0
+    },
+    {
+      "season": "1908-09",
+      "rows": 23,
+      "wins": 13,
+      "losses": 10,
+      "ties": 0
+    }
+  ],
+  "source_row_totals": {
+    "rows": 141,
+    "wins": 48,
+    "losses": 91,
+    "ties": 2
+  },
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "members": [
+    "stage1-source-sample-0001.json",
+    "stage1-source-rows-0002.json",
+    "stage1-source-rows-0003.json",
+    "stage1-source-inventory-0001.json",
+    "stage4-authoring/institutional-scope.json"
+  ],
+  "source_transport": {
+    "direct_http": "curl exit 6: Could not resolve host: cornellbigred.com; rechecked",
+    "web": "Direct season pages return game rows; results index returns no game rows in text retrieval; printable query inaccessible",
+    "consolidated_pdf": "No suitable consolidated source found in bounded search",
+    "workbook_locator": "https://cornellbigred.com/sports/2026/11/9/mens-basketball-quick-facts.aspx cites institutional statistics workbook but no downloadable workbook verified",
+    "supplemental_census": "https://cornellbigred.com/alltime.aspx?path=mbball&record_type=seasons",
+    "supplemental_stats": "https://cornellbigred.com/sports/2007/8/1/MBKBArchivedStats?path=mbball",
+    "classification": "TRANSPORT_ENVIRONMENT_NOT_HISTORICAL"
+  },
+  "exceptions": [
+    "1908-09 Binghamton YMCA location Vestal preserved literally; no venue adjudication",
+    "1905-06 second institutional tie preserved; aggregate reconciliation pending"
+  ],
+  "next_action": "Prefer bounded bulk institutional source acquisition in a network-capable authorized environment; no new school-specific workflow without Control Center exception. Otherwise continue official season pages from 1909-10. Preserve source rows and complete universe before Stage 1 closeout."
+}
