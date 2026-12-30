@@ -1,0 +1,47 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "d75a8fc6aba3c77b959386f100be7fc86900065aafabf3defda43aed98eceef4",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6",
+    "data/reference/venue-names.csv": "1593d751ee5095308896a9a338639d6d7839b1683084ed370dcec2c0eee0067b",
+    "data/reference/venues.csv": "0fc3c471342a0bf695fe90934f08d1fd9944a43f9deebc552cf0ce4e7e1c5055",
+    "schools/saint-louis/venues.csv": "2d7b131aa1f1d95e3caa63a2a009b37ff436e0473475e0f8c102df1ee1fa5044",
+    "schools/tulsa/venues.csv": "ed78cae5a38e594c0f37149189a24c51947825e288ef02ae1f3ce64889731f9d"
+  },
+  "geography_corrections": [],
+  "git_head": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001017",
+      "absorbed_venue_key": "international-center-honolulu",
+      "assertion_rows": 0,
+      "canonical_rows": 3,
+      "city": "Honolulu",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 3,
+      "resolution_basis": "Control Center explicitly authorized at Temple Stage 1 checkpoint 1249: consolidate VEN-001017 into VEN-000149, same physical Honolulu International Center / Neal S. Blaisdell Center, Honolulu, HI. Preserve all historical names, name periods, games, source evidence and arena-card authority; no geography correction.",
+      "school_files": [
+        {
+          "path": "schools/saint-louis/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/tulsa/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 2,
+      "state": "HI",
+      "survivor_venue_id": "VEN-000149",
+      "survivor_venue_key": "neal-s-blaisdell-center",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json"
+}
