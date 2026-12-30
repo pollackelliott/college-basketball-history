@@ -20,6 +20,31 @@ def _require(condition: bool, code: str) -> None:
         raise Stop(code)
 
 
+def recovery_state_checkpoint(previous: str, *, repo: Path) -> str:
+    """Allow only unaccepted inbox-only pushes after the recovery checkpoint.
+
+    The current request still binds the immediate control predecessor. Walk
+    back through single-parent inbox changes only, never past a state change.
+    """
+    state_path = ".remote-implementation/control-state.json"
+    while True:
+        parents = git("rev-list", "--parents", "-n", "1", previous,
+                      cwd=repo).stdout.split()
+        _require(len(parents) == 2 and parents[0] == previous,
+                 "FINAL_RELEASE_RECOVERY_CONTROL_HISTORY_INVALID")
+        parent = parents[1]
+        paths = git("diff", "--name-only", "--no-renames", parent, previous,
+                    cwd=repo).stdout.splitlines()
+        if state_path in paths:
+            return previous
+        _require(paths == [".remote-implementation/request.json"],
+                 "FINAL_RELEASE_RECOVERY_INTERVENING_CONTROL_MUTATION")
+        _require(git_show_bytes(previous, state_path, cwd=repo)
+                 == git_show_bytes(parent, state_path, cwd=repo),
+                 "FINAL_RELEASE_RECOVERY_INTERVENING_STATE_CHANGE")
+        previous = parent
+
+
 def verify_recovered_production_request(
     request: dict[str, Any], control_head: str, production_id: str, *, repo: Path,
 ) -> None:
@@ -74,15 +99,16 @@ def verify_recovered_production_request(
                 f"{recovery_id}/recovery-manifest.json")
         _require(json.loads(git_show_bytes(previous, path, cwd=repo)) == recovery,
                  "FINAL_RELEASE_RECOVERY_MANIFEST_MISMATCH")
+        recovery_commit = recovery_state_checkpoint(previous, repo=repo)
         recovery_request = json.loads(git_show_bytes(
-            previous, ".remote-implementation/request.json", cwd=repo))
+            recovery_commit, ".remote-implementation/request.json", cwd=repo))
         active_commit = recovery_request["previous_control_state_commit"]
         _require(
             recovery_request["operation"] == "RECOVER"
             and recovery_request["request_id"] == recovery_id
             and recovery_request["school_key"] == current["school_key"]
             and recovery_request["expected_protected_main_sha"] == recovery["protected_main_sha"]
-            and git("rev-parse", previous + "^1^1", cwd=repo).stdout.strip() == active_commit,
+            and git("rev-parse", recovery_commit + "^1^1", cwd=repo).stdout.strip() == active_commit,
             "FINAL_RELEASE_RECOVERY_ENVELOPE_MISMATCH",
         )
         active_raw = git_show_bytes(

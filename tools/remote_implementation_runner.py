@@ -3584,7 +3584,7 @@ def run_read_only_production_proof(
     live_main: str,
 ) -> None:
     """Post-merge permanent Production validation; cannot merge or rewrite main."""
-    if request["merge_sha"] != live_main:
+    if request["expected_protected_main_sha"] != live_main:
         raise Stop("PRODUCTION_REQUEST_NOT_EXACT_CURRENT_MAIN")
     packet = verify_final_release_packet_binding(
         request,
@@ -3596,6 +3596,8 @@ def run_read_only_production_proof(
     )
     if packet and packet.get("production_recovery_verified") is True:
         authority["production_recovery_verified"] = True
+    if request["merge_sha"] != live_main and authority.get("production_recovery_verified") is not True:
+        raise Stop("PRODUCTION_REQUEST_NOT_EXACT_CURRENT_MAIN")
     # An incorrect merge never consumes a remote request. Deployment/JSON
     # failures after this preflight remain non-replayable and recoverable.
     verify_exact_merge(request, authority, repo=ROOT)

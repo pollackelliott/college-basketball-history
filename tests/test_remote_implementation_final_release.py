@@ -281,8 +281,7 @@ class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
               "headRefOid": packet["pr_head_sha"],
               "headRefName": packet["target_branch"], "baseRefName": "main"}
         names = real_git(ROOT, "diff", "--name-only", "--no-renames", self.MERGE, runtime).splitlines()
-        tooling_only = all(path.startswith(("tools/", "tests/", "docs/"))
-                           and Path(path).suffix in {".py", ".md"} for path in names)
+        tooling_only = all(production.is_recovery_tooling_path(path) for path in names)
         with patch.object(production.release_school, "git", side_effect=observe), \
              patch.object(production.release_school, "gh_json", return_value=pr):
             auth = {"original_main_sha": packet["approved_main_sha"],
@@ -294,6 +293,91 @@ class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
             else:
                 with self.assertRaisesRegex(production.Stop, "MAIN_ADVANCE_NOT_TOOLING_ONLY"):
                     production.verify_exact_merge(self.request, auth, repo=ROOT)
+
+    def test_runner_accepts_exact_recovered_request_after_unaccepted_inbox(self):
+        """Exercise the permanent runner through real authority preflight.
+        
+        Stop at begin_request, before any write or remote publication.
+        """
+        import remote_implementation_runner as runner
+        from unittest.mock import Mock
+        inbox = "31631ab0c04d7dc66932730ddabc1dd65ed874ea"
+        if subprocess.run(["git", "cat-file", "-e", inbox + "^{commit}"],
+                          cwd=ROOT, capture_output=True).returncode:
+            self.skipTest("Exact rejected inbox commit not fetched")
+        runtime = final_release.git("rev-parse", "HEAD", cwd=ROOT).stdout.strip()
+        raw = final_release.git_show_bytes(
+            inbox, ".remote-implementation/control-state.json", cwd=ROOT)
+        self.request.update(
+            previous_control_state_commit=inbox,
+            previous_control_state_sha256=digest(raw),
+            expected_protected_main_sha=runtime,
+        )
+        state = json.loads(raw)
+        packet = final_release.verify_final_release_packet_binding(
+            self.request, inbox, repo=ROOT)
+        self.assertTrue(packet["production_recovery_verified"])
+        real_git = production.release_school.git
+        paths = real_git(ROOT, "diff", "--name-only", "--no-renames",
+                         self.MERGE, runtime).splitlines()
+        if not all(production.is_recovery_tooling_path(p) for p in paths):
+            self.skipTest("Runtime contains later non-tooling changes")
+        def observe(repo, *args):
+            if args[0] == "ls-remote":
+                return runtime + " refs/heads/main"
+            return real_git(repo, *args)
+        pr = {"number": 886, "state": "MERGED", "mergedAt": "recorded",
+              "mergeCommit": {"oid": self.MERGE},
+              "headRefOid": packet["pr_head_sha"],
+              "headRefName": packet["target_branch"], "baseRefName": "main"}
+        class ReachedAcceptance(Exception):
+            pass
+        with patch.object(runner, "ROOT", ROOT), \
+             patch.object(production.release_school, "git", side_effect=observe), \
+             patch.object(production.release_school, "gh_json", return_value=pr), \
+             patch.object(runner, "verify_gate2_approved_chain",
+                          return_value={"original_main_sha": packet["approved_main_sha"]}), \
+             patch.object(runner, "begin_request", side_effect=ReachedAcceptance) as begin, \
+             patch.object(runner, "write_json") as write, \
+             patch.object(runner, "commit_control") as commit:
+            with self.assertRaises(ReachedAcceptance):
+                runner.run_read_only_production_proof(
+                    state, self.request, dump(self.request), "f" * 40, inbox, runtime)
+            begin.assert_called_once()
+            write.assert_not_called()
+            commit.assert_not_called()
+            begin.reset_mock()
+            wrong = dict(self.request, expected_protected_main_sha="e" * 40)
+            with self.assertRaisesRegex(runner.Stop, "PRODUCTION_REQUEST_NOT_EXACT_CURRENT_MAIN"):
+                runner.run_read_only_production_proof(
+                    state, wrong, dump(wrong), "f" * 40, inbox, runtime)
+            begin.assert_not_called()
+            wrong = dict(self.request, merge_sha="e" * 40)
+            with self.assertRaisesRegex(runner.Stop, "RECOVERY_AUTHORITY_MISMATCH:merge_sha"):
+                runner.run_read_only_production_proof(
+                    state, wrong, dump(wrong), "f" * 40, inbox, runtime)
+            begin.assert_not_called()
+        print("EXACT_ECU_PRODUCTION_RUNNER_ENTRYPOINT=PASS checkpoint=1247 PR=886")
+
+    def test_recovered_production_candidate_ci_binds_actual_base(self):
+        inbox = "31631ab0c04d7dc66932730ddabc1dd65ed874ea"
+        if subprocess.run(["git", "cat-file", "-e", inbox + "^{commit}"],
+                          cwd=ROOT, capture_output=True).returncode:
+            self.skipTest("Exact rejected inbox commit not fetched")
+        state = json.loads(final_release.git_show_bytes(
+            inbox, ".remote-implementation/control-state.json", cwd=ROOT))
+        base = "2d480b7882a8285ddc8950619de452d6ff5ad852"
+        authenticate = lambda base_sha: production.authenticate_recovered_production_ci_base(
+            state, inbox, base_sha, control_repo=ROOT, candidate_repo=ROOT)
+        self.assertEqual(authenticate(base), base)
+        with self.assertRaisesRegex(Exception, "CHANGED_PROTECTED_MAIN"):
+            authenticate(self.MERGE)
+        self.assertTrue(production.is_recovery_tooling_path(
+            ".github/workflows/stage2-candidate-runtime-rehearsal.yml"))
+        self.assertFalse(production.is_recovery_tooling_path(
+            ".github/workflows/remote-implementation.yml"))
+        self.assertFalse(production.is_recovery_tooling_path("site/index.html"))
+        print("EXACT_ECU_RECOVERED_PRODUCTION_CI_BASE=PASS checkpoint=1247 PR=886")
 
     def test_changed_merge_rejected(self):
         self.request["merge_sha"] = "e" * 40
