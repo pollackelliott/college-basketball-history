@@ -1,0 +1,25 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
+  "request_id": "temple-stage1-0002",
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "research_checkpoint_sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+  "research_member_sha256": {
+    "conferences.csv": "7b9c08f1fcf8320184c81a868e8f7ef2726569e674591cc80e3f5483a854cb49",
+    "notes.md": "914099cdcd05bf6c0bc143b48b50bc81d1594fa8d02ad95fab3536cb749d44bd",
+    "opponents.csv": "a9bf6dddd4b93c8db5471f51d85b7f6e76230b8fce109b3fd0c56bb751ab2f20",
+    "source-games.csv": "4f2c3964dda945b1f357dc0eca3ce19f5792693b7f363593d753610d71721431",
+    "source-notes.md": "2bb9870193224944f91eafff779eddeffe9c8e6f5eb84f86ce4b90a7c379bccc",
+    "venues.csv": "bd3abbbbd60b2b65b89e82f517139d9983e7589b73a7b33ac7b403327ccc2963"
+  },
+  "schema_version": 1,
+  "school_key": "temple",
+  "sidecars": {
+    "request.json": "8bf0ce315475952c41a0b3c4c1b4c3959554de6d58e2db5aadbf383869b7501f",
+    "stage1-reconciliation.json": "777b708c68021a5ff9156d8ae4689c675733c1ef9c017eb7315c07ae9024c769",
+    "venue-reconciliation.json": "c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac"
+  },
+  "stage1_blocker_count": 0,
+  "stage1_status": "PASS"
+}
