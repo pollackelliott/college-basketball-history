@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0006",
+  "status": "INCOMPLETE_COMPETITIVE_INCLUSION_RECONCILIATION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "51f69555ccf5a8f5ec86739e16a8c9a7fefd3a7c",
+  "parent_checkpoint_sha256": "e5dd0f1b29f586ff197cc73d473d246b1f398856c6c6c22ab0a9d2847a56598c",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2848,
+    "original_candidate_identities_preserved": 2850,
+    "excluded_exhibitions": 2,
+    "source_result_wins": 1401,
+    "source_result_losses": 1447,
+    "provisional_played_wins": 1402,
+    "provisional_played_losses": 1446,
+    "exact_dates_present": 1992,
+    "unresolved_season_heading_discrepancies": 6,
+    "competitive_inclusion_review": 20,
+    "unresolved_played_result": 0,
+    "playoff_taxonomy_review": 0
+  },
+  "accepted_dispositions": [
+    {
+      "ids": [
+        "COLU-1950-51-002",
+        "COLU-1950-51-024"
+      ],
+      "type": "EXCLUDED_EXHIBITION",
+      "source": "https://gocolumbialions.com/sports/2018/5/26/1360872",
+      "competitive_record": "21-1"
+    },
+    {
+      "id": "COLU-1967-68-025",
+      "type": "CONFIRMED_CONFERENCE_TOURNAMENT",
+      "source": "https://ivyleague.com/news/2019/1/16/general-jim-mcmillian-columbia.aspx",
+      "reciprocal_research_commit": "391ab8ab693d4068c35f96986cddc88f71b728dc",
+      "reciprocal_ledger_blob": "c0b1a28d09cec65377af3f9977d23bdc09ac5224"
+    }
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-inclusion-0006.zip",
+    "sha256": "fad9dcb23574722a269cda50ffc895c8f93cab939e06f124f945a03268501017",
+    "bytes": 337550,
+    "manifest_sha256": "5b9e9d3b02d60ef80fa13f2973e4e2e43ae98a71333eb15b446c1a7f40a3a5c7",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 20
+  },
+  "limitations": [
+    "No blanket Alumni or club exclusion; earlier 20 Alumni games remain open. Columbia Spectator archive direct retrieval unavailable; indexed search did not establish earlier exhibition classifications.",
+    "Six season discrepancies and aggregate residual remain; permanent acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded earlier Alumni classification and remaining season-count/aggregate review; seek owner judgment if genuine inclusion ambiguity survives. No Stage 2."
+}
