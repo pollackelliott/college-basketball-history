@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": "3A-0",
+  "checkpoint": "0031",
+  "status": "COMPLETE",
+  "stage3a0_complete": true,
+  "parent_registration_commit": "a0d054528e69976640d049cf78981ac1d3400a2c",
+  "parent_stage2_checkpoint_blob": "7164513b9b437de9bd087ae29bea914999bf0bd8",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "335a14571bcb407c6a287615e1f261b9729df8ba",
+  "structured_stage2_ledger": {
+    "path": "research/princeton/stage2-representation-repair/structured-stage2-ledger.csv",
+    "commit": "aa3935bc9a5f17686450d87071c67505ee2bf002",
+    "git_blob": "9fdded4776cdb2f78756b93527b3500a5adc464d",
+    "sha256": "1e6545ed3d7f17293248d772b32b8d0d8444528142b28e6e69a6fc744d395878",
+    "readback_exact": true
+  },
+  "opponent_authoring": {
+    "path": "research/princeton/stage4-authoring/opponents.csv",
+    "git_blob": "1bfe6dc46e25489fd7013bad7368e29286ba010e"
+  },
+  "tool_artifact": {
+    "workflow_run_id": 52674115852,
+    "artifact_id": 18208627688,
+    "sha256": "3b14d7237cd36086c7f6f4c98cee49f86014bf930e06a451ed6ef8d5c4d7ac8e",
+    "manifest_verification": "COMPLETE"
+  },
+  "permanent_tool_terminal_status": {
+    "status": "COMPLETE",
+    "readiness": {
+      "ready": true,
+      "blocking_defects": {},
+      "date_blank_count": 0
+    },
+    "ledger_rows": 3014,
+    "partition": {
+      "regular_season": 2923,
+      "postseason": 91,
+      "unclassified": 0
+    },
+    "regular_season_site_census": {
+      "HOME": 1279,
+      "OPPONENT_HOME": 1235,
+      "UNKNOWN": 407,
+      "NEUTRAL": 2
+    },
+    "neutral_era_census": {
+      "HISTORICAL_1995_96_OR_EARLIER": 1,
+      "MODERN_1996_97_PLUS": 1
+    },
+    "external_historical_research_used": false,
+    "project_evidence_reuse_deferred": true,
+    "next_action": "STOP_AT_STAGE_3A0_BOUNDARY"
+  },
+  "independent_verification": {
+    "status": "PASS",
+    "method": "Fresh permanent-tool invocation on exact repaired ledger; all 11 output members byte-identical; ZIP integrity and output hashes verified.",
+    "byte_identical_members": 11
+  },
+  "output_archive": {
+    "filename": "princeton-stage3a0-complete-0031.zip",
+    "sha256": "b5a8e5e66aa49af92123a82805089bbd722f41c6bd2cd60dc7fa56f88e7f4128",
+    "bytes": 290879,
+    "git_blob_if_uploaded": "ba0bb7ad5534d2846d5cc034c93389e85db38268",
+    "storage": "Conversation artifact; exact output hashes registered here; archive bytes not committed to GitHub. Reproducible from pinned repaired ledger and exact tool artifact.",
+    "members_sha256": {
+      "manifest.json": "988456470d8364d27f35666b661b562b87e12d13aed054cf5b4819ef256e16f2",
+      "stage3a0-input-ledger.csv": "60abb7946c5eeeb4f62c29368396e9bf352ebd30658b0bc2af3ddaf533719cdb",
+      "stage3a0-opponent-home-queue.json": "dba513e6f2a11889c02a50cfc45e54f7f0b4e9ee588acab5eb46facf1e7c967e",
+      "stage3a0-status.json": "82d1852e541e56adc833f13b49af634b72ba96a0206673933736e86e5f16e466",
+      "stage3a0-summary.json": "82d1852e541e56adc833f13b49af634b72ba96a0206673933736e86e5f16e466",
+      "stage3a1-unknown-han-queue.json": "6ebab2238ec4874476982c0960cb925fb95151bdca7bd8e28379957f43c3abec",
+      "stage3a2-home-queue.json": "7ed4e15e6961c47e545a06d877f626562d287e070eb7e41ec5389c5cc687da3c",
+      "stage3a3-historical-neutral-queue.json": "15dd9890e93d67fc0f4897668cd1b8cd8b4f8eed6cc2c7a17f6cbb9f861d5e6e",
+      "stage3a3-modern-neutral-queue.json": "156187a1d5b361b803f9b92d51221910f2d629a04132fecc9c0e826886988b00",
+      "stage3a3-neutral-queue.json": "cfeddb88591d1d3cf73d6366d759fd953a75342343e5ec64f7d19321b83d865c",
+      "stage3b-postseason-handoff.json": "9b9c51372b471e0fc089d73d90c9542c1134b427ad3fa97ca8aae60c1e46e6eb",
+      "independent-verification.json": "7c164f43ff948937f34d24354256f5c7d660e55555bc95e2f42bfe659ba40c10"
+    }
+  },
+  "next_action": "STOP at Stage 3A-0 COMPLETE. Await Stage 3A-1 authorization; use permanent unknown-HAN queue and apply systematic institutional notation pass before independent H/A/N research."
+}
