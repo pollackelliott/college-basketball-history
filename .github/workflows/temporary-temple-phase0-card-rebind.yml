@@ -1,0 +1,90 @@
+name: Bounded Temple exact Phase 0 card identity rehearsal
+on:
+  push:
+    branches: [validation/temple-phase0-card-rebind-892]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 333998e89d332c5c95f0233d192a19cada9a4f66
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 57c088fa59119a7d942fd44ee02ea9eb7a7f7fda
+          path: transport
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: e893a409c7b3d029ebbde56c7fdba297b0088a26
+          path: control
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact inputs
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, csv, hashlib, io, json, zipfile
+          from pathlib import Path
+          out = Path('/tmp/temple-phase0')
+          out.mkdir()
+          raw = base64.b64decode(Path('transport/temple-freeze-0072.part-0000.b64').read_bytes(), validate=True)
+          assert hashlib.sha256(raw).hexdigest() == '3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9'
+          (out/'freeze.zip').write_bytes(raw)
+          with zipfile.ZipFile(out/'freeze.zip') as z:
+              assert z.testzip() is None
+              assert len(list(csv.DictReader(io.StringIO(z.read('source-games.csv').decode('utf-8-sig'))))) == 3213
+          spec = Path('control/.remote-implementation/payloads/temple-stage1-0002/venue-reconciliation.json').read_bytes()
+          assert hashlib.sha256(spec).hexdigest() == 'c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac'
+          (out/'venue-reconciliation.json').write_bytes(spec)
+          PY
+      - name: Positive and negative regression tests
+        working-directory: candidate
+        run: |
+          python -m unittest discover -s tests -p 'test_home_chronology_publication_authority.py'
+          python -m unittest discover -s tests -p 'test_home_arena_presentation_contract.py'
+      - name: Exact disposable Phase 0 with approved card proof
+        working-directory: candidate
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "333998e89d332c5c95f0233d192a19cada9a4f66"
+          test "$(git rev-parse HEAD^)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
+          test "$(git rev-parse origin/main)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
+          git update-ref refs/remotes/origin/main "333998e89d332c5c95f0233d192a19cada9a4f66"
+          git switch -c data/temple-onboarding
+          git config user.name 'Candidate rehearsal'
+          git config user.email 'candidate-rehearsal@example.invalid'
+          python tools/stage_research_portfolio.py temple /tmp/temple-phase0/freeze.zip --expected-sha256 3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9 --research-base 5f3d4d67422c2f37112a9a857e2ab0218b31f444 --history-start-season 1894-1895 --history-scope-basis ALWAYS_TOP_LEVEL_FROM_INCEPTION --history-scope-intervals '' --history-scope-notes 'Owner-authorized complete-institutional INCEPTION+ scope; Temple Research Freeze 0072, inception 1894-95 through 2025-26. Preserve all 3213 games, 2024-1189 record, accepted 125 NON_D1 identities, historical uncertainty and exact approved arena-card authority.' --venue-reconciliation /tmp/temple-phase0/venue-reconciliation.json --apply --commit
+          python - <<'PY'
+          import csv, hashlib, json, sys, zipfile
+          from pathlib import Path
+          sys.path.insert(0, 'tools')
+          from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model, preview_text
+          root=Path('schools/temple')
+          with zipfile.ZipFile('/tmp/temple-phase0/freeze.zip') as z:
+              raw=z.read('source-notes.md')
+          assert (root/'source-notes.md').read_bytes()==raw
+          authority=read_card_authority(raw.decode('utf-8-sig'), 'temple')
+          assert authority['approved_model_sha256']=='5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a'
+          assert authority['preview_sha256']=='25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248'
+          assert authority['approval_sha256']=='6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952'
+          manifest=json.loads(Path('.onboarding/temple/integration-freeze.json').read_text())
+          proof=manifest['principal_chronology_identity_proof']
+          bindings=proof['physical_bindings']
+          aliases={b['approved_card_research_key']:b['final_venue_id'] for b in bindings if 'approved_card_research_key' in b}
+          assert len(aliases)==5, aliases
+          model=validate_card_authority(authority,'temple')
+          assert preview_text(rebase_approved_model(model,bindings))==preview_text(model)
+          with (root/'source-games.csv').open(encoding='utf-8-sig') as f:
+              assert len(list(csv.DictReader(f)))==3213
+          print('EXACT_APPROVED_CARD_BINDINGS',json.dumps(aliases,sort_keys=True))
+          print('EXACT_TEMPLE_PHASE0=PASS')
+          PY
+          test -z "$(git status --porcelain --untracked-files=all)"
