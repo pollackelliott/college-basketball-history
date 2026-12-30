@@ -27,13 +27,13 @@
     }
   },
   "summary": {
-    "games": 2949,
-    "wins": 1756,
-    "losses": 1193,
+    "games": 2951,
+    "wins": 1757,
+    "losses": 1194,
     "ties": 0,
     "first_season": "1906-1907",
     "last_season": "2025-2026",
-    "opponents": 346
+    "opponents": 347
   },
   "seasons": [
     {
@@ -458,8 +458,8 @@
     },
     {
       "season_label": "1965-1966",
-      "games": 24,
-      "wins": 16,
+      "games": 25,
+      "wins": 17,
       "losses": 8,
       "ties": 0
     },
@@ -528,9 +528,9 @@
     },
     {
       "season_label": "1955-1956",
-      "games": 24,
+      "games": 25,
       "wins": 13,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     {
@@ -2076,6 +2076,22 @@
       "games": 14,
       "wins": 4,
       "losses": 10,
+      "ties": 0
+    },
+    {
+      "opponent_key": "east-carolina",
+      "opponent_name": "East Carolina",
+      "current_d1": true,
+      "public_page_enabled": true,
+      "current_conference": {
+        "conference_key": "american",
+        "conference_name": "American"
+      },
+      "first_season": "1955-1956",
+      "last_season": "1965-1966",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
       "ties": 0
     },
     {
@@ -27271,6 +27287,31 @@
       "administrative_note": null
     },
     {
+      "canonical_game_id": "CBBG-0243336",
+      "season_label": "1955-1956",
+      "game_date": null,
+      "date_precision": "SEASON",
+      "opponent_key": "east-carolina",
+      "opponent_name": "East Carolina",
+      "opponent_current_d1": true,
+      "opponent_public_page_enabled": true,
+      "team_score": 72,
+      "opponent_score": 86,
+      "score_known": true,
+      "result": "L",
+      "overtime_periods": 0,
+      "site": "NEUTRAL",
+      "venue_key": null,
+      "venue_id": null,
+      "venue_name": null,
+      "site_city": "Parris Island",
+      "site_state": "SC",
+      "game_type": "REGULAR_SEASON",
+      "postseason_round": null,
+      "administrative_status": null,
+      "administrative_note": null
+    },
+    {
       "canonical_game_id": "CBBG-0164384",
       "season_label": "1956-1957",
       "game_date": "1956-12-01",
@@ -32590,6 +32631,31 @@
       "venue_name": "McDonough Arena",
       "site_city": "Washington",
       "site_state": "DC",
+      "game_type": "REGULAR_SEASON",
+      "postseason_round": null,
+      "administrative_status": null,
+      "administrative_note": null
+    },
+    {
+      "canonical_game_id": "CBBG-0243543",
+      "season_label": "1965-1966",
+      "game_date": "1965-12-20",
+      "date_precision": "EXACT",
+      "opponent_key": "east-carolina",
+      "opponent_name": "East Carolina",
+      "opponent_current_d1": true,
+      "opponent_public_page_enabled": true,
+      "team_score": 86,
+      "opponent_score": 84,
+      "score_known": true,
+      "result": "W",
+      "overtime_periods": 0,
+      "site": "NEUTRAL",
+      "venue_key": null,
+      "venue_id": null,
+      "venue_name": null,
+      "site_city": "Hickory",
+      "site_state": "NC",
       "game_type": "REGULAR_SEASON",
       "postseason_round": null,
       "administrative_status": null,
