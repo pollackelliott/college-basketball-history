@@ -1,26 +1,49 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-release-production-recovery-0001",
+  "request_id": "east-carolina-release-production-0002",
   "school_key": "east-carolina",
-  "operation": "RECOVER",
-  "previous_control_state_commit": "d394db7d6528ed83d7c00a9a4aab1249a4beedfa",
-  "previous_control_state_sha256": "7338a9ab0c243b8e765795dd990e9b46384fbfea032b17b2eb954f43562ae17a",
-  "expected_protected_main_sha": "335a14571bcb407c6a287615e1f261b9729df8ba",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "14dcdccc4d0404198b7f9c694f8d3e3ffce6bafa",
+  "previous_control_state_sha256": "3a42cb4c971244a2985e2bb83d21235d0f8cb3905e1974ed0cfd24bf7c9d1be3",
+  "expected_protected_main_sha": "2d480b7882a8285ddc8950619de452d6ff5ad852",
   "creation_provenance": {
-    "origin": "Production proof run 52674177069 failed after successful local gates with urllib SSL UNEXPECTED_EOF_WHILE_READING. Exact active request and protected merged main reauthenticated; read-only RECOVER contract verified from protected-main remote_implementation_control.py and runner.",
-    "authorization": "Existing owner-approved final release phase and subsequent Continue authorize bounded read-only recovery only. No merge, historical or target mutation authority."
+    "origin": "Authenticated checkpoint 1247 and exact-head verified tooling repair PR 889; original PR 886 merge preserved.",
+    "authorization": "Control Center explicitly authorized bounded Production-proof recovery repair and resumption under original Owner Gate 2 approval. No merge or tracked mutation authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
     "phase0": false,
-    "recovery": true
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
-  "recovery": {
-    "abandoned_request_id": "east-carolina-release-production-0001",
-    "lock_commit": null,
-    "target_branch": null
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "01b3dfd67ee033de2f5d99c82e037151b3bea3d9",
+  "pr_number": 886,
+  "merge_sha": "335a14571bcb407c6a287615e1f261b9729df8ba",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "4cd88756b20156e925dafc6a29f028e375bac08855c6820c2c45283e9338e31d"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "8085a1969a4cdc2f65a3b88b4771d8283a15934b026be0d0c1555b5b66bdf8b6"
+  },
+  "production_recovery": {
+    "recovered_request_id": "east-carolina-release-production-0001",
+    "recovery_request_id": "east-carolina-release-production-recovery-0001"
   }
 }
