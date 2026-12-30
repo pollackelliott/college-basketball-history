@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "stage": "STAGE_6",
+  "checkpoint": "0034",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "stage6_complete": true,
+  "self_challenge_complete": true,
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "2d480b7882a8285ddc8950619de452d6ff5ad852",
+  "parent_registration_commit": "dce5d56806362db85074182f496050374aa5c357",
+  "parent_artifact_sha256": "de4ae1896c5330fa382373bcf8f1ed8cfa6da9e7f26215ff1ebfa1f145e11c38",
+  "artifact_filename": "pennsylvania-stage6-complete-0034.zip",
+  "artifact_bytes": 7867536,
+  "artifact_sha256": "318ad5e8856df93166503030f900d43974e76cfbe3cccee2cccbd959e679be58",
+  "manifest_sha256": "3d428a0e170f5115eb31c98be950be5519a08b4edeff173e3cb912c7fcc1022f",
+  "manifest_members_verified": 21,
+  "terminal_checkpoint": {
+    "filename": "pennsylvania-stage6-complete-0034.zip",
+    "sha256": "318ad5e8856df93166503030f900d43974e76cfbe3cccee2cccbd959e679be58",
+    "manifest_sha256": "3d428a0e170f5115eb31c98be950be5519a08b4edeff173e3cb912c7fcc1022f",
+    "accepted_six_file_sha256": "87b8256598047115ff4f70706d376ec4af72e77c872a350d3d1d7fc1a56772a6",
+    "package_member": "stage6-research-package.zip"
+  },
+  "accepted_six_file_sha256": "87b8256598047115ff4f70706d376ec4af72e77c872a350d3d1d7fc1a56772a6",
+  "accepted_package_filename": "pennsylvania-stage6-accepted-package-0034.zip",
+  "ledger_sha256": "5a987e421900ed356332a91270b1f8867536f7d2725cdf0d06400f12c4536422",
+  "status_sha256": "1cabad1fcfbbd057f3de1df8827cde316fcfb4c3b08f06a35e0d453cad0d2c09",
+  "research_check_sha256": "2883de3bb7749cfa5ca7de4995f472750def909e5189127581e2a370143ee8ed",
+  "self_challenge_summary_sha256": "a5f8037f3ea1b0f6c6554edd74d98cea73d0f36a19f07c57fa4a3fddf57bdddb",
+  "owner_round_approval_sha256": "85d71ef486ebff71d65751b6a33b60e597bb39c682dc4b9f533c0c682510aaa0",
+  "owner_round_approval": {
+    "exact_text": "Approved. Proceed",
+    "approved_checkpoint": "0033",
+    "dispositions": [
+      {
+        "id": "PENN-01804",
+        "previous": "Play-in",
+        "accepted": "",
+        "literal": "First Round"
+      },
+      {
+        "id": "PENN-01860",
+        "previous": "R64",
+        "accepted": "",
+        "literal": "First Round"
+      }
+    ]
+  },
+  "owner_scan_approval": "699c8dda4ef7ba20c6190b92229ecaf53d3af841",
+  "owner_non_d1_scan_approved": true,
+  "owner_scan_csv_sha256": "1414a9be22a034a6aa1f03080c63d2a6407616ef53328bcd4957e1f7830d9302",
+  "permanent_acceptance": {
+    "status": "PASS",
+    "games": 3075,
+    "errors": 0,
+    "warnings": 0
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "manifest_members_verified": 21,
+    "proof_sha256": "a96310b7773278fe040fc88396bc94997c47cb3e3715eac7b04c2b69e2298113",
+    "acceptance_sha256": "3c5dc744d718f4b65b8be4f5537176365d363a29af483fed3761e70543c62e37"
+  },
+  "games": 3075,
+  "exact_dates": 3075,
+  "postseason_exact_sites": 65,
+  "ncaa_rounds_reviewed": 40,
+  "ncaa_rounds_populated": 35,
+  "ncaa_justified_blanks": 5,
+  "owner_card_authority": "PASS",
+  "card_model_sha256": "56805270d75fd531193bb794e98d9644d31ccb2b34523e231f3e8d9c54dd41e1",
+  "card_preview_sha256": "06e1cc205f9c943f1031bc9b75204cadaf6ad8ef76abc3f3c0e76e65b035e89f",
+  "home_researched_unresolved": 8,
+  "unknown_han": 2,
+  "historical_neutral_building_debt": 49,
+  "unaccounted_material_site_gaps": 0,
+  "ambiguous_venue_identities": 0,
+  "known_current_program_key_splits": 0,
+  "registered_venue_reuses": 55,
+  "provisional_venue_candidates": 9,
+  "physical_venue_keys": 64,
+  "stage7_authorized": false,
+  "research_frozen": false,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "next_action": "STOP at Stage 7 authorization. Exact accepted Stage 6 package and owner approvals are bound; no Freeze issued."
+}
