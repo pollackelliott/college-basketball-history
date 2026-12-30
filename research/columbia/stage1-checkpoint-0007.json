@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0007",
+  "status": "INCOMPLETE_ALUMNI_OWNER_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "3945f9d82432d5e46c7bc43f2f5f7c203cb7c70f",
+  "parent_checkpoint_sha256": "fad9dcb23574722a269cda50ffc895c8f93cab939e06f124f945a03268501017",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2848,
+    "all_candidate_identities": 2851,
+    "prior_candidate_rows_unchanged": 2847,
+    "added": 1,
+    "excluded_this_checkpoint": 1,
+    "excluded_total": 3,
+    "provisional_played_wins": 1402,
+    "provisional_played_losses": 1446,
+    "exact_dates_present": 1993,
+    "unresolved_season_heading_discrepancies": 5,
+    "competitive_inclusion_review": 19
+  },
+  "accepted_addition": {
+    "id": "COLU-1931-32-023",
+    "date": "1932-03-17",
+    "opponent": "Princeton",
+    "result": "L 35-38",
+    "game_type": "CONFERENCE_TOURNAMENT",
+    "source": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39"
+  },
+  "accepted_exclusion": {
+    "id": "COLU-1909-10-005",
+    "result": "L 21-22",
+    "basis": "Official institutional undefeated 11-0 record and specific secondary exclusion evidence; noncompetitive classification inferred, no direct exhibition label",
+    "source": "https://gocolumbialions.com/honors/hall-of-fame/harry-a-fisher/167"
+  },
+  "owner_review": {
+    "rows": 19,
+    "recommendation": "Exclude as probable Alumni exhibitions; owner judgment pending",
+    "matches_secondary_if_excluded": 15,
+    "nonmatching_seasons": [
+      "1921-22",
+      "1929-30",
+      "1932-33",
+      "1948-49"
+    ],
+    "member": "stage1-alumni-owner-review-0007.csv"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-reconciliation-0007.zip",
+    "sha256": "5be7ec5965e3cc6fca8b10a1ea209827a86334fd375f4054d9d2dd7febc01893",
+    "bytes": 333657,
+    "manifest_sha256": "257ceb535b41bc8971bb87b6c50b97b496553fe95a256322bce42301b17b3acc",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 22
+  },
+  "limitations": [
+    "No decision imposed on remaining 19 Alumni cases; four secondary-record nonmatches preserved.",
+    "Five season discrepancies and aggregate residual remain. Series metrics remain checkpoint 0002 snapshot. Permanent acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Consolidated owner judgment on 19 Alumni candidates; then bounded remaining season discrepancy review. No Stage 2."
+}
