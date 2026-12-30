@@ -1,44 +1,52 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "east-carolina-release-preview-0001",
+  "request_id": "east-carolina-release-presentation-refresh-0001",
   "school_key": "east-carolina",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "29328bd245b038734b7bab9805596fa5ec813a29",
-  "previous_control_state_sha256": "e21a870dbdb570bb9abdf260be1130e3c43f54c94e74a052567fe43f3f6e2080",
-  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "previous_control_state_commit": "c3f202ba5c81076b67c4dc4405470ff96cdd850d",
+  "previous_control_state_sha256": "b3401b08e8e3aa8312900d3bf106252e5a56ff0ddc48c94df5626a87af4ff228",
+  "expected_protected_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52"
+  },
   "creation_provenance": {
-    "origin": "Independently verified ECU release readiness checkpoint 1241 29328bd245b038734b7bab9805596fa5ec813a29; exact packet-created PR #886.",
-    "authorization": "Existing owner-authorized release preparation through Owner Gate 2 readiness only. No merge or Production authority."
+    "origin": "Control Center authorized bounded card guard repair at checkpoint 1242. PR #888 merged to exact protected main 54b48bf32b481ad3d952f083324268df60b376da; full 2980-test suite, positive/negative Unknown-start regression and exact ECU sealed renderer passed (run 52661625761).",
+    "authorization": "Publish only the reviewed protected-main site/index.html blob as a guarded direct child C of immutable sealed G. Exact approved ECU model restored; preserve all 2443 games, Freeze, all historical authority and generated data. Continue existing release readiness and Preview phase; no Gate 2, merge or Production authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": true
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": true
   },
-  "target_branch": "data/east-carolina-onboarding",
-  "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "a48c1e93c790bcda52cc4f69b057fc2bd38e83cca54b2c8fbb534008e6860593"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/east-carolina/east-carolina-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "a7a206dc35705b7733eab3e9b55a03c34c13c48160d75b05a9d4ce2e73d65d7a"
-  },
-  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
-  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
-  "pr_number": 886
+  "sealed_tree_sha": "e9e5461669cc69f6ff5fa15833e5661d792bd835",
+  "repair_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
+  "accepted_asset_blob_sha": "526557033348609cee8949aeb184a7c404e77c2e"
 }
