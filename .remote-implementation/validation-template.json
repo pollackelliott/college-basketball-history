@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-venue-maintenance-0001",
+  "school_key": "temple",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "expected_protected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "target_branch": "maintenance/temple-honolulu-blaisdell",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/temple-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6"
+  },
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json",
+  "expected_plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "spec_sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6",
+    "authorization_basis": "Control Center explicit authorization following checkpoint 1249: consolidate VEN-001017 into VEN-000149; preserve historical names, name periods, games, source evidence and arena-card authority."
+  },
+  "creation_provenance": {
+    "origin": "Temple checkpoint 1249; permanent exact-main planner run 52825318314 PASS, zero blockers.",
+    "authorization": "Control Center explicit shared venue consolidation authorization. Independent exact-tree verification required; no Phase 0, Stage 2, release or gate authority in this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": true,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false
+  }
+}
