@@ -1,0 +1,98 @@
+{
+  "actual_published_target_sha": "bb8d6924dc088104fa9d23f038ab36a27b8cff19",
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 0,
+    "canonical_identity_rows_updated": 3,
+    "canonical_rows_updated": 3,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+    "provenance_markers_updated": 3,
+    "school_geography_rows_updated": 0,
+    "school_identity_rows_updated": 2,
+    "school_rows_updated": 2,
+    "site_files_refreshed": 3,
+    "venue_geography_corrections": 0,
+    "venue_name_rows_reassigned": 1,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "e411181458162738adaa39a1fb49508fdf9bb0d80fca2983afcdc3a26efc115c",
+    "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6",
+    "data/reconciliation/venue-maintenance-chronology-proofs/temple-honolulu-blaisdell.json": "201424b2fddb72dca89aac7871c1d54e0bfa3e1c64f11d62d1bcae65f79096c2",
+    "data/reference/venue-names.csv": "a75a46206f71b47ebb9958f676192a5516dd2641b45eb548e93ee65a7412582a",
+    "data/reference/venues.csv": "ce258655d93e2d29541625c57fb613d1d3820368649c71c1c5d8507cc1e2bdd5",
+    "schools/saint-louis/venues.csv": "8d38a66b3ce2bf38003807aa16a328cd50e430011e464c2f84a91f90aafc4170",
+    "schools/tulsa/venues.csv": "b2e43b93b2cfecaa10ce01046a2a8484f9cf435ba336a8f1f0d93f41a9cf7197",
+    "site/data/teams/saint-louis.json": "87354007852a0ad8595900863332fc3334573a76d9ae6dac5a3f7608a6717a6d",
+    "site/data/teams/tennessee.json": "95e1d196b33faf3347ba7869f0a9e7ca0bd86ae3be6cd20fb698ecc5d0186247",
+    "site/data/teams/tulsa.json": "16f2f4003a68a0b2c5844113b32e89e057d1a56cf537a2f4b3d4cc2ac6fc33f1"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json",
+    "data/reconciliation/venue-maintenance-chronology-proofs/temple-honolulu-blaisdell.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/saint-louis/venues.csv",
+    "schools/tulsa/venues.csv",
+    "site/data/teams/saint-louis.json",
+    "site/data/teams/tennessee.json",
+    "site/data/teams/tulsa.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "7e1a6b890e218a645af39fd67a1926e0b5b9fc5c",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_SUCCESSOR",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001017",
+      "absorbed_venue_key": "international-center-honolulu",
+      "assertion_rows": 0,
+      "canonical_rows": 3,
+      "city": "Honolulu",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 3,
+      "resolution_basis": "Control Center explicitly authorized at Temple Stage 1 checkpoint 1249: consolidate VEN-001017 into VEN-000149, same physical Honolulu International Center / Neal S. Blaisdell Center, Honolulu, HI. Preserve all historical names, name periods, games, source evidence and arena-card authority; no geography correction.",
+      "school_files": [
+        {
+          "path": "schools/saint-louis/venues.csv",
+          "row_count": 1
+        },
+        {
+          "path": "schools/tulsa/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 2,
+      "state": "HI",
+      "survivor_venue_id": "VEN-000149",
+      "survivor_venue_key": "neal-s-blaisdell-center",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "fa4413ca20545dcb166b33f455a2c79eafce3c3d79102e5232ee906f584e470b",
+  "prepared_commit_sha": "bb8d6924dc088104fa9d23f038ab36a27b8cff19",
+  "prepared_parent_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "prepared_tree_sha": "4766095fa099b2311597a856a07512e4dfd7e2c0",
+  "protected_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "publication_cas": "CREATE_ONCE_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json",
+  "repository_spec_sha256": "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6",
+  "repository_validation": "PASS",
+  "request_id": "temple-venue-maintenance-0001",
+  "request_sha256": "7c6a6910d33742214620ddc524ecfad327d17352b6c75885931b7845ac30c8c9",
+  "schema_version": 1,
+  "school_key": "temple",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/temple-honolulu-blaisdell",
+  "writeahead_commit": "f0caea6e08440eb12606d9a8140ab0861f31cd83",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/temple/temple-venue-maintenance-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "b159b2473c5af79fa0fdbcc179cf8c2008fb44bb98e1db3702a4db6eb3c6b9fd"
+}
