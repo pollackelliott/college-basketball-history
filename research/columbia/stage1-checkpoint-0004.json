@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0004",
+  "status": "INCOMPLETE_SEASON_AND_RESULT_RECONCILIATION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "e9d53361e08d5f84fa8a3823847ee0ffff695f5c",
+  "parent_checkpoint_sha256": "cc82a52315e684206ab8f3b3469aa24501e813d43c6a69ecdd5c667827fd9f5b",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2849,
+    "prior_game_ids_preserved": 2848,
+    "prior_rows_unchanged": 2843,
+    "supplemental_games_added_this_checkpoint": 1,
+    "field_corrections": 5,
+    "source_result_wins": 1402,
+    "source_result_losses": 1447,
+    "provisional_played_wins": 1402,
+    "provisional_played_losses": 1447,
+    "unresolved_played_result": 0,
+    "exact_dates_present": 1991,
+    "unresolved_season_discrepancies": 9,
+    "competitive_inclusion_review": 20
+  },
+  "resolved_seasons": {
+    "1954-55": {
+      "played_record": "17-8",
+      "literal_record": "16-9",
+      "basis": "Yale reciprocal January 1 1955 neutral Buffalo 63-70 loss; Columbia literal December 29 loss preserved",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/yalebulldogs.com/documents/2020/8/26/mbb_game_by_game.pdf#page=9"
+    },
+    "2015-16": {
+      "added": 1,
+      "record": "25-10",
+      "source": "https://gocolumbialions.com/sports/mens-basketball/schedule/text/2015-16"
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-reconciliation-0004.zip",
+    "sha256": "feecfca673a14ee8d3c118cb019a4bd55610898c756f5118ce205245c511d3f8",
+    "bytes": 331869,
+    "manifest_sha256": "fe6a595ae44d7789b6c548f24de05df6e4068284b3ac65c85a6ca11787426676",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 18
+  },
+  "limitations": [
+    "No exclusions; series metrics remain checkpoint 0002 snapshot.",
+    "Nine remaining season discrepancies and 20 competitive inclusion reviews. Secondary aggregate agreement not accepted as dispositive."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded remaining season discrepancy and competitive-inclusion review; no Stage 2."
+}
