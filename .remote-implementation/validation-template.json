@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-stage1-0002",
+  "school_key": "temple",
+  "operation": "STAGE1_INVENTORY",
+  "expected_protected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
+  "creation_provenance": {
+    "origin": "Checkpoint 1249 full inventory; checkpoint 1250 exact Honolulu consolidation, PR 891 merged; independent Production proof run 52840594328 PASS.",
+    "authorization": "Control Center authorized complete refreshed Stage 1 inventory and five routine venue matches; same phase authority. No Phase 0, Stage 2, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "research_checkpoint": {
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+    "transport": {
+      "commit_sha": "57c088fa59119a7d942fd44ee02ea9eb7a7f7fda",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "temple-freeze-0072.part-",
+      "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9"
+    }
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/payloads/temple-stage1-0002/venue-reconciliation.json",
+    "sha256": "c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac"
+  }
+}
