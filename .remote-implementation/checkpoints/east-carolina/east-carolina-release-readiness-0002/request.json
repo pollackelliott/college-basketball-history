@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-release-readiness-0002",
+  "school_key": "east-carolina",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "b77623e03b4009952d6dec991456cb4633725eb0",
+  "previous_control_state_sha256": "733f869e0df63a1d3802028ceb8e8e3842fd78ae2aed001cfb19a58d331456a5",
+  "expected_protected_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "01b3dfd67ee033de2f5d99c82e037151b3bea3d9",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52"
+  },
+  "presentation_refresh_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-release-presentation-refresh-0001/successor-manifest.json",
+    "sha256": "93088053ae1b8b2d0a2757150931b54aae6382d5dfe735916b465a8dbd253dc6"
+  },
+  "presentation_refresh_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-release-presentation-refresh-0001/presentation-refresh-verification.json",
+    "sha256": "c65adfd8a5e98ff9666c12c3308d772b0da75fd4d06ac407ec0e04a5bd12ef95"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false,
+    "release_presentation_refresh": false
+  },
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "east-carolina-release-preview-0002"
+  },
+  "creation_provenance": {
+    "origin": "Fresh independently verified East Carolina presentation refresh checkpoint 1243 b77623e03b4009952d6dec991456cb4633725eb0.",
+    "authorization": "Existing Control Center authorized continuation through fresh exact corrected Preview, preserving original Gate 1 and all historical authority; no Gate 2, merge or Production authority."
+  }
+}
