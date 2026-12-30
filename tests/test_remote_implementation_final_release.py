@@ -281,8 +281,7 @@ class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
               "headRefOid": packet["pr_head_sha"],
               "headRefName": packet["target_branch"], "baseRefName": "main"}
         names = real_git(ROOT, "diff", "--name-only", "--no-renames", self.MERGE, runtime).splitlines()
-        tooling_only = all(path.startswith(("tools/", "tests/", "docs/"))
-                           and Path(path).suffix in {".py", ".md"} for path in names)
+        tooling_only = all(production.is_recovery_tooling_path(path) for path in names)
         with patch.object(production.release_school, "git", side_effect=observe), \
              patch.object(production.release_school, "gh_json", return_value=pr):
             auth = {"original_main_sha": packet["approved_main_sha"],
@@ -321,8 +320,7 @@ class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
         real_git = production.release_school.git
         paths = real_git(ROOT, "diff", "--name-only", "--no-renames",
                          self.MERGE, runtime).splitlines()
-        if not all(p.startswith(("tools/", "tests/", "docs/"))
-                   and Path(p).suffix in {".py", ".md"} for p in paths):
+        if not all(production.is_recovery_tooling_path(p) for p in paths):
             self.skipTest("Runtime contains later non-tooling changes")
         def observe(repo, *args):
             if args[0] == "ls-remote":
@@ -360,6 +358,26 @@ class ExactRecoveredProductionCheckpointTests(unittest.TestCase):
                     state, wrong, dump(wrong), "f" * 40, inbox, runtime)
             begin.assert_not_called()
         print("EXACT_ECU_PRODUCTION_RUNNER_ENTRYPOINT=PASS checkpoint=1247 PR=886")
+
+    def test_recovered_production_candidate_ci_binds_actual_base(self):
+        inbox = "31631ab0c04d7dc66932730ddabc1dd65ed874ea"
+        if subprocess.run(["git", "cat-file", "-e", inbox + "^{commit}"],
+                          cwd=ROOT, capture_output=True).returncode:
+            self.skipTest("Exact rejected inbox commit not fetched")
+        state = json.loads(final_release.git_show_bytes(
+            inbox, ".remote-implementation/control-state.json", cwd=ROOT))
+        base = "2d480b7882a8285ddc8950619de452d6ff5ad852"
+        authenticate = lambda base_sha: production.authenticate_recovered_production_ci_base(
+            state, inbox, base_sha, control_repo=ROOT, candidate_repo=ROOT)
+        self.assertEqual(authenticate(base), base)
+        with self.assertRaisesRegex(Exception, "CHANGED_PROTECTED_MAIN"):
+            authenticate(self.MERGE)
+        self.assertTrue(production.is_recovery_tooling_path(
+            ".github/workflows/stage2-candidate-runtime-rehearsal.yml"))
+        self.assertFalse(production.is_recovery_tooling_path(
+            ".github/workflows/remote-implementation.yml"))
+        self.assertFalse(production.is_recovery_tooling_path("site/index.html"))
+        print("EXACT_ECU_RECOVERED_PRODUCTION_CI_BASE=PASS checkpoint=1247 PR=886")
 
     def test_changed_merge_rejected(self):
         self.request["merge_sha"] = "e" * 40

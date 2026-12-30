@@ -314,6 +314,19 @@ jobs:
                           or not valid_sha(expected_main)
                           or not (read_only_not_attempted or mutation_target or absent_maintenance_target)):
                       fail('recovered-idle control does not bind a valid recovery manifest')
+                  if (read_only_not_attempted
+                          and expected_main != os.environ['PR_BASE_SHA']):
+                      live_request = json.loads(
+                          Path('control/.remote-implementation/request.json').read_bytes()
+                      )
+                      if (live_request.get('operation') == 'RELEASE_PRODUCTION_PROOF'
+                              and live_request.get('production_recovery')):
+                          from remote_implementation_production import authenticate_recovered_production_ci_base
+                          expected_main = authenticate_recovered_production_ci_base(
+                              state, control_head, os.environ['PR_BASE_SHA'],
+                              control_repo=Path('control'), candidate_repo=Path('candidate'),
+                          )
+                          print('RECOVERED_PRODUCTION_CI_BASE_AUTHENTICATED=PASS')
                   if mutation_target:
                       remote_target = git(
                           'candidate', 'ls-remote', 'origin', 'refs/heads/' + school

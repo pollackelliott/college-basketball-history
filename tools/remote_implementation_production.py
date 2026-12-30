@@ -396,6 +396,66 @@ def verify_gate2_approved_chain(
     }
 
 
+def is_recovery_tooling_path(path: str) -> bool:
+    # Only this exact CI workflow is part of the recovered-Production repair.
+    return (
+        path == ".github/workflows/stage2-candidate-runtime-rehearsal.yml"
+        or (path.startswith(("tools/", "tests/", "docs/"))
+            and Path(path).suffix in {".py", ".md"})
+    )
+
+
+def verify_recovery_tooling_main(merge_sha: str, runtime_main: str, *, repo: Path) -> None:
+    require(git("merge-base", "--is-ancestor", merge_sha, runtime_main,
+                cwd=repo, check=False).returncode == 0,
+            "PRODUCTION_MAIN_NOT_DESCENDANT_OF_MERGE")
+    changed = release_school.git(
+        repo, "diff", "--name-only", "--no-renames", merge_sha, runtime_main
+    ).splitlines()
+    require(all(is_recovery_tooling_path(path) for path in changed),
+            "PRODUCTION_MAIN_ADVANCE_NOT_TOOLING_ONLY")
+
+
+def authenticate_recovered_production_ci_base(
+    state: dict[str, Any], control_head: str, base_sha: str, *,
+    control_repo: Path, candidate_repo: Path,
+) -> str:
+    """Bind candidate CI to the actual PR base, not the abandoned runtime.
+
+    No request is accepted here. Only the exact unaccepted recovered-Production
+    inbox may select this route; all other recovered-IDLE checks stay unchanged.
+    """
+    from remote_implementation_control import verify_request_predecessor
+    from remote_implementation_final_release import verify_final_release_packet_binding
+
+    state_path = ".remote-implementation/control-state.json"
+    raw = git_show_bytes(control_head, state_path, cwd=control_repo)
+    request = json.loads(git_show_bytes(
+        control_head, ".remote-implementation/request.json", cwd=control_repo))
+    predecessor = request["previous_control_state_commit"]
+    require(json.loads(raw) == state and state.get("recovery_required") is False
+            and state.get("transaction_state") == "ABANDONED_NOT_ATTEMPTED"
+            and request.get("operation") == "RELEASE_PRODUCTION_PROOF"
+            and isinstance(request.get("production_recovery"), dict),
+            "PRODUCTION_CANDIDATE_NOT_RECOVERED_IDLE")
+    require(git("rev-list", "--parents", "-n", "1", control_head,
+                cwd=control_repo).stdout.split() == [control_head, predecessor],
+            "PRODUCTION_CANDIDATE_INBOX_PREDECESSOR_MISMATCH")
+    require(raw == git_show_bytes(predecessor, state_path, cwd=control_repo),
+            "PRODUCTION_CANDIDATE_CONTROL_CHANGED")
+    verify_request_predecessor(state, raw, predecessor, request, base_sha)
+    packet = verify_final_release_packet_binding(request, control_head, repo=control_repo)
+    require(packet is not None and packet.get("production_recovery_verified") is True,
+            "PRODUCTION_CANDIDATE_RECOVERY_UNVERIFIED")
+    merge_sha = request["merge_sha"]
+    require(release_school.git(candidate_repo, "rev-list", "--parents", "-n", "1",
+                               merge_sha).split()
+            == [merge_sha, packet["approved_main_sha"], packet["pr_head_sha"]],
+            "PRODUCTION_CANDIDATE_ORIGINAL_MERGE_MISMATCH")
+    verify_recovery_tooling_main(merge_sha, base_sha, repo=candidate_repo)
+    return base_sha
+
+
 def verify_exact_merge(
     request: dict[str, Any], authority: dict[str, Any], *,
     repo: Path,
@@ -409,15 +469,7 @@ def verify_exact_merge(
     if runtime_main != merge_sha:
         require(authority.get("production_recovery_verified") is True,
                 "PRODUCTION_MAIN_ADVANCE_WITHOUT_RECOVERY")
-        require(git("merge-base", "--is-ancestor", merge_sha, runtime_main,
-                    cwd=repo, check=False).returncode == 0,
-                "PRODUCTION_MAIN_NOT_DESCENDANT_OF_MERGE")
-        changed = release_school.git(
-            repo, "diff", "--name-only", "--no-renames", merge_sha, runtime_main
-        ).splitlines()
-        require(all(path.startswith(("tools/", "tests/", "docs/"))
-                    and Path(path).suffix in {".py", ".md"} for path in changed),
-                "PRODUCTION_MAIN_ADVANCE_NOT_TOOLING_ONLY")
+        verify_recovery_tooling_main(merge_sha, runtime_main, repo=repo)
     merged = release_school.gh_json(
         repo, "pr", "view", str(pr_number), "--json",
         "number,state,mergedAt,mergeCommit,headRefOid,headRefName,baseRefName",
