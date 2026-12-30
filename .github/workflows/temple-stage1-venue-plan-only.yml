@@ -1,0 +1,51 @@
+name: Temple one-time read-only venue plan
+on:
+  push:
+    branches: [planning/temple-stage1-venue-plan]
+    paths: [.github/workflows/temple-stage1-venue-plan-only.yml]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c29deec900c2281659e671985c0f8b336ddb464c
+          persist-credentials: false
+      - name: Authenticate and execute permanent read-only planner
+        shell: bash
+        run: |
+          set -euo pipefail
+          main=c29deec900c2281659e671985c0f8b336ddb464c
+          test "$(git rev-parse HEAD)" = "$main"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$main"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          spec=data/reconciliation/venue-identity-maintenance/temple-honolulu-blaisdell.json
+          test ! -e "$spec"
+          mkdir -p "$(dirname "$spec")" "$RUNNER_TEMP/temple-venue-plan"
+          printf '%s' 'ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgIm1lcmdlcyI6IFsKICAgIHsKICAgICAgInN1cnZpdm9yX3ZlbnVlX2lkIjogIlZFTi0wMDAxNDkiLAogICAgICAiYWJzb3JiZWRfdmVudWVfaWQiOiAiVkVOLTAwMTAxNyIsCiAgICAgICJyZXNvbHV0aW9uX2Jhc2lzIjogIkNvbnRyb2wgQ2VudGVyIGV4cGxpY2l0bHkgYXV0aG9yaXplZCBhdCBUZW1wbGUgU3RhZ2UgMSBjaGVja3BvaW50IDEyNDk6IGNvbnNvbGlkYXRlIFZFTi0wMDEwMTcgaW50byBWRU4tMDAwMTQ5LCBzYW1lIHBoeXNpY2FsIEhvbm9sdWx1IEludGVybmF0aW9uYWwgQ2VudGVyIC8gTmVhbCBTLiBCbGFpc2RlbGwgQ2VudGVyLCBIb25vbHVsdSwgSEkuIFByZXNlcnZlIGFsbCBoaXN0b3JpY2FsIG5hbWVzLCBuYW1lIHBlcmlvZHMsIGdhbWVzLCBzb3VyY2UgZXZpZGVuY2UgYW5kIGFyZW5hLWNhcmQgYXV0aG9yaXR5OyBubyBnZW9ncmFwaHkgY29ycmVjdGlvbi4iCiAgICB9CiAgXSwKICAiZ2VvZ3JhcGh5X2NvcnJlY3Rpb25zIjogW10KfQo=' | base64 -d > "$spec"
+          echo "e095fc38864b606ca17c1ec453bb75dc1523f32f98976e233acf20f032b591b6  $spec" | sha256sum -c -
+          cp "$spec" "$RUNNER_TEMP/temple-venue-plan/spec.json"
+          sha256sum tools/venue_identity_transaction.py | tee "$RUNNER_TEMP/temple-venue-plan/planner-tool-sha256.txt"
+          set +e
+          python3 tools/venue_identity_transaction.py plan "$spec" --output "$RUNNER_TEMP/temple-venue-plan/plan.json" 2>&1 | tee "$RUNNER_TEMP/temple-venue-plan/planner.log"
+          result=${PIPESTATUS[0]}
+          set -e
+          if test -f "$RUNNER_TEMP/temple-venue-plan/plan.json"; then
+            cat "$RUNNER_TEMP/temple-venue-plan/plan.json"
+            sha256sum "$RUNNER_TEMP/temple-venue-plan/plan.json"
+          fi
+          test "$(git rev-parse HEAD)" = "$main"
+          git diff --exit-code HEAD --
+          test "$(git status --porcelain --untracked-files=all)" = "?? $spec"
+          exit "$result"
+      - name: Preserve read-only plan evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: temple-honolulu-blaisdell-plan-c29deec9
+          path: ${{ runner.temp }}/temple-venue-plan/
+          if-no-files-found: error
+          retention-days: 14
