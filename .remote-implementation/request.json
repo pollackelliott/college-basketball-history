@@ -1,55 +1,47 @@
 {
-  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
-  "approved_plan_sha256": "5c4aad22c441d03e135301aad0f345d1c46c11a9ed9f4291a6bb0b9383f66a1a",
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-release-readiness-0001",
+  "school_key": "east-carolina",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "a831bc897b186849400358f1f55d1e5a47ff5dfa",
+  "previous_control_state_sha256": "e02ccbf007fba72e5b39632f41be9895102706bab9294a0fac1c061688148cef",
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "creation_provenance": {
+    "origin": "Owner Continue after independently verified ECU sealed apply checkpoint 1240 a831bc897b186849400358f1f55d1e5a47ff5dfa.",
+    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
-    "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from east-carolina-stage2-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "decision_id_set_sha256": "48e5695d8020f790efd596529300bb706760721b991037d263aa07b664b9a0a2",
-  "decision_universe_sha256": "fde32188e6094264f5a001ed1faeb6017665c02e8cec1468ecf8ab685a0f4245",
-  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
-  "filled_review_sha256": "3533f762efd48734213b66cea65339867616aa3b19bc04b38142901c3b0768b9",
-  "integration_freeze_sha256": "225d07949df0a8ec12d42689ebde5c4175873b5c90b7447784d86f1d4edacaf7",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "77e541f70c596e61dcbca33473887d0d7736480d1fa06ef7d43a9d227827da70",
-  "previous_control_state_commit": "0026f574511b9c43a36b99731a16771dc8749b5b",
-  "previous_control_state_sha256": "f26f62396c4348412b679bec9fa572161603f2b797b1c3b38913e67c0ce94348",
-  "recommendation_map_sha256": "4329f7aa51badbc0ee4519f665d5b485adda0aacde8e8b70fb5e3014826fb3de",
-  "request_id": "east-carolina-stage2-apply-0001",
-  "schema_version": 1,
-  "school_key": "east-carolina",
-  "semantic_snapshot_sha256": "b2c31c84f1d99dcf1fc401597759b86a704e1dfd9786c029063f17198dbc1222",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-stage2-seal-0001/checkpoint-manifest.json",
-    "sha256": "24332448befaafe75f9ae6889689db26ca65e4f937b938a9366553319a2c6d27"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "65fc595de8919cf68e692769835fe6da8013265c39ab565ae8044b6fb88cc0ac"
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
   },
   "target_branch": "data/east-carolina-onboarding",
-  "target_sha": "0accd0d494a3e2c9b6e7b7580d55725364cb80c1"
+  "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "east-carolina-release-preview-0001"
+  }
 }
