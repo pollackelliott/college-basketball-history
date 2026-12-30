@@ -1299,17 +1299,18 @@
     "east-carolina-release-production-0001",
     "east-carolina-release-production-0003",
     "temple-stage1-0001",
-    "temple-venue-maintenance-0001"
+    "temple-venue-maintenance-0001",
+    "temple-stage1-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "temple-stage1-0002",
+  "active_request_sha256": "8bf0ce315475952c41a0b3c4c1b4c3959554de6d58e2db5aadbf383869b7501f",
+  "active_school_key": "temple",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2588,8 +2589,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/temple/temple-venue-maintenance-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "b159b2473c5af79fa0fdbcc179cf8c2008fb44bb98e1db3702a4db6eb3c6b9fd"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52843380422",
+  "lock_acquisition_request_commit": "2d447f64057b0c756d8604127e1d3f0e852f0563",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
