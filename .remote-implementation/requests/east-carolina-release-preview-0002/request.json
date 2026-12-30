@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-release-preview-0002",
+  "school_key": "east-carolina",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "a091619fedba2fb8ff105e179ad1b7da17e9573c",
+  "previous_control_state_sha256": "2dd4fb126afd5eb93ae458e21c2a20e9aaa5d966bafe28540a71fbcb71637c6c",
+  "expected_protected_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
+  "creation_provenance": {
+    "origin": "Fresh independently verified ECU release readiness checkpoint 1244 a091619fedba2fb8ff105e179ad1b7da17e9573c; exact corrected successor C and existing PR #886 reauthenticated. Controlled close/reopen refreshed native CI against current protected main.",
+    "authorization": "Existing Control Center authorized release preparation through corrected independently verified Preview and Owner Gate 2 readiness only; no Gate 2 approval, merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "01b3dfd67ee033de2f5d99c82e037151b3bea3d9",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/east-carolina/east-carolina-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "6365cb6e49faa3ed7440f29f09a3370f7fd0700ea976e6877804a6259f7a6fb1"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "8fe508b16c07b797247d1c5a27af39096789e740c0d5c3ff397c471f7e58bf45"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "pr_number": 886
+}
