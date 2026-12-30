@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0003",
+  "status": "INCOMPLETE_SEASON_POPULATION_RECONCILIATION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "17ed1fb4781c3da92103709a545d779bd1a07594",
+  "parent_checkpoint_sha256": "201fb3c63fa67e2afeb6b276b711d2836b468c90c4993ba2383c65bc31af0c25",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2848,
+    "prior_rows_preserved_unchanged": 2839,
+    "supplemental_games_added": 9,
+    "source_result_wins": 1401,
+    "source_result_losses": 1447,
+    "provisional_played_wins": 1400,
+    "provisional_played_losses": 1447,
+    "unresolved_played_result": 1,
+    "exact_dates_present": 1990,
+    "season_heading_mismatches": 11,
+    "competitive_inclusion_review": 20
+  },
+  "resolved_seasons": {
+    "1979-80": {
+      "added": 1,
+      "combined_record": "10-16",
+      "source": "https://gocolumbialions.com/sports/mens-basketball/schedule/1979-80",
+      "reciprocal": "https://cornellbigred.com/sports/mens-basketball/schedule/1979-80?grid=true"
+    },
+    "1980-81": {
+      "added": 8,
+      "combined_record": "9-17",
+      "source": "https://gocolumbialions.com/sports/mens-basketball/schedule/1980-81",
+      "reciprocal": "https://gocrimson.com/sports/mens-basketball/opponent-history/columbia-university/9",
+      "note": "Columbia online schedule omits February 20 Harvard loss; Harvard reciprocal confirms it."
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-season-population-0003.zip",
+    "sha256": "cc82a52315e684206ab8f3b3469aa24501e813d43c6a69ecdd5c667827fd9f5b",
+    "bytes": 328854,
+    "manifest_sha256": "3b9a70289d133d68f3b8e0137e9378c0d6322187164637acdcaf6c4546559c56",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 17
+  },
+  "limitations": [
+    "Series comparisons remain checkpoint 0002 snapshot; no reclassification of unmatched series.",
+    "Brooklyn 1980-81 date conflict preserved; no prior game modified.",
+    "Permanent acceptance not run; 11 season discrepancies, inclusion and result questions remain."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Reconcile remaining season-population discrepancies using official earlier year-by-year records and reciprocal sources; then remaining inclusion and result issues. No Stage 2."
+}
