@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "east-carolina-release-readiness-0001",
+  "school_key": "east-carolina",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "a831bc897b186849400358f1f55d1e5a47ff5dfa",
+  "previous_control_state_sha256": "e02ccbf007fba72e5b39632f41be9895102706bab9294a0fac1c061688148cef",
+  "expected_protected_main_sha": "f2f259952d3934372de65a2ccb37eac45b4e5af8",
+  "creation_provenance": {
+    "origin": "Owner Continue after independently verified ECU sealed apply checkpoint 1240 a831bc897b186849400358f1f55d1e5a47ff5dfa.",
+    "authorization": "Ordinary release preparation through exact independently verified Preview only. No Gate 2 or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/east-carolina-onboarding",
+  "target_sha": "728126737be108845dfe47b29d5df50522d426cb",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/east-carolina/east-carolina-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ab0c04ea3aae4297dd924b1799d5b1b643250a520c777dd817a29cc2af26a14c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/east-carolina/east-carolina-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cd4a7edcf31c7909a59cece10f7a5958c7b9715d72ed179a4ae49720f4aadf52"
+  },
+  "approved_plan_hash": "3b0ebf8a01396d96e92a8eb1a4e828bd05ba053bdd2fd7eb23c5f9f99633f476",
+  "release_manifest_sha256": "50d1195870f8557d307b4277e8bfc8cbc916a0290322f1fc9dc10e9b5f173839",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "east-carolina-release-preview-0001"
+  }
+}
