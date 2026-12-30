@@ -353,5 +353,85 @@ class HomeArenaContractTest(unittest.TestCase):
             verify_rendered(empty, {"homeRows": [], "home": "invented", "unchanged": True})
 
 
+
+@unittest.skipUnless(shutil.which("node"), "Node required for actual renderer proof")
+class UnknownStartCardGuardTest(unittest.TestCase):
+    # Immutable sealed ECU G, checkpoint 1242. The exact three-row model was
+    # approved in Research checkpoint 0037 and transported through Freeze 0068.
+    SEALED = "728126737be108845dfe47b29d5df50522d426cb"
+    SCHOOL = "east-carolina"
+    APPROVED = model(
+        row("VEN-001288", "Wright Gymnasium", "Unknown–1952", 0,
+            former=("Campus Building",)),
+        row("VEN-001289", "Christenbury Memorial Gymnasium", "1952–1967", 1952),
+        row("VEN-000742", "Williams Arena at Minges Coliseum", "1967–Present", 1967, True),
+    )
+
+    def setUp(self):
+        if subprocess.check_output(["git", "-C", str(ROOT), "rev-parse",
+                                    "--is-shallow-repository"]).strip() == b"true":
+            self.skipTest("immutable sealed fixture requires full history")
+        self.raw = (ROOT / "site/index.html").read_bytes()
+        self.original = subprocess.check_output(
+            ["git", "-C", str(ROOT), "show", self.SEALED + ":site/index.html"])
+        self.config = split_config(self.raw)[2]
+        self.entry = self.config["programs"][self.SCHOOL]
+
+    def render(self, raw):
+        return render_card_state(ROOT, self.SEALED, self.SCHOOL, raw, self.entry)
+
+    def test_exact_sealed_ecu_approved_model(self):
+        before = self.render(self.original)
+        with self.assertRaises(ValueError):
+            verify_rendered(self.APPROVED, before)
+        after = self.render(self.raw)
+        verify_rendered(self.APPROVED, after)
+        self.assertEqual(after["homePatches"], self.entry["home"]["patches"])
+        self.assertEqual(before["games"], 2443)
+        self.assertEqual(after["games"], 2443)
+        self.assertEqual(before["conference"], after["conference"])
+        self.assertTrue(before["unchanged"] and after["unchanged"])
+        # No change to another school's actual card.
+        original_other = render_card_state(ROOT, self.SEALED, "charlotte", self.original, {})
+        repaired_other = render_card_state(ROOT, self.SEALED, "charlotte", self.raw, {})
+        self.assertEqual(original_other, repaired_other)
+        print("ECU_UNKNOWN_START_EXACT_RENDERER=PASS 2443 games; desktop/mobile approved model")
+
+    def test_unknown_start_rejects_fabrication_drift_and_grouping(self):
+        before = self.render(self.original)
+        for label, field, value in (
+            ("invented start", "display_years", "1931–1952"),
+            ("changed end", "display_years", "Unknown–1953"),
+            ("ongoing unknown", "display_years", "Unknown–Present"),
+            ("grouped unknown", "display_years", "Unknown–1945; 1946–1952"),
+            ("nonzero start", "start_year", 1931),
+            ("changed role", "role", "temporary"),
+            ("unsafe name", "rename", "<script>"),
+        ):
+            with self.subTest(label=label):
+                config = copy.deepcopy(self.config)
+                config["programs"][self.SCHOOL]["home"]["patches"][0][field] = value
+                actual = self.render(with_config(self.raw, config))
+                self.assertEqual(actual["homePatches"], [])
+                self.assertEqual(actual["home"], before["home"])
+                self.assertTrue(actual["unchanged"])
+        for label in ("known-to-unknown", "drifted feed", "rendered-only authority"):
+            with self.subTest(label=label):
+                config = copy.deepcopy(self.config)
+                home = config["programs"][self.SCHOOL]["home"]
+                if label == "known-to-unknown":
+                    home["patches"][1].update(display_years="Unknown–1967", start_year=0)
+                elif label == "drifted feed":
+                    home["expected"][0][2] = "1931-32"
+                else:
+                    home["source"] = "rendered"
+                    home["expected"] = [r for r in before["baselineRows"]
+                                        if r[0] in {p["venue_id"] for p in home["patches"]}]
+                actual = self.render(with_config(self.raw, config))
+                self.assertEqual(actual["homePatches"], [])
+                self.assertEqual(actual["home"], before["home"])
+                self.assertTrue(actual["unchanged"])
+
+
 if __name__ == "__main__":
     unittest.main()

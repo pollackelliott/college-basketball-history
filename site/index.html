@@ -2434,6 +2434,66 @@ function cardPresentationConfig() {
           }
         ]
       }
+    },
+    "east-carolina": {
+      "home": {
+        "source": "accounted",
+        "expected": [
+          [
+            "VEN-001288",
+            "Wright Gymnasium",
+            "UNKNOWN",
+            "1951-52",
+            "primary",
+            "Unknown–1952",
+            0,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-001289",
+            "Christenbury Memorial Gymnasium",
+            "1952-53",
+            "1966-67",
+            "primary",
+            "1952–1967",
+            1952,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000742",
+            "Minges Coliseum",
+            "1967-68",
+            "PRESENT",
+            "primary",
+            "1967–Present",
+            1967,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-001288",
+            "display_years": "Unknown–1952",
+            "start_year": 0,
+            "role": "primary",
+            "rename": "Wright Gymnasium",
+            "former_names": [
+              "Campus Building"
+            ]
+          },
+          {
+            "venue_id": "VEN-000742",
+            "display_years": "1967–Present",
+            "start_year": 1967,
+            "role": "primary",
+            "rename": "Williams Arena at Minges Coliseum",
+            "former_names": []
+          }
+        ]
+      }
     }
   }
 }
@@ -2479,12 +2539,23 @@ function guardedHomeArenaDisplayPatches(key, base) {
   const text = value => typeof value === "string" && value.length > 0 && value.length <= 160 && !/[<>]/.test(value);
   for (const patch of patches) {
     const matches = selected.filter(row => row[0] === patch.venue_id);
+    // An accounted Unknown start may be preserved for naming-only display.
+    // Never invent a year, convert a known start to Unknown, or group it.
+    const unknownStart = config.source === "accounted" && matches.length === 1 &&
+      matches[0][3] === 0 && matches[0][4] === false && patch.start_year === 0 &&
+      patch.role === "primary" && /^Unknown–\d{4}$/.test(patch.display_years) &&
+      patch.display_years === matches[0][2] &&
+      DB.primaryHomeHistory[key].some(row => row.venue_id === patch.venue_id &&
+        row.display_contract === "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1" &&
+        row.relationship_start === "UNKNOWN" && row.display_role === "primary" &&
+        row.display_start_year === 0 && row.display_years === patch.display_years);
     if (!matches.length || patch.start_year !== matches[0][3] ||
-        !range.test(patch.display_years) ||
+        (!unknownStart && !range.test(patch.display_years)) ||
         !["primary","temporary","interim","shared_interim","documented"].includes(patch.role) ||
         (patch.rename !== undefined && !text(patch.rename)) ||
         (patch.former_names !== undefined && (!Array.isArray(patch.former_names) ||
           patch.former_names.length > 3 || !patch.former_names.every(text)))) return [];
+    if (unknownStart) continue; // Exact unchanged finite interval, not regrouping.
     const current = matches.some(row => row[4]);
     const final = matches.at(-1)[2].split("–").at(-1);
     // Display grouping may bridge accepted endpoints at explicit owner
