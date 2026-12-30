@@ -251,6 +251,35 @@ class ExactMergedMainTests(unittest.TestCase):
         with self.assertRaisesRegex(prod.Stop, "MAIN_NOT_EXACT"):
             self.check(main="e" * 40)
 
+    def test_recovery_requires_tooling_only_descendant(self):
+        runtime = "e" * 40
+        request = req(OP_RELEASE_PRODUCTION_PROOF)
+        request["expected_protected_main_sha"] = runtime
+        authority = {"original_main_sha": MAIN, "production_recovery_verified": True}
+        def command(_repo, *args):
+            if args[0] == "ls-remote":
+                return runtime + " refs/heads/main"
+            if args[0] == "rev-list":
+                return f"{MERGE} {MAIN} {HEAD}"
+            if args[0] == "diff":
+                return paths
+            raise AssertionError(args)
+        with patch.object(prod.release_school, "git", side_effect=command), \
+             patch.object(prod.release_school, "gh_json", return_value=merged_pr()), \
+             patch.object(prod, "git") as ancestor:
+            ancestor.return_value.returncode = 0
+            paths = "tools/remote_implementation_production.py"
+            self.assertEqual(prod.verify_exact_merge(request, authority, repo=ROOT)["merge_sha"], MERGE)
+            with self.assertRaisesRegex(prod.Stop, "MAIN_ADVANCE_WITHOUT_RECOVERY"):
+                prod.verify_exact_merge(request, {"original_main_sha": MAIN}, repo=ROOT)
+            paths = "site/index.html"
+            with self.assertRaisesRegex(prod.Stop, "MAIN_ADVANCE_NOT_TOOLING_ONLY"):
+                prod.verify_exact_merge(request, authority, repo=ROOT)
+            paths = "tools/remote_implementation_production.py"
+            ancestor.return_value.returncode = 1
+            with self.assertRaisesRegex(prod.Stop, "MAIN_NOT_DESCENDANT_OF_MERGE"):
+                prod.verify_exact_merge(request, authority, repo=ROOT)
+
     def test_reject_wrong_pr_merge_identity(self):
         for field, value in (
             ("headRefOid", "e" * 40),
