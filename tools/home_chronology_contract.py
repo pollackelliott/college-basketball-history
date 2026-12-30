@@ -314,6 +314,35 @@ def _strict_legacy_role(program_key, row):
     return None
 
 
+# Exact owner-approved simultaneous principal tenures, Temple checkpoint 0062
+# (47c6104a1e76b32a860f9b4b5a7d8381392bce10). Match both physical
+# identities, chronology and evidence; never accept a generic role-only overlap.
+_TEMPLE_PRINCIPAL_OVERLAP_AUTHORITY = {
+    ("mcgonigle-hall", "PRIMARY_HOME", "1969", "1997", "YEAR"):
+        ("VEN-000441", "5032cbdc0f5e8d4b136ae22d92e596ecda0b1defaea94715f9ac6f837b8997f6"),
+    ("palestra", "PRIMARY_HOME", "1955", "1984", "YEAR"):
+        ("VEN-000159", "6f9ac3678da43ca5532700abb8a3970063711dd939c8f4d70d4c5a9d39bed576"),
+}
+
+
+def _accepted_principal_overlap(program_key, a, b):
+    if program_key != "temple":
+        return False
+    identities = set()
+    for row in (a, b):
+        if _field(row, "source_program_key") != program_key:
+            return False
+        identity = relationship_identity(row)[1:]
+        evidence = [_field(row, field) for field in
+                    ("canonical_name", "city", "state", "source_basis", "site_rule")]
+        digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False,
+                                separators=(",", ":")).encode("utf-8")).hexdigest()
+        if _TEMPLE_PRINCIPAL_OVERLAP_AUTHORITY.get(identity) != (_field(row, "venue_id"), digest):
+            return False
+        identities.add(identity)
+    return identities == set(_TEMPLE_PRINCIPAL_OVERLAP_AUTHORITY)
+
+
 def _accepted_mixed_precision_handoff(program_key, a, b):
     # The year-level end and season-level start describe the independently
     # accepted 1954 transition, not simultaneous principal homes. Do not
@@ -545,7 +574,8 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
                         (b[4] == a[3] and re.fullmatch(r"\d{4}", b[4]) and b[3] < b[4] < a[4])))
             if (not handoff
                     and not _accepted_mixed_precision_handoff(program_key, a, b)
-                    and not _accepted_interim_overlap(program_key, a_row, b_row)):
+                    and not _accepted_interim_overlap(program_key, a_row, b_row)
+                    and not _accepted_principal_overlap(program_key, a_row, b_row)):
                 errors.append(f"unsupported principal tenure overlap: {a!r} / {b!r}")
     return {"status": "BLOCKED" if errors else "MECHANICALLY_READY",
             "errors": errors, "principal_relationship_count": len(actual),
