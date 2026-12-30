@@ -1,0 +1,71 @@
+name: Cornell bounded source acquisition
+on:
+  push:
+    branches: [research/cornell-source-acquisition]
+    paths:
+      - '.github/workflows/cornell-source-acquisition-temporary.yml'
+      - 'research/cornell/source-acquisition-temporary.py'
+permissions:
+  contents: read
+concurrency:
+  group: cornell-source-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Authenticate isolated request
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/research/cornell-source-acquisition
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = 4dc0e8651443880fc4b5bc69ef177d24995e03d1
+          test "$(git diff --name-only HEAD^ HEAD | sort)" = "$(printf '%s\n' .github/workflows/cornell-source-acquisition-temporary.yml research/cornell/source-acquisition-temporary.py | sort)"
+          test "$(git rev-parse HEAD:research/cornell/stage1-checkpoint-0003.json)" = ab8c3e4da825144172aed82e476d8782b6d29f05
+          python3 -m py_compile research/cornell/source-acquisition-temporary.py
+      - name: Capture institutional source
+        run: python3 research/cornell/source-acquisition-temporary.py collect
+      - name: Preserve exact source artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cornell-official-source-capture
+          path: cornell-source-capture/
+          if-no-files-found: error
+          retention-days: 90
+  verify:
+    needs: acquire
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Authenticate independent verifier checkout
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/research/cornell-source-acquisition
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = 4dc0e8651443880fc4b5bc69ef177d24995e03d1
+          test "$(git rev-parse HEAD:research/cornell/stage1-checkpoint-0003.json)" = ab8c3e4da825144172aed82e476d8782b6d29f05
+      - uses: actions/download-artifact@v4
+        with:
+          name: cornell-official-source-capture
+          path: cornell-source-capture
+      - name: Verify manifest, parent, season population and raw literal replay
+        run: python3 research/cornell/source-acquisition-temporary.py verify
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cornell-official-source-verification
+          path: cornell-source-verification.json
+          if-no-files-found: error
+          retention-days: 90
