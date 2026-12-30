@@ -1291,18 +1291,19 @@
     "east-carolina-stage2-apply-0001",
     "east-carolina-release-readiness-0001",
     "east-carolina-release-preview-0001",
-    "east-carolina-release-presentation-refresh-0001"
+    "east-carolina-release-presentation-refresh-0001",
+    "east-carolina-release-readiness-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "east-carolina-release-readiness-0002",
+  "active_request_sha256": "bc7f2f45dc9eb4b730fc3740c828ef762cce943660bc4fc79b7f4fe5b0a98032",
+  "active_school_key": "east-carolina",
+  "active_target_branch": "data/east-carolina-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2578,8 +2579,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/east-carolina/east-carolina-release-presentation-refresh-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "a3c187e1e6652660e5fb24d94d3a7bbc16265d270081e296014798bc27aa55a2"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52666086443",
+  "lock_acquisition_request_commit": "90041ce546aed4406cd65069cc24d5c74eb66976",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
