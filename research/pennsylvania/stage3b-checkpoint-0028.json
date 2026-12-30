@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "checkpoint": "0028",
+  "stage": "3B",
+  "status": "INCOMPLETE_NCAA_NIT_CBI_SITE_TRANCHE",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "current_main_sha": "54b48bf32b481ad3d952f083324268df60b376da",
+  "parent_registration_commit": "69d3f3a441563bbcc0aedacf9ddaf1c92b6df27b",
+  "parent_artifact_sha256": "f0b6b8e985ed1cd5b82f47a45e6b571f6c91b3876e93b1b528fac6b1f1a00cab",
+  "artifact_filename": "pennsylvania-stage3b-ncaa-sites-0028.zip",
+  "artifact_bytes": 7041434,
+  "artifact_sha256": "4dea44cb4b406d51ed05f697ae4145a431532661a7a677c471f8555a8d9ca038",
+  "manifest_sha256": "c876ed973579e7e7b16971fa0ae620bee066ac1a64886497c7e38b1834938c50",
+  "manifest_members_verified": 272,
+  "ledger_sha256": "842ed9eb10084ef6cb8d1320ca9635701c37a0f2d58483efcce4f69b2d3157f1",
+  "venues_sha256": "8fb3b96745746c5d16b87890260077d7a101abcfba3ed9afc9aa26888c59706d",
+  "venue_relationship_rows": 90,
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "games": 3075,
+  "wins": 1871,
+  "losses": 1202,
+  "ties": 2,
+  "regular_season": 3010,
+  "postseason": 65,
+  "postseason_exact_venues": 43,
+  "ncaa_exact_venues": 40,
+  "postseason_han_established": 41,
+  "pending_ncaa_han": [
+    "PENN-01664",
+    "PENN-01743"
+  ],
+  "remaining_unresearched": 22,
+  "remaining_by_type": {
+    "POSTSEASON": 14,
+    "CONFERENCE_TOURNAMENT": 8
+  },
+  "canonical_venue_contradiction": {
+    "game_id": "PENN-01992",
+    "canonical_game_id": "CBBG-0096070",
+    "existing_venue_id": "VEN-000041",
+    "accepted_research_venue_id": "VEN-000040",
+    "basis": "UNC institutional exact-game Charlotte Coliseum; successor opened 1988."
+  },
+  "conference_candidate": "Independent through 1902-03; EIBL 1903-04 through 1954-55 (provisional identity); Ivy 1955-56 onward. Formal competition gaps and conflicting source season headings retained for final review.",
+  "owner_card_approved": true,
+  "card_model_sha256": "56805270d75fd531193bb794e98d9644d31ccb2b34523e231f3e8d9c54dd41e1",
+  "card_preview_sha256": "06e1cc205f9c943f1031bc9b75204cadaf6ad8ef76abc3f3c0e76e65b035e89f",
+  "parent_members_preserved": 264,
+  "archive_readback": "PASS",
+  "stage3b_complete": false,
+  "next_action": "Finish isolated NCAA H/A/N conflicts, query shared conference-tournament reference before external Ivy tournament site research, historical playoffs/title series, final conference chronology, permanent Stage 4 preflight at Stage 3B boundary."
+}
