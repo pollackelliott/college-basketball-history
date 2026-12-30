@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": "3A-0",
+  "checkpoint": "0029",
+  "status": "STAGE_3A0_EXECUTION_ENVIRONMENT_UNAVAILABLE",
+  "stage3a0_complete": false,
+  "parent_stage2_commit": "043836261aea98ad5775893ac28d6ce335074ccb",
+  "parent_stage2_checkpoint_blob": "040e0d60e773a6a49cf67c1d52adca42027c0b6f",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "335a14571bcb407c6a287615e1f261b9729df8ba",
+  "stage2_ledger": {
+    "path": "research/princeton/structured-stage2-ledger.csv",
+    "commit": "f4777325e69f4afebe964de480989164dcd0959d",
+    "git_blob": "6bb627a7b70ae9f84ef16e56e291c82083872f97",
+    "readback_exact": true
+  },
+  "opponent_authoring": {
+    "path": "research/princeton/stage4-authoring/opponents.csv",
+    "commit": "786775473bc902bcabdc83d4616d40fbdb7f6b84",
+    "git_blob": "1bfe6dc46e25489fd7013bad7368e29286ba010e",
+    "readback_exact": true
+  },
+  "counts": {
+    "games": 3014,
+    "source_labels": 708,
+    "distinct_opponents": 306,
+    "current_d1_opponents": 209,
+    "non_d1_opponents": 97,
+    "non_d1_games": 275,
+    "unresolved": 0,
+    "site_types": {
+      "AWAY": 1235,
+      "HOME": 1279,
+      "UNKNOWN": 498,
+      "NEUTRAL": 2
+    }
+  },
+  "tool_transport": {
+    "workflow_run_id": 52674115852,
+    "artifact_id": 18208627688,
+    "artifact_sha256": "3b14d7237cd36086c7f6f4c98cee49f86014bf930e06a451ed6ef8d5c4d7ac8e",
+    "artifact_manifest_verification": "COMPLETE",
+    "verified_file_count": 3,
+    "tool_git_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_git_blob": "031da60fb09cda92e668e09b8a14f1a9ab2026d3"
+  },
+  "input_transport": {
+    "git_blob": "6bb627a7b70ae9f84ef16e56e291c82083872f97",
+    "connector_read": "PASS",
+    "characters": 1360407,
+    "container_direct_fetch": "DNS resolution failed",
+    "parent_push_workflow_runs": 0,
+    "blocking_reason": "Exact authenticated Stage 2 ledger is available in GitHub connector but no supported connector-to-runtime file transfer exists for this CSV; portable tool artifact contains only tools as designed. No substitute manual partition or school-specific workflow."
+  },
+  "owner_action": "Attach exact unmodified structured-stage2-ledger.csv from pinned Stage 2 commit via GitHub Download raw file, if no existing authorized input transport becomes available.",
+  "next_action": "Authenticate attached CSV bytes via git hash-object against 6bb627a7b70ae9f84ef16e56e291c82083872f97; confirm current main and verify exact portable tool artifact; invoke permanent research_stage3a0.py princeton <ledger> --main-sha <main>; inspect terminal status and preserve output. Existing Stage 3A-0 authorization persists; no new research or approval."
+}
