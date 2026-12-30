@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-phase0-0001",
+  "school_key": "temple",
+  "operation": "PHASE0",
+  "expected_protected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
+  "creation_provenance": {
+    "origin": "Durable checkpoint 1251 Stage 1 PASS; immutable Research Freeze 0072; Honolulu maintenance PR 891 independently verified in Production; six current-main mappings accepted.",
+    "authorization": "Owner Continue under existing Stage 1 authority; bounded Integration Freeze and stable Phase 0 with independent verification only. No Stage 2, owner gates or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": true,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "research_checkpoint": {
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+    "transport": {
+      "commit_sha": "57c088fa59119a7d942fd44ee02ea9eb7a7f7fda",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "temple-freeze-0072.part-",
+      "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9"
+    }
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/payloads/temple-stage1-0002/venue-reconciliation.json",
+    "sha256": "c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac"
+  },
+  "target_branch": "data/temple-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-stage1-0002/checkpoint-manifest.json",
+    "sha256": "4dcf0ba6bdf3abf748d275b502138da1433ce0f0fc3b27ee56d78d4b66456ca4"
+  },
+  "history_scope": {
+    "start_season": "1894-1895",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; Temple Research Freeze 0072, inception 1894-95 through 2025-26. Preserve all 3213 games, 2024-1189 record, accepted 125 NON_D1 identities, historical uncertainty and exact approved arena-card authority."
+  }
+}
