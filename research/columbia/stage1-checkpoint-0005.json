@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0005",
+  "status": "INCOMPLETE_SEASON_AND_INCLUSION_RECONCILIATION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "4638f86107a42e8539b6d88395598c90b8a990f2",
+  "parent_checkpoint_sha256": "feecfca673a14ee8d3c118cb019a4bd55610898c756f5118ce205245c511d3f8",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2850,
+    "prior_game_ids_preserved": 2849,
+    "prior_rows_unchanged": 2847,
+    "supplemental_candidate_games_added": 1,
+    "field_corrections": 2,
+    "source_result_wins": 1403,
+    "source_result_losses": 1447,
+    "provisional_played_wins": 1404,
+    "provisional_played_losses": 1446,
+    "unresolved_played_result": 0,
+    "exact_dates_present": 1993,
+    "unresolved_season_heading_discrepancies": 6,
+    "competitive_inclusion_review": 21
+  },
+  "findings": {
+    "1925-26": "Penn official year-by-year PDF p97 confirms Feb 12 home W 34-23, Feb 27 away L 20-23. Candidate record 16-2; Alumni inclusion separate.",
+    "1946-47": "15-5 in detailed 20 games, Columbia Hall of Fame confirms 20 games played by Budko; heading 14-5 preserved as nonblocking discrepancy.",
+    "1950-51": "Older Columbia guide p103 identifies Alumni W 90-40; campus paper confirms win. Candidate only; inclusion pending; 23-1 candidate record.",
+    "1952-53": "Older guide and secondary records 17-6; current heading and Molinas games played 25 conflict. Remains open."
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-reconciliation-0005.zip",
+    "sha256": "e5dd0f1b29f586ff197cc73d473d246b1f398856c6c6c22ab0a9d2847a56598c",
+    "bytes": 334754,
+    "manifest_sha256": "62bd13a337c56360537e5df761904babc1818d9ce1ce396ac8ba3fa39212211a",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 19
+  },
+  "limitations": [
+    "No exclusions or final inclusion decisions; recovered Alumni game is candidate only.",
+    "Six remaining season-heading blockers plus 21 competitive inclusion reviews. 1950-51 and 1925-26 candidate reconciliation contingent on inclusion review.",
+    "Series metrics remain checkpoint 0002 snapshot; permanent acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded competitive-inclusion evidence family and six remaining season-count issues; preserve 1950-51 alumni/NYAC accounting distinction. No Stage 2."
+}
