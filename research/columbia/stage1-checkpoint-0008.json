@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0008",
+  "status": "INCOMPLETE_OWNER_EXCLUSIONS_APPLIED",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "parent_registration_commit": "d5d979a6e03d6f382d6f8bb42cb23d5d455b5337",
+  "parent_checkpoint_sha256": "5be7ec5965e3cc6fca8b10a1ea209827a86334fd375f4054d9d2dd7febc01893",
+  "parent_manifest_verification": "PASS",
+  "owner_ruling_verbatim": "I approve your recommendation to exclude. Proceed",
+  "owner_ruling_scope": "All 19 exact Alumni candidates in checkpoint 0007 manifested review table; no other historical decision",
+  "counts": {
+    "candidate_rows": 2829,
+    "all_candidate_identities": 2851,
+    "retained_rows_unchanged": 2829,
+    "owner_approved_alumni_exclusions": 19,
+    "excluded_total": 22,
+    "provisional_played_wins": 1386,
+    "provisional_played_losses": 1443,
+    "exact_dates_present": 1993,
+    "unresolved_season_heading_discrepancies": 4,
+    "additional_secondary_accounting_reviews": 3,
+    "competitive_inclusion_review": 0,
+    "aggregate_residual": 1
+  },
+  "remaining_season_reviews": [
+    "1908-09",
+    "1921-22",
+    "1929-30",
+    "1932-33",
+    "1948-49",
+    "1949-50",
+    "1952-53"
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-owner-exclusions-0008.zip",
+    "sha256": "7a2556b79f42c413db58435fe6c5088a3c8931d5bd8ff9730d7deba1e675f2d6",
+    "bytes": 338035,
+    "manifest_sha256": "c3169517acf9256032149b0dc716c0cabb28eb62fd2a02435aea120af7042f1e",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 23
+  },
+  "limitations": [
+    "No new historical decisions beyond exact owner-approved exclusions. Four existing season-heading blockers and three post-exclusion secondary discrepancies remain, plus aggregate residual.",
+    "Permanent acceptance not run; no Stage 2."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded remaining season-accounting review, prioritizing 1948-49, 1949-50 and 1952-53. Preserve exact owner exclusions."
+}
