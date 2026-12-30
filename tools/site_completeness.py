@@ -288,6 +288,52 @@ def _documented_home_exception_dates(
     return dates
 
 
+def _documented_home_exception_ids(venue: dict[str, str]) -> set[str]:
+    """Recognize the explicit, enumerated accepted-game HOME exception form.
+
+    This form preserves the principal relationship and its bounds. The exact
+    site rule and source basis must be present; incidental IDs in notes are
+    not authority. A malformed, repeated or ambiguous declaration fails closed.
+    """
+    rule = (
+        "Apply only to independently accepted HOME rows; exact game-level "
+        "exceptions outside tenure explicitly listed in notes and bound assignment sidecar."
+    )
+    if (venue.get("relationship_type", "").strip().upper() != "PRIMARY_HOME"
+            or venue.get("site_rule", "").strip() != rule
+            or not venue.get("source_program_key", "").strip()
+            or not venue.get("source_basis", "").strip()):
+        return set()
+    notes = venue.get("notes", "")
+    marker = "Exact out-of-tenure HOME assignment IDs: "
+    if notes.count(marker) != 1:
+        return set()
+    payload = notes.split(marker, 1)[1].strip()
+    if not payload.endswith("."):
+        return set()
+    ids = payload[:-1].split("; ")
+    if (not ids or len(ids) != len(set(ids))
+            or any(not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", value)
+                   for value in ids)):
+        return set()
+    return set(ids)
+
+
+def _exact_home_exception_id_support(venue: dict[str, str], game: dict[str, str]) -> bool:
+    """Bind an exception to an already accepted exact game, school and locality."""
+    if game.get("curated_site_type", "").strip().upper() != "SOURCE_PROGRAM_HOME":
+        return False
+    if not all(game.get(field, "").strip() and
+               game[field].strip().casefold() == venue.get(field, "").strip().casefold()
+               for field in ("source_program_key", "city", "state")):
+        return False
+    names = [venue.get("canonical_name", ""), *venue.get("aliases", "").split(";")]
+    if _normalize_venue_name(game.get("curated_venue_name", "")) not in {
+            _normalize_venue_name(name) for name in names if name.strip()}:
+        return False
+    return game.get("source_game_id", "").strip() in _documented_home_exception_ids(venue)
+
+
 def _per_game_home_support(
     venue: dict[str, str],
 ) -> bool:
@@ -344,6 +390,9 @@ def _home_relationship_supports_game(
     # Per-game support is an independent accepted relationship form. It may
     # coexist with a continuous HOME interval on the same mixed-use venue row.
     if _per_game_home_support(venue):
+        return True
+
+    if _exact_home_exception_id_support(venue, game):
         return True
 
     if "home" not in relationship:
