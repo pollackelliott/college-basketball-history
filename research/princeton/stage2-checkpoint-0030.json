@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": 2,
+  "checkpoint": "0030",
+  "status": "COMPLETE_REPRESENTATION_REPAIR",
+  "stage2_complete": true,
+  "parent_stage2_complete_commit": "043836261aea98ad5775893ac28d6ce335074ccb",
+  "parent_registration_commit": "30da43520035d79004fc18438ce4c8fb72d850cf",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "authenticated_current_main_sha": "335a14571bcb407c6a287615e1f261b9729df8ba",
+  "declared_intent": "Add research_game_id as an exact alias of research_id on all 3014 rows; preserve all 30 original columns, rows, IDs and accepted historical authority. No new historical research or shared state changes.",
+  "diagnostic": {
+    "status": "STAGE_3A0_INPUT_NOT_READY",
+    "missing_stable_row_id": 3014,
+    "other_defects": 0
+  },
+  "original_ledger_blob": "6bb627a7b70ae9f84ef16e56e291c82083872f97",
+  "structured_stage2_ledger": {
+    "path": "research/princeton/stage2-representation-repair/structured-stage2-ledger.csv",
+    "commit": "aa3935bc9a5f17686450d87071c67505ee2bf002",
+    "git_blob": "9fdded4776cdb2f78756b93527b3500a5adc464d",
+    "sha256": "1e6545ed3d7f17293248d772b32b8d0d8444528142b28e6e69a6fc744d395878",
+    "readback_exact": true
+  },
+  "independent_local_csv_comparison": {
+    "rows": 3014,
+    "unique_ids": 3014,
+    "original_columns_preserved": 30,
+    "all_values_unchanged": true,
+    "new_field_exact_alias": true
+  },
+  "opponent_authoring": {
+    "path": "research/princeton/stage4-authoring/opponents.csv",
+    "git_blob": "1bfe6dc46e25489fd7013bad7368e29286ba010e"
+  },
+  "next_action": "Rerun permanent Stage 3A-0 against repaired exact ledger under existing authorization."
+}
