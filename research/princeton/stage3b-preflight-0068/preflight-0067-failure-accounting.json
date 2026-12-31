@@ -1,0 +1,17 @@
+{
+  "run_id": 52981856192,
+  "request_commit": "cd7e4b2390797af0bc0298df8c7a0aeb7c04dafe",
+  "artifact_id": 18337461245,
+  "artifact_sha256": "d741c9a3c6f646f4e8ba678c791b82d49ceb64f9cfa116edd3e786a5410c96c1",
+  "checkpoint_zip_sha256": "cd7c661b51ae4193b0adc9657555fb5bfc95bc14a975301bc97d61c0dfd04d38",
+  "status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "defects": {
+    "SOURCE_LABEL_OPPONENT_MAPPING_MISSING": 3014
+  },
+  "transport": "PASS",
+  "manifest_members_verified": 13,
+  "principal_chronology": "MECHANICALLY_READY",
+  "opponent_home_accounting": "1368/1368 reconciled",
+  "classification": "MECHANICAL_SERIALIZATION",
+  "correction": "Append source_opponent_label as literal byte-preserving value from accepted source_opponent, retain all 51 existing columns; verify 3014 unique rows and exact label/canonical-key matches against existing 708-row authoring table. No historical changes."
+}
