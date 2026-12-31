@@ -1,0 +1,117 @@
+{
+  "counts": {
+    "home_missing_venue": 35,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 5,
+    "neutral_missing_venue": 45,
+    "public_gap_rows": 458,
+    "reciprocal_only_unknown_site_provenance": 2,
+    "reciprocal_research_accounted_gap": 3,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 35,
+    "researched_unresolved_home_venue_rows": 35,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 3216,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 378
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0047541",
+      "CBBG-0052186",
+      "CBBG-0160380",
+      "CBBG-0160400",
+      "CBBG-0160413",
+      "CBBG-0160423",
+      "CBBG-0160445",
+      "CBBG-0160459",
+      "CBBG-0162295",
+      "CBBG-0200401",
+      "CBBG-0244707",
+      "CBBG-0244725"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0008041",
+      "CBBG-0015589",
+      "CBBG-0023312",
+      "CBBG-0047670",
+      "CBBG-0076464"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0001804",
+      "CBBG-0007149",
+      "CBBG-0008041",
+      "CBBG-0015589",
+      "CBBG-0018865",
+      "CBBG-0023312",
+      "CBBG-0026195",
+      "CBBG-0030838",
+      "CBBG-0047670",
+      "CBBG-0047978",
+      "CBBG-0052670",
+      "CBBG-0068863"
+    ],
+    "reciprocal_only_unknown_site_provenance": [
+      "CBBG-0204305",
+      "CBBG-0204309"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0076464",
+      "CBBG-0204305",
+      "CBBG-0204309"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0047541",
+      "CBBG-0052186",
+      "CBBG-0160380",
+      "CBBG-0160400",
+      "CBBG-0160413",
+      "CBBG-0160423",
+      "CBBG-0160445",
+      "CBBG-0160459",
+      "CBBG-0162295",
+      "CBBG-0200401",
+      "CBBG-0244707",
+      "CBBG-0244725"
+    ],
+    "unknown_site_type": [
+      "CBBG-0160442",
+      "CBBG-0197443",
+      "CBBG-0204305",
+      "CBBG-0204309",
+      "CBBG-0204313",
+      "CBBG-0204317",
+      "CBBG-0204380",
+      "CBBG-0244516",
+      "CBBG-0244517",
+      "CBBG-0244518",
+      "CBBG-0244519",
+      "CBBG-0244520"
+    ]
+  },
+  "history_start_season": "1894-1895",
+  "school_key": "temple",
+  "source_site_counts": {
+    "home_missing_venue": 35,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 544,
+    "neutral_missing_venue": 41,
+    "opponent_home_source_site_location_missing": 71,
+    "opponent_home_source_venue_unpreserved": 71,
+    "researched_gap_rows": 544,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 35,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 397
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 3213
+  },
+  "status": "PASS",
+  "warnings": []
+}
