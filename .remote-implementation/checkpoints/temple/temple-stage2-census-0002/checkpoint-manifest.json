@@ -1,0 +1,477 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "05d81443dd8e31ab9a21917631c1ac5003513725a31af614e475b4ef3a5527ff",
+    "implementation-stage2-status.json": "e178468c4b67d1b85503ad9a285eeaf97e8dc5dc895e0bd67dfe3c260732610e",
+    "plan.json": "b47dd9be2afc4b22feb81bbc477a92295be43bc70b9d4d03937229e06c0f5c74",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "24c50a27cae7a3c6f09982638b50dd9b6b0c25b7301407fd6b20b5b713902e65"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "05d81443dd8e31ab9a21917631c1ac5003513725a31af614e475b4ef3a5527ff",
+    "implementation-stage2-status.json": "c28814a2be147d5dbbe16786a031e0820d38502fb4483d063c87f171bbe720bb",
+    "plan.json": "89cfd521c3d49f3a15cfd842cdaa692915a5ad2ddad9577640296f928fc41fa5",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "c283c119ab98844ab3735a73d2110e8bac68dae97020532bd904726ef5f04fd8"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "05d81443dd8e31ab9a21917631c1ac5003513725a31af614e475b4ef3a5527ff",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 10,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 10,
+      "conditional_discrepancy": 89,
+      "discrepancy": 231,
+      "identity": 28,
+      "publication": 1
+    },
+    "decision_count": 360,
+    "decision_fields": {
+      "game_date": 56,
+      "game_identity": 28,
+      "game_type": 5,
+      "postseason_round": 1,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 11,
+      "score": 62,
+      "site_metadata": 10,
+      "site_type": 185
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0035768",
+      "CANONICAL-SITE-PATCH-CBBG-0053286",
+      "CANONICAL-SITE-PATCH-CBBG-0092508",
+      "CANONICAL-SITE-PATCH-CBBG-0147067",
+      "CANONICAL-SITE-PATCH-CBBG-0160442",
+      "CANONICAL-SITE-PATCH-CBBG-0160445",
+      "CANONICAL-SITE-PATCH-CBBG-0160469",
+      "CANONICAL-SITE-PATCH-CBBG-0160515",
+      "CANONICAL-SITE-PATCH-CBBG-0164026",
+      "CANONICAL-SITE-PATCH-CBBG-0204628",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00389-CBBG-0160442-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00389-CBBG-0160445-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00427-CBBG-0160477-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00468-CBBG-0192848-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00630-CBBG-0137748-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00642-CBBG-0164090-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00740-CBBG-0164138-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00746-CBBG-0200649-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00775-CBBG-0164178-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00923-CBBG-0023309-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R00923-CBBG-0023312-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R01081-CBBG-0191368-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R01830-CBBG-0077042-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R01887-CBBG-0053270-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R02369-CBBG-0201543-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R02369-CBBG-0201548-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TEMPLE-R02517-CBBG-0128366-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00463-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00489-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00520-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00521-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00541-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00610-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00634-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00635-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00640-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00652-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00658-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00666-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00677-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00685-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00690-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00700-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00712-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00720-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00735-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00738-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00760-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00764-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00780-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00782-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00786-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00807-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00822-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00832-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00837-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00843-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00847-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00851-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00864-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00867-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00885-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00891-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00908-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00917-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00922-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00927-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00934-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00941-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00953-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00957-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00958-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00965-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00978-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00983-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R00990-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01000-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01010-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01012-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01016-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01020-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01027-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01033-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01037-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01039-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01059-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01064-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01074-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01084-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01113-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01115-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01120-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01144-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01147-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01161-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01168-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01185-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01188-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01194-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01201-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01222-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01229-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01241-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01245-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01250-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01274-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01276-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01303-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01307-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01321-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01326-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01341-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01342-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01344-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01356-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01374-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01380-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01387-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01396-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01405-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01407-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01415-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01431-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01440-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01458-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01465-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01485-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01499-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01506-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01519-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01522-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01523-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01543-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01553-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01555-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01564-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01566-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01567-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01576-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01578-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01597-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01601-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01613-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01624-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01630-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01658-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01659-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01676-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01679-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01691-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01698-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01714-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01735-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01742-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01744-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01747-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01763-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01769-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01782-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01799-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01808-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01818-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01834-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01851-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01855-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01864-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01867-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01868-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01870-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01891-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01899-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01901-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01926-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R01998-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02079-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02106-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02155-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02171-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02216-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02218-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02230-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02258-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02440-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02453-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02485-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02488-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02535-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02597-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02632-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02820-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R02889-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R03044-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R03077-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R03083-SITE_TYPE",
+      "DISCREPANCY-TEMPLE-R03100-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 195,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0023309",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00919"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00923"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0053270",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01872"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01887"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0077037",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01818"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01830"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0077042",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01823"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01830"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0137745",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00623"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00630"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0137748",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00626"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00630"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0160477",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00438"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00427"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164090",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00639"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00642"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164138",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00733"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00740"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164178",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00784"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00775"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0191368",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01088"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01081"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0201075",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01430"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01442"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0201543",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R02353"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R02369"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0204313",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00279"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00288"
+          ]
+        }
+      ],
+      "count": 14,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "temple"
+  ],
+  "phase0_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "phase0_successor_path": ".remote-implementation/successors/temple/temple-phase0-0002/successor-manifest.json",
+  "phase0_successor_sha256": "65080913671bdb20a39a8718b9a5122b68dbe6f06be64ca673d6dd5f185409a1",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 89,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 10,
+      "conditional_discrepancy": 89,
+      "discrepancy": 231,
+      "identity": 28,
+      "publication": 1
+    },
+    "decision_count": 360,
+    "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "discrepancies_to_add": 231,
+    "existing_game_matches": 1854,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1331,
+    "plan_path": ".onboarding/temple/plan.json",
+    "review_path": ".onboarding/temple/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "request_id": "temple-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/temple/temple-stage2-display-0001/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "e8da19d34b13d19dac2eb711c21c3b5299d4dca3a4889e845683660f4c5f8cf2",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/temple/temple-stage2-display-0001/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+  "target_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+  "tracked_mutation_proof": {
+    "after_head_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+    "after_status": "",
+    "after_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+    "before_head_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+    "before_status": "",
+    "before_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "branch": "remote-stage2-census/temple-3451e096df8d",
+  "capability_census": {
+    "path": ".onboarding/temple/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 2
+  },
+  "head_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+  "integration_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "integration_semantic_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 89,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 10,
+      "conditional_discrepancy": 89,
+      "discrepancy": 231,
+      "identity": 28,
+      "publication": 1
+    },
+    "decision_count": 360,
+    "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "discrepancies_to_add": 231,
+    "existing_game_matches": 1854,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1331,
+    "plan_path": ".onboarding/temple/plan.json",
+    "review_path": ".onboarding/temple/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}

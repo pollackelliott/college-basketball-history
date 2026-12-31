@@ -1,0 +1,48 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from temple-stage2-display-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/temple/temple-phase0-0002/successor-manifest.json",
+    "sha256": "65080913671bdb20a39a8718b9a5122b68dbe6f06be64ca673d6dd5f185409a1"
+  },
+  "previous_control_state_commit": "56a640704b7c750b78d5c5ae68ab38e9f6fe4602",
+  "previous_control_state_sha256": "28ad4b5095ba0d9a4522d2e5e9ceca6e929069594cd968611b2e7d5a122d14e6",
+  "request_id": "temple-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/temple/temple-stage2-display-0001/successor-manifest.json",
+    "sha256": "e8da19d34b13d19dac2eb711c21c3b5299d4dca3a4889e845683660f4c5f8cf2"
+  },
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24"
+}
