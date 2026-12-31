@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 333998e89d332c5c95f0233d192a19cada9a4f66
+          ref: 6d36459742e76ebe1b27755c6690a39bf6187cf4
           path: candidate
           fetch-depth: 0
           persist-credentials: false
@@ -50,14 +50,16 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_home_chronology_publication_authority.py'
           python -m unittest discover -s tests -p 'test_home_arena_presentation_contract.py'
+          python -m unittest discover -s tests -p 'test_stage2_candidate_runtime_rehearsal.py'
       - name: Exact disposable Phase 0 with approved card proof
         working-directory: candidate
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "333998e89d332c5c95f0233d192a19cada9a4f66"
-          test "$(git rev-parse HEAD^)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
+          test "$(git rev-parse HEAD)" = "6d36459742e76ebe1b27755c6690a39bf6187cf4"
+          test "$(git rev-parse HEAD^)" = "333998e89d332c5c95f0233d192a19cada9a4f66"
+          test "$(git rev-parse HEAD^^)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
           test "$(git rev-parse origin/main)" = "a20a45a16d81ee02091fd485cc23c930c4744d9c"
-          git update-ref refs/remotes/origin/main "333998e89d332c5c95f0233d192a19cada9a4f66"
+          git update-ref refs/remotes/origin/main "6d36459742e76ebe1b27755c6690a39bf6187cf4"
           git switch -c data/temple-onboarding
           git config user.name 'Candidate rehearsal'
           git config user.email 'candidate-rehearsal@example.invalid'
@@ -77,7 +79,9 @@ jobs:
           assert authority['approval_sha256']=='6c6c071bb1abb2e3f6f0930319ba788f95c076b6cf3b6e3f86f8618aad28e952'
           manifest=json.loads(Path('.onboarding/temple/integration-freeze.json').read_text())
           proof=manifest['principal_chronology_identity_proof']
-          bindings=proof['physical_bindings']
+          assert len(proof['physical_bindings'])==7
+          bindings=proof['card_physical_bindings']
+          assert len(bindings)==9
           aliases={b['approved_card_research_key']:b['final_venue_id'] for b in bindings if 'approved_card_research_key' in b}
           assert len(aliases)==5, aliases
           model=validate_card_authority(authority,'temple')
