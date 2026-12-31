@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 2,
+  "checkpoint": "0008",
+  "status": "INCOMPLETE_OPPONENT_IDENTITY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "d3f4ffa39e8fea47044b0d9e3fe8320c9b1539b2",
+  "parent_checkpoint_blob": "7141e7a91965b8db66b9945fbc46ab41e9757e61",
+  "parent_checkpoint_sha256": "81f4a83f5e5e3e6b1c5d4e7f3bd5d030e3cbd1659fd13ae546967e72e72da0bf",
+  "counts": {
+    "games": 2880,
+    "source_labels": 343,
+    "resolved_labels": 328,
+    "unresolved_labels": 15,
+    "resolved_games": 2835,
+    "unresolved_games": 45,
+    "resolved_distinct_keys": 269,
+    "new_resolved_labels": 53,
+    "new_resolved_games": 78
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage2-0008.zip",
+    "sha256": "c799cb68a23603e1e1d6b565d5588578536386f275bd4b4f2ca63004078beb5e",
+    "bytes": 1004426,
+    "manifest_sha256": "12734882679dfe7c44ed8e71492a23bc2db511c4f48efadd30b6b33ac1cf8589",
+    "manifest_members": 7,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_00000000f3b892129c70a7041dbe0a19",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "15ed4e7daa83334799171074440f8d4c5ebbfc5002bcd535e8cf6a79d9db864c",
+  "working_map_sha256": "557f95dd832d1eafef73e82558c000acfbdc67956d1a2fd7b7dc80ef35051650",
+  "preservation_checks": "PASS: all prior resolved rows byte-equivalent as field values; no non-opponent ledger field changes; all game IDs preserved; manifest verified",
+  "material_resolutions": [
+    {
+      "labels": [
+        "Loyola College (NIT Preseason Tip-Off First Round)",
+        "Loyola University"
+      ],
+      "key": "loyola-maryland",
+      "games": 3,
+      "evidence": "https://cornellbigred.com/sports/mens-basketball/opponent-history/loyola-university-maryland/90"
+    },
+    {
+      "label": "University of Texas-Pan American",
+      "key": "ut-rio-grande-valley",
+      "games": 1,
+      "evidence": "https://goutrgv.com/news/2024/1/22/general-utrgv-athletics-expands-on-vision-of-first-athletic-director-with-enhancements-to-utrgv-fieldhouse.aspx"
+    }
+  ],
+  "residual_labels": [
+    "German YMCA",
+    "Johnson & Wales University",
+    "NYU-Poly",
+    "New York University",
+    "Penn St.-Behrend",
+    "Penn State Erie- The Behrend College",
+    "Rensselaer Polytechnic Institute",
+    "Rome Air Force Base",
+    "Sampson Air Force Base",
+    "Sampson Naval Hospital",
+    "Sampson Naval Training Center",
+    "The City College of New York",
+    "U.S. Army Ambulance Service",
+    "University of Puerto Rico",
+    "University of Toronto"
+  ],
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve exact 15-label residual queue. Verify new school-local candidate keys against applicable accepted project precedents; reconcile conflicting keys without shared mutation; validate complete Stage 2 authoring capsule and immutable base classification. Stop before Stage 3A-0."
+}
