@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0014",
+  "status": "INCOMPLETE_TARGETED_SERIES_CLOSEOUT_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "84f43520f04a1841aa312bbafdae1d0fd1577e8c",
+  "parent_checkpoint_sha256": "e7e72d69823ac5818c329dc5f07ba73a0052e919edfa60402186b82231b24503",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "all_candidate_identities": 2852,
+    "excluded_total": 23,
+    "retained_rows_unchanged": 2828,
+    "field_corrected_rows": 1,
+    "exact_dates_present": 1996,
+    "game_types": {
+      "REGULAR_SEASON": 2812,
+      "CONFERENCE_TOURNAMENT": 4,
+      "NCAA_TOURNAMENT": 6,
+      "POSTSEASON": 7
+    },
+    "series_snapshot_claims": 143,
+    "new_associations": 72,
+    "remaining_targeted_series_claims": 14,
+    "resolved_breakdown": {
+      "ASSOCIATED_EXACT_DATE_SCORE_RESULT": 39,
+      "ASSOCIATED_UNDATED_SCORE_LABEL": 7,
+      "RECIPROCAL_OR_OFFICIAL_RESOLUTION": 10,
+      "ASSOCIATED_ADJACENT_YEAR_CLAIM": 16
+    }
+  },
+  "remaining_series_ids": [
+    "SER-0313",
+    "SER-0317",
+    "SER-0334",
+    "SER-0982",
+    "SER-1040",
+    "SER-1485",
+    "SER-1789",
+    "SER-2062",
+    "SER-2233",
+    "SER-2307",
+    "SER-2372",
+    "SER-2462",
+    "SER-2465",
+    "SER-2640"
+  ],
+  "date_correction": {
+    "id": "COLU-2018-19-007",
+    "date": "2018-12-05",
+    "source": "https://ivyleague.com/schedule.aspx?schedule=2149"
+  },
+  "owner_authority_preserved": true,
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-series-review-0014.zip",
+    "sha256": "b67b3ffb2fc2b23d9c228866b2128e549af941be6b4a7e0944546ecdac49b799",
+    "bytes": 580958,
+    "manifest_sha256": "1d67650ce7200df37bc0108326f45403366bea600e495db9283ebb3cc0e4b7fa",
+    "manifested_members": 44,
+    "ledger_sha256": "aaacbcde4fde2e88785c8f413dc1b145824f79ab0fd2ae5d78cad5e331f21429",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "limitations": [
+    "Associations preserve competing literal claims and do not finalize Stage 2 opponent identities; some adjacent-year associations are supported by internal exact score/date correspondence rather than independent sources.",
+    "14 exact source representation claims remain; no new games or exclusions. Permanent Stage 1 acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve 14 exact remaining series claims, then ordinary Stage 1 closeout and independent verification. No Stage 2."
+}
