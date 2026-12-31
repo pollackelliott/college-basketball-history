@@ -1,0 +1,503 @@
+{
+  "action_counts": {
+    "APPLY_ACCOMPLISHMENT_PATCH": 1,
+    "ENABLE_PUBLIC_PAGE": 1,
+    "FORCE_NEW": 1,
+    "LEAVE_UNRESOLVED": 134,
+    "MATCH_CANONICAL:CBBG-0023312": 1,
+    "MATCH_CANONICAL:CBBG-0035768": 1,
+    "MATCH_CANONICAL:CBBG-0053286": 1,
+    "MATCH_CANONICAL:CBBG-0077049": 1,
+    "MATCH_CANONICAL:CBBG-0092508": 1,
+    "MATCH_CANONICAL:CBBG-0113247": 1,
+    "MATCH_CANONICAL:CBBG-0128366": 1,
+    "MATCH_CANONICAL:CBBG-0136864": 1,
+    "MATCH_CANONICAL:CBBG-0147067": 1,
+    "MATCH_CANONICAL:CBBG-0160442": 1,
+    "MATCH_CANONICAL:CBBG-0160445": 1,
+    "MATCH_CANONICAL:CBBG-0160469": 1,
+    "MATCH_CANONICAL:CBBG-0160515": 1,
+    "MATCH_CANONICAL:CBBG-0164026": 1,
+    "MATCH_CANONICAL:CBBG-0164091": 1,
+    "MATCH_CANONICAL:CBBG-0164144": 1,
+    "MATCH_CANONICAL:CBBG-0164173": 1,
+    "MATCH_CANONICAL:CBBG-0164880": 1,
+    "MATCH_CANONICAL:CBBG-0191365": 1,
+    "MATCH_CANONICAL:CBBG-0192848": 1,
+    "MATCH_CANONICAL:CBBG-0196475": 1,
+    "MATCH_CANONICAL:CBBG-0200649": 1,
+    "MATCH_CANONICAL:CBBG-0201082": 1,
+    "MATCH_CANONICAL:CBBG-0201212": 1,
+    "MATCH_CANONICAL:CBBG-0201548": 1,
+    "MATCH_CANONICAL:CBBG-0204317": 1,
+    "MATCH_CANONICAL:CBBG-0204628": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+    "NOT_APPLICABLE": 55,
+    "USE_SOURCE": 132
+  },
+  "approved_plan_hash_preview": "79eae4ae616a979ab4c4ada00effc0bdfa1b519839e4381c11e8c6c069435bc2",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "30ced23984b88a7b6c2414bbed4c738c1dc524b39b8231bbd9867c9d61e11cf6",
+    "implementation-stage2-status.json": "86ecd48474bd8e7ca33d17a72ebec35271c627c6180ab6a2b4d2b2424e65b8d4",
+    "last-rehearsal-site-gate.json": "aab952832ed0aa13feed6d8377294b90d33b88e61f6880200b893dc6dc98f67c",
+    "plan.json": "b47dd9be2afc4b22feb81bbc477a92295be43bc70b9d4d03937229e06c0f5c74",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "24c50a27cae7a3c6f09982638b50dd9b6b0c25b7301407fd6b20b5b713902e65"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "30ced23984b88a7b6c2414bbed4c738c1dc524b39b8231bbd9867c9d61e11cf6",
+    "implementation-stage2-status.json": "430447a95cdd7223a8b0c8071e6fc88070ddf00fd61f8548c355e2a3c46c6681",
+    "last-rehearsal-site-gate.json": "aab952832ed0aa13feed6d8377294b90d33b88e61f6880200b893dc6dc98f67c",
+    "plan.json": "c36f583971b396d6d611d5f44c7acf4a3a19f54c6fe39bf06c52b18bc499024c",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "0485696b1863fdd687d4dc51eafbaf11bbdfff7f7b191b6ab75fa4a3e755d35c"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 195,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0023309",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00919"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00923"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0053270",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01872"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01887"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0077037",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01818"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01830"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0077042",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01823"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01830"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0137745",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00623"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00630"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0137748",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00626"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00630"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0160477",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00438"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00427"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164090",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00639"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00642"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164138",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00733"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00740"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0164178",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00784"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00775"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0191368",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01088"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01081"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0201075",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R01430"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R01442"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0201543",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R02353"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R02369"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0204313",
+          "fixed_confident_source_game_ids": [
+            "TEMPLE-R00279"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TEMPLE-R00288"
+          ]
+        }
+      ],
+      "count": 14,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": 127,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "runtime_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "temple",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 89,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 10,
+      "conditional_discrepancy": 89,
+      "discrepancy": 231,
+      "identity": 28,
+      "publication": 1
+    },
+    "decision_count": 360,
+    "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "discrepancies_to_add": 231,
+    "existing_game_matches": 1854,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1331,
+    "plan_path": ".onboarding/temple/plan.json",
+    "review_path": ".onboarding/temple/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 1,
+      "LEAVE_UNRESOLVED": 134,
+      "MATCH_CANONICAL:CBBG-0023312": 1,
+      "MATCH_CANONICAL:CBBG-0035768": 1,
+      "MATCH_CANONICAL:CBBG-0053286": 1,
+      "MATCH_CANONICAL:CBBG-0077049": 1,
+      "MATCH_CANONICAL:CBBG-0092508": 1,
+      "MATCH_CANONICAL:CBBG-0113247": 1,
+      "MATCH_CANONICAL:CBBG-0128366": 1,
+      "MATCH_CANONICAL:CBBG-0136864": 1,
+      "MATCH_CANONICAL:CBBG-0147067": 1,
+      "MATCH_CANONICAL:CBBG-0160442": 1,
+      "MATCH_CANONICAL:CBBG-0160445": 1,
+      "MATCH_CANONICAL:CBBG-0160469": 1,
+      "MATCH_CANONICAL:CBBG-0160515": 1,
+      "MATCH_CANONICAL:CBBG-0164026": 1,
+      "MATCH_CANONICAL:CBBG-0164091": 1,
+      "MATCH_CANONICAL:CBBG-0164144": 1,
+      "MATCH_CANONICAL:CBBG-0164173": 1,
+      "MATCH_CANONICAL:CBBG-0164880": 1,
+      "MATCH_CANONICAL:CBBG-0191365": 1,
+      "MATCH_CANONICAL:CBBG-0192848": 1,
+      "MATCH_CANONICAL:CBBG-0196475": 1,
+      "MATCH_CANONICAL:CBBG-0200649": 1,
+      "MATCH_CANONICAL:CBBG-0201082": 1,
+      "MATCH_CANONICAL:CBBG-0201212": 1,
+      "MATCH_CANONICAL:CBBG-0201548": 1,
+      "MATCH_CANONICAL:CBBG-0204317": 1,
+      "MATCH_CANONICAL:CBBG-0204628": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 55,
+      "USE_SOURCE": 132
+    },
+    "approved_plan_hash_preview": "79eae4ae616a979ab4c4ada00effc0bdfa1b519839e4381c11e8c6c069435bc2",
+    "changed_path_count": 127
+  },
+  "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 1,
+      "LEAVE_UNRESOLVED": 134,
+      "MATCH_CANONICAL:CBBG-0023312": 1,
+      "MATCH_CANONICAL:CBBG-0035768": 1,
+      "MATCH_CANONICAL:CBBG-0053286": 1,
+      "MATCH_CANONICAL:CBBG-0077049": 1,
+      "MATCH_CANONICAL:CBBG-0092508": 1,
+      "MATCH_CANONICAL:CBBG-0113247": 1,
+      "MATCH_CANONICAL:CBBG-0128366": 1,
+      "MATCH_CANONICAL:CBBG-0136864": 1,
+      "MATCH_CANONICAL:CBBG-0147067": 1,
+      "MATCH_CANONICAL:CBBG-0160442": 1,
+      "MATCH_CANONICAL:CBBG-0160445": 1,
+      "MATCH_CANONICAL:CBBG-0160469": 1,
+      "MATCH_CANONICAL:CBBG-0160515": 1,
+      "MATCH_CANONICAL:CBBG-0164026": 1,
+      "MATCH_CANONICAL:CBBG-0164091": 1,
+      "MATCH_CANONICAL:CBBG-0164144": 1,
+      "MATCH_CANONICAL:CBBG-0164173": 1,
+      "MATCH_CANONICAL:CBBG-0164880": 1,
+      "MATCH_CANONICAL:CBBG-0191365": 1,
+      "MATCH_CANONICAL:CBBG-0192848": 1,
+      "MATCH_CANONICAL:CBBG-0196475": 1,
+      "MATCH_CANONICAL:CBBG-0200649": 1,
+      "MATCH_CANONICAL:CBBG-0201082": 1,
+      "MATCH_CANONICAL:CBBG-0201212": 1,
+      "MATCH_CANONICAL:CBBG-0201548": 1,
+      "MATCH_CANONICAL:CBBG-0204317": 1,
+      "MATCH_CANONICAL:CBBG-0204628": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 55,
+      "USE_SOURCE": 132
+    },
+    "approved_plan_hash_preview": "79eae4ae616a979ab4c4ada00effc0bdfa1b519839e4381c11e8c6c069435bc2",
+    "decision_count": 360,
+    "path": "/tmp/remote-stage2-proposal-map-7ifnq4bs/recommendation-map.json",
+    "sha256": "9b03faf5076084f32626d19a98400c4ca973072014d01c6d524c96fef02a1eb2"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/temple/temple-stage2-proposal-0003/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/temple-stage2-proposal-0003/recommendation-map.json",
+  "recommendation_map_sha256": "9b03faf5076084f32626d19a98400c4ca973072014d01c6d524c96fef02a1eb2",
+  "request_id": "temple-stage2-proposal-0003",
+  "request_sha256": "70b108105850ace8b55aaeb7285f66b0a3181fda7a631634b50874e03ff69986",
+  "runtime_commit_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "runtime_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "d0f6058043e5e140743d0b4e14d7111e5b304b68dae019a5ebe04149fdc11168",
+    "tools/onboarding_hardening.py": "1a1d8d1d5606cb330717352f17101d5602047e821036583fbdaba777d86d9e35",
+    "tools/onboarding_plan.py": "d11b0b6fc4b31aef0530f72d73a11db74acf615aed12674f7ef972e047280d0b",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 35,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 45,
+      "public_gap_rows": 458,
+      "reciprocal_only_unknown_site_provenance": 2,
+      "reciprocal_research_accounted_gap": 3,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 35,
+      "researched_unresolved_home_venue_rows": 35,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 3216,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 378
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0047541",
+        "CBBG-0052186",
+        "CBBG-0160380",
+        "CBBG-0160400",
+        "CBBG-0160413",
+        "CBBG-0160423",
+        "CBBG-0160445",
+        "CBBG-0160459",
+        "CBBG-0162295",
+        "CBBG-0200401",
+        "CBBG-0244707",
+        "CBBG-0244725"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0008041",
+        "CBBG-0015589",
+        "CBBG-0023312",
+        "CBBG-0047670",
+        "CBBG-0076464"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0001804",
+        "CBBG-0007149",
+        "CBBG-0008041",
+        "CBBG-0015589",
+        "CBBG-0018865",
+        "CBBG-0023312",
+        "CBBG-0026195",
+        "CBBG-0030838",
+        "CBBG-0047670",
+        "CBBG-0047978",
+        "CBBG-0052670",
+        "CBBG-0068863"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0204305",
+        "CBBG-0204309"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0076464",
+        "CBBG-0204305",
+        "CBBG-0204309"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0047541",
+        "CBBG-0052186",
+        "CBBG-0160380",
+        "CBBG-0160400",
+        "CBBG-0160413",
+        "CBBG-0160423",
+        "CBBG-0160445",
+        "CBBG-0160459",
+        "CBBG-0162295",
+        "CBBG-0200401",
+        "CBBG-0244707",
+        "CBBG-0244725"
+      ],
+      "unknown_site_type": [
+        "CBBG-0160442",
+        "CBBG-0197443",
+        "CBBG-0204305",
+        "CBBG-0204309",
+        "CBBG-0204313",
+        "CBBG-0204317",
+        "CBBG-0204380",
+        "CBBG-0244516",
+        "CBBG-0244517",
+        "CBBG-0244518",
+        "CBBG-0244519",
+        "CBBG-0244520"
+      ]
+    },
+    "history_start_season": "1894-1895",
+    "school_key": "temple",
+    "source_site_counts": {
+      "home_missing_venue": 35,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 544,
+      "neutral_missing_venue": 41,
+      "opponent_home_source_site_location_missing": 71,
+      "opponent_home_source_venue_unpreserved": 71,
+      "researched_gap_rows": 544,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 35,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 397
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 3213
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/temple/temple-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_authority_sha256": "f15ca449ef4df26939e0afad56d9daca45266276d8ee9076e71cf6dea789fbe6",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+  "target_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+  "tracked_mutation_proof": {
+    "after_head_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+    "after_status": "",
+    "after_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+    "before_head_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+    "before_status": "",
+    "before_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
