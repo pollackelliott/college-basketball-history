@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 2,
+  "checkpoint": "0007",
+  "status": "INCOMPLETE_OPPONENT_IDENTITY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "b0c67c9ab82138eb83b6af7b81ce1b5dc225b13d",
+  "parent_checkpoint_blob": "baf80454325ba65c61c37bbac0580e882c968284",
+  "parent_checkpoint_sha256": "976801a529b45e48d7890bfb58409a7896410d1a17c94abad9dc37604e1666a4",
+  "counts": {
+    "games": 2880,
+    "source_labels": 343,
+    "resolved_labels": 275,
+    "unresolved_labels": 68,
+    "resolved_games": 2757,
+    "unresolved_games": 123,
+    "resolved_distinct_keys": 217,
+    "source_site_notation": {
+      "AWAY": 1409,
+      "NEUTRAL": 138,
+      "HOME": 1332,
+      "UNKNOWN": 1
+    },
+    "regular_season_source_site_notation": {
+      "AWAY": 1407,
+      "NEUTRAL": 123,
+      "HOME": 1331,
+      "UNKNOWN": 1
+    }
+  },
+  "on_court_results": {
+    "W": 1363,
+    "L": 1515,
+    "T": 2
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage2-0007.zip",
+    "sha256": "81f4a83f5e5e3e6b1c5d4e7f3bd5d030e3cbd1659fd13ae546967e72e72da0bf",
+    "bytes": 806269,
+    "manifest_sha256": "56a25738cbf0a0acb4d0ae01358d9edd92b4e9502ed985e689e8bc81da50dd04",
+    "manifest_members": 6,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_000000006f54921297b86c77839ff4ab",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "76fd0de3c66a66f50d710d56849ede718fc76713b2d1b9917d13c9a42758311c",
+  "working_map_sha256": "774d85f652fa00b2b536ea4466e0b2ec7f52be067e6b903e21349e7e9daf251b",
+  "site_convention": "Explicit institutional Sidearm class and notation. Prior flagged 1903-11-27 Cortland YMCA site inconsistency remains UNKNOWN; other source classifications are not independent historical adjudications.",
+  "material_residuals": [
+    "NYU and NYU-Poly: distinguish institutions; competing project NYU keys nyu/new-york-university.",
+    "Toronto: toronto/university-of-toronto project precedent conflict.",
+    "Sampson service teams: sampson-navy/sampson-afb competing representations; preserve branch/hospital distinctions until reviewed.",
+    "Loyola variants and Texas-Pan American require alias confirmation.",
+    "Other unresolved labels: exact queue in archive; no owner authority or shared-reference changes requested."
+  ],
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Continue bounded opponent resolution against immutable base and accepted institutional evidence. Verify registry display/current-D1 equivalence, complete package-ready authoring capsule and Stage 2 acceptance before Stage 3A-0."
+}
