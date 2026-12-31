@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0012",
+  "status": "INCOMPLETE_CUMULATIVE_ACCOUNTING_DISPOSITION",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "f8a2ba6ab659282faf7d79b24dcc3d6ade5eb09d",
+  "parent_checkpoint_sha256": "ee508e97f033999f1c24407cee856c636ef5244b6e49cf33558e170328c2427c",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2829,
+    "all_candidate_identities": 2852,
+    "retained_rows_unchanged": 2821,
+    "field_corrected_rows": 8,
+    "owner_approved_alumni_exclusions": 19,
+    "excluded_total": 23,
+    "provisional_played_wins": 1388,
+    "provisional_played_losses": 1441,
+    "exact_dates_present": 1995,
+    "exact_date_collision_groups": 0,
+    "active_seasons": 125,
+    "inactive_seasons": 1,
+    "competitive_inclusion_review": 0,
+    "controlled_game_types": {
+      "REGULAR_SEASON": 2814,
+      "CONFERENCE_TOURNAMENT": 2,
+      "NCAA_TOURNAMENT": 6,
+      "POSTSEASON": 7
+    },
+    "aggregate_residual": 1
+  },
+  "date_corrections": [
+    {
+      "id": "COLU-1967-68-022",
+      "date": "1968-02-24",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/yalebulldogs.com/documents/2026/4/1/game-by-game_UPDATED_2026.pdf#page=11"
+    },
+    {
+      "id": "COLU-1979-80-022",
+      "date": "1980-02-22",
+      "source": "https://gocolumbialions.com/sports/mens-basketball/schedule/text/1979-80",
+      "reciprocal": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/yalebulldogs.com/documents/2026/4/1/game-by-game_UPDATED_2026.pdf#page=12"
+    }
+  ],
+  "aggregate_review": {
+    "quick_facts": {
+      "wins": 1351,
+      "losses": 1417,
+      "games": 2768
+    },
+    "printed_opponent_summaries": {
+      "wins": 1345,
+      "losses": 1406,
+      "games": 2751,
+      "entries": 249,
+      "pdf_pages": "4–7"
+    },
+    "printed_season_headings": {
+      "wins": 1404,
+      "losses": 1446,
+      "games": 2850
+    },
+    "identified_ledger": {
+      "wins": 1388,
+      "losses": 1441,
+      "games": 2829
+    },
+    "recommendation": "Retain identified competitive games; preserve competing source aggregates separately; do not infer specific missing or extra games from arithmetic; editorial mechanism unknown.",
+    "owner_status": "PENDING",
+    "blocker_id": "SOURCE_AGGREGATE"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-closeout-review-0012.zip",
+    "sha256": "32d0258e64f412b9d18e3adcb16b3510720617e515e17a2fc4f9898f8160c9c8",
+    "bytes": 369180,
+    "manifest_sha256": "96e58a9462b8f1c2c0cff41d274cf29c569c4ec4903704e94d3904e68ce43793",
+    "manifested_members": 29,
+    "ledger_sha256": "e8720b378dd072b0590b91c0a74e215ea4a5f1b488b1a656ec5bdd8a16ebf1cf",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "limitations": [
+    "Cumulative source aggregate blocker remains pending disposition and applicable permanent acceptance; no special early-history exception assumed.",
+    "Mechanical checks are not permanent Stage 1 acceptance."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Owner disposition on exact cumulative source accounting recommendation, then applicable permanent Stage 1 acceptance and verification. No Stage 2."
+}
