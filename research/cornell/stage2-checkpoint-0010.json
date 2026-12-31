@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 2,
+  "checkpoint": "0010",
+  "status": "STAGE_2_COMPLETE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "e5794947ee21e20699141ea1a9378a8271f89662",
+  "parent_checkpoint_blob": "1cc0f6fd52c4e307b72fffe7fe21ef3fb8b04772",
+  "parent_checkpoint_sha256": "466c5b261624a64b612dd9a66c88e85bb1b85511307b2c498f25b33605ec9238",
+  "counts": {
+    "games": 2880,
+    "source_labels": 343,
+    "resolved_labels": 343,
+    "unresolved_labels": 0,
+    "resolved_games": 2880,
+    "unresolved_games": 0,
+    "distinct_opponents": 282,
+    "current_d1_identities": 185,
+    "non_d1_identities": 97,
+    "non_d1_games": 308,
+    "current_d1_games": 2572,
+    "site_notation": {
+      "AWAY": 1409,
+      "HOME": 1332,
+      "NEUTRAL": 138,
+      "UNKNOWN": 1
+    },
+    "regular_season_site_notation": {
+      "AWAY": 1407,
+      "HOME": 1331,
+      "NEUTRAL": 123,
+      "UNKNOWN": 1
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage2-0010.zip",
+    "sha256": "6eb6e5a807135a2d62587abb01982d5b0fef41d958a317a79b1c2a5b09a43f96",
+    "bytes": 1411740,
+    "manifest_sha256": "2a6c1113ea39dd376a8e8a83c7bcad17d4d16b971da44722297604c70b54b3cc",
+    "manifest_members": 10,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_00000000404c9212aa5c55f4d1fb10d4",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "021cd95a1fb3337015f31d83555df9c6fb8ca382184b847b754c0524ff4ab89e",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "registry_verification_sha256": "15fe3c089a6d20417d6c246e389097cd7d06058e44d84c219804402ca32a11d3",
+  "registry_blob": "af6575edf21740b8b567f45d5419d6207fc39195",
+  "owner_disposition": {
+    "label": "University of Puerto Rico",
+    "game_id": "CORNELL-SRC-001040",
+    "date": "1956-01-10",
+    "result": "W 80-60",
+    "canonical_opponent_key": "puerto-rico-unknown",
+    "canonical_opponent_name": "University of Puerto Rico",
+    "campus": "UNSPECIFIED",
+    "approval": "Owner: Approved. Proceed. following checkpoint 0009",
+    "global_registration": "PENDING_CURRENT_MAIN_REBASE"
+  },
+  "preservation_checks": "PASS: all 2880 Stage 1 game IDs and source fields except authorized site notation write-through unchanged; all previously accepted opponent mappings and site values preserved; exactly one prior unresolved identity filled; 185 current-D1 keys and display names matched immutable registry, no non-D1 key conflicts; full authoring capsule and manifested archive verified.",
+  "global_rebase_proposals": {
+    "nyu": [
+      "new-york-university"
+    ],
+    "brooklyn-poly": [
+      "brooklyn-polytechnic"
+    ],
+    "rensselaer": [
+      "rensselaer-polytechnic"
+    ],
+    "ccny": [
+      "city-college-of-new-york"
+    ],
+    "toronto": [
+      "university-of-toronto"
+    ],
+    "sampson-navy": [
+      "sampson-afb"
+    ]
+  },
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "permanent_package_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "STOP — owner authorization for permanent Stage 3A-0 required."
+}
