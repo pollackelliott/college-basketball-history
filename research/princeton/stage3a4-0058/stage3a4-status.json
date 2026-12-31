@@ -1,0 +1,70 @@
+{
+  "stage": "3A-4",
+  "status": "COMPLETE",
+  "school_key": "princeton",
+  "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "rows": 3014,
+  "regular_season_rows": 2923,
+  "postseason_deferred_rows": 91,
+  "regular_season_census": {
+    "HOME": 1365,
+    "AWAY": 1368,
+    "NEUTRAL": 182,
+    "UNKNOWN": 8
+  },
+  "home_exact": 1359,
+  "home_unresolved_venue": 6,
+  "home_unresolved_locality": 0,
+  "neutral_exact": 109,
+  "neutral_historical_building_debt": 73,
+  "neutral_modern_building_debt": 0,
+  "neutral_unknown_locality": 0,
+  "opponent_home_rows_outside_source_school_building_responsibility": 1368,
+  "opponent_home_exact_source_venue_preserved": 16,
+  "opponent_home_supported_locality_only_preserved": 42,
+  "unknown_han": 8,
+  "venue_identities": 65,
+  "ambiguous_research_physical_identities": 0,
+  "shared_registry_review_pending": [
+    "Baltimore VEN-000019/VEN-001034",
+    "Rochester VEN-000505/VEN-000551 potential duplicate"
+  ],
+  "qa": {
+    "stage2_and_stage3a1_id_and_type_partition": "PASS",
+    "first_31_fields_exact_stage3a1": "PASS",
+    "rows_unique": "PASS",
+    "home_neutral_completion": "PASS",
+    "accepted_card_artifact_blobs": "PASS",
+    "venue_key_locality_singleton": "PASS",
+    "postseason_not_researched": "PASS",
+    "outside_responsibility_population": "PASS",
+    "historical_uncertainty_preserved": "PASS"
+  },
+  "pending_global_registration": [
+    "copper-box-arena",
+    "kean-harwood-arena",
+    "princeton-baker-rink",
+    "princeton-bonner-marquand-gymnasium",
+    "princeton-dillon-gymnasium",
+    "princeton-hun-seminary-gymnasium",
+    "princeton-university-gymnasium",
+    "sojka-pavilion",
+    "trenton-central-high-school-gym"
+  ],
+  "card_approval": {
+    "approved": true,
+    "approved_checkpoint": "0050",
+    "model_sha256": "7f59ee1ad951b0344039af6b62c7e513442e1b6dd42b148d378f20da2b2e8f0b",
+    "preview_sha256": "2418ce241362cbfa0075165691a1a85cbac7679d1659e8ce9aeb91da441b5a42",
+    "exact_text": "Please remove “temporary home”. After that, approved and proceed",
+    "historical_dispositions": "Approved as proposed; Baker Rink historical temporary relationship unchanged.",
+    "parent_checkpoint": "2185c4d54cefa7ebb354f1c3804eb7b3929f57a0",
+    "artifact": {
+      "path": "research/princeton/home-arena-card-approval-0050.json",
+      "commit": "d4d7aac269394975d0be1f2cd382d61738863f22",
+      "git_blob": "8c09356dcb90dd44180ae3a16fd655ce20d40488",
+      "sha256": "2723617d544717b3895b0032d8d61816d9e478817dd75dd540daf305559d1945",
+      "readback_exact": true
+    }
+  }
+}
