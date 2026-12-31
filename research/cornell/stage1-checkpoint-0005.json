@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 1,
+  "checkpoint": "0005",
+  "status": "INCOMPLETE_STRUCTURED_CANDIDATE_LEDGER",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "89821f36b7cde53fd877ce1a377ae4029de692e2",
+  "parent_checkpoint_blob": "e27da573191de6ccde8c9b36511040d5589559e0",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "literal_rows": 2886,
+    "candidate_games": 2881,
+    "excluded_rows": 5,
+    "prior_rows_exact_match": 141,
+    "active_seasons": 127,
+    "dormant_seasons": 1,
+    "candidate_results": {
+      "W": 1363,
+      "L": 1516,
+      "T": 2
+    },
+    "game_types": {
+      "REGULAR_SEASON": 2863,
+      "CONFERENCE_TOURNAMENT": 8,
+      "NCAA_TOURNAMENT": 8,
+      "POSTSEASON": 1,
+      "NIT": 1
+    },
+    "blocking_residuals": 1
+  },
+  "source_archive_sha256": "14362cee1e50b1e407964814e5b6084319cd3f0e9793af896c5dc0bd0f5af0a3",
+  "source_verification_archive_sha256": "38a0459dcfc9ed704b3d1f87f146af7d4bd66ab47d14dfaad3f6f3e759d39be5",
+  "checkpoint_zip": {
+    "filename": "cornell-stage1-0005.zip",
+    "sha256": "77682240dd079509c71ab840534b35fa812f649a89058ca6589c53e036fa9886",
+    "bytes": 305931,
+    "manifest_sha256": "db95e38185aff816cb785b576ed7ef7cec759f2420a0384d68cbc80b510b374b",
+    "manifest_members": 11,
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "accepted_corrections": [
+    {
+      "season": "2017-18",
+      "opponent": "SUNY Cortland",
+      "disposition": "EXCLUDE_EXHIBITION",
+      "evidence": "https://cornellbigred.com/sports/mens-basketball/schedule/2017-18"
+    },
+    {
+      "season": "2018-19",
+      "opponent": "Ithaca College",
+      "disposition": "EXCLUDE_EXHIBITION",
+      "evidence": "https://cornellbigred.com/news/2018/10/16/mens-basketball-mens-hoops-tabbed-sixth-in-ivy-league-media-preseason-poll.aspx"
+    },
+    {
+      "season": "1976-77",
+      "opponent": "Minnesota",
+      "disposition": "ON_COURT_LOSS_54_84_PRESERVE_FORFEIT_WIN",
+      "evidence": [
+        "https://gophersports.com/sports/2018/5/29/m-basketball-1976-77-schedule",
+        "https://cornellbigred.com/news/2008/12/4/MBB_1204084723.aspx"
+      ]
+    }
+  ],
+  "residuals": [
+    {
+      "source_row_id": "CORNELL-SRC-001621",
+      "season": "1979-80",
+      "opponent": "Carleton University",
+      "date": "1979-12-07",
+      "score": "67-69",
+      "blocking": true,
+      "defect_class": "COMPETITIVE_INCLUSION",
+      "detail": "Schedule lists Big Red Classic loss; season aggregate omits one loss. No inferred exclusion.",
+      "evidence": "https://cornellbigred.com/sports/mens-basketball/schedule/1979-80"
+    },
+    {
+      "season": "1976-77",
+      "blocking": false,
+      "defect_class": "ADMINISTRATIVE_RESULT_DIFFERENCE",
+      "detail": "Institutional forfeiture win versus on-court loss; source and curated outcomes preserved."
+    }
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve Carleton inclusion under controlling competitive-game policy and authoritative evidence; verify structured game-type vocabulary and complete Stage 1 acceptance and durable closeout. No Stage 2."
+}
