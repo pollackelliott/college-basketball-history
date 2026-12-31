@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "yale",
+  "stage": 1,
+  "checkpoint": "0004",
+  "status": "STAGE_1_BASELINE_IN_PROGRESS",
+  "research_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "28c133de66f48ff01e839dec49d9a65911134a43",
+  "parent_checkpoint_blob": "7486318c1e5078553e370f67c478d01df822fc84",
+  "parent_checkpoint_sha256": "d63c48ce78cb1e0b4cb7beb66f25d09c9e3aec4891de7a7839ea00679089edf9",
+  "counts": {
+    "literal_rows": 3159,
+    "candidate_games": 3144,
+    "explicit_exclusions": 15,
+    "season_positions": 131,
+    "dormant_seasons": 1,
+    "season_accounting_discrepancies": [
+      "1903-04",
+      "1907-08"
+    ],
+    "on_court_provisional": {
+      "W": 1609,
+      "L": 1533,
+      "T": 2
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "yale-stage1-0004.zip",
+    "sha256": "c9f837240f87b6dad7d8112b12c54d3577e3e1bb506196a7dec43f25386a81cb",
+    "bytes": 4336402,
+    "manifest_sha256": "02000df75ab3dbc3ae9bad3525a59df3f1c8dc2a0a651eac3b89591fc631aede",
+    "manifest_members": 10,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_00000000a1449212aff3da94798672b9",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "f74b1663fb2218b656ba4cc70bf716fe66566edeab0ae4ab886131787d89762e",
+  "evidence_sha256": "58fcc388490a0c3b2c84baf19c69357285721f256c33cc76bfba65e746950052",
+  "validation_note": "Exact parent/member hashes verified; ledger unchanged. Eight source-path findings preserved, including contemporary corroboration and Columbia score conflict. Yale Daily News archive inaccessible through web tool; do not claim exhaustion. Two season accounting blockers remain.",
+  "stage1_complete": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded acquisition of 1903–04 and 1907–08 Yale Daily News season-end summaries; otherwise assess owner-authority accounting disposition. No Stage 2."
+}
