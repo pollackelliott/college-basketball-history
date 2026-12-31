@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "yale",
+  "stage": 1,
+  "checkpoint": "0001",
+  "status": "STAGE_1_BASELINE_IN_PROGRESS",
+  "research_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "program_inception_season": "1895-96",
+  "top_level_scope": "INCEPTION+",
+  "counts": {
+    "literal_rows": 3159,
+    "candidate_games": 3146,
+    "tour_eligibility_review": 6,
+    "explicit_exclusions": 7,
+    "season_positions": 131,
+    "dormant_seasons": 1,
+    "season_accounting_discrepancies": [
+      "1903-04",
+      "1907-08",
+      "2007-08"
+    ]
+  },
+  "checkpoint_zip": {
+    "filename": "yale-stage1-0001.zip",
+    "sha256": "8fcf9129dc6f7746b51dae02dd33fa7b7a34f0e597b55e701212e2d333930ef5",
+    "bytes": 4331453,
+    "manifest_sha256": "d314ccaadc5c65ad840f79c72f3750afe60cbcede6ea4be4abd4474a06765e25",
+    "manifest_members": 9,
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "64896724c7b37cc079b20e8df795fcbbb93bc9906101d0d3dc751621e7a63419",
+  "source_sha256": "93093cea393e1b87eaa00c18b5715209be9fa5028d05cba46c4ebc058f7183e9",
+  "stage1_complete": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "validation_note": "Preliminary mechanical extraction and local ZIP hash verification only; no permanent acceptance or independent Stage 1 completion. Three season discrepancies, six tour rows pending eligibility and postseason audit remain.",
+  "next_action": "Complete bounded Stage 1 discrepancy and eligibility repair; verify structured postseason classification; ordinary Stage 1 closeout. No Stage 2."
+}
