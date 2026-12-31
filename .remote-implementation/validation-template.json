@@ -1,0 +1,57 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": true,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "creation_provenance": {
+    "authorization": "Control Center authorized bounded Phase 0 recovery and permanent repair, then resume Phase 0 under existing authority including independent verification. No new owner gates or renewed Research.",
+    "origin": "Checkpoint 1252 abandoned temple-phase0-0001 NOT_ATTEMPTED; PR 892 guarded merge; exact Temple rehearsal 52870517006 PASS; refreshed Stage 1 checkpoint 1253 PASS."
+  },
+  "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "history_scope": {
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; Temple Research Freeze 0072, inception 1894-95 through 2025-26. Preserve all 3213 games, 2024-1189 record, accepted 125 NON_D1 identities, historical uncertainty and exact approved arena-card authority.",
+    "start_season": "1894-1895"
+  },
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "PHASE0",
+  "request_id": "temple-phase0-0002",
+  "research_checkpoint": {
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+    "transport": {
+      "commit_sha": "57c088fa59119a7d942fd44ee02ea9eb7a7f7fda",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "temple-freeze-0072.part-",
+      "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9"
+    }
+  },
+  "schema_version": 1,
+  "school_key": "temple",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-stage1-0003/checkpoint-manifest.json",
+    "sha256": "b994107fd00e8b11c3586277171a9b0178ae3eca09e8a8c787314df2a370aca7"
+  },
+  "target_branch": "data/temple-onboarding",
+  "venue_reconciliation": {
+    "path": ".remote-implementation/payloads/temple-stage1-0002/venue-reconciliation.json",
+    "sha256": "c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac"
+  }
+}
