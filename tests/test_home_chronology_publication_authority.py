@@ -159,11 +159,11 @@ class PublicationAuthorityTests(unittest.TestCase):
         from home_arena_presentation import preview_text, rebase_approved_model
         model, source = self.preserved_card_fixture()
         proof = self.prove(source_notes_bytes=source)
-        binding = next(b for b in proof["physical_bindings"] if b["research_venue_key"] == "provisional-a")
+        binding = next(b for b in proof["card_physical_bindings"] if b["research_venue_key"] == "provisional-a")
         self.assertEqual(binding["approved_card_research_key"], "original-a")
         self.assertEqual(binding["final_venue_id"], "VEN-000001")
         self.assertEqual(self.verify(proof, source_notes_bytes=source), proof["resolved_accounting"])
-        self.assertEqual(preview_text(rebase_approved_model(model, proof["physical_bindings"])), preview_text(model))
+        self.assertEqual(preview_text(rebase_approved_model(model, proof["card_physical_bindings"])), preview_text(model))
 
     def test_preserved_approved_card_key_missing_or_wrong_identity_fails(self):
         _, source = self.preserved_card_fixture()
@@ -193,10 +193,40 @@ class PublicationAuthorityTests(unittest.TestCase):
     def test_preserved_approved_card_key_forged_binding_fails(self):
         _, source = self.preserved_card_fixture()
         proof = self.prove(source_notes_bytes=source)
-        binding = next(b for b in proof["physical_bindings"] if b["research_venue_key"] == "provisional-a")
+        binding = next(b for b in proof["card_physical_bindings"] if b["research_venue_key"] == "provisional-a")
         binding["approved_card_research_key"] = "invented"
         with self.assertRaisesRegex(ValueError, "proof mismatch"):
             self.verify(proof, source_notes_bytes=source)
+
+    def test_card_concurrent_identity_not_added_to_principal_chronology(self):
+        import hashlib
+        import json
+        from home_arena_presentation import make_card_authority, card_authority_block, preview_text
+        model, _ = self.preserved_card_fixture()
+        model["rows"].insert(1, dict(venue_id="old-secondary", name="Secondary",
+            years="1955–1958", start_year=1955, current=False, role="concurrent",
+            former_names=[], alternate_names=[]))
+        raw = json.dumps(model, ensure_ascii=False).encode()
+        approval = json.dumps(dict(exact_text="Approved", approved_checkpoint="0025",
+            model_sha256=hashlib.sha256(raw).hexdigest(),
+            preview_sha256=hashlib.sha256(preview_text(model).encode()).hexdigest())).encode()
+        source = (accounting_block(self.declaration) + card_authority_block(
+            make_card_authority(self.school, raw, approval))).encode()
+        secondary = dict(self.frozen[0], venue_key="secondary", venue_id="VEN-000003",
+            relationship_type="SECONDARY_HOME", relationship_start="1955", relationship_end="1958",
+            notes="Preserved ledger venue keys: old-secondary; secondary. Approved card relationship: concurrent; 1955–1958.")
+        self.frozen.append(secondary)
+        self.staged.append(dict(secondary))
+        self.registry.append({"venue_key": "secondary", "venue_id": "VEN-000003"})
+        self.mappings.append(dict(venue_key="secondary", research_venue_id="VEN-000003",
+                                  final_venue_key="secondary", final_venue_id="VEN-000003"))
+        proof = self.prove(source_notes_bytes=source)
+        self.assertEqual(len(proof["physical_bindings"]), 2)
+        self.assertEqual(len(proof["card_physical_bindings"]), 3)
+        self.assertEqual(self.verify(proof, source_notes_bytes=source), proof["resolved_accounting"])
+        self.staged[-1]["relationship_end"] = "1959"
+        with self.assertRaisesRegex(ValueError, "dates differ"):
+            self.prove(source_notes_bytes=source)
 
     def test_empty_accounted_population_explicit(self):
         self.frozen[0]["relationship_type"] = "OCCASIONAL_HOME"

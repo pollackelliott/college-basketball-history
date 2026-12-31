@@ -393,7 +393,7 @@ def verify_approved_card(repo, ref, school, *, allow_mismatch=False):
             and sha256_text(canonical_json(unhashed)) == digest
             and plan["input_fingerprint"]["files"].get(prefix + "source-notes.md") == _sha(source),
             "approved arena authority not bound to exact sealed input")
-    rebased = rebase_approved_model(model, proof["physical_bindings"])
+    rebased = rebase_approved_model(model, proof.get("card_physical_bindings", proof["physical_bindings"]))
     raw = git(repo, "show", ref + ":site/index.html")
     rendered = render_card_state(repo, ref, school, raw, {})
     result = {"status": "PASS", "school_key": school, "ref": ref,
