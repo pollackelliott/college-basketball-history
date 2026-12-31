@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-release-preview-0001",
+  "school_key": "temple",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "creation_provenance": {
+    "origin": "Independently verified Temple release readiness checkpoint 1265 69309024a17c5298b2e410787ffbaee1c95cb0a1; exact packet-created PR #893.",
+    "authorization": "Existing owner-authorized release preparation through Owner Gate 2 readiness only. No merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "3140fc30b975a2bd2a694f42d3224a5f003c8d390c978168c796026d76b7984a"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "b1b5ae50790fadb696982729556941287fd7340d21b1be1c4f8188a64c8c7c67"
+  },
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "pr_number": 893
+}
