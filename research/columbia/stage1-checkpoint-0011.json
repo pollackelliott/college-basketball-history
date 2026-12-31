@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0011",
+  "status": "INCOMPLETE_AGGREGATE_ACCOUNTING_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "40c945a15add77f2eafb3491be57706fa3321c53",
+  "parent_checkpoint_sha256": "fd42f774454e5fa977d7d6082abf3e7599165fc89cad5ff6200720b8a5424451",
+  "parent_manifest_verification": "PASS",
+  "owner_ruling_verbatim": "Approved. Proceed",
+  "owner_review_checkpoint": "0010",
+  "owner_review_sha256": "716c10803e1b27858eb63b59325edd0ae6c5e5165edc664cf0691811c6a534e3",
+  "owner_decisions": [
+    {
+      "id": "COLU-1929-30-002",
+      "disposition": "RETAIN"
+    },
+    {
+      "id": "COLU-1932-33-012",
+      "disposition": "RETAIN"
+    },
+    {
+      "id": "COLU-1948-49-001",
+      "disposition": "EXCLUDE_PROBABLE_EXHIBITION"
+    },
+    {
+      "id": "COLU-1949-50-029",
+      "disposition": "RETAIN"
+    }
+  ],
+  "counts": {
+    "candidate_rows": 2829,
+    "all_candidate_identities": 2852,
+    "retained_rows_unchanged": 2829,
+    "owner_approved_alumni_exclusions": 19,
+    "excluded_total": 23,
+    "provisional_played_wins": 1388,
+    "provisional_played_losses": 1441,
+    "exact_dates_present": 1995,
+    "competitive_inclusion_review": 0,
+    "aggregate_residual": 1,
+    "exact_date_collision_groups": 2
+  },
+  "aggregate_comparison": {
+    "through_2024_25": {
+      "source_record": "1335-1405",
+      "source_games": 2740,
+      "ledger_record": "1372-1429",
+      "ledger_games": 2801,
+      "source": "https://gocolumbialions.com/documents/download/2025/10/23/2025-26_MBB_Record_Book.pdf#page=3"
+    },
+    "through_2025_26": {
+      "source_record": "1351-1417",
+      "source_games": 2768,
+      "ledger_record": "1388-1441",
+      "ledger_games": 2829
+    },
+    "each_delta": {
+      "wins": 37,
+      "losses": 24,
+      "games": 61
+    },
+    "interpretation": "Inherited aggregate difference; no inferred row-level changes, underlying editorial mechanism unknown"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-owner-dispositions-0011.zip",
+    "sha256": "ee508e97f033999f1c24407cee856c636ef5244b6e49cf33558e170328c2427c",
+    "bytes": 350107,
+    "manifest_sha256": "bc61f199e9723671e2e816c6fbbe9c8807fefcc00bdb8f4baddc7109f36d15dd",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 27,
+    "ledger_sha256": "a790a4ac32eef107b3ad4471c6984cd834a26a3076ff88ffd1d02c332056de12"
+  },
+  "limitations": [
+    "Aggregate residual remains; ordinary permanent acceptance not yet run. No early-history exception asserted for global aggregate discrepancy.",
+    "Two exact date collision groups require review; NCAA candidate enum mapping needs mechanical closeout."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Complete bounded cumulative-accounting and duplicate/type closeout review; use applicable permanent acceptance mechanism. No Stage 2."
+}
