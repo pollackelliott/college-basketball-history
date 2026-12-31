@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 1,
+  "checkpoint": "0006",
+  "status": "STAGE_1_COMPLETE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "a2f11e3a20e5453543fd0575b4f1a1186a226525",
+  "parent_checkpoint_blob": "aed23310aefd5855e8ba1ae0be4605908f2e1402",
+  "parent_checkpoint_sha256": "77682240dd079509c71ab840534b35fa812f649a89058ca6589c53e036fa9886",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "literal_rows": 2886,
+    "competitive_games": 2880,
+    "excluded_rows": 6,
+    "prior_rows_exact_match": 141,
+    "active_seasons": 127,
+    "dormant_seasons": 1,
+    "on_court_results": {
+      "W": 1363,
+      "L": 1515,
+      "T": 2
+    },
+    "game_types": {
+      "REGULAR_SEASON": 2862,
+      "CONFERENCE_TOURNAMENT": 8,
+      "NCAA_TOURNAMENT": 8,
+      "POSTSEASON": 1,
+      "NIT": 1
+    },
+    "blocking_residuals": 0,
+    "nonblocking_residuals": 1
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage1-0006.zip",
+    "sha256": "976801a529b45e48d7890bfb58409a7896410d1a17c94abad9dc37604e1666a4",
+    "bytes": 613963,
+    "manifest_sha256": "6c441ed0416d508a761c5a915ff30b6920e02b9d98afe9abe55838e61787a098",
+    "manifest_members": 14,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_0000000044c092128a19db1a18973cee",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "a1d01d34e5cc2b4ad0bf19a5a11a3a968165f5ddda0bb642880590156ac47722",
+  "validation_sha256": "faa2df8835f31c55b58f4b0bbff99283f87b85779ba5a6c365cfc49fe25aaaf1",
+  "disposition": {
+    "source_row_id": "CORNELL-SRC-001621",
+    "date": "1979-12-07",
+    "opponent": "Carleton University",
+    "score": "67-69",
+    "disposition": "EXCLUDE_NONCOUNTING_CONTEST",
+    "basis": "Cornell 2006–07 media guide printed p. 61 explicitly marks contest as not counted in standings/statistics; Cornell historical results PDF p. 82 omits contest. Not an inferred exhibition or forced aggregate reconciliation.",
+    "evidence": [
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cornellbigred.com/documents/2007/8/1/0607_49_64.pdf#page=13",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cornellbigred.com/documents/2009/3/27/All-TimeResults.pdf#page=82"
+    ]
+  },
+  "remaining_nonblocking": {
+    "season": "1976-77",
+    "classification": "ADMINISTRATIVE_RESULT_DIFFERENCE",
+    "detail": "Minnesota on-court 54–84 loss versus subsequent forfeit credit; all other season counts reconcile."
+  },
+  "ordinary_stage1_contract_closeout": "PASS",
+  "permanent_acceptance_run": false,
+  "validation_note": "Ordinary Stage 1 mechanical contract checks completed locally; no special exception auditor invoked; package acceptance remains later-stage obligation.",
+  "stage1_complete": true,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "STOP — Stage 2 owner authorization required."
+}
