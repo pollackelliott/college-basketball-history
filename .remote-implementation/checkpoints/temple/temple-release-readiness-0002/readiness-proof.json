@@ -1,0 +1,129 @@
+{
+  "apply_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "apply_request_id": "temple-stage2-apply-0001",
+  "approved_home_arena_presentation": {
+    "approved_model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+    "desktop_mobile_equivalence": "FAIL",
+    "detail": "actual rendered arena identities/order/names/ranges differ",
+    "model_sha256": "bce9a2c9613cd27610e799c45ce6c5860f356a5dd6985c0fe68056fb67dcedcd",
+    "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+    "rebased_model": {
+      "note": "",
+      "rows": [
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "College Hall",
+          "role": "primary",
+          "start_year": 1894,
+          "venue_id": "VEN-001299",
+          "years": "1894–Unknown"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Conwell Hall",
+          "role": "primary",
+          "start_year": 1926,
+          "venue_id": "VEN-001300",
+          "years": "1926–1931"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Mitten Hall",
+          "role": "primary",
+          "start_year": 1931,
+          "venue_id": "VEN-001304",
+          "years": "1931–1938"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Philadelphia Arena",
+          "role": "concurrent",
+          "start_year": 1935,
+          "venue_id": "VEN-000749",
+          "years": "1935–1938"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Convention Hall",
+          "role": "primary",
+          "start_year": 1938,
+          "venue_id": "VEN-000563",
+          "years": "1938–1955"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "South Hall",
+          "role": "concurrent",
+          "start_year": 1951,
+          "venue_id": "VEN-001305",
+          "years": "1951–1969"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "The Palestra",
+          "role": "primary",
+          "start_year": 1955,
+          "venue_id": "VEN-000159",
+          "years": "1955–1984"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "McGonigle Hall",
+          "role": "primary",
+          "start_year": 1969,
+          "venue_id": "VEN-000441",
+          "years": "1969–1997"
+        },
+        {
+          "alternate_names": [],
+          "current": true,
+          "former_names": [
+            "Apollo of Temple"
+          ],
+          "name": "Liacouras Center",
+          "role": "primary",
+          "start_year": 1997,
+          "venue_id": "VEN-000111",
+          "years": "1997–Present"
+        }
+      ]
+    },
+    "ref": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+    "rows": 9,
+    "school_key": "temple",
+    "status": "CORRECTION_REQUIRED"
+  },
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "changed_path_count": 127,
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_READINESS",
+  "owner_gate_2": false,
+  "permanent_release_gates": "PASS",
+  "pr_created": false,
+  "preview_verified": false,
+  "protected_main_sha": "1568a933aeb43a2c4e246160aa626d9bc49bb8ad",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "school_key": "temple",
+  "status": "RELEASE_READINESS_PASS",
+  "successor_sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "tracked_mutation": "NONE",
+  "verification_sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119",
+  "writeahead_sha256": "32e876b3966ba414fabb17a960d9e77535efd2da1c257caae9a9e10aab7948b8"
+}
