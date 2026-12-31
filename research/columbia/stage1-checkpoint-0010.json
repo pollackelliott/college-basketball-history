@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0010",
+  "status": "INCOMPLETE_NONCOLLEGIATE_OWNER_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "f3c27e3c31d1e61552ea924bfd867f8677dc242a",
+  "parent_checkpoint_sha256": "3b562e14a2352851a6657823f72b1e1280a363f89c43bc66066b5c7a8a00ef82",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "candidate_rows": 2830,
+    "all_candidate_identities": 2852,
+    "prior_rows_unchanged": 2828,
+    "field_corrections": 2,
+    "owner_approved_alumni_exclusions": 19,
+    "excluded_total": 22,
+    "provisional_played_wins": 1388,
+    "provisional_played_losses": 1442,
+    "exact_dates_present": 1996,
+    "unresolved_season_heading_discrepancies": 0,
+    "competitive_inclusion_review": 4,
+    "aggregate_residual": 1
+  },
+  "corrections": [
+    {
+      "id": "COLU-1948-49-017",
+      "date": "1949-02-26",
+      "result": "W 53-41"
+    },
+    {
+      "id": "COLU-1949-50-016",
+      "date": "1950-01-18",
+      "result": "W 45-37",
+      "literal_result": "L 45-69"
+    }
+  ],
+  "reciprocal_source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/navysports.com/documents/2011/11/7/_navy_m_baskbl_2011_12_misc_non_event__mbb-history-1112.pdf#page=11",
+  "reconciled_nonblocking_seasons": {
+    "1921-22": "5-13 after exact owner-approved Alumni exclusion; source 6-13 pre-exclusion accounting preserved",
+    "1952-53": "23 identified games 17-6 corroborated by older institutional guide and secondary player statistics; conflicting primary heading and 25 GP preserved; primary PDF p43 21.6 PPG and 384 rebounds/16.7 RPG consistent with 23 games, p39 496 points/25 GP/19.8 contradicts p43."
+  },
+  "owner_review": {
+    "member": "stage1-noncollegiate-owner-review-0010.csv",
+    "rows": [
+      {
+        "id": "COLU-1929-30-002",
+        "recommendation": "RETAIN"
+      },
+      {
+        "id": "COLU-1932-33-012",
+        "recommendation": "RETAIN"
+      },
+      {
+        "id": "COLU-1948-49-001",
+        "recommendation": "EXCLUDE_PROBABLE_EXHIBITION"
+      },
+      {
+        "id": "COLU-1949-50-029",
+        "recommendation": "RETAIN"
+      }
+    ],
+    "status": "PENDING"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-season-review-0010.zip",
+    "sha256": "fd42f774454e5fa977d7d6082abf3e7599165fc89cad5ff6200720b8a5424451",
+    "bytes": 347159,
+    "manifest_sha256": "037b15c0a77e45e4ff86c0073d007d9a7fdb6388ebf522f99e1f8a123c7637e6",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB",
+    "member_hash_verification": "PASS",
+    "manifested_members": 26
+  },
+  "limitations": [
+    "Four specific inclusion judgments pending; no explicit direct exhibition classification recovered for them.",
+    "Aggregate residual remains blocking pending permanent closeout review; no aggregate-derived games or arbitrary exemption.",
+    "Series metrics remain checkpoint 0002 snapshot; permanent acceptance not run."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Consolidated owner decision on four exact cases, then recompute season census and resolve aggregate accounting through existing permanent acceptance path. No Stage 2."
+}
