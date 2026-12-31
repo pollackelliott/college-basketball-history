@@ -1,0 +1,55 @@
+name: Princeton 0051 exact ledger transport
+on:
+  push:
+    branches: [research/princeton-tier1-transport-0051]
+    paths: ['.github/workflows/princeton-tier1-transport-0051.yml']
+permissions:
+  contents: read
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Authenticate branch and immutable inputs; export original bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "0e786f03ba143f74b3dce70478445df560a88eae"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/princeton-tier1-transport-0051.yml"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "0e786f03ba143f74b3dce70478445df560a88eae"
+          git fetch --no-tags origin 1a1a4ce5144d4aed74634f5acbd3a75371681189 dd688479f37b71ed6827135252552c3bbe18ad85
+          test "$(git rev-parse 'dd688479f37b71ed6827135252552c3bbe18ad85:research/princeton/stage3a2-working-ledger-0049.csv')" = "3c79e9f993630e48c86ac10f283a409afca32e61"
+          mkdir -p "$RUNNER_TEMP/princeton-0051"
+          git show 'dd688479f37b71ed6827135252552c3bbe18ad85:research/princeton/stage3a2-working-ledger-0049.csv' > "$RUNNER_TEMP/princeton-0051/ledger.csv"
+          test "$(git hash-object "$RUNNER_TEMP/princeton-0051/ledger.csv")" = "3c79e9f993630e48c86ac10f283a409afca32e61"
+          git show '1a1a4ce5144d4aed74634f5acbd3a75371681189:research/princeton/stage3a3-checkpoint-0051.json' > "$RUNNER_TEMP/princeton-0051/checkpoint.json"
+          python - <<'PY'
+          import csv, hashlib, json, os, pathlib, subprocess
+          d=pathlib.Path(os.environ['RUNNER_TEMP'])/'princeton-0051'
+          j=json.loads((d/'checkpoint.json').read_text())
+          p=d/'ledger.csv'; raw=p.read_bytes()
+          assert j['working_ledger']['commit']=='dd688479f37b71ed6827135252552c3bbe18ad85'
+          assert j['working_ledger']['git_blob']=='3c79e9f993630e48c86ac10f283a409afca32e61'
+          assert j['home_card_approval']['model_sha256']=='7f59ee1ad951b0344039af6b62c7e513442e1b6dd42b148d378f20da2b2e8f0b'
+          assert j['home_card_approval']['preview_sha256']=='2418ce241362cbfa0075165691a1a85cbac7679d1659e8ce9aeb91da441b5a42'
+          assert len(raw)==2157187
+          with p.open(newline='',encoding='utf-8-sig') as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==3014 and len({r['research_game_id'] for r in rows})==3014
+          n=[r for r in rows if r['game_type']=='REGULAR_SEASON' and r['site_type']=='NEUTRAL']
+          assert len(n)==182 and sum(int(r['season'][:4])>=1996 for r in n)==72
+          assert subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],text=True).split()[0]=='0e786f03ba143f74b3dce70478445df560a88eae'
+          proof={'status':'PASS','protected_main_sha':'0e786f03ba143f74b3dce70478445df560a88eae','checkpoint_commit':'1a1a4ce5144d4aed74634f5acbd3a75371681189','ledger_commit':'dd688479f37b71ed6827135252552c3bbe18ad85','ledger_blob':'3c79e9f993630e48c86ac10f283a409afca32e61','ledger_sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw),'rows':len(rows),'neutral':len(n),'modern':72,'historical':110,'workflow_head':os.environ['GITHUB_SHA']}
+          (d/'transport-proof.json').write_text(json.dumps(proof,indent=2,sort_keys=True)+'\n')
+          print(json.dumps(proof,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: princeton-ledger-0051-3c79e9f993630e48c86ac10f283a409afca32e61
+          path: ${{ runner.temp }}/princeton-0051
+          if-no-files-found: error
+          retention-days: 7
