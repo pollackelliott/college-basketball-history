@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from temple-stage2-gate1-fill-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from temple-stage2-preseal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "f90a4324a5dbab013e51bbdd44cef607bf5b6176bb436229939be2045b172773",
   "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "equivalence_sha256": "aba41d3161f198e356eb39c1601f2b8f9f4f29489946d38c134a3c21036a033c",
   "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
   "filled_review_sha256": "2f11aa8e2844ed6ff3252c79f5f3905f43b3839f538ad75083f2df12f234054d",
   "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "eba5b978c2df85ae63d014eb0e5ea36c72ac2b54e1b6e5cb6a17b551c67e21cb",
   "phase_continuation": {
     "apply_request_id": "temple-stage2-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "temple-stage2-preseal-0001",
     "seal_request_id": "temple-stage2-seal-0001"
   },
-  "previous_control_state_commit": "2de628582931f5a0a30bf9d57469d23debe9391f",
-  "previous_control_state_sha256": "bf5317935ad1a5ca7abaae533e65bf2db097a9f28b77546d18e4679ee5b6c035",
+  "previous_control_state_commit": "b8f561e4c6f7c0e1f5dd0c4d85585f07d50a1014",
+  "previous_control_state_sha256": "ea5f38ecb614c8b85d2b36d9199a0fea4c0f77a3d04f161b07cb438b073df836",
   "recommendation_map_sha256": "9b03faf5076084f32626d19a98400c4ca973072014d01c6d524c96fef02a1eb2",
-  "request_id": "temple-stage2-preseal-0001",
+  "request_id": "temple-stage2-seal-0001",
   "schema_version": 1,
   "school_key": "temple",
   "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/temple/temple-stage2-gate1-fill-0001/checkpoint-manifest.json",
-    "sha256": "362398826e7252ae18218b5774ddf8025e5f8a7810bec3618f4a195e5eeb231c"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "586c61aef9f83d706ac8d6078e74da079c03d68eb3dfceb9e4aa08d7640b12c7"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
-    "sha256": "c07baefb8d016e0ff3af12404e439923806d10b4d81beeea2419042ef0a16716"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "cfd55d791f838a69f604287283e284d2ce1d0150ead7df34416af1669e941024"
   },
   "target_branch": "data/temple-onboarding",
   "target_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24"
