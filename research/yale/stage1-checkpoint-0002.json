@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "school_key": "yale",
+  "stage": 1,
+  "checkpoint": "0002",
+  "status": "STAGE_1_BASELINE_IN_PROGRESS",
+  "research_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "7638421991eb0b67c37aa8f737614a8302e4d4d1",
+  "parent_checkpoint_blob": "90fda52612c66864b83182c53a8ae6b4c50ff745",
+  "parent_checkpoint_sha256": "8fcf9129dc6f7746b51dae02dd33fa7b7a34f0e597b55e701212e2d333930ef5",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "literal_rows": 3159,
+    "candidate_games": 3146,
+    "explicit_exclusions": 13,
+    "tour_review": 0,
+    "season_positions": 131,
+    "dormant_seasons": 1,
+    "season_accounting_discrepancies": [
+      "1903-04",
+      "1907-08"
+    ],
+    "corrected_score_rows": 1,
+    "corrected_preseason_type_rows": 27,
+    "on_court_provisional": {
+      "W": 1611,
+      "L": 1533,
+      "T": 2
+    },
+    "game_types": {
+      "REGULAR_SEASON": 3107,
+      "NCAA_TOURNAMENT": 11,
+      "CONFERENCE_TOURNAMENT": 19,
+      "NIT": 4,
+      "POSTSEASON": 5
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "yale-stage1-0002.zip",
+    "sha256": "c4705fbcda0249f16b37b54f7397e5068b5aa53649c0829d71fde9d844937401",
+    "bytes": 4332766,
+    "manifest_sha256": "883a212fa18b83d347d8f6359de236aa02b6d6b16f4cc2d0b82d719b2c156bd8",
+    "manifest_members": 9,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_000000009a04921280bfad17e1830113",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "5d7a8a8bd4d52a02f3ce6d72f69c53f46115d171fa241160512ff82941e882c7",
+  "source_sha256": "93093cea393e1b87eaa00c18b5715209be9fa5028d05cba46c4ebc058f7183e9",
+  "validation_note": "Parent ZIP and all member hashes verified. Original IDs and literal rows unchanged. Boston University official recap establishes 67–76 Yale loss; six September Puerto Rico exhibition rows excluded on explicit tour notation; 27 erroneous preseason NIT labels corrected. Local mechanical recount only; Stage 1 not complete.",
+  "stage1_complete": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve 1903-04 and 1907-08 accounting and eligibility; complete postseason audit. No Stage 2."
+}
