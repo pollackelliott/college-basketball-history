@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "temple",
+  "created_at": "2026-12-31T01:13:35.130434+00:00",
+  "input_fingerprint": {
+    "sha256": "7e41205835fa328903d0a1bbe94d2653f39d0daa8b8b20d59db0a177fed47884",
+    "git_head": "34ff4f772fa5113b94397aaf4fba0546de258569",
+    "files": {
+      "schools/temple/source-games.csv": "4f2c3964dda945b1f357dc0eca3ce19f5792693b7f363593d753610d71721431",
+      "schools/temple/opponents.csv": "a9bf6dddd4b93c8db5471f51d85b7f6e76230b8fce109b3fd0c56bb751ab2f20",
+      "schools/temple/venues.csv": "78f5e0dd0f923446cb87a5fb08dccda3e37db0e594d82ad6e88786d6ec893d0d",
+      "schools/temple/conferences.csv": "7b9c08f1fcf8320184c81a868e8f7ef2726569e674591cc80e3f5483a854cb49",
+      "schools/temple/notes.md": "90d5d13db3c28a18de9773b532e3e0655118b68910f72319317a170d5d05a12d",
+      "schools/temple/source-notes.md": "2bb9870193224944f91eafff779eddeffe9c8e6f5eb84f86ce4b90a7c379bccc",
+      "data/canonical/games.csv": "e411181458162738adaa39a1fb49508fdf9bb0d80fca2983afcdc3a26efc115c",
+      "data/reconciliation/discrepancies.csv": "f354fabbe1b475727deec4b9b96e6b20859384addc307e7b8ae05ae2be81c174",
+      "data/reference/programs.csv": "78fa3ad8a20c9cb2950d6021817ec7be5f1407a796a52f60ea16890949ec5555",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "eeed59708707d724566fd6cd7574b16675c01f549214fd3db44b40b372935969",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "9ad05b317857d1a1805ec2274357bf00299356fb97e6ca269223d478b4ee260e",
+      "data/reference/venues.csv": "35b3c9f730e014826578d48dd1951610cc2483b57c31d74575b048a29193ca1b",
+      "data/reference/venue-names.csv": "b86dd1c95dda9745ab3c9454f6498e1ec476f2f1a220130aaca548f1ec1e29ec",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "55ec6d7c09211935130430ccaf1f33954f48aa804e5f51ede033c2c068f3be76",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/game_assertion_store.py": "e2f21c89858ccd9b17441b996d4f8cfad1ed6f7d18e1fe18c30197b292f52a5a",
+      "tools/ingest_school.py": "e12231fac72c50cbe55bfbe9e5ab9782dc167b45642dbb54e098c8ef55cde475",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "d0f6058043e5e140743d0b4e14d7111e5b304b68dae019a5ebe04149fdc11168",
+      "tools/onboarding_plan.py": "d11b0b6fc4b31aef0530f72d73a11db74acf615aed12674f7ef972e047280d0b",
+      "tools/program_history.py": "42a4fa32771888bda662b73b8fe14a8a63e1f72e02f370c108e51b29e5279802",
+      "tools/validate_data.py": "4692a839d4398a3253f281a21611f4fec1a181740205201238287d9e56400b59",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb",
+      "tools/primary_home_history.py": "c7c94b5b9aade56e12c4653e642611e54e4fc015e13a8eaff7caf70343cf8245",
+      "tools/home_arena_annotation_overrides.py": "3a7a1b3f4d360fc796f7f6c84be9f251eb20f1c883fa084f37c6ec0bab9de40c",
+      "tools/home_chronology_contract.py": "e36d09b067c5c4305c0721eaafa3a851fc29cd112cddd4f1c37348ecd65ce78d",
+      "tools/home_chronology_accounting.py": "4d5c98ba934bcff4c442cbe45a01dbf744045348bb5962e3a11a4dd1e5a46853",
+      "tools/home_chronology_applicability.py": "6607f7aee30814ce16983f1a70c2b265862ca0f590692c63bc81179d6c489197",
+      "tools/home_chronology_publication_authority.py": "8f93ceb52990fc9cab492625fd9bf9961af5af0eada0db446196f2b259822759",
+      "tools/expansion_venue_phase0_contract.py": "872c842fd3d5e03dc3072c6b6c0226606d5b7b1951a20fa3388ff0f32f236ece",
+      "tools/all_history_expansion_display_successor_guard.py": "5129c5414421248f4eb6ab6e9b9f316f5c852308acbc0ab87ab9374284ca9b33",
+      "tools/integration_freeze_guard.py": "347efe7c488c962d432456175626faeae0212d27e57bcf84658113a5e295a44a",
+      "tools/site_completeness.py": "d04255af79bd0403f6287a976870a2bbb998a2eba24f0c14d1e031651b7c9fbd",
+      "tools/plan_home_chronology_remediation.py": "fcd61694a4bbb7f23572c3cda8693b7526495cf85d61ae6d67cb5d70e75d863f",
+      "tools/apply_home_chronology_remediation.py": "279c506d3e56d8c7152e55b97473d650ae454f6e888a7da678d2b9a9fb29aa25",
+      "tools/venue_reference.py": "d57f3bb5d14b498378effe3d2788e9ddd1424d2f7287187b1a4af880f34103bd",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/evidence/game-assertions-0002.csv": "c5ee59bab47997d89190a6065c16d57e2bcd544bc6d53170498ff47d24900ff5",
+      ".onboarding/temple/integration-freeze.json": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: carlisle-indian-school: ['Carlisle Indian School', 'Carlisle Indians']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: point-park: ['Point Park', 'Point Park University']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: st-johns-college-maryland: [\"St. John's (MD)\", \"St. John's College (Maryland)\"]. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: wilkes: ['Wilkes', 'Wilkes University']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 3213,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 1237,
+      "venues": 104,
+      "conference_intervals": 7,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: carlisle-indian-school: ['Carlisle Indian School', 'Carlisle Indians']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: point-park: ['Point Park', 'Point Park University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: st-johns-college-maryland: [\"St. John's (MD)\", \"St. John's College (Maryland)\"]. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: wilkes: ['Wilkes', 'Wilkes University']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}
