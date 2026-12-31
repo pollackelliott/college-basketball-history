@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from build_site_data import official_venue_name_periods  # noqa: E402
+from program_history import publication_history_games  # noqa: E402
 
 INDEX = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
 CSV_PATH = ROOT / "data/reference/venue-names.csv"
@@ -531,13 +532,32 @@ assert.equal(aggregateVenueLabel(closed),"Canonical Closed Venue");
         self.assertTrue(all(r["date_precision"] == "EXACT" for r in rows))
         self.assertEqual(min(r["game_date"] for r in rows), "1947-12-05")
         self.assertEqual(max(r["game_date"] for r in rows), "1958-03-08")
+        # A newly published opponent may add a team document without adding
+        # a canonical game. Require exact per-team authorized coverage instead
+        # of a fixed number of published schools.
+        with (ROOT / "data/reference/programs.csv").open(encoding="utf-8-sig", newline="") as fp:
+            programs = list(csv.DictReader(fp))
+        expected = {}
+        for program in programs:
+            if program["public_page_enabled"].strip().lower() != "yes":
+                continue
+            key = program["program_key"]
+            eligible = [r for r in rows if key in {r["team_a_key"], r["team_b_key"]}]
+            scoped = publication_history_games(eligible, key, program, repo_root=ROOT)
+            if scoped:
+                expected[key] = [r["canonical_game_id"] for r in scoped]
         docs = []
+        actual = {}
         for path in sorted((ROOT / "site/data/teams").glob("*.json")):
             doc = json.loads(path.read_text(encoding="utf-8"))
             games = [g for g in doc["games"] if g.get("venue_id") == "VEN-000755"]
             if games:
                 docs.append(games)
-        self.assertEqual(len(docs), 14)
+                actual[path.stem] = [g["canonical_game_id"] for g in games]
+        self.assertEqual(set(actual), set(expected))
+        for key, game_ids in expected.items():
+            with self.subTest(program_key=key):
+                self.assertCountEqual(actual[key], game_ids)
         self.assertEqual({g["canonical_game_id"] for games in docs for g in games},
                          {r["canonical_game_id"] for r in rows})
         home = json.loads((ROOT / "site/data/primary-home-history.json").read_text())
