@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "yale",
+  "stage": 1,
+  "checkpoint": "0003",
+  "status": "STAGE_1_BASELINE_IN_PROGRESS",
+  "research_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "c1abb7d69529c386822fa31f4586ac3a9335216c",
+  "parent_checkpoint_blob": "c3ab757e31f0322d084e4ade601a778547f3392c",
+  "parent_checkpoint_sha256": "c4705fbcda0249f16b37b54f7397e5068b5aa53649c0829d71fde9d844937401",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "counts": {
+    "literal_rows": 3159,
+    "candidate_games": 3144,
+    "explicit_exclusions": 15,
+    "unplayed_forfeits": 2,
+    "season_positions": 131,
+    "dormant_seasons": 1,
+    "season_accounting_discrepancies": [
+      "1903-04",
+      "1907-08"
+    ],
+    "on_court_provisional": {
+      "W": 1609,
+      "L": 1533,
+      "T": 2
+    },
+    "game_types": {
+      "REGULAR_SEASON": 3104,
+      "NCAA_TOURNAMENT": 11,
+      "CONFERENCE_TOURNAMENT": 19,
+      "NIT": 4,
+      "POSTSEASON": 6
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "yale-stage1-0003.zip",
+    "sha256": "d63c48ce78cb1e0b4cb7beb66f25d09c9e3aec4891de7a7839ea00679089edf9",
+    "bytes": 4334432,
+    "manifest_sha256": "109d8d99cc7e72a0195fdc6109c1416b6d9d7c780c5cc52a77e52573683c1223",
+    "manifest_members": 9,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_00000000ab949212bb7cc1a3b9712817",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "f74b1663fb2218b656ba4cc70bf716fe66566edeab0ae4ab886131787d89762e",
+  "source_sha256": "93093cea393e1b87eaa00c18b5715209be9fa5028d05cba46c4ebc058f7183e9",
+  "validation_note": "Parent ZIP/member hashes verified; all 3159 original source IDs and literals preserved. Two 1903–04 unplayed Harvard administrative forfeits excluded, 2012 Fairfield CIT classification corrected; two accounting blockers remain. Local recount only; no permanent completion claimed.",
+  "stage1_complete": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Bounded remaining two-season accounting review; no Stage 2."
+}
