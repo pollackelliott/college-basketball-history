@@ -1320,15 +1320,15 @@
   "active_lock_commit": "47d5964e80026446ce97e0cd8a0ce451ad424a76",
   "active_lock_owner": "github-actions:52973944884:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "active_prepared_tree_sha": "2674b81c787239184b9c973e30be1668f8deb88f",
   "active_request_id": "temple-stage2-apply-0001",
   "active_request_sha256": "6d337508f009e135759548834a6671f3cfd036123ce5eea4a8e2fadb38391d0f",
   "active_school_key": "temple",
   "active_target_branch": "data/temple-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/temple/temple-stage2-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "32e876b3966ba414fabb17a960d9e77535efd2da1c257caae9a9e10aab7948b8",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2630,5 +2630,5 @@
   "lock_acquisition_request_commit": "bc1d7963f994db33123730569489635e7deb9511",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
