@@ -333,7 +333,8 @@ def rebase_approved_model(model, bindings):
     for row in rebased["rows"]:
         source = row["venue_id"]
         matches = [item["final_venue_id"] for item in bindings
-                   if source in (item["research_venue_key"], item["research_venue_id"])]
+                   if source in (item["research_venue_key"], item["research_venue_id"],
+                                 item.get("approved_card_research_key"))]
         require(len(matches) == 1 and re.fullmatch(r"VEN-\d+", matches[0]),
                 "approved arena physical identity not uniquely rebound: " + source)
         mapping[source] = matches[0]
@@ -392,7 +393,7 @@ def verify_approved_card(repo, ref, school, *, allow_mismatch=False):
             and sha256_text(canonical_json(unhashed)) == digest
             and plan["input_fingerprint"]["files"].get(prefix + "source-notes.md") == _sha(source),
             "approved arena authority not bound to exact sealed input")
-    rebased = rebase_approved_model(model, proof["physical_bindings"])
+    rebased = rebase_approved_model(model, proof.get("card_physical_bindings", proof["physical_bindings"]))
     raw = git(repo, "show", ref + ":site/index.html")
     rendered = render_card_state(repo, ref, school, raw, {})
     result = {"status": "PASS", "school_key": school, "ref": ref,

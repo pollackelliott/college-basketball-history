@@ -44,6 +44,104 @@ def _principal_by_identity(school, rows, *, registered):
     return result
 
 
+def _preserved_ledger_keys(row):
+    """Recognize only the explicit ledger-key declaration, never names."""
+    match = re.match(r"Preserved ledger venue keys: ([a-z0-9-]+(?:; [a-z0-9-]+)*)\. ",
+                     row.get("notes", ""))
+    if not match:
+        return set()
+    keys = match.group(1).split("; ")
+    if len(keys) != len(set(keys)):
+        raise ValueError("duplicate preserved ledger key")
+    return set(keys)
+
+
+def _card_bindings(model, principal, candidates, rows, registry_rows, *, staged):
+    """Authenticate the entire approved card, without extending principal chronology.
+
+    Candidates come only from Phase 0 venue mappings (or exact inherited
+    identities); the staged verifier checks their registered IDs and ledger.
+    Additional facilities must be explicitly approved concurrent relationships.
+    """
+    fields = {"research_venue_key", "research_venue_id", "final_venue_key", "final_venue_id"}
+    items = []
+    for item in candidates:
+        if not isinstance(item, dict) or set(item) not in (fields, fields | {"approved_card_research_key"}):
+            raise ValueError("invalid approved card physical binding schema")
+        if any(not isinstance(v, str) for v in item.values()):
+            raise ValueError("invalid approved card physical binding value")
+        clean = {k: item[k] for k in fields}
+        if clean not in items:
+            items.append(clean)
+    key_field = "final_venue_key" if staged else "research_venue_key"
+    id_field = "final_venue_id" if staged else "research_venue_id"
+    result = []
+    for card_row in model["rows"]:
+        source = card_row["venue_id"]
+        direct = [item for item in items if source in
+                  (item["research_venue_key"], item["research_venue_id"])]
+        if direct:
+            matches = direct
+        else:
+            if not re.fullmatch(r"[a-z0-9-]+", source):
+                raise ValueError("invalid preserved approved card key: " + source)
+            if any(source == r.get("venue_key", "").strip() for r in registry_rows + rows):
+                raise ValueError("approved card key collides with physical identity: " + source)
+            declared = [r for r in rows if source in _preserved_ledger_keys(r)]
+            matches = [item for item in items if declared and all(
+                r.get("venue_key", "").strip() == item[key_field]
+                and r.get("venue_id", "").strip() == item[id_field]
+                and item["research_venue_key"] in _preserved_ledger_keys(r)
+                for r in declared)]
+        if len(matches) != 1:
+            raise ValueError("approved arena physical identity not uniquely rebound: " + source)
+        item = dict(matches[0])
+        key, vid = item["final_venue_key"], item["final_venue_id"]
+        if not key or not vid or [r["venue_id"].strip() for r in registry_rows
+                if r["venue_key"].strip() == key] != [vid] or [
+                r["venue_key"].strip() for r in registry_rows
+                if r["venue_id"].strip() == vid] != [key]:
+            raise ValueError("approved card physical binding registry mismatch")
+        matched_rows = [r for r in rows if r.get("venue_key", "").strip() == item[key_field]
+                        and r.get("venue_id", "").strip() == item[id_field]]
+        is_principal = item in principal
+        if is_principal:
+            relevant = [r for r in matched_rows if project_primary_rows(
+                r["source_program_key"], [r], strict=True, require_registered=staged)]
+        else:
+            # An independently approved concurrent card facility is not a
+            # principal tenure. Require its explicit preserved role/range.
+            if card_row["role"] != "concurrent":
+                raise ValueError("unaccounted approved card physical identity: " + source)
+            relevant = [r for r in matched_rows if r.get("relationship_type") == "SECONDARY_HOME"]
+            marker = "Approved card relationship: concurrent; " + card_row["years"] + "."
+            if not relevant or any(marker not in r.get("notes", "") for r in relevant):
+                raise ValueError("unaccounted concurrent approved card relationship: " + source)
+            ranges = []
+            for r in relevant:
+                start, end = r["relationship_start"], r["relationship_end"]
+                if r["relationship_date_precision"] != "YEAR":
+                    raise ValueError("unsupported concurrent approved card precision")
+                ranges.append(start + "–" + ("Present" if end.lower() == "present" else
+                                             "Unknown" if end.lower() == "unknown" else end))
+            if "; ".join(sorted(ranges)) != card_row["years"]:
+                raise ValueError("concurrent approved card dates differ from ledger")
+        if not relevant:
+            raise ValueError("approved card physical identity lacks ledger relationship")
+        if not direct:
+            if any(source not in _preserved_ledger_keys(r)
+                   or item["research_venue_key"] not in _preserved_ledger_keys(r)
+                   for r in relevant):
+                raise ValueError("inconsistent preserved approved card key: " + source)
+            item["approved_card_research_key"] = source
+        result.append(item)
+    if len({b["final_venue_id"] for b in result}) != len(result):
+        raise ValueError("approved card collapses distinct physical identities")
+    if not all(any({k: b[k] for k in fields} == item for b in result) for item in principal):
+        raise ValueError("approved card omits sealed principal physical identity")
+    return result
+
+
 def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
                          frozen_venues_bytes, staged_venues_bytes, registry_rows,
                          venue_mappings):
@@ -119,8 +217,38 @@ def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
         raise ValueError("unaccounted staged principal relationship")
     from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model
     card = read_card_authority(source_notes_bytes.decode("utf-8-sig"), school_key)
+    card_bindings = None
     if card is not None:
-        rebase_approved_model(validate_card_authority(card, school_key), list(bindings.values()))
+        model = validate_card_authority(card, school_key)
+        principal = list(bindings.values())
+        # Preserve the legacy proof shape whenever exact direct principal
+        # bindings already reproduce the approved card.
+        try:
+            rebase_approved_model(model, principal)
+        except ValueError:
+            candidates = list(principal)
+            for key, options in mappings.items():
+                if len(options) != 1:
+                    continue
+                old_id, final_key, final_id = next(iter(options))
+                candidates.append(dict(research_venue_key=key, research_venue_id=old_id,
+                                       final_venue_key=final_key, final_venue_id=final_id))
+            card_bindings = _card_bindings(model, principal, candidates, frozen, registry_rows, staged=False)
+            if card_bindings != _card_bindings(model, principal, card_bindings, staged, registry_rows, staged=True):
+                raise ValueError("preserved approved card key changed during rebase")
+            # Preserve exact concurrent historical fields across the rebase.
+            for item in card_bindings:
+                if any(item["research_venue_key"] == p["research_venue_key"] for p in principal):
+                    continue
+                fields = ("canonical_name", "relationship_type", "relationship_start", "relationship_end",
+                          "relationship_date_precision", "site_rule", "source_basis")
+                before_rows = sorted(tuple(r.get(f, "") for f in fields) for r in frozen
+                    if r["venue_key"] == item["research_venue_key"] and r["relationship_type"] == "SECONDARY_HOME")
+                after_rows = sorted(tuple(r.get(f, "") for f in fields) for r in staged
+                    if r["venue_key"] == item["final_venue_key"] and r["relationship_type"] == "SECONDARY_HOME")
+                if before_rows != after_rows:
+                    raise ValueError("concurrent approved card historical evidence changed")
+            rebase_approved_model(model, card_bindings)
     final = accounting_report(resolved, staged, school_key=school_key,
                               research_base_sha=research_base_sha, required=True, require_registered=True)
     if final["status"] != "MECHANICALLY_READY":
@@ -131,7 +259,8 @@ def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
             "frozen_venues_sha256": _sha(frozen_venues_bytes),
             "staged_venues_sha256": _sha(staged_venues_bytes),
             "physical_bindings": [bindings[key] for key in sorted(bindings)],
-            "resolved_accounting": resolved}
+            "resolved_accounting": resolved,
+            **({"card_physical_bindings": card_bindings} if card_bindings is not None else {})}
 
 
 def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
@@ -142,10 +271,11 @@ def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
     and frozen venue hash must be authenticated by the outer lifecycle caller;
     this function is not an alternative to fresh Phase 0 replay.
     """
-    if not isinstance(proof, dict) or set(proof) != {
+    fields = {
             "kind", "school_key", "research_base_sha", "source_notes_sha256",
             "original_accounting_sha256", "frozen_venues_sha256", "staged_venues_sha256",
-            "physical_bindings", "resolved_accounting"}:
+            "physical_bindings", "resolved_accounting"}
+    if not isinstance(proof, dict) or set(proof) not in (fields, fields | {"card_physical_bindings"}):
         raise ValueError("invalid chronology identity proof schema")
     import re
     if (proof["kind"] != KIND or proof["school_key"] != school_key
@@ -183,6 +313,16 @@ def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
     resolved = copy.deepcopy(original)
     staged = _rows(staged_venues_bytes)
     actual = _principal_by_identity(school_key, staged, registered=True)
+    if "card_physical_bindings" in proof:
+        from home_arena_presentation import read_card_authority, validate_card_authority, rebase_approved_model
+        card = read_card_authority(source_notes_bytes.decode("utf-8-sig"), school_key)
+        if card is None or not isinstance(proof["card_physical_bindings"], list):
+            raise ValueError("preserved approved card key lacks card authority")
+        model = validate_card_authority(card, school_key)
+        card_bindings = proof["card_physical_bindings"]
+        if card_bindings != _card_bindings(model, bindings, card_bindings, staged, registry_rows, staged=True):
+            raise ValueError("preserved approved card key proof mismatch")
+        rebase_approved_model(model, card_bindings)
     for record in resolved["principal_relationships"]:
         identity = record["identity"]
         item = mapping[identity[1]]
@@ -423,7 +563,7 @@ def ordinary_seal_authority(repo, school_key):
     mappings = manifest.get("venue_mapping")
     if not isinstance(mappings, list):
         raise ValueError("chronology Integration Freeze venue mapping absent")
-    for binding in proof["physical_bindings"]:
+    for binding in proof.get("card_physical_bindings", proof["physical_bindings"]):
         key = binding["research_venue_key"]
         candidates = {(m["research_venue_id"].strip(), m["final_venue_key"].strip(),
                        m["final_venue_id"].strip()) for m in mappings if m["venue_key"].strip() == key}

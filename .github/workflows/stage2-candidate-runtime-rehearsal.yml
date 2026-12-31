@@ -296,10 +296,11 @@ jobs:
                   absent_maintenance_target = False
                   if (classification == 'NOT_ATTEMPTED'
                           and recovery.get('actual_target_sha') is None
-                          and school.startswith('maintenance/')):
+                          and (school.startswith('maintenance/') or school.startswith('data/'))):
                       from stage2_candidate_runtime_rehearsal import authenticate_absent_maintenance_recovery
                       absent_maintenance_target = authenticate_absent_maintenance_recovery(
                           state, Path('control'), Path('candidate'),
+                          phase0=school.startswith('data/'),
                       )
                   if (recovery.get('kind') != 'REMOTE_IMPLEMENTATION_RECOVERY'
                           or not re.fullmatch(

@@ -149,17 +149,21 @@ def candidate_pr_idle_route(state: dict[str, Any]) -> bool:
 
 
 def authenticate_absent_maintenance_recovery(state: dict[str, Any], control: Path,
-                                             candidate_repo: Path) -> bool:
-    """Authenticate only a consumed, unpublished maintenance abandonment.
+                                             candidate_repo: Path, *, phase0=False) -> bool:
+    """Authenticate a consumed, unpublished maintenance or ordinary Phase 0 abandonment.
 
     Never infer absence from the manifest alone: query the exact remote ref.
     All other recovered-IDLE topologies retain their existing checks.
     """
     from remote_implementation_control import validate_control_state, validate_request
 
+    operation = "PHASE0" if phase0 else "VENUE_IDENTITY_MAINTENANCE"
+    authority_key = "phase0" if phase0 else "venue_identity_maintenance"
+
     def require(ok, reason):
         if not ok:
-            raise Stop("CANDIDATE_MAINTENANCE_RECOVERY_" + reason)
+            raise Stop(("CANDIDATE_PHASE0_RECOVERY_" if phase0 else
+                        "CANDIDATE_MAINTENANCE_RECOVERY_") + reason)
 
     def sha(value):
         return isinstance(value, str) and bool(re.fullmatch(r"[0-9a-f]{40}", value))
@@ -190,9 +194,10 @@ def authenticate_absent_maintenance_recovery(state: dict[str, Any], control: Pat
     require(isinstance(school, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", school),
             "INVALID_SCHOOL")
     target = manifest.get("target_branch")
-    require(isinstance(target, str) and re.fullmatch(
-                r"maintenance/" + re.escape(school) + r"-[a-z0-9][a-z0-9._-]*", target)
-            and ".." not in target, "INVALID_MAINTENANCE_TARGET")
+    require(isinstance(target, str) and (
+                target == f"data/{school}-onboarding" if phase0 else
+                re.fullmatch(r"maintenance/" + re.escape(school) + r"-[a-z0-9][a-z0-9._-]*", target)
+                and ".." not in target), "INVALID_MAINTENANCE_TARGET")
     require(recovery.get("operation") == "RECOVER" and recovery.get("request_id") == rid
             and recovery.get("expected_protected_main_sha") == manifest["protected_main_sha"]
             and recovery.get("authority", {}).get("recovery") is True
@@ -213,9 +218,9 @@ def authenticate_absent_maintenance_recovery(state: dict[str, Any], control: Pat
     locked = json.loads(old_bytes)
     validate_control_state(locked)
     require(locked.get("lifecycle_state") == "ACTIVE"
-            and locked.get("transaction_state") == "LOCKED"
+            and locked.get("transaction_state") in ({"LOCKED", "INPUTS_VERIFIED"} if phase0 else {"LOCKED"})
             and locked.get("recovery_required") is True
-            and locked.get("active_operation") == "VENUE_IDENTITY_MAINTENANCE"
+            and locked.get("active_operation") == operation
             and locked.get("active_request_id") == original
             and locked.get("active_school_key") == school
             and locked.get("active_lock_commit") == manifest["lock_commit"]
@@ -231,11 +236,11 @@ def authenticate_absent_maintenance_recovery(state: dict[str, Any], control: Pat
             "ORIGINAL_REQUEST_HASH_MISMATCH")
     request = json.loads(archived)
     validate_request(request)
-    require(request.get("operation") == "VENUE_IDENTITY_MAINTENANCE"
+    require(request.get("operation") == operation
             and request.get("request_id") == original and request.get("school_key") == school
             and request.get("target_branch") == target
             and request.get("expected_protected_main_sha") == manifest["protected_main_sha"]
-            and request.get("authority", {}).get("venue_identity_maintenance") is True,
+            and request.get("authority", {}).get(authority_key) is True,
             "ORIGINAL_REQUEST_AUTHORITY_MISMATCH")
     # A successful ls-remote with empty output proves absence; transport
     # errors fail closed through _run_git, not as an empty result.
