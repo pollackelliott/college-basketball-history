@@ -1304,18 +1304,19 @@
     "temple-stage1-0002",
     "temple-phase0-0001",
     "temple-stage1-0003",
-    "temple-phase0-0002"
+    "temple-phase0-0002",
+    "temple-stage2-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "temple-stage2-census-0001",
+  "active_request_sha256": "cd156dd764dae8a160c39c9bd721ae10c251417db94e58c544dd381efb834921",
+  "active_school_key": "temple",
+  "active_target_branch": "data/temple-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2594,8 +2595,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/temple/temple-phase0-0002/writeahead-manifest.json",
     "writeahead_manifest_sha256": "0570c0d8597aa7efab7d4a5733964b6fc33f9bd4c9c453b11562034124af5346"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "52876570570",
+  "lock_acquisition_request_commit": "e869afab2dba32f3ec536a761db08678232144a1",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }

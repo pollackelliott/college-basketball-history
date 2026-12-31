@@ -1,0 +1,50 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner Proceed authorizes Stage 2 through OWNER_GATE_1_READY; initial read-only census and repository-owned permitted deterministic display normalization and recensus continuation only; no Owner Gate 1 approval or release.",
+    "origin": "Temple independently verified Phase 0 checkpoint 1254; immutable Research Freeze 0072 and exact approved card authority preserved."
+  },
+  "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/temple/temple-phase0-0002/successor-manifest.json",
+    "sha256": "65080913671bdb20a39a8718b9a5122b68dbe6f06be64ca673d6dd5f185409a1"
+  },
+  "phase_continuation": {
+    "display_request_id": "temple-stage2-display-0001",
+    "initial_census_request_id": "temple-stage2-census-0001",
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "recensus_request_id": "temple-stage2-census-0002"
+  },
+  "previous_control_state_commit": "c28befa5cd5157a74da7f5244a9181d6714ca05c",
+  "previous_control_state_sha256": "f37832c81028c79aa893cfaec94babdd5726d3004a2c1e9e02b030e33d4d0d51",
+  "request_id": "temple-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "34ff4f772fa5113b94397aaf4fba0546de258569"
+}
