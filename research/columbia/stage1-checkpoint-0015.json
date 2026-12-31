@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0015",
+  "status": "COMPLETE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "df8753685fc91fdd4a6df7e71055de24f2d24857",
+  "parent_checkpoint_sha256": "b67b3ffb2fc2b23d9c228866b2128e549af941be6b4a7e0944546ecdac49b799",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "active_seasons": 125,
+    "inactive_seasons": 1,
+    "excluded_total": 23,
+    "original_candidate_identities": 2852,
+    "exact_dates_present": 2005,
+    "unknown_dates": 824,
+    "game_types": {
+      "REGULAR_SEASON": 2812,
+      "CONFERENCE_TOURNAMENT": 4,
+      "NCAA_TOURNAMENT": 6,
+      "POSTSEASON": 7
+    },
+    "series_snapshot_claims": 143,
+    "remaining_targeted_series_claims": 0,
+    "blocking_residuals": 0,
+    "date_collisions": 0,
+    "score_result_contradictions": 0,
+    "field_corrected_rows": 9
+  },
+  "owner_authority_preserved": true,
+  "final_series_dispositions_member": "stage1-series-final-dispositions-0015.csv",
+  "accepted_corrections_member": "stage1-accepted-corrections-0015.json",
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-complete-0015.zip",
+    "sha256": "63bcd460692a97d139e48ad0f5823878029c4704e4975610a3f9516c3dad3b1e",
+    "bytes": 836973,
+    "manifest_sha256": "a110eb5a5171daa6de1be9b7af0378c1fe1cc30bd88a4b4c12392f3046d8eec3",
+    "manifested_members": 53,
+    "ledger_sha256": "381030004eb8125403a81cc3b90c7aceeab4e2d92de2940bd95dcca3d8825f41",
+    "working_ledger_sha256": "190b4f68f46754fe072a2ea238375705bd2509ab5ef7201db09b1b1f60b63c0c",
+    "audit_sha256": "561d78daf0b965257252269c754cd270a0feb5fbe768b46ea88f512b413b09b8",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ordinary_contract_acceptance": {
+    "status": "PASS",
+    "contract": "docs/stage1-game-universe-contract.md",
+    "contract_blob": "3fa74e9ee23e07206c2dc4c197299a7d3c0c174f",
+    "audit_member": "stage1-ordinary-closeout-audit-0015.json",
+    "separate_process_zip_verification": "PASS",
+    "scope": "Reopened exact ZIP; verified manifest, unchanged original parent member bytes, exact correction overlay, structured ledger projection, row counts, season census, exclusions, residuals."
+  },
+  "limitations": [
+    "No standalone ordinary Stage 1 permanent executable invoked; ordinary contract criteria locally checked and separately verified. No special exception path claimed.",
+    "NYU season schedule unavailable; the conflicting 1946-47 series-only opponent label remains preserved, while detailed institutional records and summary establish NY Maritime. No editorial mechanism proven.",
+    "Nonblocking date/score/site/label conflicts retained for appropriate later stages."
+  ],
+  "stage1_complete": true,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Stop at Stage 2 authorization; preserve all accepted evidence and exact owner decisions."
+}
