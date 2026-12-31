@@ -48,7 +48,8 @@
     "south-florida-venue-maintenance-0001",
     "east-carolina-stage1-0001",
     "east-carolina-release-production-0001",
-    "temple-phase0-0001"
+    "temple-phase0-0001",
+    "temple-release-preview-0001"
   ],
   "accepted_request_ids": [
     "liu-stage1-0001",
@@ -1318,16 +1319,16 @@
     "temple-release-readiness-0001",
     "temple-release-preview-0001"
   ],
-  "active_expected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "RELEASE_PREVIEW_VERIFY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "temple-release-preview-0001",
-  "active_request_sha256": "feda269282663a3754f9c1e2ca4bbde20ff96ca5e08e133ddb87bdefcfad1013",
-  "active_school_key": "temple",
-  "active_target_branch": "data/temple-onboarding",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
+  "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2598,31 +2599,29 @@
     "temple-stage2-preseal-0001",
     "temple-stage2-seal-0001",
     "temple-stage2-apply-0001",
-    "temple-release-readiness-0001"
+    "temple-release-readiness-0001",
+    "temple-release-preview-recovery-0001"
   ],
-  "current_sequence": 1265,
+  "current_sequence": 1266,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "3140fc30b975a2bd2a694f42d3224a5f003c8d390c978168c796026d76b7984a",
-    "fresh_runner_verification": "PASS",
-    "operation": "RELEASE_READINESS",
-    "preview_request_id": "temple-release-preview-0001",
-    "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
-    "readiness_status": "RELEASE_READINESS_PASS",
-    "release_pr_packet_path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0001/release-pr-packet.json",
-    "release_pr_packet_sha256": "987ea5dc9f8afac8f93126965be7654ec94d377ba7ace80a990d0bf71973cc9c",
-    "remote_release_readiness_equivalence": "PASS",
-    "request_id": "temple-release-readiness-0001",
-    "school_key": "temple",
-    "target_branch": "data/temple-onboarding",
-    "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
+    "disposition": "ABANDONED_NOT_ATTEMPTED",
+    "operation": "RECOVER",
+    "recovered_request_id": "temple-release-preview-0001",
+    "recovery_manifest": {
+      "actual_target_sha": null,
+      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+      "lock_commit": null,
+      "mutation_classification": "NOT_ATTEMPTED",
+      "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+      "recovered_request_id": "temple-release-preview-0001",
+      "request_id": "temple-release-preview-recovery-0001",
+      "schema_version": 1,
+      "target_branch": null
+    }
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "52988909781",
-  "lock_acquisition_request_commit": "387336d097d541b4eaf3ae64d6517a0ae9573723",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "RELEASE_PREVIEW_RUNNING"
+  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
 }
