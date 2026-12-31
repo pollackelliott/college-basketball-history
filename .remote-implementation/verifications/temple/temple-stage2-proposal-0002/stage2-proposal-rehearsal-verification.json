@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "0aa86e86685138f7271e1a4e756b8e0fba892f5ad97464f6379a08e09b398c04",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "5b563a92f23dad69425c3455fd0380af2e41b67c8176381d30dab00bcd1a6306",
+    "implementation-stage2-status.json": "674054621f7e6689d69601487aba079698defaed23acca6cdc02fe77c880f13d",
+    "last-rehearsal-site-gate.json": "f1c6b298ffa227fdf2a34d41b881b0334c8c1b25052ba4b4a0ddc1fab47b7edb",
+    "plan.json": "b47dd9be2afc4b22feb81bbc477a92295be43bc70b9d4d03937229e06c0f5c74",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "24c50a27cae7a3c6f09982638b50dd9b6b0c25b7301407fd6b20b5b713902e65"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "5b563a92f23dad69425c3455fd0380af2e41b67c8176381d30dab00bcd1a6306",
+    "implementation-stage2-status.json": "2206d41873d7eebbb85c4fc242079bbcd811688aeaaa2fe5a292446e2f40de41",
+    "last-rehearsal-site-gate.json": "f1c6b298ffa227fdf2a34d41b881b0334c8c1b25052ba4b4a0ddc1fab47b7edb",
+    "plan.json": "f55099efdfaf48c23089187d61f8896a586bc3429ce6dd92d222c703c0f1b296",
+    "review.csv": "56d7f8a0ece598a0e3afd3703c237c26f0252478aeb945ffe41ae54a92c27a22",
+    "review.md": "74a61aabf68b974e145d55ffa5f20418abd9f5e594a157726d1ae9b9a9b82ef9"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "runtime_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "recommendation_map_sha256": "01a58ef1f4509edd6d234d124e892ed92e6548bed2905905a906d4dd9af4a0a7",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "temple-stage2-proposal-0002",
+  "runtime_decision_universe_sha256": "08a574db21c4717d0e0fcd6a7aef724b34297b0a08b21109090caf93b07858c4",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+  "target_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+  "tracked_stage2_mutation": "NONE"
+}
