@@ -1,0 +1,19 @@
+{
+  "classification": "MECHANICAL_SERIALIZATION",
+  "run_id": 52986720297,
+  "artifact_id": 18339540736,
+  "artifact_sha256": "4e0cb396b08dcbbc37cae0fab3249a9f46d5b5d27f520a7a07bcef84fce7c939",
+  "parent_checkpoint_commit": "c2c26afb0afaae309ef8b4992cfcaf8e3c15f30e",
+  "parent_zip_sha256": "2f64512b6a15da887cf6a1a6e0ad9acd39e59101bf8843fda298f92813a64634",
+  "preflight_report_sha256": "d3509462953baef3c207dae1ce4753d9f08a0a7295da909c0944ff887d77e650",
+  "transport_status": "PASS",
+  "preflight_status": "PASS",
+  "author_status": "FAIL",
+  "failure": "venue summary refresh cannot disambiguate accepted physical venue keys; curated_venue_key absent from authoring lookup aliases",
+  "reported_game_count": 11,
+  "full_shared_name_population": 37,
+  "exact_venue_keys_copied": 1575,
+  "unmapped_exact_venue_keys": 0,
+  "historical_changes": 0,
+  "correction": "Append accepted_venue_key equal to original curated_venue_key for every row, preserving all 52 original columns. All exact venue keys and literal name/locality matches verified against existing authoring table; 37 shared-name group games have exact keys. No changes to accepted history, authoring tables, card or permanent tools."
+}
