@@ -3,7 +3,7 @@
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
-    "recovery": true,
+    "recovery": false,
     "release": false,
     "release_gate2_approval": false,
     "release_preview_verify": false,
@@ -19,20 +19,30 @@
     "stage2_sealed_apply": false
   },
   "creation_provenance": {
-    "authorization": "Explicit Control Center bounded Phase 0 recovery and repair authorization; abandon failed request if objectively NOT_ATTEMPTED. No mutation replay.",
-    "origin": "Checkpoint 1251; failed Phase 0 run 52846991740 stopped at approved arena identity proof before write-ahead or publication. Onboarding target absent."
+    "authorization": "Control Center authorized bounded Phase 0 repair and refresh protected main, then resume under existing authority; no new Research or historical decisions.",
+    "origin": "Checkpoint 1252 safe abandonment; PR 892 guarded merge; exact Temple rehearsal 52870517006 PASS. Stage 1 mechanical refresh required by permanent exact-main binding."
   },
-  "expected_protected_main_sha": "a20a45a16d81ee02091fd485cc23c930c4744d9c",
+  "expected_protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RECOVER",
-  "previous_control_state_commit": "c2c49f5859a2d98c139551d0abf4055dd14b9354",
-  "previous_control_state_sha256": "651f80fd70b5dda532f4f1a38f454c747dfbf9330551d417cbaadfc3341094c1",
-  "recovery": {
-    "abandoned_request_id": "temple-phase0-0001",
-    "lock_commit": "b87029711cdab42538d0d3af00b92ec29d1fc2ac",
-    "target_branch": "data/temple-onboarding"
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "e893a409c7b3d029ebbde56c7fdba297b0088a26",
+  "previous_control_state_sha256": "20961712f25dc278e553ba471e917803274eb8ee624eb4ffa1db358f37af24f6",
+  "request_id": "temple-stage1-0003",
+  "research_checkpoint": {
+    "research_base_sha": "5f3d4d67422c2f37112a9a857e2ab0218b31f444",
+    "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9",
+    "transport": {
+      "commit_sha": "57c088fa59119a7d942fd44ee02ea9eb7a7f7fda",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "temple-freeze-0072.part-",
+      "sha256": "3a06ac75938675eecdab27693834e7029a96e6599f5283dd3e3727999ecbb1d9"
+    }
   },
-  "request_id": "temple-recovery-0001",
   "schema_version": 1,
-  "school_key": "temple"
+  "school_key": "temple",
+  "venue_reconciliation": {
+    "path": ".remote-implementation/payloads/temple-stage1-0002/venue-reconciliation.json",
+    "sha256": "c04e7d1d31fac60189571aaddfddc1191c5730978c6f68368559ca75f2db5cac"
+  }
 }
