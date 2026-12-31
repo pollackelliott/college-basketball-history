@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": 2,
+  "checkpoint": "0009",
+  "status": "INCOMPLETE_OPPONENT_IDENTITY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_checkpoint_commit": "5c06d7a6f93eaf8296ebbc9c3981a945c94dcdfc",
+  "parent_checkpoint_blob": "2034b5fe813890fd9e937967f8eec752309d58fc",
+  "parent_checkpoint_sha256": "c799cb68a23603e1e1d6b565d5588578536386f275bd4b4f2ca63004078beb5e",
+  "counts": {
+    "games": 2880,
+    "source_labels": 343,
+    "resolved_labels": 342,
+    "unresolved_labels": 1,
+    "resolved_games": 2879,
+    "unresolved_games": 1,
+    "resolved_distinct_keys": 281,
+    "new_resolved_labels": 14,
+    "new_resolved_games": 44
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage2-0009.zip",
+    "sha256": "466c5b261624a64b612dd9a66c88e85bb1b85511307b2c498f25b33605ec9238",
+    "bytes": 1205529,
+    "manifest_sha256": "87a74fce444bc49db4aaa4058f5f4ffa13a8bf03299ba82270e62af8d65a79aa",
+    "manifest_members": 7,
+    "member_hash_verification": "PASS",
+    "conversation_file_id": "file_00000000579c92129cd0513806f5e9fa",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "390ab6f72a1641f6bdd5d7a1b6756338b39c3cbab841ca6cf402b25441ea940f",
+  "working_map_sha256": "6eb79431fc11ac5f32b6164fb0583e41bbb97af5914d964c417911f52c4dbf89",
+  "preservation_checks": "PASS: all 2880 game IDs and all non-opponent fields and previously resolved mappings unchanged; exact parent and all archive members verified",
+  "material_resolutions": [
+    "NYU-Poly is Brooklyn Poly, not NYU; contemporaneous Spalding guide records exact score; PDF text accessible but screenshot unavailable.",
+    "Johnson & Wales Providence reciprocal box score.",
+    "Penn State Behrend separate campus.",
+    "Sampson base identity under existing Syracuse combined precedent; distinct naval hospital team preserved. No roster continuity asserted."
+  ],
+  "global_rebase_proposals": {
+    "nyu": [
+      "new-york-university"
+    ],
+    "brooklyn-poly": [
+      "brooklyn-polytechnic"
+    ],
+    "rensselaer": [
+      "rensselaer-polytechnic"
+    ],
+    "ccny": [
+      "city-college-of-new-york"
+    ],
+    "toronto": [
+      "university-of-toronto"
+    ],
+    "sampson-navy": [
+      "sampson-afb"
+    ]
+  },
+  "residual": {
+    "label": "University of Puerto Rico",
+    "date": "1956-01-10",
+    "result": "W 80-60",
+    "campus": "UNCONFIRMED",
+    "evidence": [
+      "https://cornellbigred.com/sports/mens-basketball/schedule/1955-56",
+      "https://oregonnews.uoregon.edu/lccn/sn97071090/1956-01-11/ed-1/seq-8/"
+    ],
+    "recommendation": "Preserve University of Puerto Rico with campus unspecified; use historical distinct research-local key pending stronger evidence and global rebase, rather than assign an unsupported campus."
+  },
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Owner disposition of exact residual campus uncertainty; then complete Stage 2 authoring capsule and acceptance, stop before Stage 3A-0."
+}
