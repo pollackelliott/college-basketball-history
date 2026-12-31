@@ -1,0 +1,180 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 708,
+  "conference_rows": 5,
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "institutional_scope": {
+    "parent_artifact_sha256": "",
+    "present": true,
+    "program_inception_season": "1900-01",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "sha256": "55bb12ef6aa2d9b6736d9d2cfe3877d23a9e4e5ea6c81c15c1ee8ae45f299210",
+    "top_level_scope": "INCEPTION+",
+    "transition_mode": "NEW_LANE"
+  },
+  "ledger_rows": 3014,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 708,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 708
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 708
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 708,
+  "principal_chronology_accounting": {
+    "blocking_historical_residual_count": 0,
+    "errors": [],
+    "historical_residual_count": 1,
+    "historical_source_exhaustion_verified": false,
+    "missing_relationships": [],
+    "principal_relationship_count": 5,
+    "principal_relationships": [
+      [
+        "princeton",
+        "jadwin-gymnasium",
+        "PRIMARY_HOME",
+        "1969",
+        "present",
+        "YEAR"
+      ],
+      [
+        "princeton",
+        "princeton-baker-rink",
+        "TEMPORARY_PRIMARY_HOME",
+        "1944",
+        "1947",
+        "YEAR"
+      ],
+      [
+        "princeton",
+        "princeton-bonner-marquand-gymnasium",
+        "PRIMARY_HOME",
+        "1900",
+        "1902",
+        "YEAR"
+      ],
+      [
+        "princeton",
+        "princeton-dillon-gymnasium",
+        "PRIMARY_HOME",
+        "1947",
+        "1969",
+        "YEAR"
+      ],
+      [
+        "princeton",
+        "princeton-university-gymnasium",
+        "PRIMARY_HOME",
+        "1903",
+        "1944",
+        "YEAR"
+      ]
+    ],
+    "projection": [
+      {
+        "aliases": "Jadwin Gym; L. Stockwell Jadwin Gymnasium",
+        "canonical_name": "Jadwin Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1969,
+        "display_years": "1969\u2013Present",
+        "first_assigned_game": "1969-01-25",
+        "last_assigned_game": "2026-02-28",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "PRESENT",
+        "relationship_start": "1969",
+        "venue_id": "VEN-000440"
+      },
+      {
+        "aliases": "",
+        "annotation_role": "temporary",
+        "canonical_name": "Baker Rink",
+        "display_role": "temporary",
+        "display_start_year": 1944,
+        "display_years": "1944\u20131947",
+        "first_assigned_game": "1944-11-29",
+        "last_assigned_game": "1947-03-12",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1947",
+        "relationship_start": "1944",
+        "venue_id": ""
+      },
+      {
+        "aliases": "Goldie Gym",
+        "canonical_name": "Bonner-Marquand Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1900,
+        "display_years": "1900\u20131902",
+        "first_assigned_game": "1901-02-20",
+        "last_assigned_game": "1902-02-26",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1902",
+        "relationship_start": "1900",
+        "venue_id": ""
+      },
+      {
+        "aliases": "Dillon Gym",
+        "canonical_name": "Dillon Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1947,
+        "display_years": "1947\u20131969",
+        "first_assigned_game": "1947-12-10",
+        "last_assigned_game": "1969-01-11",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1969",
+        "relationship_start": "1947",
+        "venue_id": ""
+      },
+      {
+        "aliases": "University Gym",
+        "canonical_name": "University Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1903,
+        "display_years": "1903\u20131944",
+        "first_assigned_game": "1903-12-12",
+        "last_assigned_game": "1944-02-14",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1944",
+        "relationship_start": "1903",
+        "venue_id": ""
+      }
+    ],
+    "status": "MECHANICALLY_READY",
+    "unexpected_relationships": [],
+    "unknown_bound_relationships": [],
+    "unresolved_overlap_pairs": []
+  },
+  "projected_source_games": 3014,
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "schema_version": 1,
+  "school_key": "princeton",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": 1368,
+    "ledger_regular_season_opponent_home_rows": 1368,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 1368
+  },
+  "stage3b_checkpoint_sha256": "b7d72c432e4fcba625c5f615437462ff41f9065596fc0a503761140ecd98ae9d",
+  "stage3b_parent_topology": "CURRENT_ROOT",
+  "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+  "status": "PASS",
+  "venue_rows": 100
+}
