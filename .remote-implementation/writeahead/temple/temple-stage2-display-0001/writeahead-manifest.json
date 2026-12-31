@@ -1,0 +1,69 @@
+{
+  "allowed_paths": [
+    "schools/temple/opponents.csv",
+    "schools/temple/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/temple/opponents.csv": "c1823b4544f2c94621068ea5a45dd5a2b72338cc0f7381f34984184446207a81",
+    "schools/temple/source-games.csv": "9549462662b99a3d852431fb8fab5eb2421eee9b045a457939507ef355e0675a"
+  },
+  "changed_paths": [
+    "schools/temple/opponents.csv",
+    "schools/temple/source-games.csv"
+  ],
+  "commit_message": "Normalize temple historical opponent display representation",
+  "expected_blocker_keys": [
+    "carlisle-indian-school",
+    "point-park",
+    "st-johns-college-maryland",
+    "wilkes"
+  ],
+  "expected_target_predecessor_sha": "34ff4f772fa5113b94397aaf4fba0546de258569",
+  "field_level_proof_sha256": "e29985a4674bb830500200f9de3990943eec7278ca2cd4d663cca0c78ce77df0",
+  "global_lock_commit": "1c596754d69267db82e4c4fbb9a676b0134d4efb",
+  "integration_freeze_sha256": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "636f74ac8004474f3a1aefccfb40c02d144863502ff831b2058394a8dacb473b",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "3451e096df8d65bb79e5f12e55ef078e918c2f24",
+  "prepared_parent_sha": "34ff4f772fa5113b94397aaf4fba0546de258569",
+  "prepared_tree_sha": "aff002a5047e1f037de36e28c58e909e9215af30",
+  "protected_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "repository_validation": "PASS",
+  "request_id": "temple-stage2-display-0001",
+  "request_sha256": "ea04d2026dec75b1474848776c2b33cd3ba13f26ebfc4b50f11a2cea0ad4b766",
+  "schema_version": 1,
+  "school_key": "temple",
+  "semantic_drift_after": {
+    "baseline_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+    "integration_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+    "school_key": "temple",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+    "integration_base_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+    "school_key": "temple",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "e40954c1dea3ef98e03820ba8e112dac7374ff800be3f8ffff04380707f4aaf8",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "9956005fb1981d8423c102fba47fd7426bbdbe29a7abec351b851bdf25031f47",
+    "field-level-proof.json": "e29985a4674bb830500200f9de3990943eec7278ca2cd4d663cca0c78ce77df0",
+    "integration-freeze.json": "b341029430c45be44b00c15a538dae469f7f7701126b9f9907ff813e47ed5ed6",
+    "normalization-report.json": "636f74ac8004474f3a1aefccfb40c02d144863502ff831b2058394a8dacb473b",
+    "semantic-drift-proof.json": "7d771fab7e383e759882f91cd393e06eed74926d50f2e517f15716381e67ebcf"
+  },
+  "source_game_normalized_name_row_count": 10,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/temple/temple-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "9956005fb1981d8423c102fba47fd7426bbdbe29a7abec351b851bdf25031f47",
+  "sync_current_d1": false,
+  "target_branch": "data/temple-onboarding"
+}
