@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 2,
+  "checkpoint": "0016",
+  "status": "INCOMPLETE_BASE_REGISTRY_MAPPING",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "0ad569b4e97b7a13bf84bab23a02874d7f93eec5",
+  "parent_checkpoint_sha256": "63bcd460692a97d139e48ad0f5823878029c4704e4975610a3f9516c3dad3b1e",
+  "parent_manifest_verification": "PASS",
+  "stage2_owner_authorization": "Authorized. Proceed",
+  "registry": {
+    "path": "data/reference/programs.csv",
+    "base_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+    "current_blob": "af6575edf21740b8b567f45d5419d6207fc39195"
+  },
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "distinct_literal_labels": 561,
+    "mapped_labels": 395,
+    "mapped_games": 2443,
+    "mapped_keys": 182,
+    "unmapped_labels": 166,
+    "unmapped_games": 386,
+    "site_types": {
+      "AWAY": 1307,
+      "HOME": 1239,
+      "UNKNOWN": 171,
+      "NEUTRAL": 112
+    },
+    "site_conflicts_deferred": 4
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage2-baseline-0016.zip",
+    "sha256": "e22c617b32fd3cb4b8992d522a0c64f5f77b8d14eeba95b9406f682563bfb227",
+    "bytes": 1005272,
+    "manifest_sha256": "d215747c4e7f486cb6aa023048b79610ba052a944a943041945e233ba304c980",
+    "manifested_members": 60,
+    "ledger_sha256": "d303a57a904381fa7bb7cb06b4f27f182fa15515f1ce4086cf22dfd446a2df50",
+    "mapping_sha256": "99351652aca0190bf97473fd114f36084cf97ced354138508c6ac864a8799a2f",
+    "pending_sha256": "980a556fc24e25483ed74f3f892129b5768e2ab20defe4f302776922e42d5599",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "owner_authority_preserved": true,
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "limitations": [
+    "Initial registry mapping uses selected checked keys and standard abbreviations; ambiguous identities deliberately withheld. Display values require final registry-exact review before Stage 2 completion.",
+    "Site classifications drawn solely from already accepted explicit notation and uniquely associated series rows; 171 remain unknown including four conflicting cases; no new venue or site research.",
+    "No complete stage4-authoring/opponents.csv asserted. No independent Stage 2 acceptance yet."
+  ],
+  "next_action": "Resolve exact pending labels against base registry and authoritative reciprocal/institutional evidence; complete NON_D1 census and package-ready opponents.csv; verify Stage 2 and stop before Stage 3A-0."
+}
