@@ -1,0 +1,140 @@
+{
+  "approved_home_arena_presentation": {
+    "approved_model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+    "desktop_mobile_equivalence": "FAIL",
+    "detail": "actual rendered arena identities/order/names/ranges differ",
+    "model_sha256": "bce9a2c9613cd27610e799c45ce6c5860f356a5dd6985c0fe68056fb67dcedcd",
+    "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+    "rebased_model": {
+      "note": "",
+      "rows": [
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "College Hall",
+          "role": "primary",
+          "start_year": 1894,
+          "venue_id": "VEN-001299",
+          "years": "1894–Unknown"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Conwell Hall",
+          "role": "primary",
+          "start_year": 1926,
+          "venue_id": "VEN-001300",
+          "years": "1926–1931"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Mitten Hall",
+          "role": "primary",
+          "start_year": 1931,
+          "venue_id": "VEN-001304",
+          "years": "1931–1938"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Philadelphia Arena",
+          "role": "concurrent",
+          "start_year": 1935,
+          "venue_id": "VEN-000749",
+          "years": "1935–1938"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Convention Hall",
+          "role": "primary",
+          "start_year": 1938,
+          "venue_id": "VEN-000563",
+          "years": "1938–1955"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "South Hall",
+          "role": "concurrent",
+          "start_year": 1951,
+          "venue_id": "VEN-001305",
+          "years": "1951–1969"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "The Palestra",
+          "role": "primary",
+          "start_year": 1955,
+          "venue_id": "VEN-000159",
+          "years": "1955–1984"
+        },
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "McGonigle Hall",
+          "role": "primary",
+          "start_year": 1969,
+          "venue_id": "VEN-000441",
+          "years": "1969–1997"
+        },
+        {
+          "alternate_names": [],
+          "current": true,
+          "former_names": [
+            "Apollo of Temple"
+          ],
+          "name": "Liacouras Center",
+          "role": "primary",
+          "start_year": 1997,
+          "venue_id": "VEN-000111",
+          "years": "1997–Present"
+        }
+      ]
+    },
+    "ref": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+    "rows": 9,
+    "school_key": "temple",
+    "status": "CORRECTION_REQUIRED"
+  },
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "854e4490deb8cea7ca56a6945b98bb159e52abbedeb167b37ca4f71cca774334",
+  "pr_created_by_runner": false,
+  "pr_number": 893,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/893",
+  "preview_deployment_id": 8986094027,
+  "preview_deployment_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-295nlikqb-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "c9462fc407616b46584122b2e01c3e221055e03695d996d6dad2e2932e9426b7",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 7,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "1568a933aeb43a2c4e246160aa626d9bc49bb8ad",
+  "readiness_checkpoint_sha256": "11e0c15404aa0387d0d0dd38a33cb47142a96bfc4f9a5115af7e004985b573fa",
+  "readiness_request_id": "temple-release-readiness-0002",
+  "readiness_verification_sha256": "ce3c4a27a0ff10d4c962cfd18ceb7a831eb976e65f8365fcdd9bf9f636b377f3",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "school_key": "temple",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
+}
