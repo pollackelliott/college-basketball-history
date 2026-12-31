@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 1,
+  "checkpoint": "0013",
+  "status": "INCOMPLETE_TARGETED_SERIES_CLOSEOUT_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "0e786f03ba143f74b3dce70478445df560a88eae",
+  "parent_registration_commit": "4ba8a124fba955c6ed76e6c620296ae21c715fb7",
+  "parent_checkpoint_sha256": "32d0258e64f412b9d18e3adcb16b3510720617e515e17a2fc4f9898f8160c9c8",
+  "parent_manifest_verification": "PASS",
+  "owner_ruling_verbatim": "Approved. Proceed",
+  "owner_ruling_scope": "Exact checkpoint 0012 cumulative accounting recommendation; retain identified games and preserve competing source aggregates separately; no inferred missing or extra games; editorial mechanism unknown.",
+  "owner_disposition_member": "stage1-cumulative-owner-authority-0013.json",
+  "counts": {
+    "candidate_rows": 2829,
+    "all_candidate_identities": 2852,
+    "retained_rows_unchanged": 2827,
+    "game_type_corrections": 2,
+    "excluded_total": 23,
+    "owner_approved_alumni_exclusions": 19,
+    "provisional_played_wins": 1388,
+    "provisional_played_losses": 1441,
+    "exact_dates_present": 1995,
+    "active_seasons": 125,
+    "inactive_seasons": 1,
+    "competitive_inclusion_review": 0,
+    "aggregate_blockers": 0,
+    "controlled_game_types": {
+      "REGULAR_SEASON": 2812,
+      "CONFERENCE_TOURNAMENT": 4,
+      "NCAA_TOURNAMENT": 6,
+      "POSTSEASON": 7
+    },
+    "prior_series_snapshot_claims": 143,
+    "mechanically_associated_same_date_opponent_result": 48,
+    "previously_accepted_or_reciprocally_resolved_series_claims": 9,
+    "remaining_targeted_series_claims": 86,
+    "remaining_breakdown": {
+      "same_date_score_result_label_review": 39,
+      "single_season_opponent_competing_claim": 13,
+      "multiple_season_opponent_candidates": 13,
+      "no_mechanical_match": 21
+    }
+  },
+  "game_type_corrections": [
+    {
+      "id": "COLU-1954-55-024",
+      "date": "1955-03-07",
+      "opponent": "Penn",
+      "type": "CONFERENCE_TOURNAMENT",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/penn.sidearmsports.com/documents/2016/7/20/578fd4c9e4b0adf59cf8382a.pdf#page=5"
+    },
+    {
+      "id": "COLU-1954-55-025",
+      "date": "1955-03-09",
+      "opponent": "Princeton",
+      "type": "CONFERENCE_TOURNAMENT",
+      "source": "https://goprincetontigers.com/news/2013/3/6/206599675"
+    }
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage1-owner-accounting-0013.zip",
+    "sha256": "e7e72d69823ac5818c329dc5f07ba73a0052e919edfa60402186b82231b24503",
+    "bytes": 467423,
+    "manifest_sha256": "97985b9d964a93d013efee22956f10ad4a27e09dca00df33abe10c7411d24746",
+    "manifested_members": 37,
+    "ledger_sha256": "8fdcf03ad8a6d15ab9d138bed87128656b6eba4219b6e32eb20bd92eb0008e57",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "limitations": [
+    "Prior series unmatched snapshot was not fully reconciled; 86 exact surviving representation claims require targeted identity/result review, not 86 proven games or errors. Preserve original 143 claims.",
+    "Ordinary mechanical checks passed; no permanent acceptance claimed. No new owner judgment required."
+  ],
+  "stage1_complete": false,
+  "permanent_acceptance_run": false,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "Resolve only exact surviving series representation identity/result risks; verify ordinary Stage 1 closeout. No Stage 2."
+}
