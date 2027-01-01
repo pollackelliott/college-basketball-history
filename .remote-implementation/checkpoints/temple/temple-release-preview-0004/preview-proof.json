@@ -1,0 +1,42 @@
+{
+  "approved_home_arena_presentation": {
+    "approved_model_sha256": "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a",
+    "desktop_mobile_equivalence": "PASS",
+    "model_sha256": "bce9a2c9613cd27610e799c45ce6c5860f356a5dd6985c0fe68056fb67dcedcd",
+    "preview_sha256": "25ad67abb9b8dff8d721386d98e4b42790af96409c331ac1cb5ffef32ab06248",
+    "ref": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+    "rows": 9,
+    "school_key": "temple",
+    "status": "PASS"
+  },
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "854e4490deb8cea7ca56a6945b98bb159e52abbedeb167b37ca4f71cca774334",
+  "pr_created_by_runner": false,
+  "pr_number": 893,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/893",
+  "preview_deployment_id": 9011771707,
+  "preview_deployment_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-d23gi0hdc-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "c9462fc407616b46584122b2e01c3e221055e03695d996d6dad2e2932e9426b7",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 7,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "readiness_checkpoint_sha256": "db5db2b76b6822985576e21eba369ed65b5bd924bd9eaf13d895f8e8e0bae450",
+  "readiness_request_id": "temple-release-readiness-0004",
+  "readiness_verification_sha256": "7d2de298f3fc40af2c29c9bec7fd7756d3f43deb556c1cafe92cbf2171f6e142",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "school_key": "temple",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
+}
