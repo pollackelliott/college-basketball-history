@@ -433,5 +433,76 @@ class UnknownStartCardGuardTest(unittest.TestCase):
                 self.assertTrue(actual["unchanged"])
 
 
+
+@unittest.skipUnless(shutil.which("node"), "Node required for actual renderer proof")
+class TempleConcurrentCardProjectionTest(unittest.TestCase):
+    SEALED = "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
+    SCHOOL = "temple"
+
+    def setUp(self):
+        if subprocess.check_output(["git", "-C", str(ROOT), "rev-parse",
+                                    "--is-shallow-repository"]).strip() == b"true":
+            self.skipTest("immutable sealed fixture requires full history")
+        self.raw = (ROOT / "site/index.html").read_bytes()
+        self.original = self.read("site/index.html")
+        self.feed = json.loads(self.read("site/data/primary-home-history.json"))
+        self.team = json.loads(self.read("site/data/teams/temple.json"))
+        self.periods = json.loads(self.read("site/data/venue-name-periods.json"))["venues"]
+        from home_arena_presentation import verify_approved_card
+        proof = verify_approved_card(ROOT, self.SEALED, self.SCHOOL, allow_mismatch=True)
+        self.assertEqual(proof["status"], "CORRECTION_REQUIRED")
+        self.assertEqual(proof["approved_model_sha256"],
+                         "5200d24fd261b940e05606a710beedbd6c3bce5a267c870190af50d97fd65e6a")
+        self.assertEqual(proof["model_sha256"],
+                         "bce9a2c9613cd27610e799c45ce6c5860f356a5dd6985c0fe68056fb67dcedcd")
+        self.approved = proof["rebased_model"]
+
+    def read(self, path):
+        return subprocess.check_output(["git", "-C", str(ROOT), "show", self.SEALED + ":" + path])
+
+    def test_exact_approved_temple_desktop_mobile(self):
+        before = render_card_state(ROOT, self.SEALED, self.SCHOOL, self.original, {})
+        after = render_card_state(ROOT, self.SEALED, self.SCHOOL, self.raw, {})
+        self.assertEqual(len(before["homeRows"]), 7)
+        self.assertEqual(len(self.approved["rows"]), 9)
+        verify_rendered(self.approved, after)
+        self.assertEqual(before["games"], 3216)
+        self.assertEqual(after["games"], 3216)
+        self.assertEqual(before["conference"], after["conference"])
+        self.assertTrue(before["unchanged"] and after["unchanged"])
+        self.assertEqual(render_card_state(ROOT, self.SEALED, "syracuse", self.original, {}),
+                         render_card_state(ROOT, self.SEALED, "syracuse", self.raw, {}))
+        print("TEMPLE_EXACT_APPROVED_CARD_RENDERER=PASS 9 rows; 3216 public games unchanged; desktop/mobile")
+
+    def test_projection_refuses_drift_and_existing_annotations(self):
+        for label in ("changed endpoint", "changed identity", "changed naming",
+                      "changed role", "missing row", "extra row", "annotation", "note"):
+            with self.subTest(label=label):
+                feed = copy.deepcopy(self.feed)
+                rows = feed["teams"][self.SCHOOL]
+                if label == "changed endpoint":
+                    rows[0]["relationship_end"] = "1926"
+                    rows[0]["display_years"] = "1894–1926"
+                elif label == "changed identity":
+                    rows[0]["venue_id"] = "VEN-999999"
+                elif label == "changed naming":
+                    rows[0]["former_names"] = ["Other name"]
+                elif label == "changed role":
+                    rows[0]["display_role"] = "concurrent"
+                elif label == "missing row":
+                    rows.pop(0)
+                elif label == "extra row":
+                    rows.append(copy.deepcopy(rows[0]))
+                elif label == "annotation":
+                    feed["annotation_overrides"][self.SCHOOL] = [
+                        {"venue_id": "VEN-001299", "rename": "Existing annotation"}]
+                else:
+                    feed["annotation_notes"][self.SCHOOL] = "Existing note"
+                before = render(self.original.decode(), feed, self.team, self.periods, self.SCHOOL)
+                after = render(self.raw.decode(), feed, self.team, self.periods, self.SCHOOL)
+                self.assertEqual(before, after)
+                self.assertTrue(after["unchanged"])
+
+
 if __name__ == "__main__":
     unittest.main()
