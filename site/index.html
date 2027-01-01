@@ -1634,6 +1634,40 @@ function baseHomeArenaEras(key) {
     });
   }
   eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+  // Exact owner-approved Temple card projection (Freeze 0072, Preview checkpoint
+  // 1268). The principal-only feed intentionally excludes concurrent homes.
+  // Restore only the approved display exceptions on the exact accounted
+  // baseline; do not change the feed, venue relationships or game assignments.
+  if (key === "temple" && !DB.annotationHomeHistory?.[key]?.length
+      && !DB.annotationHomeNotes?.[key] && primaryRows.every(row =>
+        row.display_contract === "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+        && row.display_role === "primary" && !row.annotation_role
+        && Array.isArray(row.former_names) && !row.former_names.length
+        && !(row.alternate_names || []).length)) {
+    const expected = [
+      ["VEN-001299","College Hall","1894","UNKNOWN","1894–Unknown",1894],
+      ["VEN-001300","Conwell Hall","1926","1931","1926–1931",1926],
+      ["VEN-001304","Mitten Hall","1931","1938","1931–1938",1931],
+      ["VEN-000563","Convention Hall","1938","1955","1938–1955",1938],
+      ["VEN-000159","The Palestra","1955","1984","1955–1984",1955],
+      ["VEN-000441","McGonigle Hall","1969","1997","1969–1997",1969],
+      ["VEN-000111","Liacouras Center","1997","PRESENT","1997–Present",1997]
+    ];
+    const actual = primaryRows.map(row => [row.venue_id, row.canonical_name,
+      row.relationship_start, row.relationship_end, row.display_years, row.display_start_year]);
+    if (JSON.stringify(actual) === JSON.stringify(expected)) {
+      for (const [id, name, years, start] of [
+        ["VEN-000749","Philadelphia Arena","1935–1938",1935],
+        ["VEN-001305","South Hall","1951–1969",1951]
+      ]) {
+        eras.push({id, venueId: id, name, start, end: null, displayYears: years,
+          ongoing: false, authoritative: true, concurrent: true, formerNames: []});
+      }
+      const current = eras.find(era => era.venueId === "VEN-000111");
+      current.formerNames = ["Apollo of Temple"];
+      eras.sort((a, b) => a.start - b.start);
+    }
+  }
   // EXPANSION_INHERITED_CARD_PROJECTION_V1
   const inherited = typeof cardPresentationConfig === "function"
     ? cardPresentationConfig().programs[key]?.home?.inherited_projection : null;
