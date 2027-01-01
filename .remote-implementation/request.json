@@ -1,44 +1,52 @@
 {
+  "accepted_asset_blob_sha": "104c97262836235de23f774e3818d9d830ffbe78",
   "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": false,
+    "release_presentation_refresh": true,
+    "release_preview_verify": false,
+    "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Existing Control Center-authorized bounded Preview recovery and release preparation through Owner Gate 2 readiness only. No merge or Production authority.",
-    "origin": "Independently verified recovered Temple release readiness checkpoint 1267 2d4f704daa9df4eb2d0ba0074122e3416a78fa47; unchanged exact PR 893."
+    "authorization": "Publish only the reviewed protected-main site/index.html blob as a guarded direct child of immutable sealed G. Restore exact approved nine-row card; preserve Freeze 0072, 3213 source games, all historical and generated data, Gate 1 and original release manifest. Renew release readiness and Preview on PR 893. No Gate 2, merge or Production authority.",
+    "origin": "Control Center bounded presentation correction from independently verified checkpoint 1268. PR 895 merged to c591d2759087a229d7c44529df9e2d3da6b2592c; exact sealed Temple model desktop/mobile proof and full 2999-test suite PASS in run 53189985873."
   },
-  "expected_protected_main_sha": "1568a933aeb43a2c4e246160aa626d9bc49bb8ad",
+  "expected_protected_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "pr_number": 893,
-  "previous_control_state_commit": "2d4f704daa9df4eb2d0ba0074122e3416a78fa47",
-  "previous_control_state_sha256": "e2a4454c6591fae22a2416f18cbc2abdc7a83c1e1302794007d6c563cccf57d5",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "previous_control_state_commit": "d8d88b64dfdf72cd4cc2bbcc6038640d0be70be6",
+  "previous_control_state_sha256": "d8d45d87f8856f0929eb6a746070ace081d36c038995a433846dbddca3ac6839",
   "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0002/checkpoint-manifest.json",
-    "sha256": "11e0c15404aa0387d0d0dd38a33cb47142a96bfc4f9a5115af7e004985b573fa"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-release-readiness-0002/release-readiness-verification.json",
-    "sha256": "ce3c4a27a0ff10d4c962cfd18ceb7a831eb976e65f8365fcdd9bf9f636b377f3"
-  },
-  "request_id": "temple-release-preview-0002",
+  "repair_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
+  "request_id": "temple-release-presentation-refresh-0001",
   "schema_version": 1,
   "school_key": "temple",
+  "sealed_tree_sha": "2674b81c787239184b9c973e30be1668f8deb88f",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/temple/temple-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119"
+  },
   "target_branch": "data/temple-onboarding",
   "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
 }
