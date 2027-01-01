@@ -1,44 +1,47 @@
 {
-  "accepted_asset_blob_sha": "104c97262836235de23f774e3818d9d830ffbe78",
   "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
-    "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_presentation_refresh": true,
     "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
+    "release_readiness": true,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_sealed_apply": false
   },
   "creation_provenance": {
-    "authorization": "Publish only the reviewed protected-main site/index.html blob as a guarded direct child of immutable sealed G. Restore exact approved nine-row card; preserve Freeze 0072, 3213 source games, all historical and generated data, Gate 1 and original release manifest. Renew release readiness and Preview on PR 893. No Gate 2, merge or Production authority.",
-    "origin": "Control Center bounded presentation correction from independently verified checkpoint 1268. PR 895 merged to c591d2759087a229d7c44529df9e2d3da6b2592c; exact sealed Temple model desktop/mobile proof and full 2999-test suite PASS in run 53189985873."
+    "authorization": "Existing Control Center bounded presentation correction authorization through independently verified corrected Preview only. No Gate 2, merge or Production authority.",
+    "origin": "Checkpoint 1269 independent presentation refresh PASS. Unpublished readiness-0003 validation became stale after disjoint Research tooling merge PR 897. Linear protected main advance with identical accepted site blob; original historical seal and corrected target unchanged."
   },
-  "expected_protected_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
+  "expected_protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_PRESENTATION_REFRESH",
-  "previous_control_state_commit": "d8d88b64dfdf72cd4cc2bbcc6038640d0be70be6",
-  "previous_control_state_sha256": "d8d45d87f8856f0929eb6a746070ace081d36c038995a433846dbddca3ac6839",
+  "operation": "RELEASE_READINESS",
+  "presentation_refresh_successor": {
+    "path": ".remote-implementation/successors/temple/temple-release-presentation-refresh-0001/successor-manifest.json",
+    "sha256": "d9a849ea694026105b873c1abfaabcf1522b2d04625aecd1637eda19025df031"
+  },
+  "presentation_refresh_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-presentation-refresh-0001/presentation-refresh-verification.json",
+    "sha256": "0345c541d871661d72a06839679a4e73a943a74ab6422d5ac177baf6c025f988"
+  },
+  "previous_control_state_commit": "2a722d881f0eddd3b0f7475e2c839f446dfbc954",
+  "previous_control_state_sha256": "980b6705c3bf9a62ae01e6294262ade33597c76dc2f30c84e4bd628e6db12f58",
   "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
-  "repair_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
-  "request_id": "temple-release-presentation-refresh-0001",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "temple-release-preview-0004"
+  },
+  "request_id": "temple-release-readiness-0004",
   "schema_version": 1,
   "school_key": "temple",
-  "sealed_tree_sha": "2674b81c787239184b9c973e30be1668f8deb88f",
   "stage2_apply_successor": {
     "path": ".remote-implementation/successors/temple/temple-stage2-apply-0001/successor-manifest.json",
     "sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d"
@@ -48,5 +51,5 @@
     "sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119"
   },
   "target_branch": "data/temple-onboarding",
-  "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
 }
