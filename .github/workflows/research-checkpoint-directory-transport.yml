@@ -42,7 +42,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_research_checkpoint_directory_transport.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_checkpoint_original_zip_transport.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage4*coverage.py'
-      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py -v
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_gonzaga_stage4_acceptance_compatibility.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_acceptance_projection.py
