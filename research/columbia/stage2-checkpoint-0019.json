@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 2,
+  "checkpoint": "0019",
+  "status": "COMPLETE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_registration_commit": "0ff68ac15d25ffdae94d0c8b78f0dc055976673b",
+  "parent_checkpoint_sha256": "9358bb63c2606cd55c13861d53b0935441a32567be87949fa65626fff7d28605",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "distinct_literal_labels": 561,
+    "mapped_labels": 561,
+    "mapped_games": 2829,
+    "mapped_keys": 295,
+    "current_d1_keys": 189,
+    "non_d1_keys": 106,
+    "non_d1_games": 327,
+    "unmapped_labels": 0,
+    "unmapped_games": 0,
+    "new_mapped_labels": 13,
+    "new_mapped_games": 14,
+    "site_types": {
+      "AWAY": 1307,
+      "HOME": 1239,
+      "UNKNOWN": 171,
+      "NEUTRAL": 112
+    }
+  },
+  "registry_verification": {
+    "base_blob": "cf52ed476aed357b3172c16cb573c53b290948db",
+    "current_blob": "af6575edf21740b8b567f45d5419d6207fc39195",
+    "keys_checked": 189,
+    "base_mismatches": 0,
+    "current_changes": 0
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage2-complete-0019.zip",
+    "sha256": "e19bfc30d7e66a46bbf611d9394079d13e9221fcdc50a8d2751a3532d6ada57d",
+    "bytes": 1798459,
+    "manifest_sha256": "389d808aac9ba7328b31db105aa1edf46002e5f1dce1de094fa01a2c693a3b68",
+    "manifested_members": 88,
+    "ledger_sha256": "5797cd6916df23e8c59893b0ca8f45d4a1e95bc361e02564cfb861cc403d0be3",
+    "mapping_sha256": "c30c4f128fa8189e12f08e41f7719ec7992a2f68568c1a1dcfe6a5556304ae15",
+    "opponents_sha256": "ae68504e6f28aab346cb2ea5ecbfc3b62f1e26f9e19bf7b096c7bbf2530a6c50",
+    "audit_sha256": "660dcfe00e15715a11d925c8c316db61be2b63cbe341d4af13dd59bf06fdf2f1",
+    "census_sha256": "63ccbec032f3fb17281621cffadd227da6b9b30c0fd59a3bdad3fd0ad2e758f2",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ordinary_contract_acceptance": {
+    "status": "PASS",
+    "audit_member": "stage2-ordinary-closeout-audit-0019.json",
+    "separate_process_zip_verification": "PASS",
+    "parent_members_preserved": 76,
+    "stage1_projection_exact": true,
+    "previously_mapped_rows_unchanged": true,
+    "site_fields_unchanged": true,
+    "package_ready_opponents": "stage4-authoring/opponents.csv",
+    "structured_ledger": "structured-stage2-ledger.csv",
+    "non_d1_census": "stage2-non-d1-census-0019.csv"
+  },
+  "limitations": [
+    "Conservative historical team identities do not establish exact organizational lineage: Coast Guard unit, Puerto Rico campus, Champlain institution, and early local team expansions remain unproved. Alternate global keys retained for integration; no protected-main mutation.",
+    "Kean derived source_score debt retained, numerical 107–62 unchanged.",
+    "No standalone ordinary Stage 2 executable invoked. Local ordinary-contract checks and separate-process verification only; no Stage 3A-0 executed. Stage 5 NON_D1 owner scan still required."
+  ],
+  "owner_authority_preserved": true,
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "next_action": "Stop at Stage 3A-0 authorization. Run exact permanent command after authorization."
+}
