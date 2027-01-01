@@ -1,0 +1,46 @@
+{
+  "accepted_asset_blob_sha": "104c97262836235de23f774e3818d9d830ffbe78",
+  "actual_published_target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "changed_file_sha256": {
+    "site/index.html": "344ebcac696b88b5f8ea43a28703fd4535323e2a0c70851438dc89e4591dcdde"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "a6265261c37b0e1d02962ddd059b999d841ae3fc",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_SUCCESSOR",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "prepared_parent_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2",
+  "prepared_tree_sha": "0486607f74973dabd00f44872c5309a1438549eb",
+  "protected_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "repair_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
+  "repository_validation": "PASS",
+  "request_id": "temple-release-presentation-refresh-0001",
+  "request_sha256": "126d5dc93212caa09ff56ecb827f131c7aeda4f2e06a6676180954949c664efb",
+  "schema_version": 1,
+  "school_key": "temple",
+  "sealed_tree_sha": "2674b81c787239184b9c973e30be1668f8deb88f",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/temple/temple-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119"
+  },
+  "target_branch": "data/temple-onboarding",
+  "tracked_basketball_mutation": "NONE",
+  "writeahead_commit": "33729fc9659f972d997cebaf9ab870d349d9f8ed",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/temple/temple-release-presentation-refresh-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "d4876ae8307e38872fd43bc2ed1a96a9adc62bcf11370368aedcc27ebdc5a701"
+}
