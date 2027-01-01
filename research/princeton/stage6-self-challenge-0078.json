@@ -1,0 +1,114 @@
+{
+  "checkpoint": "0078",
+  "protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "stage4_parent": "1b8dd77c848d6ae59904aecad6a4bde9453f1452dee4fef046e19ae407d53cd0",
+  "owner_scan": {
+    "owner_response": "Approved. Proceed",
+    "approved_checkpoint": "0076",
+    "flagged_identities": [],
+    "exact_scan_csv_sha256": "84e245ba1f6858191c08ccce0b267fb1d6724931b5390b5b39cb3920df3d9362",
+    "exact_scan_markdown_sha256": "e33f540ebbb99ebf18328de312647757ade54bb20a6c3561f4080b2c465fc568",
+    "exact_stage4_checkpoint_sha256": "1b8dd77c848d6ae59904aecad6a4bde9453f1452dee4fef046e19ae407d53cd0"
+  },
+  "ledger": {
+    "path": "research/princeton/stage6-working-ledger-0078.csv",
+    "commit": "e8c5fe5fc2f8544284dc3b874d95af0e3282e757",
+    "git_blob": "371aa179e0049d3a7777f1bb72e678ec15fac860",
+    "readback_exact": true
+  },
+  "one_date_correction": {
+    "id": "PRIN-1964-65-027",
+    "before": "1965-03-18",
+    "after": "1965-03-13",
+    "captured_date": "1965-03-18",
+    "literal_date": "3/18",
+    "evidence": "Stage 6 exact-date adjudication: March 13, 1965. Smithsonian original Eastern Regional ticket and institutional museum description identify Saturday March 13, Cole Field House, Princeton 109–69 Providence (https://www.si.edu/object/1965-ncaa-eastern-regional-tournament-basketball-ticket%3Anmah_1466686). Harvard Crimson March 18, 1965 contemporary article explicitly reports the win occurred last Saturday (https://www.thecrimson.com/article/1965/3/18/the-ncaas-princeton-all-the-way/). Both corroborate previously registered Providence reciprocal PROV-S1-00804. Preserve literal Princeton 3/18 and captured date as conflicting source evidence; date alone corrected.",
+    "changed_fields": [
+      "game_date",
+      "accepted_event_note",
+      "correction_fields"
+    ],
+    "score_and_result_unchanged": true
+  },
+  "class_audits": {
+    "exact_date": {
+      "baseline_exact": 3014,
+      "blank": 0,
+      "correction_count": 1,
+      "remaining": "Review other explicitly recorded date conflicts without unsupported inference."
+    },
+    "home": {
+      "exact_game_counts": {
+        "princeton-bonner-marquand-gymnasium": 12,
+        "princeton-university-gymnasium": 406,
+        "princeton-hun-seminary-gymnasium": 1,
+        "princeton-baker-rink": 35,
+        "princeton-dillon-gymnasium": 228,
+        "palestra": 2,
+        "jadwin-gymnasium": 680,
+        "brendan-byrne-arena": 1
+      },
+      "principal_and_alternate_relationship_rows": 9,
+      "unresolved": [],
+      "status": "Existing exact relationship accounting and accepted facility evidence reviewed; final per-game chronology verification pending."
+    },
+    "han": {
+      "remaining": [],
+      "status": "Prior explicit reciprocal and historical evidence retained; challenge current published reciprocal availability and any directly supported physical venue independent of H/A/N."
+    },
+    "neutral": {
+      "historical_building_debt": 73,
+      "all_localities_supported": true,
+      "all_accounted": true,
+      "modern_exact_venue_debt": 0,
+      "decades": {
+        "1900": 1,
+        "1910": 2,
+        "1920": 1,
+        "1940": 2,
+        "1950": 4,
+        "1960": 12,
+        "1970": 15,
+        "1980": 16,
+        "1990": 20
+      },
+      "status": "Location-first terminal class confirmed by accepted Tier 1–4 accounting; no additional building-only search."
+    },
+    "postseason": {
+      "sites_established": 91,
+      "ncaa_rounds_populated": 39,
+      "ncaa_rounds_blank": 6,
+      "status": "Exact site census PASS; bounded historical bracket round challenge remains."
+    },
+    "opponents": {
+      "mapping_rows": 708,
+      "distinct_identities": 306,
+      "non_d1_modern_rows_reviewed": 21,
+      "current_registry_exact_name_or_key_split_candidates": 0,
+      "registry_blob": "af6575edf21740b8b567f45d5419d6207fc39195",
+      "status": "Current exact-name/key match comparison and modern NON_D1 accepted institutional bases reviewed; published reciprocal alias check pending."
+    },
+    "venues": {
+      "physical_keys": 99,
+      "relationship_rows": 100,
+      "existing_exact_keys": 84,
+      "local_new_candidates": 15,
+      "wrong_existing_id": 0,
+      "registry_blob": "c0a81ac7d54b0e72130f0e05403668d36b6f330a",
+      "names_blob": "39b6d9a59f60d215351a84c2edb1edd43c367ae3",
+      "review": [
+        "Baltimore same physical building; existing shared duplicate VEN-000019/VEN-001034 documented, no global mutation.",
+        "Rochester War Memorial vs War Memorial Coliseum potential shared duplicate VEN-000505/VEN-000551, preserve local accepted identity.",
+        "Charlotte and MSG distinct generations supported by existing chronology.",
+        "UCF Arena exact 2010 box evidence supports Addition Financial Arena; The Venue at UCF alias candidate needs physical disambiguation."
+      ],
+      "status": "Current registry candidate census complete; final physical identity review pending."
+    }
+  },
+  "pending": [
+    "Bounded current published reciprocal challenge for eight unresolved regular-season H/A/N rows and known recorded date conflicts",
+    "Complete venue physical identity and opponent published-alias review",
+    "Review NCAA rounds, exact HOME relationships and all material acceptance classes",
+    "Refresh six-file package with supported date correction, exact approved card and full permanent research QA; independent verification before terminal Stage 6"
+  ]
+}
