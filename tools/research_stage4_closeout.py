@@ -559,6 +559,63 @@ def _first_parent_value(row: dict[str, str], *fields: str) -> str:
     return ""
 
 
+def accepted_structured_points(row: dict[str, str]) -> tuple[str, str] | None:
+    """Read the accepted points_for/points_against pair, including explicit blanks.
+
+    Captured and literal source scores are provenance, not accepted corrections.
+    Presence of the accepted schema (not truthiness of its values) controls.
+    """
+    fields = ("points_for", "points_against")
+    present = [field in row for field in fields]
+    if not any(present):
+        return None
+    if not all(present):
+        raise ValueError("incomplete accepted structured score schema")
+    pair = tuple(row[field].strip() for field in fields)
+    for field, value in zip(("team_score", "opponent_score"), pair):
+        if row.get(field, "").strip() and row[field].strip() != value:
+            raise ValueError("conflicting accepted structured and canonical score fields")
+    return pair
+
+
+def accepted_played_result(row: dict[str, str]) -> str:
+    if accepted_structured_points(row) is not None and "result" in row:
+        accepted = row["result"].strip()
+        for field in ("played_result", "on_court_result"):
+            if row.get(field, "").strip() and row[field].strip() != accepted:
+                raise ValueError("conflicting accepted result fields")
+        return accepted
+    return _first_parent_value(
+        row, "played_result", "on_court_result", "source_result", "result"
+    )
+
+
+def accepted_structured_source_locator(row: dict[str, str]) -> str:
+    """Source-line references are locators, not literal text or PDF pages."""
+    if accepted_structured_points(row) is None:
+        return ""
+    url, line = row.get("source_url", ""), row.get("source_line", "")
+    return f"{url} (source line {line})" if url and line else url
+
+
+def accepted_structured_source_note(row: dict[str, str]) -> str:
+    """Retain original structured evidence as named literal fields; invent no raw row."""
+    if accepted_structured_points(row) is None:
+        return ""
+    fields = (
+        "source_url", "source_line", "source_date", "source_opponent",
+        "source_result", "source_score", "source_overtime_marker", "source_note",
+        "captured_game_date", "captured_points_for", "captured_points_against",
+        "captured_game_type", "correction_fields", "accepted_event_note",
+        "site_resolution_method", "site_evidence", "home_venue_resolution_method",
+        "home_venue_evidence", "neutral_venue_resolution_method", "neutral_venue_evidence",
+        "stage3b_site_research_basis", "stage3b_research_status",
+    )
+    evidence = {field: row[field] for field in fields if row.get(field, "") != ""}
+    return ("Accepted structured source evidence: " +
+            json.dumps(evidence, sort_keys=True, ensure_ascii=False)) if evidence else ""
+
+
 def first_literal(row: dict[str, str], *fields: str) -> str:
     """Return the first populated literal field without normalizing its bytes."""
 
@@ -1045,6 +1102,15 @@ def expected_parent_values(row: dict[str, str]) -> dict[str, str]:
         "curated_game_type": effective_parent_game_type(row),
         "raw_text": first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_result_text", "guide_literal_row", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source"),
     }
+    pair = accepted_structured_points(row)
+    if pair is not None:
+        expected["team_score"], expected["opponent_score"] = pair
+        expected["played_result"] = accepted_played_result(row)
+        locator = accepted_structured_source_locator(row)
+        if locator:
+            expected["source_page"] = _first_parent_value(
+                row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"
+            ) or locator
     if row.get("source_event_context", "").strip() or row.get("event", "").strip():
         expected["event_or_tournament"] = _first_parent_value(
             row, "event_or_tournament", "stage3b_event_or_tournament",
@@ -1180,6 +1246,8 @@ def _legacy_score_orientation_equivalent(
     strict semantic mismatches.
     """
 
+    if accepted_structured_points(parent_row) is not None:
+        return False
     parent_team = _first_parent_value(
         parent_row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
     )
@@ -1330,6 +1398,8 @@ def _package_venue_matches_parent_key(
 
 def accepted_legacy_source_score_alias(row: dict[str, str]) -> tuple[str, str] | None:
     """Only an unambiguous, source-team-first accepted literal alias."""
+    if accepted_structured_points(row) is not None:
+        return None
     score = row.get("source_score", "").strip()
     literal = row.get("raw_text", "").strip()
     result = row.get("played_result", "").strip()
@@ -1489,6 +1559,8 @@ def _accepted_legacy_literal_enrichment_equivalent(
             return False
         return package.get("game_date", "") == date_value
     if field in {"team_score", "opponent_score"}:
+        if accepted_structured_points(parent) is not None:
+            return False
         raw_score = parent.get("source_score_raw", "").strip()
         alias = accepted_legacy_source_score_alias(parent)
         if alias:
@@ -1642,10 +1714,15 @@ def compare_parent_semantics(
                 "curated_game_type", ""
             ).strip(),
             "raw_text": actual_row.get("raw_text", ""),
+            "source_page": actual_row.get("source_page", "").strip(),
             "event_or_tournament": actual_row.get("event_or_tournament", "").strip(),
             "administrative_status": actual_row.get("administrative_status", "").strip(),
             "administrative_note": actual_row.get("administrative_note", ""),
         }
+        structured_note = accepted_structured_source_note(parent[game_id])
+        if structured_note and structured_note not in actual_row.get("notes", ""):
+            mismatches.append({"source_game_id": game_id, "field": "structured_source_evidence",
+                               "parent_value": structured_note, "package_value": actual_row.get("notes", "")})
         han_debt = accepted_stage3a_han_debt(parent[game_id])
         if han_debt is not None:
             if not all(han_debt):
