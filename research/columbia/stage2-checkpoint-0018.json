@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 2,
+  "checkpoint": "0018",
+  "status": "INCOMPLETE_HISTORICAL_IDENTITY_TRANCHE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_registration_commit": "ae3fceda06f68fc3eff9b8fe18ea5d3496fa7c93",
+  "parent_checkpoint_sha256": "81eb63bf8f83305d35ac9e131e476756e07e38dae375efcb2083566ea8ee7e34",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "distinct_literal_labels": 561,
+    "mapped_labels": 548,
+    "mapped_games": 2815,
+    "mapped_keys": 282,
+    "current_d1_keys": 189,
+    "non_d1_keys": 93,
+    "unmapped_labels": 13,
+    "unmapped_games": 14,
+    "new_mapped_labels": 64,
+    "new_mapped_games": 102,
+    "site_types": {
+      "AWAY": 1307,
+      "HOME": 1239,
+      "UNKNOWN": 171,
+      "NEUTRAL": 112
+    }
+  },
+  "pending_labels": [
+    "Cathedral",
+    "Champlain",
+    "Coast Guard",
+    "Midshipmen",
+    "Puerto Rico",
+    "at Central Y. M. C. A.",
+    "at Company F",
+    "at Jefferson",
+    "at Manitonic Renal A. C.",
+    "at Norwalk G. F.",
+    "at Peekskill",
+    "at St. John’s M. A. (Syr. )",
+    "at Stamford"
+  ],
+  "checkpoint_zip": {
+    "filename": "columbia-stage2-historical-identities-0018.zip",
+    "sha256": "9358bb63c2606cd55c13861d53b0935441a32567be87949fa65626fff7d28605",
+    "bytes": 1398125,
+    "manifest_sha256": "af7da5ef9dcf089fd8a005e6c6c6740e6a1a8086c98053f3aa47412b7692e2f1",
+    "manifested_members": 75,
+    "ledger_sha256": "4c9db92a5b689bb47c9758b84735c91920840c2320ac46925519061b75fc2944",
+    "mapping_sha256": "e178702c5bd27563a92ad20a17699bb9d31b180c01548b11894153ade48d5777",
+    "pending_sha256": "91207031c2429e5fa32f41f4a262c815be6a7fdd53c1a846ae100acd775bd312",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "stage1_projection_exact": true,
+  "previous_mapped_rows_unchanged": true,
+  "site_values_unchanged": true,
+  "owner_authority_preserved": true,
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "limitations": [
+    "NON_D1 keys remain provisional; alternate-key and base-registry display audit pending. Named historical noncollegiate identities preserved without unsupported lineage.",
+    "Kean malformed derived source_score field recorded in stage2-representation-debt-0018.json; actual numeric scores already correct at 107–62; no Stage 1 mutation.",
+    "No global registry mutation or Stage 2 acceptance claimed."
+  ],
+  "next_action": "Resolve remaining 13 labels, complete alternate-key and registry display audit, produce package-ready opponent table and verify Stage 2."
+}
