@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3A-0",
+  "checkpoint": "0011",
+  "status": "STAGE_3A0_COMPLETE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_checkpoint_commit": "5ffac82cbb0497114b501b8ca8b2e35d2d883da2",
+  "parent_checkpoint_blob": "10eeef9a04be10d884b62c4a6844fc1bd4456147",
+  "parent_checkpoint_sha256": "6eb6e5a807135a2d62587abb01982d5b0fef41d958a317a79b1c2a5b09a43f96",
+  "permanent_execution": {
+    "workflow_run_id": 53198121678,
+    "tool_artifact_id": 18425336966,
+    "tool_artifact_sha256": "ade15d23e2f129aab44021cc85f5a112b1a745ef90f3a09446e8630de5e0f389",
+    "portable_bundle_verification": "COMPLETE",
+    "tool_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_blob": "031da60fb09cda92e668e09b8a14f1a9ab2026d3",
+    "git_blob_verification": "PASS_BOTH",
+    "terminal_status": "COMPLETE",
+    "blocking_defects": {},
+    "external_historical_research_used": false,
+    "project_evidence_reuse_deferred": true
+  },
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "unclassified": 0,
+    "regular_season_site": {
+      "HOME": 1331,
+      "OPPONENT_HOME": 1407,
+      "NEUTRAL": 123,
+      "UNKNOWN": 1
+    },
+    "neutral_historical": 87,
+    "neutral_modern": 36
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3a0-0011.zip",
+    "sha256": "8897bbcdf1afedc46a377c454b8077c880c4643e3f3276587dd0f2dfe957a9a1",
+    "bytes": 465981,
+    "manifest_sha256": "46b05b44c5b749909805c31f23962d146e1797796cdcf2acdf50db6978d57fcd",
+    "manifest_members": 12,
+    "member_hash_verification": "PASS_ALL_12",
+    "conversation_file_id": "file_000000003e989212ae58a9e1e3fd6ba9",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "source_ledger_sha256": "021cd95a1fb3337015f31d83555df9c6fb8ca382184b847b754c0524ff4ab89e",
+  "input_ledger_sha256": "747371d6053a53e1063686b9b6f80300650011464c2725e7c2844907d9bfbbea",
+  "terminal_status_sha256": "69b5c48668b65f7c591bee1e30acb8eb8229ed8b4b9fcb2e1df7a7a71fedae06",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3a0_complete": true,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY — owner authorization for Stage 3A-1 H/A/N completion."
+}
