@@ -1,0 +1,42 @@
+{
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "release_preview_verify": true,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh independent corrected Temple release readiness checkpoint 1270 200e0313c4068569cafffb5adcb9a0360e16a752; exact PR 893 reopened after disjoint main advance.",
+    "authorization": "Existing Control Center bounded presentation correction authority through independently verified corrected Preview only. Preserve original historical seal and Gate 1. No Gate 2, merge or Production authority."
+  },
+  "expected_protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "pr_number": 893,
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0004/checkpoint-manifest.json",
+    "sha256": "db5db2b76b6822985576e21eba369ed65b5bd924bd9eaf13d895f8e8e0bae450"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-readiness-0004/release-readiness-verification.json",
+    "sha256": "7d2de298f3fc40af2c29c9bec7fd7756d3f43deb556c1cafe92cbf2171f6e142"
+  },
+  "request_id": "temple-release-preview-0004",
+  "schema_version": 1,
+  "school_key": "temple",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
+}
