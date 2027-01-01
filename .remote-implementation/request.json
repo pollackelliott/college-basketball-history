@@ -6,8 +6,8 @@
     "phase0": false,
     "recovery": false,
     "release": false,
-    "release_preview_verify": false,
-    "release_readiness": true,
+    "release_preview_verify": true,
+    "release_readiness": false,
     "stage2_census": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
@@ -18,38 +18,27 @@
     "stage2_sealed_apply": false
   },
   "creation_provenance": {
-    "authorization": "Existing Control Center bounded presentation correction authorization through independently verified corrected Preview only. No Gate 2, merge or Production authority.",
-    "origin": "Checkpoint 1269 independent presentation refresh PASS. Unpublished readiness-0003 validation became stale after disjoint Research tooling merge PR 897. Linear protected main advance with identical accepted site blob; original historical seal and corrected target unchanged."
+    "authorization": "Existing Control Center bounded presentation correction authority through independently verified corrected Preview only. Preserve original historical seal and Gate 1. No Gate 2, merge or Production authority.",
+    "origin": "Fresh independent corrected Temple release readiness checkpoint 1270 200e0313c4068569cafffb5adcb9a0360e16a752; exact PR 893 reopened after disjoint main advance."
   },
   "expected_protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_READINESS",
-  "presentation_refresh_successor": {
-    "path": ".remote-implementation/successors/temple/temple-release-presentation-refresh-0001/successor-manifest.json",
-    "sha256": "d9a849ea694026105b873c1abfaabcf1522b2d04625aecd1637eda19025df031"
-  },
-  "presentation_refresh_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-release-presentation-refresh-0001/presentation-refresh-verification.json",
-    "sha256": "0345c541d871661d72a06839679a4e73a943a74ab6422d5ac177baf6c025f988"
-  },
-  "previous_control_state_commit": "2a722d881f0eddd3b0f7475e2c839f446dfbc954",
-  "previous_control_state_sha256": "980b6705c3bf9a62ae01e6294262ade33597c76dc2f30c84e4bd628e6db12f58",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "pr_number": 893,
+  "previous_control_state_commit": "200e0313c4068569cafffb5adcb9a0360e16a752",
+  "previous_control_state_sha256": "5e6b388f1deca4b69e71e7b33caac62b723ca6a85d9561bc5d81d623fc5f8974",
   "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "temple-release-preview-0004"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-release-readiness-0004/checkpoint-manifest.json",
+    "sha256": "db5db2b76b6822985576e21eba369ed65b5bd924bd9eaf13d895f8e8e0bae450"
   },
-  "request_id": "temple-release-readiness-0004",
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-readiness-0004/release-readiness-verification.json",
+    "sha256": "7d2de298f3fc40af2c29c9bec7fd7756d3f43deb556c1cafe92cbf2171f6e142"
+  },
+  "request_id": "temple-release-preview-0004",
   "schema_version": 1,
   "school_key": "temple",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/temple/temple-stage2-apply-0001/successor-manifest.json",
-    "sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d"
-  },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119"
-  },
   "target_branch": "data/temple-onboarding",
   "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
 }
