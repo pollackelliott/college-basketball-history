@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": 2,
+  "checkpoint": "0017",
+  "status": "INCOMPLETE_RECIPROCAL_IDENTITY_TRANCHE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_registration_commit": "1bf14eea0d72cbec9543309ebe7597338828329f",
+  "parent_checkpoint_sha256": "e22c617b32fd3cb4b8992d522a0c64f5f77b8d14eeba95b9406f682563bfb227",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "wins": 1388,
+    "losses": 1441,
+    "distinct_literal_labels": 561,
+    "mapped_labels": 484,
+    "mapped_games": 2713,
+    "mapped_keys": 227,
+    "current_d1_keys": 189,
+    "non_d1_keys": 38,
+    "unmapped_labels": 77,
+    "unmapped_games": 116,
+    "new_mapped_labels": 89,
+    "new_mapped_games": 270,
+    "site_types": {
+      "AWAY": 1307,
+      "HOME": 1239,
+      "UNKNOWN": 171,
+      "NEUTRAL": 112
+    }
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage2-reciprocal-0017.zip",
+    "sha256": "81eb63bf8f83305d35ac9e131e476756e07e38dae375efcb2083566ea8ee7e34",
+    "bytes": 1223772,
+    "manifest_sha256": "8a301876ce75e234122fb3b3766a1b73f4ffff85f50a65256211ed7bcd9b6865",
+    "manifested_members": 67,
+    "ledger_sha256": "3f4d74df276237288e01a345db71db02b863f45dec74cd328086d71412c76b8a",
+    "mapping_sha256": "dee780b2bff89df76bc1119c932db6531d6dc7e53c1ed7ac28a41b532c780f07",
+    "pending_sha256": "ba8787a4616e1ffafcbaf4838e8e6e6faeb176839573470d3f919df63b61f5ec",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "stage1_projection_exact": true,
+  "site_values_unchanged": true,
+  "owner_authority_preserved": true,
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "limitations": [
+    "Published non-D1 keys are research-local reuse proposals; competing existing keys documented in per-label audit notes for reconciliation; no global mutations.",
+    "77 pending literal labels and final base-registry display review remain. USF reciprocal identity confirmed but second game date/score differences preserved in notes for later evidence review; no historical fields changed."
+  ],
+  "next_action": "Resolve remaining labels and reconcile key alternatives; verify base-registry display values and package-ready opponent table before Stage 2 closeout."
+}
