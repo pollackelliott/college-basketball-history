@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-0",
+  "checkpoint": "0020",
+  "status": "COMPLETE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_registration_commit": "5041fa4305fc6ac9ea0ff743a9b2a79773fca46a",
+  "parent_checkpoint_sha256": "e19bfc30d7e66a46bbf611d9394079d13e9221fcdc50a8d2751a3532d6ada57d",
+  "parent_manifest_verification": "PASS",
+  "owner_authorization": "Authorized. Proceed",
+  "permanent_execution": {
+    "command": "python tools/research_stage3a0.py columbia /mnt/data/columbia-stage2-complete-0019.zip --main-sha 2680640eaae73edaeead03a8ae2dd59b5b10a352",
+    "transport": "EXACT_SHA_ACTIONS_ARTIFACT",
+    "workflow_run": 53198121678,
+    "artifact_id": 18425336966,
+    "bundle_sha256": "ade15d23e2f129aab44021cc85f5a112b1a745ef90f3a09446e8630de5e0f389",
+    "bundle_verification": "PASS",
+    "tool_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_blob": "031da60fb09cda92e668e09b8a14f1a9ab2026d3",
+    "terminal_status": "COMPLETE",
+    "readiness_defects": 0,
+    "external_historical_research_used": false
+  },
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "unclassified": 0,
+    "regular_season_site_census": {
+      "HOME": 1235,
+      "OPPONENT_HOME": 1306,
+      "NEUTRAL": 107,
+      "UNKNOWN": 164
+    },
+    "neutral_era_census": {
+      "HISTORICAL_1995_96_OR_EARLIER": 92,
+      "MODERN_1996_97_PLUS": 15
+    },
+    "blank_dates": 824
+  },
+  "verification": {
+    "all_original_ledger_fields_equal": true,
+    "exact_queue_partition": true,
+    "neutral_subpartition_exact": true,
+    "authoring_members_byte_exact": true,
+    "original_stage2_archive_preserved": true,
+    "permanent_manifest_verified": true,
+    "wrapper_manifest_verified": true
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a0-complete-0020.zip",
+    "sha256": "ba9d4014300ca650aa584137c16fbcdb495d67460700c096cc69fa17d80da92a",
+    "bytes": 4005562,
+    "manifest_sha256": "be68e0dd97ba91037bcb07bf14250585b9524b46537327f49775302354711e07",
+    "manifested_members": 102,
+    "permanent_manifest_sha256": "bea614d615d5be46a21e6d197437c9c130eb5f51d8c0b038b0bb3e103976dcc7",
+    "status_sha256": "fb83812d92fe3472edc48db8da54bba0b40f014a32b97078eb1d13e5f9d1e6cb",
+    "verification_sha256": "10ea5a4294dc59e9a0feb4facb23f121cfc05047eb90dea1fdd0c0c3b72949b7",
+    "ledger_sha256": "0994de07a828a57610cecb2b112ea1e4dc27da34c5cbda250fcb43e6800bcd20",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "limitations": [
+    "Stage 3A-0 checkpoint-only; no historical adjudication or project-evidence reuse performed. Site/date unknowns intentionally carried forward.",
+    "Wrapper preserves exact permanent output manifest under stage3a0-permanent-manifest.json and exact parent archive plus parent members. Original AWAY values remain unchanged; counted as OPPONENT_HOME only in census."
+  ],
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3a0_complete": true,
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY; authorize Stage 3A-1 H/A/N completion."
+}
