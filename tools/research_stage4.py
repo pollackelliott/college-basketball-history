@@ -56,6 +56,10 @@ from research_stage4_closeout import (
     accepted_dotted_source_date_iso,
     accepted_stage3a_han_debt,
     accepted_legacy_source_score_alias,
+    accepted_structured_points,
+    accepted_played_result,
+    accepted_structured_source_locator,
+    accepted_structured_source_note,
     accepted_contested_neutral_locality,
     accepted_documented_neutral_partial_locality,
     documented_neutral_partial_locality_note,
@@ -607,6 +611,20 @@ def _legacy_score_projection(
     played result remain unchanged; only package-field orientation changes.
     """
 
+    pair = accepted_structured_points(row)
+    if pair is not None:
+        team, opponent = pair
+        result = accepted_played_result(row).upper()
+        if team and opponent and (
+            not team.isdigit() or not opponent.isdigit()
+            or (result in {"W", "L", "T"} and not _score_result_consistent(int(team), int(opponent), result))
+        ):
+            return team, opponent, "", [{
+                "reason": "ACCEPTED_STRUCTURED_SCORE_RESULT_CONFLICT",
+                "source_game_id": game_id,
+            }]
+        return team, opponent, "", []
+
     team = _first(row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for")
     opponent = _first(row, "opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against")
     result = _first(
@@ -1030,13 +1048,7 @@ def _projection(
                 "normalized_opponent_name": opponent_name,
                 "team_score": projected_team_score,
                 "opponent_score": projected_opponent_score,
-                "played_result": _first(
-                    row,
-                    "played_result",
-                    "on_court_result",
-                    "source_result",
-                    "result",
-                ),
+                "played_result": accepted_played_result(row),
                 "overtime_periods": _project_overtime(
                     _first(row, "overtime_periods", "overtime", "source_overtime_token", "overtime_text")
                 ),
@@ -1114,7 +1126,8 @@ def _projection(
                 "source_round": source_round,
                 "curated_game_type": effective_parent_game_type(row),
                 "curated_postseason_round": curated_round,
-                "source_page": _first(row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"),
+                "source_page": _first(row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator")
+                or accepted_structured_source_locator(row),
                 "raw_text": first_literal(
                     row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source"
                 ),
@@ -1125,6 +1138,7 @@ def _projection(
                 "notes": " ".join(part for part in (
                     _first(row, "notes", "stage1_notes"), round_note, score_note,
                     date_note, raw_score_note, type_note, location_note, source_postseason_note,
+                    accepted_structured_source_note(row),
                     (
                         "Accepted source locator: " + repr(_first(row, "source_locator"))
                         if _first(row, "source_locator") and (row.get("raw_source_row") or row.get("literal_source"))
@@ -1209,6 +1223,24 @@ def _semantic_projection_defects(
     }
     defects = []
     game_id = projected["source_game_id"]
+    pair = accepted_structured_points(parent)
+    if pair is not None:
+        for field, expected in zip(("team_score", "opponent_score", "played_result"),
+                                   (*pair, accepted_played_result(parent))):
+            if projected.get(field, "") != expected:
+                defects.append({"reason": "ACCEPTED_STRUCTURED_FIELD_LOST",
+                                "source_game_id": game_id, "field": field})
+            pairs.pop(field)
+        source_locator = accepted_structured_source_locator(parent)
+        if source_locator and projected.get("source_page", "") != (
+            _first(parent, *pairs["source_page"]) or source_locator
+        ):
+            defects.append({"reason": "ACCEPTED_SOURCE_FIELD_LOST",
+                            "source_game_id": game_id, "field": "source_page"})
+        structured_note = accepted_structured_source_note(parent)
+        if structured_note and structured_note not in projected.get("notes", ""):
+            defects.append({"reason": "ACCEPTED_SOURCE_FIELD_LOST",
+                            "source_game_id": game_id, "field": "structured_source_evidence"})
     accepted_han = accepted_stage3a_han_debt(parent)
     if accepted_han is not None and (
         not all(accepted_han) or accepted_han != (

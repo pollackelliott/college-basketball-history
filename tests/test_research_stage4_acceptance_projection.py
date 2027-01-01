@@ -6,15 +6,69 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 import onboarding_hardening as hardening
-from research_stage4 import _legacy_score_projection, _known_result_partial_score_evidence
+from research_stage4 import _legacy_score_projection, _known_result_partial_score_evidence, _projection, _semantic_projection_defects
 from research_stage4_closeout import (
     accepted_legacy_source_score_alias, accepted_contested_neutral_locality,
     boise_source_locator_evidence, BOISE_LOCATOR_PARENT_SHA256,
     _accepted_legacy_literal_enrichment_equivalent, project_administrative_status,
+    compare_parent_semantics, accepted_structured_points,
 )
 
 
 class Stage4AcceptanceProjectionTests(unittest.TestCase):
+    def test_accepted_structured_scores_and_source_evidence_end_to_end(self):
+        parent = dict(research_game_id="g1", season="2021-22", game_date="2021-11-20",
+                      source_opponent_label="Opponent", canonical_opponent_key="opponent",
+                      points_for="64", points_against="76", result="L",
+                      source_result="W", source_score="76-64",
+                      captured_points_for="76", captured_points_against="64",
+                      correction_fields="result_and_score_orientation",
+                      source_url="https://example.edu/history", source_line="17",
+                      source_date="11/20", source_opponent="Opponent",
+                      source_note="literal source note", site_type="AWAY",
+                      game_type="REGULAR_SEASON")
+        opponents = [dict(canonical_opponent_key="opponent", canonical_opponent_name="Opponent")]
+        games, defects = _projection([parent], opponents, [], school_key="example")
+        self.assertEqual(defects, [])
+        game = games[0]
+        self.assertEqual((game["team_score"], game["opponent_score"], game["played_result"]),
+                         ("64", "76", "L"))
+        self.assertEqual(game["source_page"], "https://example.edu/history (source line 17)")
+        self.assertEqual(game["raw_text"], "")
+        self.assertIn('"source_score": "76-64"', game["notes"])
+        self.assertIn('"captured_points_for": "76"', game["notes"])
+        self.assertEqual(compare_parent_semantics([parent], games, [], school_key="example"), [])
+        for change in (dict(team_score="", opponent_score=""),
+                       dict(team_score="76", opponent_score="64", played_result="W"),
+                       dict(played_result="W"), dict(source_page=""), dict(notes="")):
+            tampered = dict(game, **change)
+            self.assertTrue(_semantic_projection_defects(parent, tampered))
+            self.assertTrue(compare_parent_semantics([parent], [tampered], [], school_key="example"))
+
+    def test_explicit_unknown_pair_never_backfills_captured_or_literal_score(self):
+        parent = dict(research_game_id="g2", season="1921-22", game_date="1922-01-07",
+                      source_opponent_label="Opponent", canonical_opponent_key="opponent",
+                      points_for="", points_against="", result="L", source_result="L",
+                      source_score="24-16", captured_points_for="16", captured_points_against="24",
+                      source_score_raw="24-16", source_line_raw="Opponent L 24-16",
+                      correction_fields="result_and_score_uncertainty",
+                      source_url="https://example.edu/history", source_line="9",
+                      site_type="AWAY", game_type="REGULAR_SEASON")
+        opponents = [dict(canonical_opponent_key="opponent", canonical_opponent_name="Opponent")]
+        games, defects = _projection([parent], opponents, [], school_key="example")
+        self.assertEqual(defects, [])
+        self.assertEqual((games[0]["team_score"], games[0]["opponent_score"]), ("", ""))
+        self.assertEqual(compare_parent_semantics([parent], games, [], school_key="example"), [])
+        filled = dict(games[0], team_score="16", opponent_score="24")
+        self.assertTrue(_semantic_projection_defects(parent, filled))
+        self.assertTrue(compare_parent_semantics([parent], [filled], [], school_key="example"))
+        with self.assertRaises(ValueError):
+            accepted_structured_points(dict(points_for="16"))
+        with self.assertRaises(ValueError):
+            accepted_structured_points(dict(points_for="", points_against="", team_score="16"))
+        self.assertTrue(_legacy_score_projection(
+            dict(points_for="64", points_against="76", result="W"), game_id="g3")[3])
+
     def test_literal_score_alias_and_independent_comparison(self):
         row = dict(research_game_id="test", source_citation="source", game_inclusion="INCLUDED",
                    game_universe_state="IDENTIFIED_COMPETITIVE_GAME", source_result="W",

@@ -153,6 +153,12 @@ jobs:
                   'tests/test_all_history_expansion_freeze.py',
                   '.github/workflows/research-checkpoint-directory-transport.yml'
               }
+              structured_score_projection_paths = {
+                  'tools/research_stage4.py',
+                  'tools/research_stage4_closeout.py',
+                  'tests/test_research_stage4_acceptance_projection.py',
+                  '.github/workflows/research-checkpoint-directory-transport.yml',
+              }
               acceptance_projection_paths = {'tools/research_stage4.py',
                                              'tools/research_stage4_closeout.py',
                                              'tools/onboarding_hardening.py',
@@ -176,7 +182,7 @@ jobs:
               elif (parents != [main] or changed not in (
                   candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths,
                   original_zip_current_root_paths, boise_score_compatibility_paths, source_locator_repair_paths,
-                  stage4_independence_paths)):
+                  stage4_independence_paths, structured_score_projection_paths)):
                   raise SystemExit('author candidate changed paths or ancestry differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
