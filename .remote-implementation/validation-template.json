@@ -1,0 +1,53 @@
+{
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "release_preview_verify": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh independently verified Temple presentation refresh checkpoint 1269 2a722d881f0eddd3b0f7475e2c839f446dfbc954. PR 893 corrected head authenticated and reopened for current-base CI.",
+    "authorization": "Existing Control Center authorized continuation through corrected independently verified Preview only. Preserve immutable Freeze 0072, all 3213 source games, original Gate 1, historical seal and manifest. No Gate 2, merge or Production authority."
+  },
+  "expected_protected_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "RELEASE_READINESS",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "temple-release-preview-0003"
+  },
+  "request_id": "temple-release-readiness-0003",
+  "schema_version": 1,
+  "school_key": "temple",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/temple/temple-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ee9582f6e0a6c7d5449248464181fa2466aa9477d649843a9740a1b02cf8239d"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "62fb7942edf9b659c2d400fd7a82610b8e7bd2345fdf45e1ecd04c5618ae0119"
+  },
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "presentation_refresh_successor": {
+    "path": ".remote-implementation/successors/temple/temple-release-presentation-refresh-0001/successor-manifest.json",
+    "sha256": "d9a849ea694026105b873c1abfaabcf1522b2d04625aecd1637eda19025df031"
+  },
+  "presentation_refresh_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-presentation-refresh-0001/presentation-refresh-verification.json",
+    "sha256": "0345c541d871661d72a06839679a4e73a943a74ab6422d5ac177baf6c025f988"
+  }
+}
