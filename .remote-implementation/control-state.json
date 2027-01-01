@@ -1319,18 +1319,19 @@
     "temple-release-readiness-0001",
     "temple-release-preview-0001",
     "temple-release-readiness-0002",
-    "temple-release-preview-0002"
+    "temple-release-preview-0002",
+    "temple-release-presentation-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "c591d2759087a229d7c44529df9e2d3da6b2592c",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:53196071036:1",
+  "active_operation": "RELEASE_PRESENTATION_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "temple-release-presentation-refresh-0001",
+  "active_request_sha256": "126d5dc93212caa09ff56ecb827f131c7aeda4f2e06a6676180954949c664efb",
+  "active_school_key": "temple",
+  "active_target_branch": "data/temple-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2627,8 +2628,11 @@
     "target_branch": "data/temple-onboarding",
     "target_sha": "4dfaa5743186348a9694b557ca96ffcbdbd967f2"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "53196071036",
+  "lock_acquisition_request_commit": "60647ef6774441926d829332045f8a01aba817df",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
