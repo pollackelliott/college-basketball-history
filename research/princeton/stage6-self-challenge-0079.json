@@ -1,0 +1,362 @@
+{
+  "checkpoint": "0079",
+  "protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_audit": {
+    "path": "research/princeton/stage6-self-challenge-0078.json",
+    "commit": "e8cee6d3e924efb8119fca34b7cdb6ef7042e76b",
+    "git_blob": "00ca00a066fe7c72f2dc39ee1c8e54386c409a23",
+    "readback_exact": true
+  },
+  "ledger": {
+    "path": "research/princeton/stage6-working-ledger-0079.csv",
+    "commit": "76cda3b2202496692ee7a6c1c32c0c3c6691a2bc",
+    "git_blob": "dce2c3f2f0bf4e9bb9b8a2635704d1fda5fcb852",
+    "readback_exact": true
+  },
+  "date_corrections": [
+    {
+      "id": "PRIN-1964-65-010",
+      "old": "1964-12-31",
+      "date": "1965-01-02",
+      "captured": "1964-12-31",
+      "literal": "12/31",
+      "evidence": "Cincinnati exact reciprocal CIN-STG1-01148 dates Jan 2. Contemporary Harrisonburg Daily News Record Jan 4 1965 Saturday scoreboard reports Cincinnati 71 Princeton 69: https://newspaperarchive.com/harrisonburg-daily-news-record-jan-04-1965-p-10/. Jan 2 1965 was Saturday. Correct date alone.",
+      "changed_fields": [
+        "game_date",
+        "accepted_event_note",
+        "correction_fields"
+      ]
+    },
+    {
+      "id": "PRIN-1968-69-008",
+      "old": "1968-12-29",
+      "date": "1968-12-28",
+      "captured": "1968-12-29",
+      "literal": "12/29",
+      "evidence": "UCLA exact reciprocal UCLARAW-01135 dates Dec 28. Contemporary Oklahoma City Times Saturday Dec 28 explicitly schedules Princeton-UCLA semifinal that evening; Baytown Sun Monday Dec 30 describes Saturday semifinals and UCLA victory over Princeton (OCR score imperfect, reciprocal exact score preserved). https://gateway.okhistory.org/ark:/67531/metadc993153/m1/8/ ; https://texashistory.unt.edu/ark:/67531/metapth1043918/m1/13/. Correct date alone.",
+      "changed_fields": [
+        "game_date",
+        "accepted_event_note",
+        "correction_fields"
+      ]
+    },
+    {
+      "id": "PRIN-1968-69-009",
+      "old": "1968-12-31",
+      "date": "1968-12-30",
+      "captured": "1968-12-31",
+      "literal": "12/31",
+      "evidence": "UNC exact reciprocal UNC-R-1968-009 dates Dec 30. Contemporary Baytown Sun Dec 30 specifies that evening's ECAC title game; Edwardsville Intelligencer Dec 31 reports completed title game and North Carolina 103 Princeton 76 for third place. https://texashistory.unt.edu/ark:/67531/metapth1043918/m1/13/ ; https://newspaperarchive.com/edwardsville-intelligencer-dec-31-1968-p-7/. The Duke 2010 retrospective repeats Princeton Dec 31, consistent with reporting date but not decisive against contemporary event evidence and exact reciprocal. Correct date alone.",
+      "changed_fields": [
+        "game_date",
+        "accepted_event_note",
+        "correction_fields"
+      ]
+    }
+  ],
+  "cumulative_stage6_date_corrections": 4,
+  "remaining_conflicting_dates": [
+    {
+      "id": "PRIN-1911-12-015",
+      "accepted": "1912-02-20",
+      "alternative": "1912-02-19",
+      "basis": "Previously documented Dartmouth conflict; no decisive new reciprocal published package."
+    },
+    {
+      "id": "PRIN-1924-25-015",
+      "accepted": "1925-02-12",
+      "alternative": "1925-02-01",
+      "basis": "Maryland institutional conflict, published MDRAW-00066 has blank date and conflicting site; no decisive resolution."
+    },
+    {
+      "id": "PRIN-1965-66-008",
+      "accepted": "1965-12-29",
+      "alternative": "1965-12-28",
+      "basis": "Mississippi State exact schedule confirms alternative; no independent contemporary date evidence recovered in bounded pass. Preserve source conflict, do not infer dates from bracket order."
+    },
+    {
+      "id": "PRIN-1967-68-006",
+      "accepted": "1967-12-18",
+      "alternative": "1967-12-16",
+      "basis": "UNC exact alternate date, also overlaps Princeton's accepted Navy date; no decisive contemporary corroboration located. Retain conflict."
+    },
+    {
+      "id": "PRIN-1966-67-008",
+      "accepted": "1966-12-29",
+      "alternative": "1966-12-28",
+      "basis": "Villanova reciprocal conflict, no decisive new evidence."
+    }
+  ],
+  "home": {
+    "total": 1371,
+    "exact": 1365,
+    "exact_outside_relationship": 0,
+    "unresolved": [
+      {
+        "id": "PRIN-1902-03-008",
+        "date": "1903-02-12",
+        "opponent": "harvard",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      },
+      {
+        "id": "PRIN-1902-03-010",
+        "date": "1903-02-18",
+        "opponent": "columbia",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      },
+      {
+        "id": "PRIN-1902-03-011",
+        "date": "1903-02-21",
+        "opponent": "yale",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      },
+      {
+        "id": "PRIN-1902-03-012",
+        "date": "1903-02-25",
+        "opponent": "swarthmore",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      },
+      {
+        "id": "PRIN-1902-03-013",
+        "date": "1903-02-27",
+        "opponent": "cornell",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      },
+      {
+        "id": "PRIN-1902-03-014",
+        "date": "1903-03-04",
+        "opponent": "pennsylvania",
+        "literal": "",
+        "locality": [
+          "Princeton",
+          "NJ"
+        ],
+        "basis": "https://www.princetonianamuseum.org/artifact/0c8da23f-9f0d-4564-9c7e-d87e434a972a; https://paw.princeton.edu/article/tom-chestnut-70-preserves-princeton-basketballs-history; https://goprincetontigers.com/news/2009/1/22/3651192; https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1901-09; https://goprincetontigers.com/news/2009/6/12/3749695; Princetoniana architectural history explicitly completed November 1903; 2026 alumni history reports first basketball game January 22, 1903 vs Jefferson Medical 46-13, whereas accepted institutional result January 21 with lower-case opponent denotes AWAY. Institution's retrospective principal years 1900-02 and 1903-44 establish calendar-year succession, not February/March exact building. Papers of Princeton issue retrieval failed for Jan 22, Feb 13, Feb 19; no decisive direct row evidence. Preserve confirmed HOME and Princeton NJ; specific building unsupported."
+      }
+    ],
+    "disposition": "Six February–March 1903 HOME games retain Princeton NJ and unresolved building, documented transition contradiction; prior direct institutional, archival and facility searches exhausted. No new systematic high-yield evidence class."
+  },
+  "unknown_han": {
+    "count": 8,
+    "rows": [
+      {
+        "id": "PRIN-1911-12-015",
+        "date": "1912-02-20",
+        "opponent": "dartmouth",
+        "literal": "! = at 22nd Armory, New York",
+        "locality": [
+          "New York",
+          "NY"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1910-19; ! = at 22nd Armory, New York; https://dartmouthsports.com/sports/2018/6/22/mens-basketball-vs-opponents-p-s; https://archive.dartmouthalumnimagazine.com/article/1912/1/1/basketball; https://archive.dartmouthalumnimagazine.com/article/1912/3/1/basketball; Dartmouth reciprocal Feb 19 42-12 A, Princeton Feb 20 at 22nd Armory NYC, target lower-case opponent under established capitalization; contemporary Dartmouth schedule says Princeton at New York. Conflicting nominal home designation not decisively resolved; retain date and H/A/N uncertainty."
+      },
+      {
+        "id": "PRIN-1924-25-015",
+        "date": "1925-02-12",
+        "opponent": "maryland",
+        "literal": "! = at Baltimore Armory",
+        "locality": [
+          "",
+          ""
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1920-29; ! = at Baltimore Armory; schools/maryland/source-games.csv (retained reciprocal MDRAW-00066); https://umterps.com/sports/mens-basketball/schedule/text/1924-25; Maryland reciprocal away at Princeton 24-38, institutional schedule gives Feb 1 Princeton NJ while Princeton gives Feb 12 Baltimore Armory. Conflicting date, locality and possible home assignment; not silently resolved."
+      },
+      {
+        "id": "PRIN-1931-32-002",
+        "date": "1931-12-12",
+        "opponent": "rider",
+        "literal": "! = at Trenton, N.J.",
+        "locality": [
+          "Trenton",
+          "NJ"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39; ! = at Trenton, N.J.; https://goprincetontigers.com/news/2015/11/11/210483698; https://gobroncs.com/news/2016/7/13/205576511.aspx; https://cdm16471.contentdm.oclc.org/digital/api/collection/p16471coll3/id/729/download; Princeton alternate Trenton site, Rider institutional series confirms first meeting but no individual site designation. Aggregate at-Rider record cannot uniquely disambiguate early neutral vs home. Bounded Rider institutional archive and Princetonian discovery did not supply direct row classification."
+      },
+      {
+        "id": "PRIN-1935-36-004",
+        "date": "1935-12-17",
+        "opponent": "rider",
+        "literal": "! = at Trenton, N.J. (Trenton HS)",
+        "locality": [
+          "Trenton",
+          "NJ"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39; ! = at Trenton, N.J. (Trenton HS); https://goprincetontigers.com/news/2015/11/11/210483698; https://gobroncs.com/news/2016/7/13/205576511.aspx; https://cdm16471.contentdm.oclc.org/digital/api/collection/p16471coll3/id/729/download; Trenton HS explicit in Princeton; Rider institutional aggregate and 1934 charity-event report cannot establish 1935 event organizer or host. No extrapolation from 1934."
+      },
+      {
+        "id": "PRIN-1937-38-003",
+        "date": "1937-12-15",
+        "opponent": "rider",
+        "literal": "! = at Trenton, N.J. (Trenton HS)",
+        "locality": [
+          "Trenton",
+          "NJ"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1930-39; ! = at Trenton, N.J. (Trenton HS); https://goprincetontigers.com/news/2015/11/11/210483698; https://gobroncs.com/news/2016/7/13/205576511.aspx; https://cdm16471.contentdm.oclc.org/digital/api/collection/p16471coll3/id/729/download; Trenton HS explicit in Princeton; Rider institutional aggregate and 1934 charity-event report cannot establish 1937 event organizer or host. No extrapolation from 1934."
+      },
+      {
+        "id": "PRIN-1942-43-007",
+        "date": "1943-01-27",
+        "opponent": "army",
+        "literal": "! = at Poughkeepsie, N.Y.",
+        "locality": [
+          "Poughkeepsie",
+          "NY"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1940-49; ! = at Poughkeepsie, N.Y.; https://goarmywestpoint.com/documents/download/2025/10/29/2025-26_MBB_Record_Book.pdf#page=32; Army record book confirms 41-47 but early results do not reliably identify H/A/N; Princeton Poughkeepsie alternate site, no specific host authority. Preserve uncertainty."
+      },
+      {
+        "id": "PRIN-1966-67-008",
+        "date": "1966-12-29",
+        "opponent": "villanova",
+        "literal": "Quaker City Tournament; Philadelphia",
+        "locality": [
+          "Philadelphia",
+          "PA"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69; Quaker City Tournament; Philadelphia; schools/villanova/source-games.csv (retained reciprocal VIL-S1-01027); https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69; Same score, reciprocal Dec 28 vs Princeton Dec 29; Villanova reciprocal UNKNOWN, Princeton Quaker City Tournament Philadelphia. Palestra tournament context alone does not establish Villanova home vs neutral; no authoritative explicit host designation located in bounded source discovery."
+      },
+      {
+        "id": "PRIN-1967-68-011",
+        "date": "1968-01-04",
+        "opponent": "nyu",
+        "literal": "",
+        "locality": [
+          "New York",
+          "NY"
+        ],
+        "basis": "https://goprincetontigers.com/sports/2019/6/20/mens-basketball-all-time-results-1960-69; ; https://goprincetontigers.com/news/2009/6/12/3749695; Princeton 78-62 at MSG; obvious NYU institutional schedule/history discovery did not expose direct row site designation. Lowercase plus alternate MSG site does not uniquely distinguish opponent home/neutral; no generic aggregator accepted."
+      }
+    ],
+    "current_published_checks": [
+      {
+        "school": "maryland",
+        "blob": "415ac089f39211f70de6c5248733a6e321db2d14",
+        "match": "MDRAW-00066, no date or venue; OPPONENT_HOME conflicts with Princeton Baltimore armory note"
+      },
+      {
+        "school": "villanova",
+        "blob": "a4955a8dff073a4b67e678bacb34cd8960cb4a8d",
+        "match": "VIL-S1-01027, UNKNOWN, date conflict"
+      }
+    ],
+    "unpublished": [
+      "dartmouth",
+      "rider",
+      "army",
+      "nyu"
+    ],
+    "disposition": "No new decisive site evidence from current-main reciprocal package check; prior institutional and contemporary archive pathways retained. No geography-derived H/A/N."
+  },
+  "neutral": {
+    "historical_building_debt": 73,
+    "all_localities": true,
+    "all_accounted": true,
+    "modern_building_debt": 0,
+    "disposition": "Location-first class terminal under policy; no new building-only research."
+  },
+  "postseason": {
+    "sites": 91,
+    "ncaa_rounds_reviewed": 45,
+    "controlled_rounds": 39,
+    "historical_consolation_blanks": [
+      {
+        "id": "PRIN-1951-52-027",
+        "round": "Regional Third Place"
+      },
+      {
+        "id": "PRIN-1954-55-025",
+        "round": "Regional Consolation"
+      },
+      {
+        "id": "PRIN-1960-61-026",
+        "round": "East Regional Third Place"
+      },
+      {
+        "id": "PRIN-1963-64-029",
+        "round": "Regional Consolation"
+      },
+      {
+        "id": "PRIN-1964-65-029",
+        "round": "3rd Place Game"
+      },
+      {
+        "id": "PRIN-1966-67-028",
+        "round": "Regional Consolation"
+      }
+    ],
+    "evidence": "Institutional exact postseason history https://goprincetontigers.com/sports/2016/6/16/mens-basketball-in-the-postseason; 2009 institutional postseason table https://goprincetontigers.com/sports/2009/6/22/3754497; official NCAA 1984 historical bracket text confirms opening-round and subsequent first-round structure, PDF screenshot unavailable. Existing controlled labels retained pending final acceptance, no pre-1978-79 R64."
+  },
+  "venues": {
+    "physical_keys": 99,
+    "existing_reuses": 84,
+    "new_candidates": 15,
+    "identity_review": [
+      "UCF official separate facility histories: https://ucfknights.com/facilities/the-venue-at-ucf and https://ucfknights.com/facilities/addition-financial-arena; former facility distinct, 2010 exact UCF Arena evidence supports new arena identity.",
+      "Baltimore duplicate global IDs already documented; exact local reuse VEN-000019 preserved for both naming eras, no global change.",
+      "Rochester city official War Memorial identity https://www.cityofrochester.gov/locations/blue-cross-arena-0; accepted local key and existing duplicate candidate retained for serialized global rebase, not new local venue.",
+      "Charlotte and Madison Square Garden generations distinct by dates and registered physical identities."
+    ],
+    "ambiguous_local_identity_matches": 0,
+    "shared_registry_duplicate_candidates": [
+      "VEN-000019/VEN-001034",
+      "VEN-000505/VEN-000551"
+    ],
+    "disposition": "Preserve exact physical assignments; shared registry reconciliation at authorized Integration boundary."
+  },
+  "opponents": {
+    "mapping_rows": 708,
+    "distinct": 306,
+    "modern_non_d1_reviewed": 21,
+    "registry_exact_conflicts": 0,
+    "unique_peer_alias_conflicts": 0,
+    "peer_aliases_examined": 1045,
+    "peer_inputs": [
+      [
+        "rutgers",
+        "afb83a9f86c983be6d5c4a10bfcd7b6c6f95bc51"
+      ],
+      [
+        "duke",
+        "eddeafd830a4a6663030ddae196a79d1aee550e0"
+      ],
+      [
+        "charlotte",
+        "784215e59c959508a3dc2acae2b5ff78354e9d55"
+      ],
+      [
+        "east-carolina",
+        "14237d50f20c601b6663d810be36f4453fe37cbe"
+      ]
+    ],
+    "scope": "Exact three prior Stage 2 peer input blobs unchanged; comparison of research base to current main identifies East Carolina as changed/new opponent package, included. All 708 local mappings compared with current program registry and relevant published peer alias corpus; no claim of complete league-wide alias scan."
+  },
+  "pending": [
+    "Verify exact 0079 local row-level ledger and corrected six-file package serialization, refresh derived venue assignment date summaries if changed, preserve exact owner card and scan, run permanent research acceptance and independent verification."
+  ]
+}
