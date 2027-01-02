@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-2",
+  "checkpoint": "0029",
+  "status": "OWNER_CARD_AND_SITE_RULING_READY",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "daddd52c732f6293cc03117f2fc16837d8ddd8c1",
+  "parent_checkpoint_sha256": "92ba4c009ccd42281d043ca0a2b61b013430f3a3c5bd257bdb20ec2b94de63f4",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_site_census": {
+      "HOME": 1335,
+      "AWAY": 1314,
+      "NEUTRAL": 162,
+      "UNKNOWN": 1
+    },
+    "home_venue_counts": {
+      "university_gymnasium": 726,
+      "levien_gymnasium": 609
+    },
+    "home_venue_unresolved": 0,
+    "modern_neutral": 32,
+    "historical_neutral": 130,
+    "site_corrections_applied": 2,
+    "owner_site_rulings_pending": 1
+  },
+  "card": {
+    "model_member": "stage3a2-home-arena-card-model-0029.json",
+    "model_sha256": "e7b10050c8bacd9799eeaa68b4b5fd13dca0d96c5f320231bdcd1ec2a0839a83",
+    "preview_member": "stage3a2-home-arena-card-preview-0029.txt",
+    "preview_sha256": "6f1e8c6f4400d1e689e9e3a950a0eb7a15e513a20a984b54cd26faa70e99fb51",
+    "review_member_sha256": "f21448dee39be4342aaa096ecdc030ffaeb921618b4affb82fbb46fe189e4b47",
+    "exact_tool_git_blob": "9658f1128845b01b547a908a4ed6452727a7e93b",
+    "tool_workflow_run": 53227944113,
+    "tool_artifact": 18435464564,
+    "tool_bundle_sha256": "fa0452b2881e29bd99fbde98dc5b42267f5a37377a862fa4a857df4583f4d526",
+    "permanent_preview": "PASS",
+    "separate_preview_readback": "PASS",
+    "owner_approved": false
+  },
+  "owner_site_recommendation": {
+    "id": "COLU-1967-68-010",
+    "date": "1967-12-30",
+    "opponent": "St. John's",
+    "existing": "AWAY",
+    "recommendation": "NEUTRAL",
+    "status": "OWNER_RULING_REQUIRED",
+    "member_sha256": "327267febd7752366a785906ece2e1d7d85605c6f58bd18bb9aa23fabe14041b",
+    "basis": "Columbia exact schedule and ECAC eight-team tournament narrative versus published reciprocal SOURCE_PROGRAM_HOME; retain existing value until explicit ruling."
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a2-card-review-0029.zip",
+    "sha256": "e756f76943b6d3e436dc4efe8b557bcaa3142cad5ccceeb0bc7694f935187eca",
+    "bytes": 6490137,
+    "manifest_sha256": "e0141f095adf371a64e4cf27027ec4aa679c04d83c46374a85bfeb7364b1bc44",
+    "manifested_members": 180,
+    "ledger_sha256": "6cb7dd370946f2d49bf914930366e42aef36f85622a03c5ee4a0d9a03d398dae",
+    "venues_sha256": "e580f7707f50d715c811306ea2346893124fb37562c415016268ada2d1c3b7ca",
+    "exception_dispositions_sha256": "3d514675f145922c66a421fde91dddca57d3ce8832706663f0d6e737b35efa63",
+    "status_sha256": "3eee1da8356215038bc623a1740b90ef8fa9313cdfecc234c41186c09e4a7aa3",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "all_162_parent_members_preserved": true,
+    "all_game_ids_dates_scores_preserved": true,
+    "only_two_supported_site_and_venue_changes": true,
+    "postseason_unchanged": true,
+    "opponents_authoring_byte_exact": true,
+    "separate_process_verification": "PASS"
+  },
+  "limitations": [
+    "Opening date discrepancy retained; season-level 1974 tenure and December 7 Vermont exact HOME support preserved.",
+    "2005 St Johns and 1974 ODU host-event AWAY retained despite target neutral schedule classifications. 1988 NYU AWAY retained. 2016 Norfolk State HOME evidence handed to Stage 3B.",
+    "Incidental date and score discrepancies serialized for later audit; no historical fields changed. Wrong-school direct schedule responses rejected. No global registry mutations, no Stage 3A-3."
+  ],
+  "home_research_complete": true,
+  "stage3a2_complete": false,
+  "owner_card_approved": false,
+  "next_action": "Obtain one consolidated explicit owner approval of exact two-row card and 1967 St Johns neutral recommendation (or alternate ruling); serialize exact owner authority and proceed to Stage 3A-3 only under authorization."
+}
