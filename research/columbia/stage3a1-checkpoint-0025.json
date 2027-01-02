@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0025",
+  "status": "INCOMPLETE_SERIES_AND_ARMY_SITE_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "292c8500b8258966b7324a4261690faded174050",
+  "parent_checkpoint_sha256": "cc4aff3a93a51b094d8e954d01f25773b41e6009202e8a04d31e8d12d3e299fa",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1313,
+      "OPPONENT_HOME": 1315,
+      "NEUTRAL": 154,
+      "UNKNOWN": 30
+    },
+    "newly_resolved": 27,
+    "mechanical_series_matches": 17,
+    "independent_row_adjudications": 10
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-series-army-0025.zip",
+    "sha256": "1ba5cbdb42dfe6c0b0c19e3a8ec90ace91828f56f6b48376e608e99027a973b8",
+    "bytes": 4995425,
+    "manifest_sha256": "fb56ad51051dbd41a1612c28d8c7bdaf5ff1f5a295bad8ff22716ea324ed7d7c",
+    "manifested_members": 134,
+    "ledger_sha256": "6927947ab3b91017f25c90fc382c80867401f4d71d0f12d9f4e35f0772faa30a",
+    "pending_sha256": "ff784b3bc4c6bbd5f3d85766e7311a6f565ecb78abbc826a0b15ea4ac026eca3",
+    "resolutions_sha256": "8063a62fa0f34080aa572ac2a02873fd19b4c7c035d7ffaac2b59fc0b6905c3b",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_preserved_with_original_working_ledger_copy": true,
+    "only_site_fields_changed": true,
+    "all_game_ids_dates_scores_preserved": true,
+    "separate_process_verification": "PASS",
+    "external_historical_research_used": true
+  },
+  "limitations": [
+    "30 unknown classifications remain; not terminalized.",
+    "Army 1939-40 record book lacks demonstrated site notation for that era; no assignment. MSG-only markers not accepted as neutral by default.",
+    "1953 Army and 2001 Wagner away, 2007 St. Francis home contradictions resolved with exact-game evidence; original literals preserved. Prior date/score discrepancies unchanged."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Continue exact 30 UNKNOWN rows in bounded evidence families; no Stage 3A-2."
+}
