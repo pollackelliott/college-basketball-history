@@ -50,7 +50,8 @@
     "east-carolina-release-production-0001",
     "temple-phase0-0001",
     "temple-release-preview-0001",
-    "pennsylvania-stage1-0001"
+    "pennsylvania-stage1-0001",
+    "pennsylvania-phase0-0001"
   ],
   "accepted_request_ids": [
     "liu-stage1-0001",
@@ -1331,16 +1332,16 @@
     "pennsylvania-stage1-0003",
     "pennsylvania-phase0-0001"
   ],
-  "active_expected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
-  "active_lock_commit": "64d55a21dd6b4bc730940da27cd8919cd712d6a1",
-  "active_lock_owner": "github-actions:53305217717:1",
-  "active_operation": "PHASE0",
+  "active_expected_main_sha": null,
+  "active_lock_commit": null,
+  "active_lock_owner": null,
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "pennsylvania-phase0-0001",
-  "active_request_sha256": "8c2a7201087d0f8c577825e6a8f0bd9ef4d35a22a89621e76a8cc4df6ac5c3ab",
-  "active_school_key": "pennsylvania",
-  "active_target_branch": "data/pennsylvania-onboarding",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
+  "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2622,25 +2623,29 @@
     "temple-release-production-0001",
     "pennsylvania-recovery-0001",
     "pennsylvania-stage1-0002",
-    "pennsylvania-stage1-0003"
+    "pennsylvania-stage1-0003",
+    "pennsylvania-recovery-0002"
   ],
-  "current_sequence": 1276,
+  "current_sequence": 1277,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/pennsylvania/pennsylvania-stage1-0003/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "2b4a7398833fae722ee42f807f89c9c79e89c7b6bf8f224a3a264b88fee923dd",
-    "operation": "STAGE1_INVENTORY",
-    "protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
-    "request_id": "pennsylvania-stage1-0003",
-    "school_key": "pennsylvania",
-    "stage1_reconciliation_sha256": "5182417a72ab0fbb42be73c673147537a789f55649e35b5b89091a848b4fdbb1",
-    "stage1_status": "PASS"
+    "disposition": "ABANDONED_NOT_ATTEMPTED",
+    "operation": "RECOVER",
+    "recovered_request_id": "pennsylvania-phase0-0001",
+    "recovery_manifest": {
+      "actual_target_sha": null,
+      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+      "lock_commit": "64d55a21dd6b4bc730940da27cd8919cd712d6a1",
+      "mutation_classification": "NOT_ATTEMPTED",
+      "protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+      "recovered_request_id": "pennsylvania-phase0-0001",
+      "request_id": "pennsylvania-recovery-0002",
+      "schema_version": 1,
+      "target_branch": "data/pennsylvania-onboarding"
+    }
   },
-  "lifecycle_state": "ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "53305217717",
-  "lock_acquisition_request_commit": "4fea5d4f4e1e284049079e6d35cec6ed7f18fd46",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
 }
