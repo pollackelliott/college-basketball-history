@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3A-3",
+  "tier": 3,
+  "checkpoint": "0019",
+  "status": "TIER3_COMPLETE_STAGE3A3_IN_PROGRESS",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_checkpoint_commit": "99e5efdc7d2206d2219774efaccdfcb9c8041b3f",
+  "parent_checkpoint_blob": "ec08a6615caef7b272848d425895fbe4a6464c7a",
+  "parent_checkpoint_sha256": "cae9c3fdbb3b2cf0585b1ff16307f322c761a5dfc41d59e5bce644c9433a4f17",
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "home": 1331,
+    "neutral": 123,
+    "accepted_this_tranche": 1,
+    "accepted_total": 62,
+    "remaining_modern": 0,
+    "remaining_historical": 61,
+    "remaining_total": 61,
+    "venue_records": 30,
+    "held_conflicts_remaining": 4
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3a3-tier3-0019.zip",
+    "sha256": "61a8eae901471579b24cda1776fcdb45556321be064a176ad608d8396964ea0b",
+    "bytes": 12768740,
+    "manifest_sha256": "a16ef0aecf2cb7001e22d14379158929ea6b4c490e293b8c3b852b1155b829bf",
+    "manifest_members": 45,
+    "member_hash_verification": "PASS_ALL_45",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "authoritative_ledger_member": "structured-stage3a3-ledger.csv",
+  "ledger_sha256": "d7127fce08deb1586f8f9ce54c572937b54de26b8e2e888d073747359d102c18",
+  "authoring_venues_sha256": "83138c08db9862b945ab8662d69f1b9b2ca9c619c38f3085a43d23e2eec2b1b6",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "terminal_status_sha256": "b91b23238a8298fde5a30e5b0141d39ebf7f6198881cda3f13fc13631ffbe059",
+  "accepted_evidence_sha256": "5fe2a241e306bc1c0c67bbf640d59e520d7ccd06a9e8e5426af48999a1e45ba7",
+  "remaining_historical_sha256": "4bd238604bafbbab9e1a5d8b891e19fffb6678561c8a9ed0d9c28915a9dd54ef",
+  "owner_card_authority": "APPROVED",
+  "owner_card_approval": {
+    "approved": true,
+    "approved_checkpoint": "0014",
+    "exact_text": "Approved. Proceed",
+    "model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+    "preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+    "approval_sha256": "dc81159ec0ec372e47b27a5ea2c7d37f8bf9d7d7d6a154f518759bae5697af50",
+    "record_member": "home-arena-card-approval.json"
+  },
+  "card_model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+  "card_preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+  "preservation": "Exact parent verified; 2879 whole rows and all non-venue fields unchanged, one exact-game neutral venue assignment; all prior venue rows unchanged, one added. Approved model, preview, approval, opponents, scope and historical residual byte-identical. All 45 manifested members verified.",
+  "material_disposition": {
+    "id": "CORNELL-SRC-002252",
+    "date": "2003-11-29",
+    "opponent": "Army",
+    "result": "W 79-66",
+    "venue": "Rochester War Memorial",
+    "historical_name": "Blue Cross Arena",
+    "registry_id": "VEN-000505",
+    "basis": "Original Cornell box and institutional timeline both explicitly identify the arena. Current-main aliases bind Blue Cross Arena to existing VEN-000505; separate VEN-000551 retained without mutation.",
+    "evidence": [
+      "https://cornellbigred.com/sports/mens-basketball/stats/2003-04/army/boxscore/3848",
+      "https://cornellbigred.com/sports/2023/4/17/historical-timeline.aspx"
+    ]
+  },
+  "next_action": "Continue Tier 4 single historical location-enrichment pass: 61 residual regular-season neutral games; preserve four held conflicts. No additional modern research."
+}
