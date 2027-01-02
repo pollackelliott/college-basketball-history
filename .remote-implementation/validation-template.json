@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "temple-release-production-0001",
+  "school_key": "temple",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "creation_provenance": {
+    "origin": "Fresh independently verified Temple Gate 2 checkpoint 1272 286f77932d16e76ba6166e65f36efb6936b0d17a; exact approved two-parent merge PR 893 94c508f9ca76dfd1e33a7cc73897cb401af08d8d.",
+    "authorization": "Owner-approved packet-bound independent Production proof preserving exact nine-row card, Freeze 0072, original historical seal and all 3213 source games."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "pr_number": 893,
+  "merge_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "64159ca32bda7953fc8e4f03648c138d2189439c7fd2f421fa104692bf3eed7e"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "66501f0b36827b46643a5b1d9bd73ad84fff2ad83534d82df9acbc26bd138e51"
+  }
+}
