@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0021",
+  "status": "INCOMPLETE_RECIPROCAL_EVIDENCE_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_registration_commit": "35c51c7a7b7d6174f4296d2ca408daae065d5bf3",
+  "parent_checkpoint_sha256": "ba9d4014300ca650aa584137c16fbcdb495d67460700c096cc69fa17d80da92a",
+  "parent_manifest_verification": "PASS",
+  "owner_authorization": "Authorized. Proceed",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1241,
+      "OPPONENT_HOME": 1308,
+      "NEUTRAL": 117,
+      "UNKNOWN": 146
+    },
+    "newly_resolved": 18,
+    "reciprocal_conflicts_deferred": 4
+  },
+  "evidence_sources": {
+    "fordham": "0a545cd82b3410592b24f76bf442c94ec6868da1",
+    "penn-state": "752de51d31713533239a15a2cbfb199c1c6999f4",
+    "rutgers": "d7aa69fca887a1bf174c3cf879c11908f99b315f",
+    "st-john-s": "d31abfa70c00cbc4285d70738b341363698861a0",
+    "central-connecticut": "f5b81f6da35c96e1e4abe572728326bb6ecca889"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-reciprocal-0021.zip",
+    "sha256": "0ffafca120dd02a1574c2d18380fa25d20d1c98f2a1ba0724aa8758f404dc4cb",
+    "bytes": 4201646,
+    "manifest_sha256": "a5825f8474a2da188da85f5b56dd1886956702bad77850b54f999237c68c9b0a",
+    "manifested_members": 108,
+    "ledger_sha256": "558418f61d113316cc67c8d69caaa6daad1f9f091fce1e518487a3413b5e9ee8",
+    "pending_sha256": "952c3cbfec7ff6881b63cb0a2b459eafe5b9e610fde5efa59462eabee488a746",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_byte_exact": true,
+    "parent_manifest_preserved": true,
+    "only_site_fields_changed": true,
+    "independent_row_adjudications": 18,
+    "external_historical_research_used": false
+  },
+  "limitations": [
+    "Four reciprocal date/score discrepancies deferred; no date or score changes. Remaining target institutional notation review and additional accepted project evidence families pending.",
+    "Stage 3A-1 incomplete; no venue research, no Stage 3A-2."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Resume from 146 remaining unknown rows; continue accepted project evidence, then bounded target/opponent institutional sources. Preserve exact prior authority."
+}
