@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "pennsylvania-recovery-0001",
+  "school_key": "pennsylvania",
+  "operation": "RECOVER",
+  "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "creation_provenance": {
+    "origin": "Accepted read-only Stage 1 request pennsylvania-stage1-0001; failed run 53239354811 stopped with RESEARCH_CHECKPOINT_BASE64_INVALID before materialization or tracked mutation. Control 49a67edbd676ceebacf447e169136d193507a9b3; no active lock or write-ahead. Corrected transport d6e2d114e0645e59097dd23014ce0a89ee6b4b9f.",
+    "authorization": "Existing phase-persistent Control Center Penn Implementation authorization and permanent bounded read-only recovery policy; abandon only if objectively NOT_ATTEMPTED. No replay, historical change or new owner gate."
+  },
+  "authority": {
+    "phase0": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "recovery": true,
+    "release": false
+  },
+  "recovery": {
+    "abandoned_request_id": "pennsylvania-stage1-0001",
+    "lock_commit": null
+  }
+}
