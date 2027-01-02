@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false
+  },
+  "creation_provenance": {
+    "authorization": "Control Center: PENN IMPLEMENTATION AUTHORIZED; permanent Stage 1 and existing automatic continuation authorized. No Owner Gate 1 or 2 authority.",
+    "origin": "Immutable Pennsylvania Research Freeze 0035, registration dc89229460cd9121020fadf3cfc53f5ed865bc2e; owner-uploaded exact Git transport; Temple independently COMPLETE at 1273.; replacement after durable recovery checkpoint 1274 (ABANDONED_NOT_ATTEMPTED); corrected strict Base64 transport independently SHA-256 verified.; checkpoint 1275 exposes exactly one missing registry identity (EIBL); immutable conference history preserved in full; guarded target-school registration only."
+  },
+  "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE1_INVENTORY",
+  "phase_continuation": {
+    "census_request_id": "pennsylvania-stage2-census-0001",
+    "history_scope": {
+      "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+      "notes": "Owner-established INCEPTION+ from 1896-97 inception through 2025-26 completed-season cutoff; Freeze 0035 supersedes absent reference baseline. Complete institutional publication universe remains uncut; all 3,075 games preserved.",
+      "start_season": "1896-1897"
+    },
+    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
+    "phase0_request_id": "pennsylvania-phase0-0001"
+  },
+  "request_id": "pennsylvania-stage1-0003",
+  "research_checkpoint": {
+    "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+    "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27",
+    "transport": {
+      "commit_sha": "d6e2d114e0645e59097dd23014ce0a89ee6b4b9f",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "pennsylvania-freeze-0035.part-",
+      "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27"
+    }
+  },
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "conference_reconciliation": {
+    "path": ".remote-implementation/payloads/pennsylvania-stage1-0003/conference-reconciliation.json",
+    "sha256": "bcac01af1f7ed70bf41bcd293099d39cfee5f4c095c39ba439c82c723e136ab3"
+  }
+}
