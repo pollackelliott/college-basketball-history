@@ -1330,15 +1330,15 @@
     "pennsylvania-stage1-0002",
     "pennsylvania-stage1-0003"
   ],
-  "active_expected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "pennsylvania-stage1-0003",
-  "active_request_sha256": "f7dfbb49038a317b0ad98bd6174ddf24199b41801bd976d833b94318270dde40",
-  "active_school_key": "pennsylvania",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2620,25 +2620,23 @@
     "temple-release-gate2-0001",
     "temple-release-production-0001",
     "pennsylvania-recovery-0001",
-    "pennsylvania-stage1-0002"
+    "pennsylvania-stage1-0002",
+    "pennsylvania-stage1-0003"
   ],
-  "current_sequence": 1275,
+  "current_sequence": 1276,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/pennsylvania/pennsylvania-stage1-0002/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "9fda9592a5e7e0b0217169d11b80721427f8421eb0eabb720d6552ec6774780f",
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/pennsylvania/pennsylvania-stage1-0003/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "2b4a7398833fae722ee42f807f89c9c79e89c7b6bf8f224a3a264b88fee923dd",
     "operation": "STAGE1_INVENTORY",
     "protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
-    "request_id": "pennsylvania-stage1-0002",
+    "request_id": "pennsylvania-stage1-0003",
     "school_key": "pennsylvania",
-    "stage1_reconciliation_sha256": "fa22695f62e19bfe3f11252c6c12f00f8b577c558f87b8aefd8f65d4b95b7f14",
-    "stage1_status": "BLOCKED"
+    "stage1_reconciliation_sha256": "5182417a72ab0fbb42be73c673147537a789f55649e35b5b89091a848b4fdbb1",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "53305005564",
-  "lock_acquisition_request_commit": "7b7eee32112d41bb2bc680371c8926f16abe24c4",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
