@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3A-2",
+  "checkpoint": "0014",
+  "status": "HOME_RESEARCH_COMPLETE_CARD_REVIEW_PENDING",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_checkpoint_commit": "2051f865a91fe0f15a99def0b0c0d07c87303c84",
+  "parent_checkpoint_blob": "5b7cc66ce9c3988cb2d5c2ba0303c966a70552e7",
+  "parent_checkpoint_sha256": "1f41556735bcefa64c5e00c3d8d6c2ce2e2dced1b762c452a536f18081a40df4",
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "regular_season_home": 1331,
+    "home_venue_assigned": 1331,
+    "home_locality_complete": 1331,
+    "home_venue_unresolved": 0,
+    "source_venue_anachronisms": 14,
+    "blank_home_locations": 11,
+    "terminal_unknown_han": 1,
+    "arena_aggregate_conflict_seasons": 3
+  },
+  "chronology": [
+    {
+      "key": "old-armory-ithaca-ny",
+      "name": "Old Armory",
+      "years": "1901–1919",
+      "games": 131,
+      "first_game": "1901-01-12",
+      "last_game": "1919-02-05"
+    },
+    {
+      "key": "barton-hall-ithaca-ny",
+      "name": "Barton Hall",
+      "years": "1919–1990",
+      "former_names": [
+        "New Armory"
+      ],
+      "games": 761,
+      "first_game": "1919-02-15",
+      "last_game": "1989-11-27"
+    },
+    {
+      "key": "newman-arena-ithaca-ny",
+      "name": "Newman Arena at Bartels Hall",
+      "years": "1990–Present",
+      "former_names": [
+        "Alberding Fieldhouse",
+        "Field House"
+      ],
+      "games": 439,
+      "first_game": "1990-01-06",
+      "last_game": "2026-02-28"
+    }
+  ],
+  "evidence": [
+    "https://cornellbigred.com/sports/2023/4/17/historical-timeline.aspx",
+    "https://military.cornell.edu/about/",
+    "https://cuse.com/game-center/13030",
+    "https://cuse.com/game-center/12374",
+    "https://www.cornellbrsn.com/post/the-history-of-barton-hall",
+    "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12",
+    "https://scl.cornell.edu/coe/who-we-are/coe-50th-anniversary/coe-history",
+    "https://cornellbigred.com/facilities/bartels-hall/69",
+    "https://cornellbigred.com/news/2023/4/11/mens-swimming-diving-phil-bartels-71-expands-support-for-swimming-and-diving-names-womens-head-coach-position.aspx",
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cornellbigred.com/documents/2007/11/7/0708%20MBKB3.pdf#page=12"
+  ],
+  "aggregate_conflicts": {
+    "seasons": [
+      "1999-2000",
+      "2003-04",
+      "2004-05"
+    ],
+    "disposition": "Preserve older guide totals and current game-level venue/notation evidence separately; 15 of 18 seasons reconcile exactly. No row-level contradiction requiring altered H/A/N established by aggregate alone."
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3a2-0014.zip",
+    "sha256": "36b82d4fa8b5397db11b7ba6be6dd4dfab2254d7c888f00bc4142f00786f0ec3",
+    "bytes": 2670366,
+    "manifest_sha256": "6e0c3081351c3a8af894e9324f3ee97ad49824f51ea4e851067790ff9fe768fb",
+    "manifest_members": 21,
+    "member_hash_verification": "PASS_ALL_21",
+    "conversation_file_id": "file_00000000de0c9212b0e0ad3ff11c8426",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "2f850cce8546db769f2490fdc5ba8e1bd57f26255f8bc7aa2e8250404566aff5",
+  "authoring_venues_sha256": "aca58a9ee5dc0cc646e9ede3b6fb1b10929e78e7f1453fe0f6c5a76ab492d8f1",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "card_model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+  "card_preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+  "terminal_status_sha256": "02b1a5d847dccaf0784b1accc841b6d5aa3dc089afd3923a9aa6315fe745dcee",
+  "preview_validation": "Authenticated prior checkpoint preview function excerpt reproduced previous preview exactly, validated revised model and generated revised preview. Full CLI not invoked. All 16 unaffected parent members byte-identical.",
+  "owner_card_authority": "REVISION_REQUESTED_REVIEW_PENDING",
+  "stage3a2_complete": false,
+  "next_action": "Owner review exact revised arena card. Preserve model and preview hashes at final approval, then close Stage 3A-2 and stop before Stage 3A-3 Tier 1.",
+  "card_revision": {
+    "owner_exact_text": "Please simply name the facility “Newman Arena” and discard the slash field house portion of the subtext",
+    "scope": "PRESENTATION_ONLY",
+    "name": "Newman Arena",
+    "former_names": [
+      "Alberding Fieldhouse"
+    ],
+    "revision_sha256": "c612f5656065f9dba8e2c99f879518f517dde3acd00201b32c7818bce500e7ce",
+    "final_approval": false
+  }
+}
