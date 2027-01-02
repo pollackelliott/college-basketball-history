@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3A-1",
+  "checkpoint": "0012",
+  "status": "STAGE_3A1_COMPLETE",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "parent_checkpoint_commit": "d2ae7147e1fa36b5446c744ec5312db350a56c2f",
+  "parent_checkpoint_blob": "1b2c08aa1050ba4ee273a736e91f56ed96c695af",
+  "parent_checkpoint_sha256": "8897bbcdf1afedc46a377c454b8077c880c4643e3f3276587dd0f2dfe957a9a1",
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "site_census": {
+      "HOME": 1331,
+      "OPPONENT_HOME": 1407,
+      "NEUTRAL": 123,
+      "UNKNOWN": 1
+    },
+    "unknown_initial": 1,
+    "researched_unresolved": 1,
+    "unreviewed_unknown": 0,
+    "blocking_residuals": 0,
+    "changed_game_rows": 0
+  },
+  "terminal_disposition": {
+    "research_game_id": "CORNELL-SRC-000040",
+    "date": "1903-11-27",
+    "opponent": "Cortland YMCA",
+    "result": "W 52-7",
+    "site_type": "UNKNOWN",
+    "status": "RESEARCHED_UNRESOLVED",
+    "reason": "Institutional schedule explicitly Home with Cortland location; printed 2006–07 guide p.56 lacks a consistent early site convention; no applicable reciprocal package or YMCA institutional results; targeted Daily Sun discovery no matching report and archive inaccessible. Preserve conflict; no geography inference.",
+    "evidence": [
+      "https://cornellbigred.com/sports/mens-basketball/schedule/1903-04?grid=true",
+      "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/cornellbigred.com/documents/2007/8/1/0607_49_64.pdf#page=8",
+      "https://guides.library.cornell.edu/researchingcornell/news",
+      "https://cdsun.library.cornell.edu/"
+    ]
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3a1-0012.zip",
+    "sha256": "8e4ad7224626676361852d9fd333e34e005981724e0bf555b42c12336a4b8e03",
+    "bytes": 1082751,
+    "manifest_sha256": "86a4aa389ab16c3abafb6cc5501162994105733c780585ac7f0993b0a963bd1b",
+    "manifest_members": 17,
+    "member_hash_verification": "PASS_ALL_17",
+    "conversation_file_id": "file_00000000549c9212b61a100ecfd49997",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "747371d6053a53e1063686b9b6f80300650011464c2725e7c2844907d9bfbbea",
+  "terminal_status_sha256": "0432cec06b41bd7862a0fba50b7099ae610545f95bb9d23859c14bc0419d321f",
+  "dispositions_sha256": "1c76e6d3d109c3721c140206ca6ad5dd7e18f155f0e3e82a45de1ef74528efba",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3a0_complete": true,
+  "stage3a1_complete": true,
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "validation": "Local exact parent/ledger/authoring member hash verification; no dedicated permanent Stage 3A-1 executable found.",
+  "next_action": "STOP_AT_STAGE_3A1_BOUNDARY — authorize Stage 3A-2 HOME venue chronology and exceptions."
+}
