@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0026",
+  "status": "INCOMPLETE_FINAL_RECIPROCAL_SITE_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "8d934546842213eb0a38e4549ee7b6ab0d0afd87",
+  "parent_checkpoint_sha256": "1ba5cbdb42dfe6c0b0c19e3a8ec90ace91828f56f6b48376e608e99027a973b8",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1323,
+      "OPPONENT_HOME": 1316,
+      "NEUTRAL": 157,
+      "UNKNOWN": 16
+    },
+    "newly_resolved": 14,
+    "independent_row_adjudications": 14
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-reciprocal-closeout-0026.zip",
+    "sha256": "872dc3b3a4c602c364d976ad02bbb9300fbe720082f53f37ece566802aed9924",
+    "bytes": 5273314,
+    "manifest_sha256": "f9d5762b1e23eddd26b98961730018ff0a3a25a277e0335921d73ecbc5f3c8b0",
+    "manifested_members": 140,
+    "ledger_sha256": "d5f4e855ee709059212747c290eaa496f27ea072e22224e817b5bb8ebc61da77",
+    "pending_sha256": "9f5be77fcf44d42016846a06066616d37ae106083710e54241f23f38cc41c81b",
+    "resolutions_sha256": "393a2f6e8c00f9347b35d4474c47d4ba5939623c8bdaaa05f1b5482ae48d37b9",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_preserved_with_original_working_ledger_copy": true,
+    "only_site_fields_changed": true,
+    "all_game_ids_dates_scores_preserved": true,
+    "separate_process_verification": "PASS",
+    "external_historical_research_used": true
+  },
+  "limitations": [
+    "16 unknown classifications remain, not terminalized.",
+    "Dartmouth 1952-02-29 reciprocal site established despite competing score 83–50 versus 83–62; scores unchanged. Two additional date candidates documented but not applied.",
+    "MSG-only labels not sufficient to distinguish H/A/N. Some direct schedule retrievals returned wrong-school content and were rejected; Columbia Spectator targeted indexed searches returned no results, not proof of absence."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Resolve or proportionately terminalize exact remaining 16 UNKNOWN rows; no Stage 3A-2."
+}
