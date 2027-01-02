@@ -1,0 +1,24 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "request_id": "pennsylvania-stage1-0002",
+  "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+  "research_checkpoint_sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27",
+  "research_member_sha256": {
+    "conferences.csv": "eb95efbac5b1722915fd40bdabcda5e44c6fd7d1b3256846498ae324a3792a4f",
+    "notes.md": "7ec67cdcae3ee1283d8013cfd2895a6f77810d6adaea8cd01141af1d7b68687e",
+    "opponents.csv": "6172bc550e21f9b70819e938d5a0ee423292721a395137b05435744547350c61",
+    "source-games.csv": "5a987e421900ed356332a91270b1f8867536f7d2725cdf0d06400f12c4536422",
+    "source-notes.md": "7d2c3940f3431913468a4b0f596e2205fb03caed5abca99c833500e35c35eb0a",
+    "venues.csv": "4a6e4ac20e496669917b3dadb7cee2cd2d6ec4b983771adfbf34bba876aa02a6"
+  },
+  "schema_version": 1,
+  "school_key": "pennsylvania",
+  "sidecars": {
+    "request.json": "2ba1975630058b52ec9a8582f4d39b7af1bbf800e7d7a16909806b89e00e2287",
+    "stage1-reconciliation.json": "fa22695f62e19bfe3f11252c6c12f00f8b577c558f87b8aefd8f65d4b95b7f14"
+  },
+  "stage1_blocker_count": 1,
+  "stage1_status": "BLOCKED"
+}
