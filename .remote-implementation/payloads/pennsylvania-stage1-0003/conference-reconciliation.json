@@ -1,0 +1,50 @@
+{
+  "expected_conferences_sha256": "eb95efbac5b1722915fd40bdabcda5e44c6fd7d1b3256846498ae324a3792a4f",
+  "owner_approval_basis": "Accepted Pennsylvania Research Freeze 0035 preserves owner-guided EIBL identity and membership; Control Center authorized Implementation and continuation. Full frozen name as nonassertive display fallback only; no historical or membership change.",
+  "registrations": [
+    {
+      "conference_key": "eastern-intercollegiate-basketball-league",
+      "conference_name": "Eastern Intercollegiate Basketball League",
+      "notes": "Accepted Pennsylvania Research Freeze 0035 establishes membership 1903-04 through 1954-55; full frozen name is a nonassertive display fallback only, not evidence of tournament occurrence.",
+      "status": "historical",
+      "tournament_label": "Eastern Intercollegiate Basketball League"
+    }
+  ],
+  "replacement_history": [
+    {
+      "basis": "Penn fact book pp7,110: first EIL season 1903-04; league formed 1901-02 by five other institutions.",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "end_season": "1902-1903",
+      "membership_type": "independent",
+      "notes": "Institutional inception through pre-EIBL membership.",
+      "ongoing": "No",
+      "source_program_key": "pennsylvania",
+      "start_season": "1896-1897"
+    },
+    {
+      "basis": "Owner guidance preserved in owner-conference-guidance.json; Penn fact book pp7,110 and official coach results; Princeton official program facts https://goprincetontigers.com/news/2009/6/12/3749706.",
+      "conference_key": "eastern-intercollegiate-basketball-league",
+      "conference_name": "Eastern Intercollegiate Basketball League",
+      "end_season": "1954-1955",
+      "membership_type": "primary",
+      "notes": "Provisional historical conference identity, distinct from EIC. No formal league 1908-09, 1909-10, 1918-19 per Penn p7; season headings retain competing EIL records. Membership continuity not inferred withdrawal from competition gaps.",
+      "ongoing": "No",
+      "source_program_key": "pennsylvania",
+      "start_season": "1903-1904"
+    },
+    {
+      "basis": "Exact owner guidance: formal Ivy play began 1955-56; Penn fact book p7 and 1955-56 season heading; current registry ivy.",
+      "conference_key": "ivy",
+      "conference_name": "Ivy",
+      "end_season": "",
+      "membership_type": "primary",
+      "notes": "1955-56 transitional season; Penn title accounting starts 1956-57. Preserve source legend differences and 2020-21 canceled season. Ongoing through 2025-26.",
+      "ongoing": "Yes",
+      "source_program_key": "pennsylvania",
+      "start_season": "1955-1956"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "pennsylvania"
+}
