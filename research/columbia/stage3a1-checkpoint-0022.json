@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0022",
+  "status": "INCOMPLETE_TARGET_INSTITUTIONAL_NOTATION_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "e853fb1a580a60f521d39c558229e49d31bda67b",
+  "parent_checkpoint_sha256": "0ffafca120dd02a1574c2d18380fa25d20d1c98f2a1ba0724aa8758f404dc4cb",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1268,
+      "OPPONENT_HOME": 1308,
+      "NEUTRAL": 132,
+      "UNKNOWN": 104
+    },
+    "newly_resolved": 42,
+    "systematic_notation_rows": 38,
+    "independent_row_adjudications": 4,
+    "new_score_conflicts": 2
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-institutional-0022.zip",
+    "sha256": "bc32cdeef1404884ede9814c664e60583579b4d669819101be5da52d52cbc05f",
+    "bytes": 4402195,
+    "manifest_sha256": "e9270da3991b04e9231888c1a2f2dfe2ea5a63d5c4210b08282ebc2609195699",
+    "manifested_members": 116,
+    "ledger_sha256": "4b1b4c355c087070a7b628be5b62ac3d952133e1add6d99607cb21a0eec8aabf",
+    "pending_sha256": "abafcdad08bd104f7c04e0e9d72b5889aa699c6822c49177a3ba2036a92d0c8d",
+    "resolutions_sha256": "67ca422c3fabf16dd3ac7bc6a0ca262f6d0fde701ca69122d32e23d894fd45a9",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_preserved_with_original_working_ledger_copy": true,
+    "only_site_fields_changed": true,
+    "previous_site_values_preserved": true,
+    "all_game_ids_and_scores_preserved": true,
+    "external_historical_research_used": true
+  },
+  "source_family": "Columbia institutional historical results 1960–93 and exact season schedule/box-score/recap/opponent history evidence; rejected wrong-school schedule retrievals",
+  "limitations": [
+    "104 regular-season H/A/N unknowns remain; source families not exhausted. Two prior reciprocal site discrepancies resolved but underlying date contradictions preserved.",
+    "Sarah Lawrence 2022-12-04 and Colgate 2014-12-28 accepted score fields conflict with institutional evidence; exact candidates recorded without score mutation; no reopened Stage 1.",
+    "Wrong-school schedule content returned by some retrievals; rejected. No new venue research."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Continue exact remaining unknown queue, earlier institutional year-by-year sources and modern schedules, resolve concrete score/site contradictions through bounded evidence disposition. No Stage 3A-2."
+}
