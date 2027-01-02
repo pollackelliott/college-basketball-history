@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "4",
+  "checkpoint": "0025",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_checkpoint_commit": "e001f006a1d95eec2656a87394f5b58c4063ada7",
+  "parent_checkpoint_blob": "144fd6b1d49b3ea83077d890d76ecab6a2b493fe",
+  "parent_checkpoint_sha256": "b70f805881ec47988bfef525531ea344733851c4b7505ab307ffeb8d44e42adf",
+  "checkpoint_zip": {
+    "filename": "cornell-stage4-complete-0025.zip",
+    "sha256": "ade46befcd8b0c8c4cf4987290e5f0733ede7d06cabb7286001dbf065d298ddb",
+    "bytes": 17739567,
+    "manifest_sha256": "b2c9695e421a2572b71df0df8745feb06387881a33deff181a433f4cc90bb176",
+    "manifest_members": 15,
+    "member_hash_verification": "PASS_ALL_15",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "six_file_package": {
+    "filename": "cornell-stage4-package-0025.zip",
+    "sha256": "b554e7a265d141bc77664a7a42177cac36b12ed7d2975908073d82fee3b1b2ed",
+    "bytes": 1352241
+  },
+  "counts": {
+    "games": 2880,
+    "score_pairs": 2880,
+    "opponent_rows": 343,
+    "venue_rows": 43,
+    "conference_rows": 5,
+    "ncaa_rows": 8,
+    "unresolved_opponent_identities": 0,
+    "material_site_gap_rows": 82,
+    "researched_site_gap_rows": 82,
+    "unaccounted_site_gap_rows": 0,
+    "unknown_han_rows": 1,
+    "home_chronology_conflicts": 0,
+    "semantic_mismatches": 0
+  },
+  "permanent_authoring": {
+    "status": "PASS",
+    "artifact_id": 18435464564,
+    "workflow_run_id": 53227944113,
+    "verified_bundle_files": 183,
+    "artifact_sha256": "fa0452b2881e29bd99fbde98dc5b42267f5a37377a862fa4a857df4583f4d526",
+    "stage4_status_sha256": "e728a10fefc315e0eeb66cf7885a0cc985c4f80e665dc8ce6a88bf189827d24f",
+    "package_qa_sha256": "72548bc3057345d30112e907bc421d74b3cc1f24810ac0f8f5604530715c330f",
+    "parent_sanity_sha256": "9be91f5325f6640777fbd555f960200fc23e2ef46e0fd038ea433b0e261a7896",
+    "research_check_sha256": "e6cb49bd412d543ed2e6d30fd286de9555643bf90e797307da28dfdfd3c6cc9a"
+  },
+  "separate_original_parent_comparison": {
+    "status": "PASS",
+    "filename": "cornell-stage4-independent-comparison-0025.json",
+    "sha256": "4a2a1af135559a882bd586284db06b9d3bf764006c9b4e21a6af25f91cc73cb6",
+    "original_parent_sha256": "9418404206b39be6cd7f30ea06dbf9e06d38f9f2081eed5811e28a2057730288"
+  },
+  "owner_card_authority": "APPROVED",
+  "owner_card_approval": {
+    "approved": true,
+    "approved_checkpoint": "0014",
+    "exact_text": "Approved. Proceed",
+    "model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+    "preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+    "approval_sha256": "dc81159ec0ec372e47b27a5ea2c7d37f8bf9d7d7d6a154f518759bae5697af50",
+    "record_member": "home-arena-card-approval.json"
+  },
+  "card_model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+  "card_preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+  "conference_transition": {
+    "proposal": "Existing project-wide convention: EIBL through 1954-55, Ivy 1955-56 onward",
+    "contradiction": "Cornell literal schedule marks 14 league games in 1955-56 EIBL and 14 in 1956-57 Ivy; Cornell and Ivy League official accounts date formal competition to 1956-57.",
+    "existing_authority": [
+      "https://github.com/pollackelliott/college-basketball-history/blob/dc89229460cd9121020fadf3cfc53f5ed865bc2e/research/pennsylvania/stage3b-checkpoint-0030.json",
+      "https://github.com/pollackelliott/college-basketball-history/blob/f99fd6c99e00b9873e86e3d6789286dc651b0819/research/princeton/stage4-authoring/conferences.csv"
+    ],
+    "institutional_evidence": [
+      "https://cornellbigred.com/sports/2023/4/13/mens-basketball-record-book.aspx",
+      "https://cornellbigred.com/sports/2026/5/31/mens-basketball-team-season-statistics.aspx",
+      "https://ivyleague.com/sports/2017/7/28/history-timeline-index.aspx"
+    ],
+    "decision_pending": false,
+    "other_freezes_unchanged": true,
+    "owner_exact_text": "Agreed with your recommendation.  Proceed",
+    "approved_checkpoint": "0022",
+    "approved_transition": "Ivy from 1955-56; EIBL through 1954-55",
+    "literal_tags_preserved": true
+  },
+  "owner_scan": {
+    "distinct_identities": 97,
+    "games": 308,
+    "csv_filename": "cornell-non-d1-owner-scan-0025.csv",
+    "csv_sha256": "d30864bb2f16c82823a088af5d69fb12eb382a60d0763de465219c038ef9c132",
+    "markdown_filename": "cornell-non-d1-owner-scan-0025.md",
+    "markdown_sha256": "5ceaedf2485c799ef10859a790fa586bbd458c0228035b1f0f773da2c759a896",
+    "ready": true,
+    "approved": false
+  },
+  "stage4_complete": true,
+  "stage5_started": false,
+  "next_action": "Present complete permanent NON_D1 scan and stop for actual owner disposition; no Stage 6 or Freeze."
+}
