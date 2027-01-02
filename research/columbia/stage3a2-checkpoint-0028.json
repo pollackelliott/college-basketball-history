@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-2",
+  "checkpoint": "0028",
+  "status": "INCOMPLETE_HOME_CHRONOLOGY_EXCEPTION_REVIEW",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "3230d0f1791d9e6674d9d684c54a0dcaae421a97",
+  "parent_checkpoint_sha256": "cc0227eb260833177952a598545bbd2f46d2acb8aef8be894d7dc19571717792",
+  "parent_manifest_verification": "PASS",
+  "owner_authorization": "Authorized. Proceed",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_home": 1334,
+    "home_venue_defaults": 1334,
+    "home_venue_geography": 1334,
+    "university_gymnasium": 726,
+    "levien_gymnasium": 608,
+    "exception_review_items": 5
+  },
+  "registry": {
+    "base_blob": "02a611291b8c32e19b2a2aa4f08603e09269586c",
+    "current_blob": "713d84bcfd3aece2c94369c89206e73c15a27d7a",
+    "status": "PROVISIONAL_PENDING_CURRENT_MAIN_REBASE"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a2-home-baseline-0028.zip",
+    "sha256": "92ba4c009ccd42281d043ca0a2b61b013430f3a3c5bd257bdb20ec2b94de63f4",
+    "bytes": 5971769,
+    "manifest_sha256": "aa4aeff01fab509d9d6b28515407c9db5dd323cdda499ac785029a3022b7f879",
+    "manifested_members": 161,
+    "ledger_sha256": "acd11af6af0c9730f491a842fbd16be5f0fe64b020a66da23c965906246fdcf6",
+    "venues_sha256": "b25dfa13b78ff781d26eaf6dd10d13456728ccb4898e19c5a33bdf14b490d886",
+    "chronology_sha256": "02bd1e7365300f4fccbf658bdcf1f6d68ef95ae636febc8c184b76daa3fa2b5e",
+    "exceptions_sha256": "23a544a5df0b338c402117cb2478d5b1b9eb888965fea6355969913a11c2d4b9",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "all_155_parent_members_preserved": true,
+    "all_prior_ledger_fields_exact": true,
+    "home_population_exact": true,
+    "nonhome_and_postseason_venue_fields_unassigned": true,
+    "separate_process_verification": "PASS"
+  },
+  "limitations": [
+    "Facility chronology supports 1900-01 to 1973-74 University Gymnasium and 1974-75 onward Levien; preliminary default population requires bounded exception audit. Retroactive pre-1974 Levien labels rejected; 1974 inaugural game date contradictory, season start retained.",
+    "Five exact review items documented: inaugural game discrepancy, three nonhome MSG site contradictions, one postseason handoff. Season count discrepancies to check proportionately; no unsupported changes or new global venue registry rows.",
+    "Court dedication retained as alias/naming evidence; proposed building-level display not owner-approved. No final deterministic card preview or Stage 3A-2 completion claimed."
+  ],
+  "stage3a2_complete": false,
+  "owner_card_approved": false,
+  "next_action": "Complete bounded home exception audit, disposition exact review items within substage scope, generate exact permanent card preview and present consolidated owner approval boundary."
+}
