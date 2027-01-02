@@ -1326,17 +1326,18 @@
     "temple-release-preview-0004",
     "temple-release-gate2-0001",
     "temple-release-production-0001",
-    "pennsylvania-stage1-0001"
+    "pennsylvania-stage1-0001",
+    "pennsylvania-stage1-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "pennsylvania-stage1-0002",
+  "active_request_sha256": "2ba1975630058b52ec9a8582f4d39b7af1bbf800e7d7a16909806b89e00e2287",
+  "active_school_key": "pennsylvania",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2637,8 +2638,11 @@
       "target_branch": null
     }
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "53303560183",
+  "lock_acquisition_request_commit": "16e06ef23ff4b86e46bbaa372d18bcb6b555d630",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
+  "transaction_state": "STAGE1_RUNNING"
 }
