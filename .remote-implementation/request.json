@@ -4,42 +4,39 @@
     "owner_gate_2": false,
     "phase0": false,
     "recovery": false,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": true,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false
+    "release": false
   },
   "creation_provenance": {
-    "authorization": "Owner-approved packet-bound independent Production proof preserving exact nine-row card, Freeze 0072, original historical seal and all 3213 source games.",
-    "origin": "Fresh independently verified Temple Gate 2 checkpoint 1272 286f77932d16e76ba6166e65f36efb6936b0d17a; exact approved two-parent merge PR 893 94c508f9ca76dfd1e33a7cc73897cb401af08d8d."
+    "authorization": "Control Center: PENN IMPLEMENTATION AUTHORIZED; permanent Stage 1 and existing automatic continuation authorized. No Owner Gate 1 or 2 authority.",
+    "origin": "Immutable Pennsylvania Research Freeze 0035, registration dc89229460cd9121020fadf3cfc53f5ed865bc2e; owner-uploaded exact Git transport; Temple independently COMPLETE at 1273."
   },
   "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "merge_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/temple/temple-release-gate2-0001/checkpoint-manifest.json",
-    "sha256": "64159ca32bda7953fc8e4f03648c138d2189439c7fd2f421fa104692bf3eed7e"
+  "operation": "STAGE1_INVENTORY",
+  "phase_continuation": {
+    "census_request_id": "pennsylvania-stage2-census-0001",
+    "history_scope": {
+      "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+      "notes": "Owner-established INCEPTION+ from 1896-97 inception through 2025-26 completed-season cutoff; Freeze 0035 supersedes absent reference baseline. Complete institutional publication universe remains uncut; all 3,075 games preserved.",
+      "start_season": "1896-1897"
+    },
+    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
+    "phase0_request_id": "pennsylvania-phase0-0001"
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-release-gate2-0001/gate2-approval-verification.json",
-    "sha256": "66501f0b36827b46643a5b1d9bd73ad84fff2ad83534d82df9acbc26bd138e51"
+  "previous_control_state_commit": "57ee14046d5322cbc267a73c153d892f9f4b44b8",
+  "previous_control_state_sha256": "f41de596d8cea805e9cc4f2d11adfc5e63fabaeb5e05c20dd260e8fabc7fa55a",
+  "request_id": "pennsylvania-stage1-0001",
+  "research_checkpoint": {
+    "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
+    "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27",
+    "transport": {
+      "commit_sha": "4d66305c2e12afd1e026e3ce602066b89d187d66",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": "pennsylvania-freeze-0035.part-",
+      "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27"
+    }
   },
-  "pr_number": 893,
-  "previous_control_state_commit": "286f77932d16e76ba6166e65f36efb6936b0d17a",
-  "previous_control_state_sha256": "d67c2e369461fe6739d654b832aebb9ef966b8d6aa465c782cd9d29169ebb4b1",
-  "request_id": "temple-release-production-0001",
   "schema_version": 1,
-  "school_key": "temple",
-  "target_branch": "data/temple-onboarding",
-  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
+  "school_key": "pennsylvania"
 }
