@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3B",
+  "checkpoint": "0024",
+  "status": "STAGE_3B_COMPLETE_MECHANICAL_COMPATIBILITY",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_checkpoint_commit": "757e97a00170cede79485689d306c35eda47b970",
+  "parent_checkpoint_blob": "408bdc5742b90503a4423511640ac41773a947f9",
+  "parent_checkpoint_sha256": "9418404206b39be6cd7f30ea06dbf9e06d38f9f2081eed5811e28a2057730288",
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "postseason_exact_sites": 18,
+    "NCAA": 8,
+    "conference_tournament": 8,
+    "NIT": 1,
+    "other_postseason": 1,
+    "postseason_site_census": {
+      "NEUTRAL": 15,
+      "OPPONENT_HOME": 2,
+      "SOURCE_PROGRAM_HOME": 1
+    },
+    "venue_records": 43,
+    "conference_owner_decisions_pending": 0,
+    "conference_rows_approved": 5
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3b-compatibility-0024.zip",
+    "sha256": "b70f805881ec47988bfef525531ea344733851c4b7505ab307ffeb8d44e42adf",
+    "bytes": 14996534,
+    "manifest_sha256": "725709772d78f446d05c6c37c64da0cfed481a45672934d8988fb8058aa41387",
+    "manifest_members": 62,
+    "member_hash_verification": "PASS_ALL_62",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "authoritative_ledger_member": "stage3b-working-ledger.csv",
+  "ledger_sha256": "331330301a3deccdf0ad5ff1db8c4def9e0ad7770a65130d6aaaa8de8f6357f2",
+  "authoring_venues_sha256": "c4fc366eb715f21569a936dc7d64420078f0b1de32e31cfbbd66f0d6d7f7b884",
+  "authoring_conferences_sha256": "aab9041414abb26f1c9f276c27d9d706ed7367c190cb912688c102dba149a2f2",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "terminal_status_sha256": "71c44ea69c8143f115244ae7603a17dd52c36f0f434fa54cb876eede84bd5ba6",
+  "postseason_evidence_sha256": "8ca867a684cea269fe02f6e86b1f8d2294ea6184af47601e52035efdab651281",
+  "conference_decision_sha256": "f017a0d34cb0763ed9ee79e02629490d2afa6085cb88e491459225581c04009a",
+  "shared_reference": {
+    "blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "complete_gzip_crc32": "9be3dd65",
+    "full_uncompressed_bytes": 179681,
+    "matched_games": 7,
+    "transport": "Authenticated full snapshot decoded in connector, gzip CRC and size verified; exact Ivy subset transferred and queried with permanent reference module, full local snapshot unavailable due DNS; no EIBL match.",
+    "locality_corrections": [
+      "2022 Lavietes Pavilion Cambridge MA instead of Boston",
+      "2026 Ithaca spelling"
+    ]
+  },
+  "permanent_stage4_preflight": {
+    "status": "PASS",
+    "defects": 0,
+    "projected_games": 2880,
+    "venue_rows": 43,
+    "conference_rows": 5,
+    "exact_checkpoint_sha256": "b70f805881ec47988bfef525531ea344733851c4b7505ab307ffeb8d44e42adf",
+    "report_sha256": "485716dd7d86915b374a951e28747cd12305b6bf35e085fa84d9b59b99e4dc6f",
+    "report_file": "cornell-stage3b-compatibility-preflight-0024.json",
+    "verified_bundle_files": 183,
+    "artifact_id": 18435464564,
+    "workflow_run_id": 53227944113,
+    "artifact_sha256": "fa0452b2881e29bd99fbde98dc5b42267f5a37377a862fa4a857df4583f4d526",
+    "stage3b_status": "COMPLETE"
+  },
+  "conference_transition": {
+    "proposal": "Existing project-wide convention: EIBL through 1954-55, Ivy 1955-56 onward",
+    "contradiction": "Cornell literal schedule marks 14 league games in 1955-56 EIBL and 14 in 1956-57 Ivy; Cornell and Ivy League official accounts date formal competition to 1956-57.",
+    "existing_authority": [
+      "https://github.com/pollackelliott/college-basketball-history/blob/dc89229460cd9121020fadf3cfc53f5ed865bc2e/research/pennsylvania/stage3b-checkpoint-0030.json",
+      "https://github.com/pollackelliott/college-basketball-history/blob/f99fd6c99e00b9873e86e3d6789286dc651b0819/research/princeton/stage4-authoring/conferences.csv"
+    ],
+    "institutional_evidence": [
+      "https://cornellbigred.com/sports/2023/4/13/mens-basketball-record-book.aspx",
+      "https://cornellbigred.com/sports/2026/5/31/mens-basketball-team-season-statistics.aspx",
+      "https://ivyleague.com/sports/2017/7/28/history-timeline-index.aspx"
+    ],
+    "decision_pending": false,
+    "other_freezes_unchanged": true,
+    "owner_exact_text": "Agreed with your recommendation.  Proceed",
+    "approved_checkpoint": "0022",
+    "approved_transition": "Ivy from 1955-56; EIBL through 1954-55",
+    "literal_tags_preserved": true
+  },
+  "owner_card_authority": "APPROVED",
+  "owner_card_approval": {
+    "approved": true,
+    "approved_checkpoint": "0014",
+    "exact_text": "Approved. Proceed",
+    "model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+    "preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+    "approval_sha256": "dc81159ec0ec372e47b27a5ea2c7d37f8bf9d7d7d6a154f518759bae5697af50",
+    "record_member": "home-arena-card-approval.json"
+  },
+  "card_model_sha256": "92affc948abf23840b79e18ed57b4bcc4bb8ccf1549f1b5684d958a40613f446",
+  "card_preview_sha256": "d5ebf8d94845bf02d97bc8ce71464689ce9aa084f40bf2af07106dc5af79824e",
+  "preservation": "All 2880 rows retain every prior field exactly. Added deterministic key alias only; all authoring tables, accepted card and conference authority preserved. Parent ZIP retained exactly.",
+  "stage3b_complete": true,
+  "next_action": "Stage 4 author under existing owner authorization.",
+  "mechanical_compatibility": {
+    "report_sha256": "51e2eaead948c497181df4881e80035fe5ace9e6957302bf7c5b0007765a010d",
+    "prior_fields_unchanged": true,
+    "rows": 2880,
+    "nonblank_keys": 1395,
+    "reason": "Permanent author summary refresh requires supported stage3b_venue_key alias. Copied exact existing curated_venue_key; no historical adjudication, no permanent tool modification."
+  }
+}
