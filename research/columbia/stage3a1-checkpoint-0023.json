@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0023",
+  "status": "INCOMPLETE_TARGET_AND_RECIPROCAL_SITE_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "0e97100d6f6ba8cbee0f55484fe103ff8638c074",
+  "parent_checkpoint_sha256": "bc32cdeef1404884ede9814c664e60583579b4d669819101be5da52d52cbc05f",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1282,
+      "OPPONENT_HOME": 1311,
+      "NEUTRAL": 138,
+      "UNKNOWN": 81
+    },
+    "newly_resolved": 23,
+    "previous_site_corrections": 1,
+    "independent_row_adjudications_at_most": 24
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-site-review-0023.zip",
+    "sha256": "f98c27c5fcca13bcb0d294d64efe13f524b426cd3f11194b5fb47584c8712ead",
+    "bytes": 4670073,
+    "manifest_sha256": "6fd5870749f000feb2b73dfdcf5651d82a96deeae7bca9eac6d61b2c369c56ec",
+    "manifested_members": 122,
+    "ledger_sha256": "1b471b4633570876b2a517350b384acd502f4bbb626372f425c02871cffc89eb",
+    "pending_sha256": "5bc22eba0deefaba39cc04dfd34a5606e2b80c700545f4c52f63e1a4c91d7326",
+    "resolutions_sha256": "8a42bac8db9fc6b289dd687161cd9e7f35a761b5cb55561c8dcec7be62e4fc3a",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_preserved_with_original_working_ledger_copy": true,
+    "only_site_fields_changed": true,
+    "all_game_ids_and_scores_preserved": true,
+    "external_historical_research_used": true
+  },
+  "limitations": [
+    "Columbia Hall of Fame team narrative supersedes contradictory H entry for second December 1950 Tulane game; both Tulane games and Rice are away. Original literal site evidence preserved in parent ledger.",
+    "Two previously recorded score discrepancies remain correction candidates; no score changes.",
+    "Wrong-school direct schedule retrievals rejected; correct indexed exact Columbia schedule results used where visible. 81 unknown rows remain; no convergence claim."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Continue exact 81 remaining UNKNOWN site rows with bounded coherent source families. No Stage 3A-2."
+}
