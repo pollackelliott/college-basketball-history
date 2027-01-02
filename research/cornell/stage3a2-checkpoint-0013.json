@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "school_key": "cornell",
+  "stage": "3A-2",
+  "checkpoint": "0013",
+  "status": "HOME_RESEARCH_COMPLETE_CARD_REVIEW_PENDING",
+  "research_base_sha": "c29deec900c2281659e671985c0f8b336ddb464c",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_checkpoint_commit": "231e991022b8315cd5eb4f97e262f3777f55fcee",
+  "parent_checkpoint_blob": "2c1be54c0605775f0094a6ea9d162a59baf9e39f",
+  "parent_checkpoint_sha256": "8e4ad7224626676361852d9fd333e34e005981724e0bf555b42c12336a4b8e03",
+  "counts": {
+    "games": 2880,
+    "regular_season": 2862,
+    "postseason": 18,
+    "regular_season_home": 1331,
+    "home_venue_assigned": 1331,
+    "home_locality_complete": 1331,
+    "home_venue_unresolved": 0,
+    "source_venue_anachronisms": 14,
+    "blank_home_locations": 11,
+    "terminal_unknown_han": 1,
+    "arena_aggregate_conflict_seasons": 3
+  },
+  "chronology": [
+    {
+      "key": "old-armory-ithaca-ny",
+      "name": "Old Armory",
+      "years": "1901–1919",
+      "games": 131,
+      "first_game": "1901-01-12",
+      "last_game": "1919-02-05"
+    },
+    {
+      "key": "barton-hall-ithaca-ny",
+      "name": "Barton Hall",
+      "years": "1919–1990",
+      "former_names": [
+        "New Armory"
+      ],
+      "games": 761,
+      "first_game": "1919-02-15",
+      "last_game": "1989-11-27"
+    },
+    {
+      "key": "newman-arena-ithaca-ny",
+      "name": "Newman Arena at Bartels Hall",
+      "years": "1990–Present",
+      "former_names": [
+        "Alberding Fieldhouse",
+        "Field House"
+      ],
+      "games": 439,
+      "first_game": "1990-01-06",
+      "last_game": "2026-02-28"
+    }
+  ],
+  "evidence": [
+    "https://cornellbigred.com/sports/2023/4/17/historical-timeline.aspx",
+    "https://military.cornell.edu/about/",
+    "https://cuse.com/game-center/13030",
+    "https://cuse.com/game-center/12374",
+    "https://www.cornellbrsn.com/post/the-history-of-barton-hall",
+    "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12",
+    "https://scl.cornell.edu/coe/who-we-are/coe-50th-anniversary/coe-history",
+    "https://cornellbigred.com/facilities/bartels-hall/69",
+    "https://cornellbigred.com/news/2023/4/11/mens-swimming-diving-phil-bartels-71-expands-support-for-swimming-and-diving-names-womens-head-coach-position.aspx",
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cornellbigred.com/documents/2007/11/7/0708%20MBKB3.pdf#page=12"
+  ],
+  "aggregate_conflicts": {
+    "seasons": [
+      "1999-2000",
+      "2003-04",
+      "2004-05"
+    ],
+    "disposition": "Preserve older guide totals and current game-level venue/notation evidence separately; 15 of 18 seasons reconcile exactly. No row-level contradiction requiring altered H/A/N established by aggregate alone."
+  },
+  "checkpoint_zip": {
+    "filename": "cornell-stage3a2-0013.zip",
+    "sha256": "1f41556735bcefa64c5e00c3d8d6c2ce2e2dced1b762c452a536f18081a40df4",
+    "bytes": 1335258,
+    "manifest_sha256": "1d7c9c13a1b6abf76cb3d1a40e938f2627c1fcd1b5c899c4aa1fecfd698fdbbc",
+    "manifest_members": 19,
+    "member_hash_verification": "PASS_ALL_19",
+    "conversation_file_id": "file_0000000073809212a86163bacf7b7e0d",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "ledger_sha256": "2f850cce8546db769f2490fdc5ba8e1bd57f26255f8bc7aa2e8250404566aff5",
+  "authoring_venues_sha256": "aca58a9ee5dc0cc646e9ede3b6fb1b10929e78e7f1453fe0f6c5a76ab492d8f1",
+  "authoring_opponents_sha256": "f7ba831545445f3d92cc075705172298fc134eaacf80ec91c8dbe77d74139be6",
+  "authoring_institutional_scope_sha256": "e1be0840a48262ee3a14a5d590ca3179ef03e20e24be2fc1591dd9e25e577bd1",
+  "card_model_sha256": "7dee7708747e0b1a2c8705e7a008cb9e7d15e9e26afc5c46207d5c4596f34726",
+  "card_preview_sha256": "22b59199d3f78317c25345fb0784763e542b26e8d26e23753cbd3a565e9bfdbf",
+  "terminal_status_sha256": "e53b0e73b445536ae77ec5b442bef98fd65c67d1366329509e868cde2c366fda",
+  "preview_validation": "Repository-owned preview function excerpt executed locally; fetched source blob 9658f1128845b01b547a908a4ed6452727a7e93b; excerpt length and FNV-1a matched; full CLI materialization unavailable due DNS. Exact model and preview SHA-256 bound.",
+  "owner_card_authority": "NOT_YET_APPROVED",
+  "stage3a2_complete": false,
+  "next_action": "Owner review exact proposed arena card. Record approval without changing model/preview, then close Stage 3A-2 and stop before Stage 3A-3 Tier 1."
+}
