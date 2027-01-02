@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0024",
+  "status": "INCOMPLETE_RECIPROCAL_AND_EVENT_SITE_PASS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "879c1f8aae910a79a5739c54a493652e27b849a6",
+  "parent_checkpoint_sha256": "f98c27c5fcca13bcb0d294d64efe13f524b426cd3f11194b5fb47584c8712ead",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1300,
+      "OPPONENT_HOME": 1312,
+      "NEUTRAL": 143,
+      "UNKNOWN": 57
+    },
+    "newly_resolved": 24,
+    "independent_row_adjudications_at_most": 24
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-ivy-reciprocal-0024.zip",
+    "sha256": "cc4aff3a93a51b094d8e954d01f25773b41e6009202e8a04d31e8d12d3e299fa",
+    "bytes": 4797879,
+    "manifest_sha256": "b932b3564eb63c965a72559711605b3b93c189ddf177af7e3894f42f22ef3aad",
+    "manifested_members": 128,
+    "ledger_sha256": "8339eac2ba66d359579f10b43c8ece736288e213e030e532cb3663c88c8a11fc",
+    "pending_sha256": "efa885a5c618d8864aa781f4481fdfea9be9acf9f5c4a9655b8c886e6cec6fc0",
+    "resolutions_sha256": "111840956c07bcac9a7b62c646daca64a2bda7a66fcd04824265e91ca4e61443",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "parent_members_preserved_with_original_working_ledger_copy": true,
+    "only_site_fields_changed": true,
+    "all_game_ids_dates_scores_preserved": true,
+    "external_historical_research_used": true
+  },
+  "limitations": [
+    "1951-52 Dartmouth score conflict remains unresolved; Army source family surfaced but not yet fully verified.",
+    "1972-73 Fordham and Rutgers reciprocal score discrepancies retained; same-game neutral site accepted from exact date/opponent/outcome and curated reciprocal site.",
+    "57 unknown sites remain; no convergence or venue research claimed."
+  ],
+  "stage3a1_complete": false,
+  "next_action": "Continue exact 57 UNKNOWN rows; no Stage 3A-2."
+}
