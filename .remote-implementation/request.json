@@ -2,64 +2,25 @@
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": true,
-    "phase0_scope_supersession": false,
-    "recovery": false,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
-  },
-  "conference_reconciliation": {
-    "path": ".remote-implementation/payloads/pennsylvania-stage1-0003/conference-reconciliation.json",
-    "sha256": "bcac01af1f7ed70bf41bcd293099d39cfee5f4c095c39ba439c82c723e136ab3"
+    "phase0": false,
+    "recovery": true,
+    "release": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from pennsylvania-stage1-0003",
-    "origin": "repository-owned Stage 2 phase continuation"
+    "authorization": "Existing phase-persistent Penn Implementation authority and permanent bounded recovery policy; abandon only if objectively NOT_ATTEMPTED. No historical change, mutation replay or new owner gate.",
+    "origin": "Checkpoint 1276 Stage 1 PASS; automatic Phase 0 run 53305217717 failed on missing history_scope.intervals before write-ahead or publication. Target ref absent; exact active lock and state authenticated."
   },
   "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
-  "history_scope": {
-    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
-    "notes": "Owner-established INCEPTION+ from 1896-97 inception through 2025-26 completed-season cutoff; Freeze 0035 supersedes absent reference baseline. Complete institutional publication universe remains uncut; all 3,075 games preserved.",
-    "start_season": "1896-1897"
-  },
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "PHASE0",
-  "phase_continuation": {
-    "census_request_id": "pennsylvania-stage2-census-0001",
-    "kind": "PHASE0_TO_STAGE2_CENSUS_V1"
+  "operation": "RECOVER",
+  "previous_control_state_commit": "6f7ba1ec025b3b7938c7f1368980c6a4c75c849d",
+  "previous_control_state_sha256": "4035ee3e99b711581e9bbe6ac9a08e97cf8f130a111c3891c3bacde3d7ac4945",
+  "recovery": {
+    "abandoned_request_id": "pennsylvania-phase0-0001",
+    "lock_commit": "64d55a21dd6b4bc730940da27cd8919cd712d6a1",
+    "target_branch": "data/pennsylvania-onboarding"
   },
-  "previous_control_state_commit": "d5f97c97352b36ba8056d1d8de63f19aaef98606",
-  "previous_control_state_sha256": "1bce1ed47f17ce5842361af1422945de14fa666e6fa41c1065afaad540d9543d",
-  "request_id": "pennsylvania-phase0-0001",
-  "research_checkpoint": {
-    "research_base_sha": "c3387ce3bc03df9a7f8a6e1f22c179bc5a2fd87a",
-    "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27",
-    "transport": {
-      "commit_sha": "d6e2d114e0645e59097dd23014ce0a89ee6b4b9f",
-      "kind": "git_base64_parts",
-      "part_count": 1,
-      "path_prefix": "pennsylvania-freeze-0035.part-",
-      "sha256": "6314d5e0ae68f3e5c53c279653d158f66c4d3463bd35dfaa05a23a760c58aa27"
-    }
-  },
+  "request_id": "pennsylvania-recovery-0002",
   "schema_version": 1,
-  "school_key": "pennsylvania",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/pennsylvania/pennsylvania-stage1-0003/checkpoint-manifest.json",
-    "sha256": "2b4a7398833fae722ee42f807f89c9c79e89c7b6bf8f224a3a264b88fee923dd"
-  },
-  "target_branch": "data/pennsylvania-onboarding"
+  "school_key": "pennsylvania"
 }
