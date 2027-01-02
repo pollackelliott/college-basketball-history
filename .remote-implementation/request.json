@@ -1,13 +1,13 @@
 {
-  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "phase0": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": true,
+    "release_gate2_approval": false,
     "release_preview_verify": false,
+    "release_production_proof": true,
     "release_readiness": false,
     "stage2_census": false,
     "stage2_gate1_fill": false,
@@ -19,41 +19,25 @@
     "stage2_sealed_apply": false
   },
   "creation_provenance": {
-    "authorization": "Owner explicitly replied 'Approved. Proceed' after the corrected Temple OWNER_GATE_2_READY checkpoint 1271 455cd31c7b70322f849a651670b901a1a248100b, exact PR 893 head cef8cbed9b946a8456b57145e6388731a49cf46b, deployment 9011771707 and exact approved nine-row arena card PASS. Authorizes exact guarded merge and independent Production proof; preserve Freeze 0072, original Gate 1 and all 3213 source games.",
-    "origin": "Exact independently verified Temple corrected Preview checkpoint 1271 455cd31c7b70322f849a651670b901a1a248100b"
+    "authorization": "Owner-approved packet-bound independent Production proof preserving exact nine-row card, Freeze 0072, original historical seal and all 3213 source games.",
+    "origin": "Fresh independently verified Temple Gate 2 checkpoint 1272 286f77932d16e76ba6166e65f36efb6936b0d17a; exact approved two-parent merge PR 893 94c508f9ca76dfd1e33a7cc73897cb401af08d8d."
   },
-  "expected_protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "temple-release-production-0001"
-  },
+  "expected_protected_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "owner_gate_2_approval": {
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' after the corrected Temple OWNER_GATE_2_READY checkpoint 1271 455cd31c7b70322f849a651670b901a1a248100b, exact PR 893 head cef8cbed9b946a8456b57145e6388731a49cf46b, deployment 9011771707 and exact approved nine-row arena card PASS. Authorizes exact guarded merge and independent Production proof; preserve Freeze 0072, original Gate 1 and all 3213 source games.",
-    "approved": true,
-    "pr_head_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
-    "pr_number": 893,
-    "preview_checkpoint_sha256": "33755d9d85e20bb07df469a24548ba0d70e9b3d71ddb90065bb9a120859a547c",
-    "preview_deployment_id": 9011771707,
-    "preview_url": "https://college-basketball-history-d23gi0hdc-elliott-pollacks-projects.vercel.app",
-    "preview_verification_sha256": "a8095be3c95d5f10c8381054465f6d73d4f1b4eb23b6f261636a92a87da959a6"
+  "merge_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/temple/temple-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "64159ca32bda7953fc8e4f03648c138d2189439c7fd2f421fa104692bf3eed7e"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/temple/temple-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "66501f0b36827b46643a5b1d9bd73ad84fff2ad83534d82df9acbc26bd138e51"
   },
   "pr_number": 893,
-  "preview_deployment_id": 9011771707,
-  "preview_url": "https://college-basketball-history-d23gi0hdc-elliott-pollacks-projects.vercel.app",
-  "previous_control_state_commit": "455cd31c7b70322f849a651670b901a1a248100b",
-  "previous_control_state_sha256": "8b017a54f55b20bbd04b9eaab470e7b2984b3daeb57a038010dba10b08430470",
-  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/temple/temple-release-preview-0004/checkpoint-manifest.json",
-    "sha256": "33755d9d85e20bb07df469a24548ba0d70e9b3d71ddb90065bb9a120859a547c"
-  },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/temple/temple-release-preview-0004/release-preview-verification.json",
-    "sha256": "a8095be3c95d5f10c8381054465f6d73d4f1b4eb23b6f261636a92a87da959a6"
-  },
-  "request_id": "temple-release-gate2-0001",
+  "previous_control_state_commit": "286f77932d16e76ba6166e65f36efb6936b0d17a",
+  "previous_control_state_sha256": "d67c2e369461fe6739d654b832aebb9ef966b8d6aa465c782cd9d29169ebb4b1",
+  "request_id": "temple-release-production-0001",
   "schema_version": 1,
   "school_key": "temple",
   "target_branch": "data/temple-onboarding",
