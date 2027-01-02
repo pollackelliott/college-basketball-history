@@ -1322,18 +1322,19 @@
     "temple-release-preview-0002",
     "temple-release-presentation-refresh-0001",
     "temple-release-readiness-0004",
-    "temple-release-preview-0004"
+    "temple-release-preview-0004",
+    "temple-release-gate2-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "temple-release-gate2-0001",
+  "active_request_sha256": "94d2e0d35ffeed7bc4b4437a8b3e3541ec13be11b7c7655b5b1ebc89a4abcfd5",
+  "active_school_key": "temple",
+  "active_target_branch": "data/temple-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2633,8 +2634,11 @@
     "target_branch": "data/temple-onboarding",
     "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "53225392143",
+  "lock_acquisition_request_commit": "548a3c37422fdc4ede71d31179e0d34b81831ef4",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }
