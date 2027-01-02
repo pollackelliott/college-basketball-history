@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-2",
+  "checkpoint": "0030",
+  "status": "COMPLETE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "a91cd771ed6b4bedb71886ef3a16832192c4fcd3",
+  "parent_checkpoint_sha256": "e756f76943b6d3e436dc4efe8b557bcaa3142cad5ccceeb0bc7694f935187eca",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "HOME": 1335,
+    "AWAY": 1313,
+    "NEUTRAL": 163,
+    "UNKNOWN": 1,
+    "modern_neutral": 32,
+    "historical_neutral": 131,
+    "home_venue_unresolved": 0
+  },
+  "owner_card_approval": {
+    "approved": true,
+    "exact_text": "Approved. Proceed",
+    "approved_checkpoint": "0029",
+    "model_sha256": "e7b10050c8bacd9799eeaa68b4b5fd13dca0d96c5f320231bdcd1ec2a0839a83",
+    "preview_sha256": "6f1e8c6f4400d1e689e9e3a950a0eb7a15e513a20a984b54cd26faa70e99fb51",
+    "approval_sha256": "dda4112898a32b8ee7f644abe709c738244b8586fec2ea9d14d3f9c4aff7ad5a"
+  },
+  "owner_site_approval": {
+    "id": "COLU-1967-68-010",
+    "old_site": "AWAY",
+    "approved_site": "NEUTRAL",
+    "exact_text": "Approved. Proceed",
+    "approval_sha256": "7fd184150ad98ec75f4750ed37f195d330c118c9e481d8fb1380585605a4cae1"
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a2-complete-0030.zip",
+    "sha256": "82e6a11f9ff60418a679ef399cb52cf8412724b3977ef807a3ce75fb31e450f6",
+    "bytes": 7001782,
+    "manifest_sha256": "61ed14c9aefc150a06561fd33de4e32281876fbf1ce06b62e5d05096bedc8204",
+    "manifested_members": 192,
+    "ledger_sha256": "5c1da4dcc5584e30e523148a2225a196d9f7fa4c0c870a0b7e9f757ab0f9e3e1",
+    "status_sha256": "185b3c85c1908ccdc55524093a6a2b4eaf8e4d210533f6ce8adc953d017682ab",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "all_parent_members_preserved": true,
+    "exact_card_authority_permanent_tool": "PASS",
+    "one_approved_site_overlay_only": true,
+    "independent_archive_readback": "PASS"
+  },
+  "limitations": [
+    "Original historical score/date debt remains unchanged; 1967 reciprocal contradiction preserved with owner disposition."
+  ],
+  "stage3a2_complete": true,
+  "next_action": "Stage 3A-3 permanent Tier 1 accepted-project-evidence pass under owner Proceed."
+}
