@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-3",
+  "tier": 2,
+  "checkpoint": "0032",
+  "status": "TIER2_IN_PROGRESS",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "b53663f8f6fc331147708a9a53ddb30d2c723564",
+  "parent_checkpoint_sha256": "b42fda924b382acbe22e4b09dcca370aa7ee375334a353796ddb105985359fb9",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "HOME": 1335,
+    "AWAY": 1313,
+    "NEUTRAL": 163,
+    "UNKNOWN": 1,
+    "new_complete": 13,
+    "new_partial": 2,
+    "neutral_complete_total": 53,
+    "remaining_modern": 12,
+    "remaining_historical": 98,
+    "remaining_total": 110,
+    "venue_authoring_rows": 20
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a3-modern-families-0032.zip",
+    "sha256": "19ba539b8ac5d108bfc7ba0f3e4da5f514f04ea10edd56eb32421a51420253f3",
+    "bytes": 7551302,
+    "manifest_sha256": "74db7e56b365251d203ed64b001fe53ebf84c71d8ac631007f6c297a3bbb447b",
+    "manifested_members": 216,
+    "ledger_sha256": "b8ba2009a1639613cfb90e38c8119ed85765901820db8017f5517ab8b6a5021a",
+    "venues_sha256": "be263887e3deff669af47d0697af8c2c0ac70694a15754f28dc22300b08005de",
+    "status_sha256": "5bcc0da8153b938f72939a8058c94608f0abba07b83e0f7561a788cae64208ad",
+    "evidence_sha256": "a9cf2ca6f83c23f256be4243838f63d67e6836011cbb2fb3c0fedbb29ec18196",
+    "remaining_sha256": "49e4d5c230f88108c2c5a2e86f259841c2bbc125847f678454f8720b111a5050",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "all_parent_members_preserved": true,
+    "only_venue_fields_changed": true,
+    "exact_15_rows_changed": true,
+    "all_2829_game_ids_dates_scores_sites_preserved": true,
+    "venue_assignment_counts_reconciled": true,
+    "owner_card_approval_sha256": "dda4112898a32b8ee7f644abe709c738244b8586fec2ea9d14d3f9c4aff7ad5a",
+    "separate_process_archive_readback": "PASS"
+  },
+  "limitations": [
+    "1998 Pepsi-Marist Classic locality established but exact building not yet supported by inspected authoritative paths; 2001 venue not transferred.",
+    "1999 Stanford Invitational game remains active; exact edition/game building evidence not established by inspected paths.",
+    "No one-off or historical neutral research performed; no tier completion claim."
+  ],
+  "stage3a3_tier1_complete": true,
+  "stage3a3_tier2_complete": false,
+  "stage3a3_complete": false,
+  "next_action": "Finish bounded modern event/site family residual, then modern one-offs at separate tier boundary. Preserve exact attempted source paths and owner approval."
+}
