@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "df4ea383993f34c6daa612950f11925afd268d8ab6e70775a48b6f5f8da8074c",
+  "approved_plan_hash": "abd398a96bfa4eb52291dd3cce06f8c6ca360139794423ae587901e795bdbee6",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "temple-release-production-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/temple/temple-release-gate2-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "752edd973a2e95f3256333d9b031663999d37a67b8fed87f8c80487d3c7b2f92",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "pr_number": 893,
+  "preview_checkpoint_sha256": "33755d9d85e20bb07df469a24548ba0d70e9b3d71ddb90065bb9a120859a547c",
+  "preview_deployment_id": 9011771707,
+  "preview_url": "https://college-basketball-history-d23gi0hdc-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "a8095be3c95d5f10c8381054465f6d73d4f1b4eb23b6f261636a92a87da959a6",
+  "production_proof": false,
+  "production_request_id": "temple-release-production-0001",
+  "protected_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "release_manifest_sha256": "093fedda2a0d253e0098bbb9b309b225637f55c8347de6c2a42f11a9e7cd9d7c",
+  "request_id": "temple-release-gate2-0001",
+  "request_sha256": "94d2e0d35ffeed7bc4b4437a8b3e3541ec13be11b7c7655b5b1ebc89a4abcfd5",
+  "schema_version": 1,
+  "school_key": "temple",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/temple-onboarding",
+  "target_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b"
+}

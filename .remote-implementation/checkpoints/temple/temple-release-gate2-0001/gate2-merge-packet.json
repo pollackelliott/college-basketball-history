@@ -1,0 +1,19 @@
+{
+  "approved_main_sha": "2680640eaae73edaeead03a8ae2dd59b5b10a352",
+  "authority_statement": "Exact connector-owned merge packet after fresh Owner Gate 2 approval. The school Implementation lane may merge only this PR at this exact head with a two-parent merge commit while protected main remains at approved_main_sha, then submit only the bound Production-proof request. No other merge or release authority is granted.",
+  "base_branch": "main",
+  "gate2_request_id": "temple-release-gate2-0001",
+  "kind": "REMOTE_IMPLEMENTATION_GATE2_MERGE_PACKET",
+  "merge_method": "merge",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "cef8cbed9b946a8456b57145e6388731a49cf46b",
+  "pr_number": 893,
+  "preview_deployment_id": 9011771707,
+  "preview_url": "https://college-basketball-history-d23gi0hdc-elliott-pollacks-projects.vercel.app",
+  "production_proof": false,
+  "production_request_id": "temple-release-production-0001",
+  "schema_version": 1,
+  "school_key": "temple",
+  "target_branch": "data/temple-onboarding"
+}
