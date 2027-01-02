@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "columbia",
+  "stage": "3A-1",
+  "checkpoint": "0027",
+  "status": "COMPLETE",
+  "research_base_sha": "67fd28ab95f8a569efbf389075fb76131e094929",
+  "current_main_sha": "94c508f9ca76dfd1e33a7cc73897cb401af08d8d",
+  "parent_registration_commit": "85fd67a4d9c02008fd0939ad46e77c4b8385dd7f",
+  "parent_checkpoint_sha256": "872dc3b3a4c602c364d976ad02bbb9300fbe720082f53f37ece566802aed9924",
+  "parent_manifest_verification": "PASS",
+  "counts": {
+    "games": 2829,
+    "regular_season": 2812,
+    "postseason": 17,
+    "regular_season_site_census": {
+      "HOME": 1334,
+      "OPPONENT_HOME": 1316,
+      "NEUTRAL": 161,
+      "UNKNOWN": 1
+    },
+    "newly_resolved": 15,
+    "systematic_notation_rows": 11,
+    "independent_adjudications": 5,
+    "researched_unresolved": 1,
+    "pending_active": 0,
+    "modern_neutral": 31,
+    "historical_neutral": 130
+  },
+  "checkpoint_zip": {
+    "filename": "columbia-stage3a1-complete-0027.zip",
+    "sha256": "cc0227eb260833177952a598545bbd2f46d2acb8aef8be894d7dc19571717792",
+    "bytes": 5656762,
+    "manifest_sha256": "6c1060f134e1086d2e91200df8bff33f37cd9aa1c3f09f7fcfffe3bbde83f15d",
+    "manifested_members": 154,
+    "ledger_sha256": "1546d433bd08eca2e016fcd30a49bb921bb9c3f258a337a915ff4e7a8813d450",
+    "status_sha256": "fbe455327b2eed4c1a86fc82b65d8d3f8861d7dde2ceaa88e1e6a23dfbce5348",
+    "resolutions_sha256": "66b8e7abc2ffac7ff3a83ec947c4e907292ccad814baaf71a80348f39050a85e",
+    "unresolved_sha256": "1a55b1382b57dabe868ea722b8a4604e3a5cd63824370dc1e10904bb5a50a4fd",
+    "member_hash_verification": "PASS",
+    "transport": "CONVERSATION_ARTIFACT; ZIP_BYTES_NOT_STORED_ON_GITHUB"
+  },
+  "verification": {
+    "all_141_parent_members_preserved_including_original_working_ledger_and_manifest": true,
+    "non_site_fields_unchanged": true,
+    "previous_known_sites_unchanged": true,
+    "postseason_unchanged": true,
+    "downstream_partition_exact": true,
+    "separate_process_verification": "PASS",
+    "ordinary_contract_acceptance": "PASS"
+  },
+  "limitations": [
+    "Cuba A.C. COLU-1936-37-007 terminal RESEARCHED_UNRESOLVED; potential trip exception, exact site/host not established by bounded institutional and indexed historical discovery.",
+    "1968 and 1970 NYU neutral classifications derived from exact listed-population institutional site-census reconciliation, not direct row labels; 1968 source omits accepted Cornell away row; 1970 score/result inconsistencies preserved. Wrong-school text schedule responses rejected.",
+    "Puerto Rico visiting University team evidence and prior date/score discrepancies retained for later audit; no historical fields mutated. No standalone acceptance executable invoked.",
+    "Use suffixed 0027 downstream queues; original Stage 3A-0 queues retained as immutable historical artifacts."
+  ],
+  "stage3a1_complete": true,
+  "next_action": "STOP_AT_STAGE_3A1_BOUNDARY; authorize Stage 3A-2 HOME venue chronology and exceptions."
+}
